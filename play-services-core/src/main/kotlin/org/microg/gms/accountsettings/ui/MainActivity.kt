@@ -117,6 +117,7 @@ private val SCREEN_ID_TO_URL = hashMapOf(
     530 to "https://fit.google.com/privacy/settings",
     547 to "https://myactivity.google.com/product/search",
     562 to "https://myaccount.google.com/yourdata/youtube",
+    563 to "https://myactivity.google.com/product/youtube",
     580 to "https://families.google.com/kidonboarding",
     10003 to "https://myaccount.google.com/personal-info",
     10004 to "https://myaccount.google.com/data-and-privacy",
