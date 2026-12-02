@@ -20,7 +20,8 @@ import org.microg.tools.AccountPickerActivity
 private const val TAG = "AccountSettingsLoader"
 
 private val ALLOWED_FALLBACK_PREFIXES = setOf("https://myaccount.google.com/", "https://takeout.google.com/")
-private val BROWSABLE_SCREEN_IDS = setOf(1, 200, 400, 502, 527, 10003, 10050, 12700, 12701)
+private val BROWSABLE_SCREEN_IDS = setOf(1, 200, 400, 502, 527, 562, 563, 10003, 10050, 12700, 12701)
+private val INTERNAL_ACTIVITY_SCREEN_IDS = setOf(562, 563)
 private val ACCOUNT_CHOOSER_URI = Uri.parse("https://accounts.google.com/AccountChooser")
 
 private const val QUERY_PARAM_CONTINUE = "continue"
@@ -81,7 +82,9 @@ class LoaderActivity : AppCompatActivity() {
             }
             account
         } else if (accounts.isEmpty()) {
-            if (intent?.getStringExtra(EXTRA_FALLBACK_URL) != null) {
+            if (intent.getIntExtra(EXTRA_SCREEN_ID, -1) in INTERNAL_ACTIVITY_SCREEN_IDS) {
+                null
+            } else if (intent?.getStringExtra(EXTRA_FALLBACK_URL) != null) {
                 return launchFallback()
             } else {
                 // TODO: Error screen?
@@ -105,7 +108,7 @@ class LoaderActivity : AppCompatActivity() {
         val intent = Intent(this, MainActivity::class.java).apply {
             action = intent.action
             if (intent.hasExtra(EXTRA_THEME_CHOICE)) putExtra(EXTRA_THEME_CHOICE, intent.getIntExtra(EXTRA_THEME_CHOICE, 0))
-            putExtra(EXTRA_ACCOUNT_NAME, account.name)
+            account?.name?.let { putExtra(EXTRA_ACCOUNT_NAME, it) }
             if (ignoreAccount) putExtra(EXTRA_IGNORE_ACCOUNT, true)
             putExtra(EXTRA_SCREEN_ID, intent.getIntExtra(EXTRA_SCREEN_ID, 1))
             for (it in intent.extras?.keySet().orEmpty()) {

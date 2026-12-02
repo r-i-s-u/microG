@@ -24,7 +24,6 @@ import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.content.res.AppCompatResources
 import androidx.core.graphics.drawable.RoundedBitmapDrawableFactory
-import androidx.core.net.toUri
 import androidx.core.widget.NestedScrollView
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
@@ -44,6 +43,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.microg.gms.account.AccountPreference
+import org.microg.gms.accountsettings.ui.ACTION_BROWSE_SETTINGS
+import org.microg.gms.accountsettings.ui.EXTRA_SCREEN_ID
+import org.microg.gms.accountsettings.ui.LoaderActivity
 import org.microg.gms.auth.AuthConstants
 import org.microg.gms.auth.login.LoginActivity
 import org.microg.gms.backup.AccountBackup
@@ -143,17 +145,20 @@ class AccountsFragment : PreferenceFragmentCompat() {
             true
         }
         findPreference<Preference>("pref_manage_history")?.setOnPreferenceClickListener {
-            openUrl("https://myactivity.google.com/product/youtube")
+            openAccountSettingsPage(563)
             true
         }
         findPreference<Preference>("pref_your_data")?.setOnPreferenceClickListener {
-            openUrl("https://myaccount.google.com/yourdata/youtube")
+            openAccountSettingsPage(562)
             true
         }
     }
 
-    private fun openUrl(url: String) {
-        startActivityIntent(Intent(Intent.ACTION_VIEW, url.toUri()))
+    private fun openAccountSettingsPage(screenId: Int) {
+        startActivityIntent(Intent(requireContext(), LoaderActivity::class.java).apply {
+            action = ACTION_BROWSE_SETTINGS
+            putExtra(EXTRA_SCREEN_ID, screenId)
+        })
     }
 
     private fun showExportWarningDialog() {
