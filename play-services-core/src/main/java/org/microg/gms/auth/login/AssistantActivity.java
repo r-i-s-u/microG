@@ -51,7 +51,7 @@ public abstract class AssistantActivity extends AppCompatActivity {
         //noinspection deprecation
         toolbar.setNavigationOnClickListener(v -> onBackPressed());
 
-        findViewById(R.id.spoof_button).setOnClickListener(v -> onHuaweiButtonClicked());
+        findViewById(R.id.cancel_button).setOnClickListener(v -> onCancelButtonClicked());
         findViewById(R.id.next_button).setOnClickListener(v -> onNextButtonClicked());
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.auth_root), (v, insets) -> {
@@ -61,16 +61,16 @@ public abstract class AssistantActivity extends AppCompatActivity {
         });
     }
 
-    public void setSpoofButtonText(@StringRes int res) {
-        setSpoofButtonText(getText(res));
+    public void setCancelButtonText(@StringRes int res) {
+        setCancelButtonText(getText(res));
     }
 
-    public void setSpoofButtonText(CharSequence text) {
+    public void setCancelButtonText(CharSequence text) {
         if (text == null) {
-            findViewById(R.id.spoof_button).setVisibility(View.GONE);
+            findViewById(R.id.cancel_button).setVisibility(View.GONE);
         } else {
-            findViewById(R.id.spoof_button).setVisibility(View.VISIBLE);
-            ((Button) findViewById(R.id.spoof_button)).setText(text);
+            findViewById(R.id.cancel_button).setVisibility(View.VISIBLE);
+            ((Button) findViewById(R.id.cancel_button)).setText(text);
         }
     }
 
@@ -87,7 +87,7 @@ public abstract class AssistantActivity extends AppCompatActivity {
         }
     }
 
-    protected void onHuaweiButtonClicked() {
+    protected void onCancelButtonClicked() {
     }
 
     protected void onNextButtonClicked() {
