@@ -200,7 +200,7 @@ public class LoginActivity extends AssistantActivity {
             init();
         } else {
             setMessage(R.string.auth_before_connect);
-            setSpoofButtonText(R.string.auth_huawei_button);
+            setCancelButtonText(android.R.string.cancel);
             setNextButtonText(R.string.auth_sign_in);
         }
     }
@@ -227,9 +227,10 @@ public class LoginActivity extends AssistantActivity {
         state++;
         if (state == 1) {
             //noinspection DataFlowIssue
-            if (isSpoofingEnabled(this)) {
+            boolean shouldSpoof = isHuaweiDevice();
+            if (isSpoofingEnabled(this) != shouldSpoof) {
                 LastCheckinInfo.clear(this);
-                setSpoofingEnabled(this, false);
+                setSpoofingEnabled(this, shouldSpoof);
             }
             init();
         } else if (state == -1) {
@@ -238,19 +239,18 @@ public class LoginActivity extends AssistantActivity {
     }
 
     @Override
-    protected void onHuaweiButtonClicked() {
-        super.onHuaweiButtonClicked();
-        state++;
-        if (state == 1) {
-            //noinspection DataFlowIssue
-            if (!isSpoofingEnabled(this)) {
-                LastCheckinInfo.clear(this);
-                setSpoofingEnabled(this, true);
-            }
-            init();
-        } else if (state == -1) {
-            loginCanceled();
-        }
+    protected void onCancelButtonClicked() {
+        super.onCancelButtonClicked();
+        loginCanceled();
+    }
+
+    private boolean isHuaweiDevice() {
+        String manufacturer = android.os.Build.MANUFACTURER;
+        String brand = android.os.Build.BRAND;
+        return "huawei".equalsIgnoreCase(manufacturer)
+                || "huawei".equalsIgnoreCase(brand)
+                || "honor".equalsIgnoreCase(manufacturer)
+                || "honor".equalsIgnoreCase(brand);
     }
 
     public void loginCanceled() {
@@ -270,7 +270,7 @@ public class LoginActivity extends AssistantActivity {
 
     private void init() {
         setTitle(R.string.just_a_sec);
-        setSpoofButtonText(null);
+        setCancelButtonText(null);
         setNextButtonText(null);
         View loading = getLayoutInflater().inflate(R.layout.login_assistant_loading, authContent, false);
         authContent.removeAllViews();
