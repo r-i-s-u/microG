@@ -29,7 +29,6 @@ import android.net.NetworkInfo;
 import android.net.Uri;
 import android.os.Bundle;
 import android.text.TextUtils;
-import android.util.Base64;
 import android.util.Log;
 import android.view.KeyEvent;
 import android.view.View;
@@ -70,7 +69,6 @@ import org.microg.gms.profile.Build;
 import org.microg.gms.profile.ProfileManager;
 
 import java.io.IOException;
-import java.security.MessageDigest;
 import java.util.Collections;
 import java.util.Locale;
 
@@ -114,8 +112,6 @@ public class LoginActivity extends AssistantActivity {
     private static final String PERMISSION_UPDATE_ACCOUNT = BuildConfig.BASE_PACKAGE_NAME + ".android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE";
     private static final int REQUEST_CODE_SIGNUP = 1001;
 
-    private final FidoHandler fidoHandler = new FidoHandler(this);
-    private final DroidGuardHandler dgHandler = new DroidGuardHandler(this);
 
     private WebView webView;
     private String accountType;
@@ -612,7 +608,6 @@ public class LoginActivity extends AssistantActivity {
         @JavascriptInterface
         public final void cancelFido2SignRequest() {
             Log.d(TAG, "JSBridge: cancelFido2SignRequest");
-            fidoHandler.cancel();
         }
 
         @JavascriptInterface
@@ -686,18 +681,7 @@ public class LoginActivity extends AssistantActivity {
         @JavascriptInterface
         public final void getDroidGuardResult(String s) {
             Log.d(TAG, "JSBridge: getDroidGuardResult");
-            try {
-                JSONArray array = new JSONArray(s);
-                StringBuilder sb = new StringBuilder();
-                sb.append(getAndroidId()).append(":").append(getBuildVersionSdk()).append(":").append(getPlayServicesVersionCode());
-                for (int i = 0; i < array.length(); i++) {
-                    sb.append(":").append(array.getString(i));
-                }
-                String dg = Base64.encodeToString(MessageDigest.getInstance("SHA1").digest(sb.toString().getBytes()), 0);
-                dgHandler.start(dg);
-            } catch (Exception e) {
-                // Ignore
-            }
+            runScript("window.setDgResult('null')");
         }
 
         @JavascriptInterface
@@ -768,7 +752,6 @@ public class LoginActivity extends AssistantActivity {
         @JavascriptInterface
         public final void sendFido2SkUiEvent(String event) {
             Log.d(TAG, "JSBridge: sendFido2SkUiEvent");
-            fidoHandler.onEvent(event);
         }
 
         @JavascriptInterface
@@ -841,7 +824,7 @@ public class LoginActivity extends AssistantActivity {
         @JavascriptInterface
         public final void startFido2SignRequest(String request) {
             Log.d(TAG, "JSBridge: startFido2SignRequest");
-            fidoHandler.startSignRequest(request);
+            runScript("window.setFido2SkResult({errorCode:9,errorMessage:'FIDO2 is not supported'})");
         }
 
     }
