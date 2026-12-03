@@ -2,8 +2,11 @@
 #-libraryjar ../unifiednlp-compat/build/classes/java/main
 -dontwarn java.awt.**
 -dontwarn javax.annotation.**
--dontwarn com.google.android.gms.org.conscrypt.SSLParametersImpl
+-dontwarn com.google.android.gms.org.conscrypt.**
 -dontwarn org.apache.harmony.xnet.provider.jsse.SSLParametersImpl
+-dontwarn com.squareup.wire.Message$Datatype
+-dontwarn com.squareup.wire.Message$Label
+-dontwarn com.squareup.wire.ProtoField
 
 # External libs
 -dontwarn okio.**

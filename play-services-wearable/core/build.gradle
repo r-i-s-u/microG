@@ -13,7 +13,6 @@ dependencies {
 
     implementation project(':play-services-wearable')
 
-    implementation "com.squareup.wire:wire-runtime:$wireVersion"
     implementation "org.microg:wearable:$wearableVersion"
 }
 
