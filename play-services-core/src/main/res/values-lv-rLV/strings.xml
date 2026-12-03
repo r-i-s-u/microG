@@ -17,8 +17,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> vēlas izmantot:</string>
     <string name="account_manager_title">Google kontu pārvaldītājs</string>
     <string name="sorry">Atvainojiet…</string>
-    <string name="auth_before_connect">Savienojiet Google kontu ar microG.\n\nSavienojamies ar Google kontu, izmantojot pogu <b>Pierakstīties</b> vai pogu <b>Huawei</b>, ja jums ir šī ražotāja ierīce. Nospiežot vienu no pogām, jūs tiks pāvērsts uz lapu, kurā varat pieslēgties savam kontam.</string>
-    <string name="auth_connecting">"Jūsu ierīce veido savienojumu ar Google serveriem, lai jūs pieslēgtu.
+<string name="auth_connecting">"Jūsu ierīce veido savienojumu ar Google serveriem, lai jūs pieslēgtu.
 
 Tas var aizņemt dažas sekundes."</string>
     <string name="no_network_error_desc">"Jums nav tīkla savienojuma.

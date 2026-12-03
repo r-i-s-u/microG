@@ -22,8 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> би сакал да користи:</string>
     <string name="account_manager_title">Менаџер за Google сметки</string>
     <string name="sorry">Се извинуваме...</string>
-    <string name="auth_before_connect">Поврзете Google сметка со microG.\n\nАј да се поврземе со Google сметка, користи го копчето <b>Најави се</b> или користи го <b>Huawei</b> ако имате уред од овој производител. Притискањето на едно од копчињата ќе ве пренасочи на страницата за најавување на вашиот профил.</string>
-    <string name="auth_sign_in">Најави се</string>
+
     <string name="auth_connecting">"Вашиот уред воспоставува врска со серверите на Google за се најавите.
 
 Ова може да потрае неколку секунди."</string>

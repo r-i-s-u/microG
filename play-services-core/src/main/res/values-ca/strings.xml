@@ -10,8 +10,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> vol utilitzar:</string>
     <string name="account_manager_title">Gestor de comptes de Google</string>
     <string name="sorry">Ho sentim…</string>
-    <string name="auth_before_connect">Una aplicació del dispositiu intenta iniciar sessió en un compte de Google.\n\nSi ha estat intencionat, utilitzeu el botó <b>Iniciar sessió</b> per anar a la pàgina d\'inici de sessió de Google. Si no, premeu <b>Cancel·lar</b> per tornar a l\'aplicació que ha fet mostrar-se aquest quadre de diàleg.</string>
-    <string name="auth_sign_in">Iniciar sessió</string>
+
     <string name="auth_connecting">El vostre dispositiu s\'està connectant als servidors de Google per iniciar la sessió.\n\nAixò pot trigar uns segons.</string>
     <string name="no_network_error_desc">No teniu connexió de xarxa.\n\nPot ser un problema temporal o que el vostre dispositiu Android no estigui configurat per als serveis de dades. Torneu-ho a provar quan estigueu connectat a una xarxa mòbil o connecteu-vos a una xarxa Wi-Fi.</string>
     <string name="deny">Denegar</string>

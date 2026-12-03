@@ -23,8 +23,7 @@ Vos données ne seront pas perdues"</string>
 </string>
     <string name="account_manager_title">Gestionnaire de comptes Google</string>
     <string name="sorry">Désolé…</string>
-    <string name="auth_before_connect">Connecter un compte Google à microG.\n\nConnectons-nous à un compte Google, utilisez le bouton <b>Se connecter</b> ou le bouton <b>Huawei</b> si vous avez un appareil de cette marque. En appuyant sur l\'un des boutons, vous serez redirigé vers la page pour vous connecter à votre compte.</string>
-    <string name="auth_sign_in">Se connecter</string>
+
     <string name="auth_connecting">"Votre appareil établit une connexion avec les serveurs de Google pour vous connecter.
 
 Cela peut prendre quelques secondes."</string>

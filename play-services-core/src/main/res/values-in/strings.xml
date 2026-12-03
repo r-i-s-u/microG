@@ -10,8 +10,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> ingin menggunakan:</string>
     <string name="account_manager_title">Manajer Akun Google</string>
     <string name="sorry">Maaf…</string>
-    <string name="auth_before_connect">Sebuah aplikasi di perangkat Anda mencoba masuk ke akun Google.\n\nJika ini disengaja, gunakan tombol <b>Masuk</b> untuk terhubung ke halaman masuk Google, jika tidak, tekan <b>Batal</b> untuk kembali ke aplikasi yang menyebabkan dialog ini muncul.</string>
-    <string name="auth_sign_in">Masuk</string>
+
     <string name="auth_connecting">Perangkat Anda sedang terhubung ke server Google untuk masuk.\n\nProses ini dapat memakan waktu beberapa detik.</string>
     <string name="no_network_error_desc">Anda tidak terhubung ke jaringan.\n\nIni mungkin masalah sementara atau perangkat Android Anda mungkin belum diaktifkan untuk layanan data. Coba lagi saat terhubung ke jaringan seluler, atau sambungkan ke jaringan Wi-Fi.</string>
     <string name="auth_general_error_desc">Ada masalah dalam berkomunikasi dengan server Google.\n\nCoba lagi nanti.</string>

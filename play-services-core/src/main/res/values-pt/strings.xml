@@ -10,8 +10,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> gostaria de utilizar:</string>
     <string name="account_manager_title">Gestor de Contas do Google</string>
     <string name="sorry">Desculpe…</string>
-    <string name="auth_before_connect">Uma app no seu dispositivo está a tentar conectar a uma conta do Google.\n\nSe isto for intencional, use o botão <b>Conectar-se</b> para conectar a sua conta, se não, toque em <b>Cancelar</b> para voltar para a aplicação que fez com que este diálogo aparecesse.</string>
-    <string name="auth_sign_in">Conectar-se</string>
+
     <string name="auth_connecting">O seu dispositivo está a estabelecer uma conexão aos servidores do Google paraconectar-lo.\n\nIsto pode demorar alguns segundos.</string>
     <string name="no_network_error_desc">Não tem uma conexão de rede.\n\nEste pode ser um problema temporário ou o seu dispositivo Android pode não estar provisionado para serviços de dados. Tente novamente quando estiver conectado a uma rede móvel, ou conecte-se a uma rede Wi-Fi.</string>
     <string name="auth_general_error_desc">Ocorreu um problema ao comunicar com os servidores do Google.\n\nTente novamente mais tarde.</string>

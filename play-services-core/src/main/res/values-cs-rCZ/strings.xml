@@ -22,8 +22,7 @@ Vaše data nebudou ztracena"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> chce použít:</string>
     <string name="account_manager_title">Správce účtů Google</string>
     <string name="sorry">Omlouváme se…</string>
-    <string name="auth_before_connect">Připojte účet Google k microG.\n\nPřipojme se k účtu Google, použijte tlačítko <b>Přihlásit se</b> nebo tlačítko <b>Huawei</b>, pokud máte zařízení od tohoto výrobce. Stisknutím jednoho z tlačítek budete přesměrováni na stránku pro přihlášení k vašemu účtu.</string>
-    <string name="auth_sign_in">Přihlásit se</string>
+
     <string name="auth_connecting">"Vaše zařízení navazuje připojení k serverům Google, aby vás přihlásilo.
 
 Může to trvat několik sekund."</string>

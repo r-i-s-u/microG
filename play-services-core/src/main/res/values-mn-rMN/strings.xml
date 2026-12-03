@@ -12,8 +12,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> дараахыг ашиглахыг хүсэж байна:</string>
     <string name="account_manager_title">Google-ийн бүртгэлийн менежер</string>
     <string name="sorry">Уучлаарай…</string>
-    <string name="auth_before_connect">Google бүртгэлийг microG-тэй холбох.\n\nGoogle бүртгэлтэй холбохын тулд <b style="font-weight: bold;">Нэвтрэх</b> товчийг, эсвэл та Huawei үйлдвэрлэлийн төхөөрөмжтэй бол <b style="font-weight: bold;">Huawei</b> товчийг ашиглана уу. Товчнуудын аль нэгийг дарснаар та бүртгэлд нэвтрэх хуудас руу шилжнэ.</string>
-    <string name="auth_connecting">"Таныг нэвтрүүлэхийн тулд төхөөрөмж Google-ийн серверүүдтэй холболт тогтоож байна.
+<string name="auth_connecting">"Таныг нэвтрүүлэхийн тулд төхөөрөмж Google-ийн серверүүдтэй холболт тогтоож байна.
 
 Үүнд хэдэн секунд зарцуулагдаж болно."</string>
     <string name="no_network_error_desc">"Сүлжээний холболтгүй байна.

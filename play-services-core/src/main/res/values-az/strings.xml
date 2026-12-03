@@ -6,8 +6,7 @@
     <string name="google_account_label">Google</string>
     <string name="ask_permission_tos">Davam etməklə, bu tətbiqə və Google-a məlumatınızı müvafiq xidmət şərtləri və məxfilik siyasətlərinə uyğun istifadə etməyə icazə verirsiniz.</string>
     <string name="ask_scope_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> istəyirəm:</string>
-    <string name="auth_sign_in">Daxil ol</string>
-    <string name="auth_connecting">Sizi daxil etmək üçün cihazınız Google serverləri ilə əlaqə qurur. \n\nBu, bir neçə saniyə çəkə bilər.</string>
+<string name="auth_connecting">Sizi daxil etmək üçün cihazınız Google serverləri ilə əlaqə qurur. \n\nBu, bir neçə saniyə çəkə bilər.</string>
     <string name="no_network_error_desc">Şəbəkə bağlantınız yoxdur.
 \n
 \nBu müvəqqəti problem ola bilər və ya Android cihazınız məlumat xidmətləri üçün təmin olunmaya bilər. Mobil şəbəkəyə qoşulduqda təkrar cəhd edin və ya Wi-Fi şəbəkəsinə qoşulun.</string>
@@ -19,8 +18,7 @@
     <string name="account_manager_title">Google Hesab Meneceri</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> istifadə etmək istərdim:</string>
     <string name="sorry">Bağışlayın…</string>
-    <string name="auth_before_connect">Cihazınızdakı tətbiq Google hesabına daxil olmağa çalışır. \n\nƏgər bu məqsədlə edilibsə, Google-un daxil olma səhifəsinə qoşulmaq üçün <b>Daxil ol</b> düyməsini istifadə edin, deyilsə, bu dialoqun görünməsinə səbəb olan tətbiqə qayıtmaq üçün <b>Ləğv et düyməsini</b> basın.</string>
-    <string name="auth_finalize">Cihazınız məlumatı hesabınızda saxlamaq üçün Google ilə əlaqə saxlayır.
+<string name="auth_finalize">Cihazınız məlumatı hesabınızda saxlamaq üçün Google ilə əlaqə saxlayır.
 \n
 \nBu bir neçə dəqiqə çəkə bilər.</string>
     <string name="auth_notification_title">Təsdiqləmə tələb olundu</string>

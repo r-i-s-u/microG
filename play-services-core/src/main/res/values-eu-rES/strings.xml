@@ -22,8 +22,7 @@ Zure datuak ez dira galduko"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g>-k honi erabili nahi luke:</string>
     <string name="account_manager_title">Google Kontuen Kudeatzailea</string>
     <string name="sorry">Barkatu…</string>
-    <string name="auth_before_connect">Konektatu Google kontua microG-rekin.\n\nKonektatu Google kontu batera; erabili <b>Hasi saioa</b> botoia, edo <b>Huawei</b> botoia erabili fabrikagailu honeko gailu bat baduzu. Botoi batetako baten gainean sakatuz, zure kontuan sartzeko orrialdean bideratuko zara.</string>
-    <string name="auth_sign_in">Sartu</string>
+
     <string name="auth_connecting">"Zure gailuak konexioa ezartzen ari da Googleren zerbitzuekin saioa hasi lekuko
 
 Prozesu honek segundu batzuk hartu ditzake."</string>

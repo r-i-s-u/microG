@@ -22,10 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> иска да използва:</string>
     <string name="account_manager_title">Мениджър на Google акаунти</string>
     <string name="sorry">Съжаляваме…</string>
-    <string name="auth_before_connect">Свържете Google акаунт с microG.
 
-Нека се свържем с акаунт в Google, използвайте бутона <b>Вход</b> или бутона <b>Huawei</b>, ако имате устройство от този производител. При натискане на един от бутоните ще бъдете пренасочени към страницата за влизане в акаунта си.\"}</string>
-    <string name="auth_sign_in">Вход</string>
     <string name="auth_connecting">"Вашето устройство се свързва със сървърите на Google, за да ви впише.
 
 Това може да отнеме няколко секунда."</string>

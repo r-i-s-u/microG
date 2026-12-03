@@ -22,8 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> इनका इस्तेमाल करना चाहता है:</string>
     <string name="account_manager_title">Google अकाउंट मैनेजर</string>
     <string name="sorry">क्षमा करें…</string>
-    <string name="auth_before_connect">अपने Google अकाउंट को microG से कनेक्ट करें।\n\nGoogle अकाउंट जोड़ने के लिए <b>साइन इन</b> बटन दबाएँ, या अगर आपका फ़ोन Huawei का है तो <b>Huawei</b> बटन चुनें। इनमें से किसी एक बटन को दबाने पर आपको लॉगिन पेज पर भेज दिया जाएगा।</string>
-    <string name="auth_sign_in">साइन इन करें</string>
+
     <string name="auth_connecting">"साइन इन करने के लिए आपका डिवाइस Google सर्वर से कनेक्ट हो रहा है।
 
 इसमें कुछ सेकंड लग सकते हैं।"</string>

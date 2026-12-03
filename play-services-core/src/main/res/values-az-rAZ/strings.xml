@@ -22,8 +22,7 @@ Məlumatınız itirilməyəcək."</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> bunlardan istifadə etmək istəyir:</string>
     <string name="account_manager_title">Google Hesab İdarəçisi</string>
     <string name="sorry">Üzrlü sayın…</string>
-    <string name="auth_before_connect">Google hesabına microG ilə bağlanın.\n\nGoogle hesabına bağlanmağa başlayaq, <b>Daxil ol</b> düyməsini yaxud bu istehsalçının cihazı varsa, <b>Huawei</b> düyməsini istifadə edin. Düymələrdən birini basmaqla hesabınıza daxil olmaq üçün səhifəyə yönləndiriləcəksiniz.</string>
-    <string name="auth_sign_in">Daxil ol</string>
+
     <string name="auth_connecting">"Cihazınız sizi girişə qoymaq üçün Google serverləri ilə əlaqə qurur.
 
 Bu, bir neçə saniyə çəkə bilər."</string>

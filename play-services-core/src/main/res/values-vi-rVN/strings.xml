@@ -18,8 +18,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> muốn sử dụng:</string>
     <string name="account_manager_title">Trình quản lý Tài khoản Google</string>
     <string name="sorry">Rất tiếc…</string>
-    <string name="auth_before_connect">Kết nối tài khoản Google với microG.\n\nHãy kết nối với tài khoản Google, sử dụng nút <b>Đăng nhập</b> hoặc sử dụng nút <b>Huawei</b> nếu bạn có thiết bị thuộc nhà sản xuất này. Khi nhấn một trong các nút, bạn sẽ được chuyển hướng đến trang để đăng nhập vào tài khoản của mình.</string>
-    <string name="auth_sign_in">Đăng Nhập</string>
+
     <string name="auth_connecting">"Đang chuyển đến trang đăng nhập của Google.\n\nQuá trình này sẽ hoàn tất sau giây lát."</string>
     <string name="no_network_error_desc">"Không có kết nối mạng.\n\nCó thể do mạng yếu hoặc sự cố tạm thời từ máy chủ, hãy kiểm tra kết nối mạng và thử lại."</string>
     <string name="auth_general_error_desc">"Không thể kết nối với máy chủ Google.\n\nHãy thử lại sau."</string>

@@ -22,8 +22,7 @@ Jūsų duomenys nebus prarasti"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> norėtų naudoti:</string>
     <string name="account_manager_title">Google paskyrų tvarkytuvė</string>
     <string name="sorry">Atsiprašome…</string>
-    <string name="auth_before_connect">Prijunkite „Google“ paskyrą prie microG.\n\nNorėdami prisijungti prie „Google“ paskyros, naudokite <b>Prisijungti</b> mygtuką arba <b>Huawei</b> mygtuką, jei turite šio gamintojo įrenginį. Paspaudę vieną iš mygtukų būsite nukreipti į puslapį, kuriame galėsite prisijungti prie savo paskyros.</string>
-    <string name="auth_sign_in">Prisijungti</string>
+
     <string name="auth_connecting">"Jūsų įrenginys užmezga ryšį su Google serveriais, kad galėtumėte prisijungti.
 
 Tai gali užtrukti kelias sekundes."</string>

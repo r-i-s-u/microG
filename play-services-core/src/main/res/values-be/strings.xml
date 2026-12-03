@@ -12,10 +12,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> хацеў бы выкарыстаць:</string>
     <string name="account_manager_title">Менеджэр уліковых запісаў Google</string>
     <string name="sorry">Выбачайце…</string>
-    <string name="auth_before_connect">"Прыкладанне на вашай прыладзе спрабуе ўвайсці ў ўліковы запіс Google.
 
-Калі гэта было наўмысна, націсніце кнопку <b>Увайсці</b>, каб падключыцца да старонкі ўваходу ў Google, калі не, націсніце <b>Адмена</b>, каб вярнуцца да прыкладання, якое выклікала гэта дыялогавае акно."</string>
-    <string name="auth_sign_in">Увайсці</string>
     <string name="auth_connecting">"Ваша прылада ўсталёўвае злучэнне з серверамі Google для ўваходу ў сістэму.
 
 Гэта можа заняць некалькі секунд."</string>

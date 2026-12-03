@@ -23,8 +23,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> versucht zu nutzen:</string>
     <string name="account_manager_title">Google-Konto-Manager</string>
     <string name="sorry">Entschuldigung…</string>
-    <string name="auth_before_connect">Eine App auf Ihrem Gerät versucht, sich bei einem Google-Konto anzumelden.\n\nWenn dies beabsichtigt war, verwenden Sie die Schaltfläche <b>Anmelden</b>, um zur Anmeldeseite von Google zu gelangen. Andernfalls drücken Sie <b>Abbrechen</b>, um zur Anwendung zurückzukehren, die diesen Dialog verursacht hat.</string>
-    <string name="auth_sign_in">Einloggen</string>
+
     <string name="auth_connecting">"Dein Gerät verbindet sich mit den Google-Servern, um dich einzuloggen
 
 Dies kann etwas dauern."</string>

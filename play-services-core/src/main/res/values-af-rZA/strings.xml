@@ -22,8 +22,7 @@ Jou data sal nie verlore gaan nie"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> wil graag gebruik maak van:</string>
     <string name="account_manager_title">Google-rekeningbestuurder</string>
     <string name="sorry">Jammer…</string>
-    <string name="auth_before_connect">Koppel Google-rekening met microG.\n\nKom ons koppel aan \'n Google-rekening, gebruik die <b>Meld aan</b>-knoppie of gebruik die <b>Huawei</b>-knoppie as jy \'n toestel met hierdie vervaardiger het. Deur op een van die knoppies te druk, word jy herlei na die bladsy om by jou rekening aan te teken.</string>
-    <string name="auth_sign_in">Teken in</string>
+
     <string name="auth_connecting">"Jou toestel maak 'n verbinding met Google se bedieners om jou aan te teken.
 
 Dit kan 'n paar sekondes neem."</string>

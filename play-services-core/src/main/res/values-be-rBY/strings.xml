@@ -22,8 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> хоча выкарыстаць:</string>
     <string name="account_manager_title">Мэнэджэр улікаў Google</string>
     <string name="sorry">Прабачце…</string>
-    <string name="auth_before_connect">Падключыце ўліковы запіс Google праз microG.\n\nДавайце падключымся да ўліковага запісу Google, выкарыстайце кнопку <b>Увайсці</b> або кнопку <b>Huawei</b>, калі ў вас прылада гэтага вытворцы. Націснуўшы адну з кнопак, вы будзеце перанакіраваны на старонку ўваходу ў ваш уліковы запіс.</string>
-    <string name="auth_sign_in">Увайсці</string>
+
     <string name="auth_connecting">"Ваша прылада ўсталёўвае злучэнне з серверамі Google для вашага ўваходу.
 
 Гэта можа заняць некалькі секунд."</string>

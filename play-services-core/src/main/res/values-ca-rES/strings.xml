@@ -22,8 +22,7 @@ Les vostres dades no es perdran"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> vol utilitzar:</string>
     <string name="account_manager_title">Gestor de comptes de Google</string>
     <string name="sorry">Ho sentim…</string>
-    <string name="auth_before_connect">Connecteu el compte de Google amb microG.\n\nConnectem-nos a un compte de Google, utilitzeu el botó <b>Iniciar sessió</b> o utilitzeu el botó <b>Huawei</b> si teniu un dispositiu d\'aquest fabricant. En prémer un dels botons, sereu redirigits a la pàgina per iniciar sessió al vostre compte.</string>
-    <string name="auth_sign_in">Iniciar sessió</string>
+
     <string name="auth_connecting">"El seu dispositiu està establint una connexió amb els servidors de Google per iniciar la sessió.
 
 Això pot trigar uns pocs segons."</string>

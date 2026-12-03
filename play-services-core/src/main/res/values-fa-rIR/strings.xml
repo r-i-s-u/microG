@@ -22,8 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> می‌خواهد استفاده کند از:</string>
     <string name="account_manager_title">مدیر حساب Google</string>
     <string name="sorry">متأسفیم…</string>
-    <string name="auth_before_connect">اتصال حساب Google به microG.\n\nبیایید به یک حساب Google متصل شویم؛ دکمهٔ <b>ورود</b> را بزنید، یا اگر دستگاه Huawei دارید از دکمهٔ <b>Huawei</b> استفاده کنید. با زدن یکی از دکمه‌ها به صفحهٔ ورود به حساب هدایت می‌شوید.</string>
-    <string name="auth_sign_in">ورود</string>
+
     <string name="auth_connecting">"دستگاه شما برای ورود به حساب، در حال برقراری ارتباط با سرورهای Google است.
 
 این کار ممکن است چند ثانیه طول بکشد."</string>

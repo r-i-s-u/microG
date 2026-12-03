@@ -22,8 +22,7 @@ Vaši podatki ne bodo izgubljeni"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> bi rad uporabil:</string>
     <string name="account_manager_title">Google Računovodski manager</string>
     <string name="sorry">Se opravičujemo…</string>
-    <string name="auth_before_connect">Povežite Google račun z microG.\n\nPovežimo se z Google računom, uporabite gumb <b>Prijava</b> ali gumb <b>Huawei</b>, če imate napravo tega proizvajalca. S pritiskom na enega od gumbov boste preusmerjeni na stran za prijavo v svoj račun.</string>
-    <string name="auth_sign_in">Prijava</string>
+
     <string name="auth_connecting">"Vaša naprava vzpostavlja povezavo s Googlovimi strežniki za vašo prijavo.
 
 To lahko traja nekaj sekund."</string>

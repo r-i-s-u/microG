@@ -19,8 +19,7 @@
     <string name="just_a_sec">फक्त थोडावेळ...</string>
     <string name="account_manager_title">गुगल खाते व्यवस्थापक</string>
     <string name="sorry">माफ करा...</string>
-    <string name="auth_before_connect">microG सह Google खाते कनेक्ट करा.\n\nचला Google खात्याशी कनेक्ट होऊया, <b>Sign in</b> बटण वापरा किंवा तुमच्याकडे या उत्पादकाचे डिव्हाइस असल्यास <b>Huawei</b> बटण वापरा. बटणांपैकी एक दाबून तुम्हाला तुमच्या खात्यात लॉग इन करण्याच्या पृष्ठावर निर्देशित केले जाईल.</string>
-    <string name="no_network_error_desc">"तुमच्याकडे नेटवर्क कनेक्शन नाही.
+<string name="no_network_error_desc">"तुमच्याकडे नेटवर्क कनेक्शन नाही.
 
 ही एक तात्पुरती समस्या असू शकते किंवा तुमच्या Android डिव्हाइससाठी डेटा सेवांची तरतूद केलेली नसेल. मोबाईल नेटवर्कशी कनेक्ट झाल्यावर पुन्हा प्रयत्न करा, किंवा वाय-फाय नेटवर्कशी कनेक्ट करा."</string>
     <string name="auth_general_error_desc">"Google सर्व्हरशी संवाद साधताना समस्या आली.

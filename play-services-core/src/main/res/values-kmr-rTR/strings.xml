@@ -12,8 +12,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> dixwaze bi kar bîne:</string>
     <string name="account_manager_title">Rêveberê Hesabê Google</string>
     <string name="sorry">Bibore…</string>
-    <string name="auth_before_connect">Hesaba Google bi microG ve girê bide.\n\nWerin em bi hesabekî Google ve girê bidin, tombola <b>Sign in</b> an jî tombola <b>Huawei</b> bikar bînin heke amûra we ya vê hilberînerê be. Bi tekanîna yek ji tombolan, hûn ê werin veguhastin rûpelê têketina hesabê xwe.</string>
-    <string name="auth_connecting">"Cîhaza we têkiliyek bi serverên Google re çêdike da ku hûn têkevin.
+<string name="auth_connecting">"Cîhaza we têkiliyek bi serverên Google re çêdike da ku hûn têkevin.
 
 Ev dikare çend çirkan bidome."</string>
     <string name="no_network_error_desc">"Hûn ne bi tora xwe ve girêdayî ne.

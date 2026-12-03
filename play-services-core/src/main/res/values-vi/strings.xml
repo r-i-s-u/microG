@@ -16,8 +16,7 @@
     <string name="signin_subtext_policy_terms">điều khoản dịch vụ</string>
     <string name="just_a_sec">Đợi một chút…</string>
     <string name="ask_permission_tos">Bằng cách tiếp tục, bạn đồng ý cho ứng dụng này và Google dùng thông tin của bạn theo điều khoản dịch vụ và chính sách bảo mật tương ứng.</string>
-    <string name="auth_sign_in">Đăng nhập</string>
-    <string name="auth_connecting">Đang kết nối tới máy chủ Google để đăng nhập.\n\nQuá trình này sẽ hoàn tất sau giây lát.</string>
+<string name="auth_connecting">Đang kết nối tới máy chủ Google để đăng nhập.\n\nQuá trình này sẽ hoàn tất sau giây lát.</string>
     <string name="no_network_error_desc">Không có kết nối mạng.\n\nHoặc là do mạng yếu hoặc là sự cố tạm thời từ máy chủ. Vui lòng kiểm tra kết nối mạng và thử lại.</string>
     <string name="signin_picker_subtitle">để tiếp tục <xliff:g example="F-Droid">%1$s</xliff:g></string>
     <string name="signin_confirm_title">Cho phép bạn đăng nhập vào <xliff:g example="F-Droid">%1$s</xliff:g></string>
@@ -25,8 +24,7 @@
     <string name="google_account_label">Google</string>
     <string name="account_manager_title">Quản Lí Tài Khoản Google</string>
     <string name="sorry">Rất tiếc…</string>
-    <string name="auth_before_connect">Một ứng dụng trên thiết bị của bạn đang yêu cầu đăng nhập tài khoản Google.\n\nNếu đúng là bạn, hãy chọn <b>Đăng nhập</b> để chuyển hướng tới trang đăng nhập của Google, nếu không, chọn <b>Hủy</b> để quay trở lại.</string>
-    <string name="limited_services_app_name">Dịch vụ microG giới hạn</string>
+<string name="limited_services_app_name">Dịch vụ microG giới hạn</string>
     <string name="auth_package_override_request_title">Cho phép <b><xliff:g example="F-Droid">%1$s</xliff:g></b> quyền truy cập đặc quyền vào <xliff:g example="account@example.com">%2$s</xliff:g>\?</string>
     <string name="auth_package_override_request_message"><b><xliff:g example="F-Droid">%1$s</xliff:g></b> muốn truy cập vào tài khoản của bạn như thể nó là <b><xliff:g example="F-Droid">%2$s</xliff:g> của <xliff:g example="F-Droid Inc.">%3$s</xliff:g></b>. Điều này có thể cấp cho nó quyền truy cập đặc quyền vào tài khoản của bạn.</string>
     <string name="ask_scope_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> muốn:</string>

@@ -22,8 +22,7 @@ Datele tale nu vor fi pierdute"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> ar dori să utilizeze:</string>
     <string name="account_manager_title">Manager de conturi Google</string>
     <string name="sorry">Ne pare rău…</string>
-    <string name="auth_before_connect">Conectați contul Google cu microG.\n\nSă ne conectăm la un cont Google, utilizați butonul <b>Autentificare</b> sau butonul <b>Huawei</b> dacă aveți un dispozitiv de la acest producător. Apăsând unul dintre butoane, veți fi redirecționat către pagina de autentificare în contul dvs.</string>
-    <string name="auth_sign_in">Autentificare</string>
+
     <string name="auth_connecting">"Dispozitivul dvs. stabilește o conexiune la serverele Google pentru a vă autentifica.
 
 Acest lucru poate dura câteva secunde."</string>

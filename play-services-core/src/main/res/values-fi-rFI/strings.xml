@@ -22,8 +22,7 @@ Tietosi eivät katoa."</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> haluaisi käyttää:</string>
     <string name="account_manager_title">Google-tilin hallinta</string>
     <string name="sorry">Anteeksi…</string>
-    <string name="auth_before_connect">Yhdistä Google-tili microG-palveluun.\n\nYhdistä Google-tili painamalla <b>Kirjaudu sisään</b> -painiketta tai <b>Huawei</b>-painiketta, jos käytät kyseisen valmistajan laitetta. Painamalla jompaakumpaa painiketta sinut ohjataan kirjautumissivulle.</string>
-    <string name="auth_sign_in">Kirjaudu sisään</string>
+
     <string name="auth_connecting">"Laitteesi muodostaa yhteyttä Googlen palvelimiin kirjautumista varten.
 
  Tämä voi kestää muutamia sekunteja."</string>

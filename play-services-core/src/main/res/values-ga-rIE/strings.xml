@@ -22,8 +22,7 @@ Ní chaillfear do shonraí"</string>
     <string name="ask_service_permission_title">Ba mhaith le <xliff:g example="F-Droid">%1$s</xliff:g> úsáid a bhaint as:</string>
     <string name="account_manager_title">Bainisteoir Cuntais Google</string>
     <string name="sorry">Ár leithscéal…</string>
-    <string name="auth_before_connect">Ceangail cuntas Google le microG.\n\nCeangail le cuntas Google, bain úsáid as an gcnaipe <b>Sínigh isteach</b> nó bain úsáid as an gcnaipe <b>Huawei</b> má tá gléas agat ón monaróir seo. Trí bhrú ar cheann de na cnaipí, atreorófar chuig an leathanach thú chun logáil isteach i do chuntas.</string>
-    <string name="auth_sign_in">Sínigh isteach</string>
+
     <string name="auth_connecting">"Tá do ghléas ag bunú ceangail le freastalaithe Google chun tú a shíniú isteach.
 
 Féadfaidh sé seo cúpla soicind a thógáil."</string>
