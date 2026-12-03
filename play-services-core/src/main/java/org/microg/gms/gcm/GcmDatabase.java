@@ -280,6 +280,7 @@ public class GcmDatabase extends SQLiteOpenHelper {
         } else {
             ContentValues cv = new ContentValues();
             cv.put(FIELD_LAST_ERROR, "");
+            cv.put(FIELD_ALLOW_REGISTER, 1);
             db.update(TABLE_APPS, cv, FIELD_PACKAGE_NAME + " LIKE ?", new String[]{packageName});
         }
 

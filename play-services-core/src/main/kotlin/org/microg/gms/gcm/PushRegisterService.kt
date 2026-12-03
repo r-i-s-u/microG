@@ -5,17 +5,11 @@
 package org.microg.gms.gcm
 
 import android.app.Activity
-import android.app.NotificationChannel
-import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
-import android.content.pm.PackageManager
 import android.os.*
 import android.util.Log
-import androidx.core.app.NotificationCompat
-import androidx.core.app.NotificationManagerCompat
-import androidx.core.content.ContextCompat
 import androidx.core.app.PendingIntentCompat
 import androidx.legacy.content.WakefulBroadcastReceiver
 import androidx.lifecycle.Lifecycle
@@ -29,7 +23,6 @@ import org.microg.gms.common.ForegroundServiceContext
 import org.microg.gms.common.PackageUtils
 import org.microg.gms.gcm.GcmConstants.*
 import org.microg.gms.ui.AskPushPermission
-import com.google.android.gms.R
 import java.util.concurrent.atomic.AtomicBoolean
 import kotlin.coroutines.resume
 import kotlin.coroutines.suspendCoroutine
@@ -62,10 +55,7 @@ private suspend fun ensureCheckinIsUpToDate(context: Context) {
 suspend fun ensureAppRegistrationAllowed(context: Context, database: GcmDatabase, packageName: String) {
     if (!GcmPrefs.get(context).isEnabled) throw RuntimeException("GCM disabled")
     val app = database.getApp(packageName)
-    if (app?.allowRegister == false) {
-        throw RuntimeException("Push permission not granted to $packageName")
-    }
-    val needsConfirmation = app == null || app.requiresConfirmation
+    val needsConfirmation = app == null || app.requiresConfirmation || app.allowRegister == false
     if (needsConfirmation && GcmPrefs.get(context).confirmNewApps) {
         val accepted: Boolean = suspendCoroutine { continuation ->
             val completed = AtomicBoolean(false)
@@ -73,7 +63,6 @@ suspend fun ensureAppRegistrationAllowed(context: Context, database: GcmDatabase
             val resultReceiver = object : ResultReceiver(null) {
                 override fun onReceiveResult(resultCode: Int, resultData: Bundle?) {
                     if (completed.compareAndSet(false, true)) {
-                        dismissAppPermissionNotification(context, packageName)
                         continuation.resume(resultCode == Activity.RESULT_OK)
                     }
                 }
@@ -95,17 +84,15 @@ suspend fun ensureAppRegistrationAllowed(context: Context, database: GcmDatabase
                 context.startActivity(i)
             } catch (e: RuntimeException) {
                 Log.w(TAG, "Could not launch push permission dialog directly", e)
+                if (completed.compareAndSet(false, true)) continuation.resume(false)
             }
             Handler(Looper.getMainLooper()).postDelayed({
-                if (!shown.get() && !completed.get()) {
-                    if (!showAppPermissionNotification(context, packageName, i) && completed.compareAndSet(false, true)) {
-                        continuation.resume(false)
-                    }
+                if (!shown.get() && completed.compareAndSet(false, true)) {
+                    continuation.resume(false)
                 }
             }, 750L)
             Handler(Looper.getMainLooper()).postDelayed({
                 if (completed.compareAndSet(false, true)) {
-                    dismissAppPermissionNotification(context, packageName)
                     continuation.resume(false)
                 }
             }, 2 * 60 * 1000L)
@@ -116,58 +103,6 @@ suspend fun ensureAppRegistrationAllowed(context: Context, database: GcmDatabase
     } else if (app?.requiresConfirmation == true) {
         database.noteAppKnown(packageName, true)
     }
-}
-
-private const val PUSH_PERMISSION_CHANNEL = "push_app_permission"
-private const val PUSH_PERMISSION_NOTIFICATION_ID = 9124
-
-private fun showAppPermissionNotification(context: Context, packageName: String, activityIntent: Intent): Boolean {
-    if (Build.VERSION.SDK_INT >= 33 &&
-        ContextCompat.checkSelfPermission(context, android.Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
-    ) return false
-    if (!NotificationManagerCompat.from(context).areNotificationsEnabled()) return false
-
-    val notificationManager = context.getSystemService(NotificationManager::class.java)
-    if (Build.VERSION.SDK_INT >= 26) {
-        notificationManager.createNotificationChannel(
-            NotificationChannel(PUSH_PERMISSION_CHANNEL, context.getString(R.string.gcm_permission_channel), NotificationManager.IMPORTANCE_HIGH)
-        )
-    }
-    // Do not carry the in-flight ResultReceivers in a notification PendingIntent.
-    // The request may time out while the notification is waiting to be tapped, and
-    // those transient binders can make the activity finish without showing a prompt.
-    val notificationIntent = Intent(context, AskPushPermission::class.java)
-        .putExtra(AskPushPermission.EXTRA_REQUESTED_PACKAGE, packageName)
-        .putExtra(AskPushPermission.EXTRA_FORCE_ASK, true)
-        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
-    val pendingIntent = PendingIntent.getActivity(
-        context,
-        packageName.hashCode() xor 0x50555348,
-        notificationIntent,
-        PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
-    )
-    val label = try {
-        context.packageManager.getApplicationLabel(context.packageManager.getApplicationInfo(packageName, 0)).toString()
-    } catch (e: PackageManager.NameNotFoundException) {
-        packageName
-    }
-    notificationManager.notify(
-        PUSH_PERMISSION_NOTIFICATION_ID + (packageName.hashCode() and 0x7fff),
-        NotificationCompat.Builder(context, PUSH_PERMISSION_CHANNEL)
-            .setSmallIcon(R.drawable.ic_google_logo)
-            .setContentTitle(context.getString(R.string.gcm_permission_notification_title))
-            .setContentText(context.getString(R.string.gcm_permission_notification_text, label))
-            .setContentIntent(pendingIntent)
-            .setAutoCancel(true)
-            .setPriority(NotificationCompat.PRIORITY_HIGH)
-            .build()
-    )
-    return true
-}
-
-private fun dismissAppPermissionNotification(context: Context, packageName: String) {
-    context.getSystemService(NotificationManager::class.java)
-        .cancel(PUSH_PERMISSION_NOTIFICATION_ID + (packageName.hashCode() and 0x7fff))
 }
 
 suspend fun completeRegisterRequest(context: Context, database: GcmDatabase, request: RegisterRequest, requestId: String? = null): Bundle = suspendCoroutine { continuation ->
