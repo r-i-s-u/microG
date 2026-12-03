@@ -431,10 +431,6 @@ Beberapa aplikasi mungkin tidak dapat mendaftar lagi setelah melakukan ini. Anda
     <string name="family_management_invite_sent_date_format">Undangan dikirim pada %s</string>
     <string name="family_management_invite_send">Undangan telah dikirim</string>
     <string name="family_management_pwd_error">Kata sandi salah, silakan masukkan kembali</string>
-    <string name="barcode_scanner_brand">Dipindai oleh microG atas nama %1$s</string>
-    <string name="camera_permission_dialog_button">Oke</string>
-    <string name="camera_permission_dialog_message">Layanan microG memerlukan akses ke kamera perangkat Anda untuk memindai kode untuk %1$s.\n\nUntuk mengaktifkan, silakan berikan izin kamera kepada layanan microG di Setelan.</string>
-    <string name="camera_permission_dialog_title">Izin kamera diperlukan</string>
     <string name="pref_app_install_settings_title">Setelan Pemasang Aplikasi</string>
     <string name="pref_app_install_switch_title">Izinkan Pemasang Aplikasi</string>
     <string name="pref_app_install_other_apps_note">Otorisasi memungkinkan pemasangan aplikasi yang disediakan dari sumber lain.</string>

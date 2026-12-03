@@ -433,10 +433,6 @@
     <string name="family_management_invite_sent_date_format">Поканата е изпратена на %s</string>
     <string name="family_management_invite_send">Поканата е изпратена</string>
     <string name="family_management_pwd_error">Грешна парола, моля въведете отново</string>
-    <string name="barcode_scanner_brand">Сканирано от microG от името на %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">Услугите на microG се нуждаят от достъп до камерата на вашето устройство, за да сканират код за %1$s.\n\nЗа да разрешите, моля, предоставете разрешение за камера на услугите на microG в Настройки.</string>
-    <string name="camera_permission_dialog_title">Изисква се разрешение за камера</string>
     <string name="pref_app_install_settings_title">Настройки на инсталатора на приложения</string>
     <string name="pref_app_install_switch_title">Разрешаване на инсталиране на приложения</string>
     <string name="pref_app_install_other_apps_note">Разрешаването позволява инсталиране на приложения от други източници.</string>

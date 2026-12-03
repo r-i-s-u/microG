@@ -431,10 +431,6 @@
     <string name="family_management_invite_sent_date_format">%s에 초대장이 전송되었습니다</string>
     <string name="family_management_invite_send">초대가 전송되었습니다</string>
     <string name="family_management_pwd_error">비밀번호가 틀렸습니다. 다시 입력하세요.</string>
-    <string name="barcode_scanner_brand">%1$s를 대신하여 microG에서 스캔하였습니다.</string>
-    <string name="camera_permission_dialog_button">확인</string>
-    <string name="camera_permission_dialog_message">microG 서비스는 \'%1$s\'에 대한 코드를 스캔하기 위해 기기의 카메라에 액세스해야 합니다.\n\n사용하려면 설정에서 microG 서비스에 카메라 권한을 부여하세요.</string>
-    <string name="camera_permission_dialog_title">카메라 권한 필요</string>
     <string name="pref_app_install_settings_title">앱 설치 관리자 설정</string>
     <string name="pref_app_install_switch_title">앱 설치 허용</string>
     <string name="pref_app_install_other_apps_note">권한을 부여하면 다른 소스에서 제공되는 앱을 설치할 수 있습니다.</string>

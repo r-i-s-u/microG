@@ -433,10 +433,6 @@
     <string name="family_management_invite_sent_date_format">নিমন্ত্ৰণ পত্ৰখন %s তাৰিখত পঠোৱা হৈছে</string>
     <string name="family_management_invite_send">নিমন্ত্ৰণ পত্ৰ পঠোৱা হৈছে</string>
     <string name="family_management_pwd_error">ভুল পাছৱৰ্ড, অনুগ্ৰহ কৰি পুনৰ লিখক</string>
-    <string name="barcode_scanner_brand">%1$s ৰ হৈ microG দ্বাৰা স্কেন কৰা হৈছে</string>
-    <string name="camera_permission_dialog_button">ঠিক আছে</string>
-    <string name="camera_permission_dialog_message">%1$s ৰ বাবে এটা কোড স্কেন কৰিবলৈ microG সেৱাসমূহৰ আপোনাৰ ডিভাইচৰ কেমেৰা ব্যৱহাৰ কৰাৰ প্ৰয়োজন।\n\nসক্ৰিয় কৰিবলৈ, অনুগ্ৰহ কৰি ছেটিংছত microG সেৱাসমূহক কেমেৰা অনুমতি প্ৰদান কৰক।</string>
-    <string name="camera_permission_dialog_title">কেমেৰা অনুমতিৰ প্ৰয়োজন</string>
     <string name="pref_app_install_settings_title">এপ ইনষ্টলাৰ ছেটিংছ</string>
     <string name="pref_app_install_switch_title">এপ ইনষ্টলেচন অনুমতি দিয়ক</string>
     <string name="pref_app_install_other_apps_note">অনুমতিকৰণে অন্যান্য উৎসৰ পৰা প্ৰদান কৰা এপসমূহ ইনষ্টলেচন কৰিবলৈ অনুমতি দিয়ে।</string>

@@ -247,8 +247,6 @@
     <string name="games_leaderboards_score_label">ச்கோர்: %1$s</string>
     <string name="games_snapshot_empty_text">எந்த விளையாட்டு சேமிப்புகளும் இன்னும் சேமிக்கப்படவில்லை</string>
     <string name="games_snapshot_choose_btn_text">தேர்ந்தெடு</string>
-    <string name="barcode_scanner_brand">%1$s சார்பாக மைக்ரோக் மூலம் ச்கேன் செய்யப்பட்டது</string>
-    <string name="camera_permission_dialog_button">சரி</string>
     <string name="self_check_resolution_app_installed">பயன்பாட்டை நிறுவவும் &lt;xliff: g எடுத்துக்காட்டு = \"f-droid\"&gt;%1$s &lt;/xliff: g&gt; அல்லது இணக்கமான ஒன்று. எந்த பயன்பாடுகள் இணக்கமானவை என்ற ஆவணங்களை சரிபார்க்கவும்.</string>
     <string name="service_name_work_profile">பணி சுயவிவரம்</string>
     <string name="self_check_resolution_correct_sig">நிறுவப்பட்ட &lt;xliff: g எடுத்துக்காட்டு = \"f-droid\"&gt;%1$s &lt;/xliff: g&gt; பொருந்தாது அல்லது கையொப்பம் ச்பூஃபிங் செயலில் இல்லை. பயன்பாடுகள் மற்றும் ROM கள் இணக்கமான ஆவணங்களை சரிபார்க்கவும்.</string>
@@ -266,8 +264,6 @@
     <string name="pref_workprofile_create_account">பணி கணக்கு அமைப்பை அனுமதிக்கவும்</string>
     <string name="pref_workprofile_intro">உங்கள் பணியிடத்திற்காக அல்லது கல்வி நிறுவனத்திற்கான பணி சுயவிவரத்தை அமைக்கும் போது, அந்த சுயவிவரத்தில் பயன்பாடுகளைப் பதிவிறக்குவதற்கு Google உடன் இணைக்க அமைவு முயற்சி செய்யலாம்.</string>
     <string name="pref_workprofile_disclaimer">உங்கள் மைக்ரோகின் பயன்பாடு கார்ப்பரேட் கொள்கைகளுக்கு ஏற்ப இருப்பதை உறுதி செய்வது உங்கள் பொறுப்பு. மைக்ரோக் ஒரு சிறந்த உதவி அடிப்படையில் வழங்கப்படுகிறது, மேலும் எதிர்பார்த்தபடி சரியாக நடந்து கொள்ள பொறுப்பு அளிக்க முடியாது.</string>
-    <string name="camera_permission_dialog_title">கேமரா இசைவு தேவை</string>
-    <string name="camera_permission_dialog_message">%1$s க்கு ஒரு குறியீட்டை ச்கேன் செய்ய மைக்ரோக் சேவைகள் உங்கள் சாதனத்தின் கேமராவை அணுக வேண்டும்.\n\n இயக்க, அமைப்புகளில் மைக்ரோக் சேவைகளுக்கு கேமரா இசைவு வழங்கவும்.</string>
     <string name="auth_package_override_request_message"><b><xliff:g example="F-Droid">%1$s</xliff:g></b> உங்கள் கணக்கை அணுக விரும்புகிறது<b><xliff:g example="F-Droid">%2$s</xliff:g> இவரால் <xliff:g example="F-Droid Inc.">%3$s</xliff:g></b>. இது உங்கள் கணக்கிற்கு சலுகை பெற்ற அணுகலை வழங்கக்கூடும்.</string>
     <string name="auth_package_override_request_title"><b><xliff:g example="F-Droid">%1$s</xliff:g></b> இவருக்குச் சலுகை பெற்ற அணுகலை அனுமதி<xliff:g example="account@example.com">%2$s</xliff:g>\?</string>
     <string name="signin_subtext_sharing">தொடர, மைக்ரோக் உங்கள் Google கணக்கின் பெயர், மின்னஞ்சல் முகவரி மற்றும் சுயவிவரப் படத்தை &lt;xliff: g எடுத்துக்காட்டு = \"f-droid\"&gt;%1$s &lt;/xliff: g&gt; உடன் பகிர்ந்து கொள்ளும்.</string>

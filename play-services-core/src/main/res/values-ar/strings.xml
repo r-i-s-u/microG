@@ -194,6 +194,5 @@
     <string name="games_delete_snapshot_dialog_ok">موافق</string>
     <string name="games_change_per_game_dialog_option_sign_out">تسجيل الخروج</string>
     <string name="family_management_input_pwd">يرجى إدخال كلمة المرور الخاصة بك</string>
-    <string name="camera_permission_dialog_button">موافق</string>
     <string name="family_management_delete_group_confirm">موافق</string>
 </resources>

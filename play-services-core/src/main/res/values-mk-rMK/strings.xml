@@ -429,10 +429,6 @@
     <string name="family_management_invite_sent_date_format">Покана испратена на %s</string>
     <string name="family_management_invite_send">Покана испратена</string>
     <string name="family_management_pwd_error">Погрешна лозинка, ве молиме внесете ја повторно</string>
-    <string name="barcode_scanner_brand">Скенирано од microG во име на %1$s</string>
-    <string name="camera_permission_dialog_button">Во ред</string>
-    <string name="camera_permission_dialog_message">Услугите на microG треба да пристапат до камерата на вашиот уред за да скенираат код за %1$s.\n\nЗа да овозможите тоа, ве молиме доделете дозвола за камера на услугите на microG во Подесувања.</string>
-    <string name="camera_permission_dialog_title">Потребна е дозвола за камера</string>
     <string name="pref_app_install_settings_title">Подесувања за инсталација на апликации</string>
     <string name="pref_app_install_switch_title">Дозволи инсталација на апликации</string>
     <string name="pref_app_install_other_apps_note">Авторизацијата овозможува инсталирање на апликации доставени од други извори.</string>

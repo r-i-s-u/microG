@@ -440,10 +440,6 @@ Vérifiez le statut d'enregistrement de l'appareil. Certaines applications pourr
     <string name="family_management_invite_sent_date_format">Invitation envoyée le %s</string>
     <string name="family_management_invite_send">Invitation envoyée</string>
     <string name="family_management_pwd_error">Mot de passe incorrect, veuillez l\'entrer à nouveau</string>
-    <string name="barcode_scanner_brand">Analysé par microG pour le compte de %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG Services doit accéder à l\'appareil photo de votre appareil pour scanner un code pour %1$s.\n\nPour l\'activer, veuillez accorder l\'autorisation d\'accès à l\'appareil photo à microG Services dans les paramètres.</string>
-    <string name="camera_permission_dialog_title">Autorisation d\'accès à l\'appareil photo nécessaire</string>
     <string name="pref_app_install_settings_title">Paramètres de L\'installateur D\'applications
 </string>
     <string name="pref_app_install_switch_title">Autoriser l\'installation d\'applications</string>

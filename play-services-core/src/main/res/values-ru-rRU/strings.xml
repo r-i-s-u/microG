@@ -430,10 +430,6 @@
     <string name="family_management_invite_sent_date_format">Приглашение отправлено %s</string>
     <string name="family_management_invite_send">Приглашение отправлено</string>
     <string name="family_management_pwd_error">Неверный пароль, пожалуйста, введите снова</string>
-    <string name="barcode_scanner_brand">Отсканировано microG от имени %1$s</string>
-    <string name="camera_permission_dialog_button">ОК</string>
-    <string name="camera_permission_dialog_message">Сервисам microG требуется доступ к камере вашего устройства для сканирования кода для %1$s.\n\nЧтобы разрешить, предоставьте разрешение на использование камеры сервисам microG в настройках.</string>
-    <string name="camera_permission_dialog_title">Требуется разрешение на использование камеры</string>
     <string name="pref_app_install_settings_title">Настройки установщика приложений</string>
     <string name="pref_app_install_switch_title">Разрешить установку приложений</string>
     <string name="pref_app_install_other_apps_note">Авторизация разрешает установку приложений из других источников.</string>

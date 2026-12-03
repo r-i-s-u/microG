@@ -273,15 +273,11 @@
     <string name="games_leaderboard_score_empty_text">เหลือเชื่อ! ไม่มีคะแนนสูงสุดสาธารณะสำหรับเกมนี้</string>
     <string name="service_name_work_profile">โปรไฟล์การทำงาน</string>
     <string name="pref_vending_split_install_switch">การติดตั้งส่วนประกอบตามความต้องการ</string>
-    <string name="camera_permission_dialog_button">ตกลง</string>
-    <string name="camera_permission_dialog_title">ต้องได้รับอนุญาตการใช้งานกล้อง</string>
     <string name="pref_vending_licensing_split_install_summary">อนุญาตให้แอปดาวน์โหลดและติดตั้งส่วนประกอบเพิ่มเติม</string>
     <string name="pref_workprofile_create_account">อนุญาติให้ตั้งค่าบัญชีงาน</string>
     <string name="pref_workprofile_intro">เมื่อตั้งค่าโปรไฟล์การทำงานสำหรับสถานที่ทำงานหรือสถาบันการศึกษา การตั้งค่าอาจพยายามเชื่อมต่อกับ Google เพื่อเปิดใช้งานการดาวน์โหลดแอปไปยังโปรไฟล์นั้น</string>
     <string name="pref_vending_feature_delivery">การส่งมอบฟีเจอร์ของ Google Play</string>
     <string name="pref_workprofile_disclaimer">คุณมีหน้าที่รับผิดชอบในการตรวจสอบให้แน่ใจว่าการใช้งาน microG ของคุณเป็นไปตามนโยบายขององค์กร microG จัดทำขึ้นโดยใช้ความพยายามอย่างดีที่สุด และไม่สามารถรับประกันว่าจะทำงานตามที่คาดหวังได้</string>
-    <string name="barcode_scanner_brand">สแกนโดย microG ในนามของ %1$s</string>
-    <string name="camera_permission_dialog_message">บริการ microG ต้องเข้าถึงกล้องของอุปกรณ์ของคุณเพื่อสแกนรหัสสำหรับ %1$s\n\nหากต้องการเปิดใช้งาน โปรดให้สิทธิ์กล้องแก่บริการ microG ในการตั้งค่า</string>
     <string name="credentials_assisted_signin_add_account">เพิ่มบัญชี</string>
     <string name="credentials_assisted_choose_account_error_tips">บัญชีผู้ใช้งานผิดปกติ</string>
     <string name="auth_action_reauth_notification_title">จำเป็นต้องดำเนินการกับบัญชี</string>

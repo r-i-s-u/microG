@@ -430,10 +430,6 @@ Mõned rakendused ei saa pärast seda tegevust uuesti registreeruda. Enne uut re
     <string name="family_management_invite_sent_date_format">Kutse saadetud %s</string>
     <string name="family_management_invite_send">Kutse saadetud</string>
     <string name="family_management_pwd_error">Vale parool, palun sisestage uuesti</string>
-    <string name="barcode_scanner_brand">Skaneeris microG %1$s nimel</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG teenustel on vaja juضاعu teie seadme kaameraga, et skaneerida koodi %1$s jaoks.\n\nLubamiseks andke seadete alt microG teenustele kaamera puudutusluba.</string>
-    <string name="camera_permission_dialog_title">Vajalik kaamera puudutusluba</string>
     <string name="pref_app_install_settings_title">Rakenduse installimise seaded</string>
     <string name="pref_app_install_switch_title">Luba rakenduste installimine</string>
     <string name="pref_app_install_other_apps_note">Autoriseerimine võimaldab installida rakendusi muudest allikatest.</string>

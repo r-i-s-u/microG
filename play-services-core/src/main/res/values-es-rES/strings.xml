@@ -431,10 +431,6 @@ Es posible que algunas apps no puedan volver a registrarse después de esta acci
     <string name="family_management_invite_sent_date_format">Invitación enviada el %s</string>
     <string name="family_management_invite_send">Invitación enviada</string>
     <string name="family_management_pwd_error">Contraseña incorrecta, por favor vuelva a ingresarla</string>
-    <string name="barcode_scanner_brand">Escaneado por microG en nombre de %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">Los servicios microG necesitan acceder a la cámara de su dispositivo para escanear un código para %1$s.\n\nPara habilitarlo, otorgue permiso de cámara a los servicios microG en Configuración.</string>
-    <string name="camera_permission_dialog_title">Se requiere permiso para la cámara</string>
     <string name="pref_app_install_settings_title">Configuración del instalador de aplicaciones</string>
     <string name="pref_app_install_switch_title">Permitir la instalación de la aplicación</string>
     <string name="pref_app_install_other_apps_note">La autorización permite la instalación de aplicaciones proporcionadas desde otras fuentes.</string>

@@ -292,16 +292,12 @@ Dies kann etwas dauern."</string>
     <string name="pref_vending_asset_delivery_category">Bereitstellung von Google Play Assets</string>
     <string name="pref_vending_asset_delivery_switch">Asset-Bereitstellung auf Abruf aktivieren</string>
     <string name="pref_vending_asset_delivery_summary">Herunterladen zusätzlicher Assets, wenn diese von Apps, die die Play-Asset-Bereitstellung verwenden, angefordert werden</string>
-    <string name="camera_permission_dialog_title">Kameraberechtigung erforderlich</string>
     <string name="pref_workprofile_create_account">Einrichtung eines Arbeitskontos zulassen</string>
-    <string name="camera_permission_dialog_button">OK</string>
     <string name="service_name_work_profile">Arbeitsprofil</string>
-    <string name="camera_permission_dialog_message">microG-Dienste müssen auf die Kamera deines Geräts zugreifen, um einen Code für %1$s zu scannen.\n\nBitte erteile den microG-Diensten in den Einstellungen die Kameraberechtigung, um dies zu ermöglichen.</string>
     <string name="pref_vending_licensing_split_install_summary">Apps erlauben, zusätzliche Komponenten herunterzuladen und zu installieren</string>
     <string name="pref_vending_split_install_switch">Komponenteninstallation auf Abruf</string>
     <string name="pref_workprofile_intro">Wenn du ein Arbeitsprofil für deinen Arbeitsplatz oder deine Bildungseinrichtung einrichtest, könnte die Einrichtung versuchen, eine Verbindung zu Google herzustellen, um das Herunterladen von Apps auf dieses Profil zu ermöglichen.</string>
     <string name="pref_workprofile_disclaimer">Es liegt in deiner Verantwortung sicherzustellen, dass deine Nutzung von microG mit den Unternehmensrichtlinien übereinstimmt. microG wird nach bestem Wissen und Gewissen bereitgestellt und kann nicht garantieren, dass es sich genau wie erwartet verhält.</string>
-    <string name="barcode_scanner_brand">Gescannt von microG im Auftrag von %1$s</string>
     <string name="pref_vending_feature_delivery">Google Play Feature Delivery</string>
     <string name="credentials_assisted_choose_account_error_tips">Kontoanomalie</string>
     <string name="credentials_assisted_signin_add_account">Konto hinzufügen</string>

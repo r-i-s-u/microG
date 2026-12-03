@@ -255,8 +255,6 @@
     <string name="pref_vending_asset_device_sync_switch">Synchronisatie van apparaatinformatie inschakelen</string>
     <string name="pref_vending_asset_device_sync_summary">Toepassingen die gebruik maken van Play Asset Delivery downloaden extra middelen op basis van de informatie van het apparaat dat op dat moment in gebruik is.</string>
     <string name="service_name_work_profile">Werkprofiel</string>
-    <string name="camera_permission_dialog_title">Toestemming camera vereist</string>
-    <string name="camera_permission_dialog_message">microG services heeft toegang tot de camera van uw apparaat nodig om een code voor %1$s te scannen.\n\nOm dit in te schakelen, geeft u microG services toestemming om de camera te gebruiken in Instellingen.</string>
     <string name="pref_vending_licensing_split_install_summary">Apps toestaan om extra componenten te downloaden en te installeren</string>
     <string name="pref_workprofile_intro">Wanneer u een werkprofiel instelt voor uw werkplek of onderwijsinstelling, kan de setup proberen verbinding te maken met Google om het downloaden van apps naar dat profiel mogelijk te maken.</string>
     <string name="pref_workprofile_create_account">Instellen werkaccount toestaan</string>
@@ -273,7 +271,6 @@
     <string name="games_snapshot_delete_btn_text">verwijderen</string>
     <string name="games_delete_snapshot_dialog_cancel">Annuleren</string>
     <string name="games_delete_snapshot_dialog_ok">Oké</string>
-    <string name="camera_permission_dialog_button">Oké</string>
     <string name="games_state_description_delete">Verwijderen</string>
     <string name="games_change_button_text">Wijzigen</string>
     <string name="family_management_title">Familie</string>

@@ -273,10 +273,6 @@
     <string name="family_management_invite_sent_date_format">அழைப்பிதழ் %s அன்று அனுப்பப்பட்டது</string>
     <string name="family_management_invite_send">அழைப்பிதழ் அனுப்பப்பட்டது</string>
     <string name="family_management_pwd_error">தவறான கடவுச்சொல், மீண்டும் உள்ளிடவும்</string>
-    <string name="barcode_scanner_brand">%1$s சார்பாக microG மூலம் ஸ்கேன் செய்யப்பட்டது</string>
-    <string name="camera_permission_dialog_button">சரி</string>
-    <string name="camera_permission_dialog_message">%1$s-க்கான குறியீட்டை ஸ்கேன் செய்ய microG சேவைகளுக்கு உங்கள் சாதனத்தின் கேமராவை அணுக அனுமதி தேவை.\n\nஇதை செயல்படுத்த, தயவுசெய்து அமைப்புகளில் microG சேவைகளுக்கு கேமரா அனுமதியை வழங்கவும்.</string>
-    <string name="camera_permission_dialog_title">கேமரா அனுமதி தேவை</string>
     <string name="pref_app_install_settings_title">ஆப் நிறுவி அமைப்புகள்</string>
     <string name="pref_app_install_switch_title">ஆப் நிறுவலை அனுமதி</string>
     <string name="pref_app_install_other_apps_note">அங்கீகாரம் அளிப்பதன் மூலம் மற்ற ஆதாரங்களில் இருந்து வழங்கப்படும் ஆப்-களை நிறுவ முடியும்.</string>

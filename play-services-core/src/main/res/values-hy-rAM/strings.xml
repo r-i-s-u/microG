@@ -432,10 +432,6 @@
     <string name="family_management_invite_sent_date_format">Հրավերը ուղարկվել է %s-ին</string>
     <string name="family_management_invite_send">Հրավերը ուղարկված է</string>
     <string name="family_management_pwd_error">Սխալ գաղտնաբառ, խնդրում ենք մուտքագրել նորից</string>
-    <string name="barcode_scanner_brand">Սկանավորված է microG-ի կողմից %1$s-ի անունից</string>
-    <string name="camera_permission_dialog_button">Լավ</string>
-    <string name="camera_permission_dialog_message">microG ծառայություններին անհրաժեշտ է հասանելիություն ձեր սարքի տեսախցիկին՝ %1$s-ի համար կոդը սկանավորելու նպատակով։\n\nՄիացնելու համար, խնդրում ենք տրամադրել տեսախցիկի թույլտվությունը microG ծառայություններին Կարգավորումներում։</string>
-    <string name="camera_permission_dialog_title">Տեսախցիկի թույլտվությունը պարտադիր է</string>
     <string name="pref_app_install_settings_title">Հավելվածների տեղադրման կարգավորումներ</string>
     <string name="pref_app_install_switch_title">Թույլ տալ հավելվածների տեղադրումը</string>
     <string name="pref_app_install_other_apps_note">Լիազորումը թույլ է տալիս տեղադրել այլ աղբյուրներից տրամադրված հավելվածներ։</string>

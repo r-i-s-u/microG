@@ -328,10 +328,6 @@ sanidi mayajaribu kuunganishwa na Google ili kuwezesha kupakua programu kwenye w
     <string name="family_management_invite_sent_date_format">Mwaliko ulitumwa mnamo %s</string>
     <string name="family_management_invite_send">Mwaliko umetumwa</string>
     <string name="family_management_pwd_error">Nenosiri si sahihi, tafadhali weka tena</string>
-    <string name="barcode_scanner_brand">Imeskaniwa na microG kwa niaba ya %1$s</string>
-    <string name="camera_permission_dialog_button">Sawa</string>
-    <string name="camera_permission_dialog_message">huduma za microG zinahitaji kufikia kamera ya kifaa chako ili kuscan msimbo kwa ajili ya %1$s.\n\nIli kuwezesha, tafadhali toa ruhusa ya kamera kwa huduma za microG katika Mipangilio.</string>
-    <string name="camera_permission_dialog_title">Ruhusa ya kamera inahitajika</string>
     <string name="pref_app_install_settings_title">Mipangilio ya Kisakinishi cha Programu</string>
     <string name="pref_app_install_switch_title">Ruhusu Usakinishaji wa Programu</string>
     <string name="pref_app_install_other_apps_note">Idhini inaruhusu usakinishaji wa programu zinazotolewa kutoka vyanzo vingine.</string>

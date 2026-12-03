@@ -674,7 +674,7 @@ internal class PhenotypeDatabase(private val storageContext: Context) : SQLiteOp
 
     fun allowsThirdPartyNamespace(namespace: String): Boolean {
         val configured = internalFlag("content_provider_3p_whitelist")?.takeIf { it.dataType == Flag.DATA_TYPE_STRING }?.getString()
-        val allowed = configured ?: "com.google.android.gms.clearcut.public,com.google.android.gms.vision.sdk," +
+        val allowed = configured ?: "com.google.android.gms.clearcut.public," +
         "com.google.android.gms.measurement,com.google.android.gms.icing,com.google.android.cruiser," +
         "com.google.android.gms.auth_account,com.google.android.gms.maps,com.google.android.gms.tflite," +
         "com.google.android.libraries.mapsplatform.transportation.driver,com.google.android.gms.wallet_dynamite," +

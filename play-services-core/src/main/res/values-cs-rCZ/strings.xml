@@ -431,10 +431,6 @@ Některé aplikace nemohou být znovu registrované po této akci. Může být t
     <string name="family_management_invite_sent_date_format">Pozvánka odeslána %s</string>
     <string name="family_management_invite_send">Pozvánka odeslána</string>
     <string name="family_management_pwd_error">Nesprávné heslo, dabei znovu</string>
-    <string name="barcode_scanner_brand">Skkenováno microG jménem %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG services potřebuje přístup kení fotoaparátu for of code for code %1$s.\n\nFor enable please give camera permission to microG services in Settings.</string>
-    <string name="camera_permission_dialog_title">Vyžadováno oprávnění k fotoaparátu</string>
     <string name="pref_app_install_settings_title">Nastavení instalátoru aplikace</string>
     <string name="pref_app_install_switch_title">Povolit instalaci aplikací</string>
     <string name="pref_app_install_other_apps_note">Autorizace umožňuje instalaci aplikací z jiných zdrojů.</string>

@@ -431,10 +431,6 @@
     <string name="family_management_invite_sent_date_format">ההזמנה נשלחה ב-%s</string>
     <string name="family_management_invite_send">ההזמנה נשלחה</string>
     <string name="family_management_pwd_error">הסיסמה שגויה, אנא הזן שוב</string>
-    <string name="barcode_scanner_brand">נסרק על ידי microG מטעם %1$s</string>
-    <string name="camera_permission_dialog_button">אישור</string>
-    <string name="camera_permission_dialog_message">שירותי microG צריכים גישה למצלמה של המכשיר שלך כדי לסרוק קוד עבור %1$s.\n\nכדי להפעיל, אנא הענץ לשירותי microG הרשאת מצלמה בהגדרות.</string>
-    <string name="camera_permission_dialog_title">נדרשת הרשאת מצלמה</string>
     <string name="pref_app_install_settings_title">הגדרות מתקין האפליקציות</string>
     <string name="pref_app_install_switch_title">אפשר התקנת אפליקציות</string>
     <string name="pref_app_install_other_apps_note">ההרשאה מאפשרת התקנת אפליקציות ממקורות אחרים.</string>

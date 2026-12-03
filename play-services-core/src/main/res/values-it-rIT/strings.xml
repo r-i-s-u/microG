@@ -431,10 +431,6 @@ Alcune app potrebbero non essere in grado di registrarsi nuovamente dopo questa 
     <string name="family_management_invite_sent_date_format">Invito inviato il %s</string>
     <string name="family_management_invite_send">Invito inviato</string>
     <string name="family_management_pwd_error">Password errata, reinseriscila</string>
-    <string name="barcode_scanner_brand">Scansionato da microG per conto di %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">I servizi microG necessitano dell\'accesso alla fotocamera del tuo dispositivo per scansionare un codice per %1$s.\n\nPer abilitare, concedi l\'autorizzazione alla fotocamera ai servizi microG nelle Impostazioni.</string>
-    <string name="camera_permission_dialog_title">Autorizzazione fotocamera richiesta</string>
     <string name="pref_app_install_settings_title">Impostazioni di installazione app</string>
     <string name="pref_app_install_switch_title">Consenti installazione app</string>
     <string name="pref_app_install_other_apps_note">L\'autorizzazione consente l\'installazione di app provenienti da altre fonti.</string>

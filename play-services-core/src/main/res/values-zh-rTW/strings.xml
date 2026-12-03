@@ -432,10 +432,6 @@ microG 以「盡力而為」的基礎提供，無法保證行為完全符合預�
     <string name="family_management_invite_sent_date_format">邀請已於 %s 傳送</string>
     <string name="family_management_invite_send">邀請已傳送</string>
     <string name="family_management_pwd_error">密碼錯誤，請重新輸入</string>
-    <string name="barcode_scanner_brand">由 microG 代表 %1$s 掃描</string>
-    <string name="camera_permission_dialog_button">確定</string>
-    <string name="camera_permission_dialog_message">microG 服務需要存取您裝置的相機以掃描 %1$s 的代碼。\n\n若要啟用，請在設定中授予 microG 服務相機權限。</string>
-    <string name="camera_permission_dialog_title">需要相機權限</string>
     <string name="pref_app_install_settings_title">應用程式安裝程式設定</string>
     <string name="pref_app_install_switch_title">允許安裝應用程式</string>
     <string name="pref_app_install_other_apps_note">授權允許安裝來自其他來源的應用程式。</string>

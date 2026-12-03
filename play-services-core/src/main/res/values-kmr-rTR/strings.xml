@@ -233,10 +233,6 @@ Ji kerema xwe şîfreyek, PINek, an qulkirineke şablonê bicihkînin."</string>
     <string name="family_management_invite_sent_date_format">Vexwendin di %s de hate şandin</string>
     <string name="family_management_invite_send">Vexwendin hate şandin</string>
     <string name="family_management_pwd_error">Şîfre çewt e, ji kerema xwe dîsa binivîse</string>
-    <string name="barcode_scanner_brand">Ji hêla microG ve li ser navê %1$s hate skankirin</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">Xizmetên microG hewceyî têketina kameraya cîhaza we ye ku kodek ji %1$s re skan bike.\n\nJi bo çalak kirinê, ji kerema xwe destûra kamerayê bidin xizmetên microG di Mîhengan de.</string>
-    <string name="camera_permission_dialog_title">Destûra kamerayê pêwîst e</string>
     <string name="pref_app_install_settings_title">Mîhenganên Sazkerê Sepan</string>
     <string name="pref_app_install_switch_title">Destûr bidin sazkirina sepanan</string>
     <string name="pref_app_install_other_apps_note">Desthilatdarî destûr dide sazkirina sepanên ku ji çavkaniyên din têne peyda kirin.</string>

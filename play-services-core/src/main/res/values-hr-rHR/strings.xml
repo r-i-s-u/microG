@@ -431,10 +431,6 @@ Neke se aplikacije možda neće moći ponovno registrirati nakon ove radnje. Mo�
     <string name="family_management_invite_sent_date_format">Pozivnica poslana %s</string>
     <string name="family_management_invite_send">Pozivnica poslana</string>
     <string name="family_management_pwd_error">Pogrešna zaporka, molimo vas da je ponovno unesete</string>
-    <string name="barcode_scanner_brand">Skenirano od strane microG-a u ime %1$s</string>
-    <string name="camera_permission_dialog_button">U redu</string>
-    <string name="camera_permission_dialog_message">microG usluge trebaju pristupiti kameri vašeg uređaja kako bi skenirale kod za %1$s.\n\nZa omogućavanje, dajte microG uslugama dopuštenje za kameru u Postavkama.</string>
-    <string name="camera_permission_dialog_title">Potrebno je dopuštenje za kameru</string>
     <string name="pref_app_install_settings_title">Postavke instalacijskog programa aplikacije</string>
     <string name="pref_app_install_switch_title">Dopusti instalaciju aplikacije</string>
     <string name="pref_app_install_other_apps_note">Autorizacija omogućuje instalaciju aplikacija iz drugih izvora.</string>

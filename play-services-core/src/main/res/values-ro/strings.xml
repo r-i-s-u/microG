@@ -301,10 +301,6 @@
     <string name="pref_vending_licensing_split_install_summary">Permite aplicațiilor să descarce și să instaleze componente suplimentare</string>
     <string name="pref_workprofile_create_account">Permite configurarea profilului de serviciu</string>
     <string name="pref_workprofile_disclaimer">Este responsabilitatea ta să te asiguri că utilizarea microG este în conformitate cu politicile corporative. microG este furnizat pe bază de cel mai bun efort și nu poate garanta că se va comporta exact așa cum era de așteptat.</string>
-    <string name="barcode_scanner_brand">Scanat de microG în numele %1$s</string>
-    <string name="camera_permission_dialog_button">Ok</string>
-    <string name="camera_permission_dialog_message">Serviciile microG trebuie să acceseze camera dispozitivului pentru a scana un cod necesar pentru %1$s.\n\nPentru a activa, acordă permisiunea Camera foto în Setări.</string>
-    <string name="camera_permission_dialog_title">Permisiunea de accesare a camerei este necesară</string>
     <string name="credentials_assisted_choose_account_error_tips">Anomalia contului</string>
     <string name="pref_vending_split_install_switch">Instalarea componentelor la cerere</string>
     <string name="pref_workprofile_intro">La configurarea unui profil de serviciu pentru locul de muncă sau instituția de învățământ, configurarea poate încerca să se conecteze la Google pentru a activa descărcarea aplicațiilor în acel profil.</string>

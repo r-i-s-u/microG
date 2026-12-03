@@ -291,10 +291,6 @@
     <string name="family_management_invite_sent_date_format">Шақыру %s күні жіберілді</string>
     <string name="family_management_invite_send">Шақыру жіберілді</string>
     <string name="family_management_pwd_error">Құпия сөз қате, қайта енгізіңіз</string>
-    <string name="barcode_scanner_brand">%1$s атынан microG арқылы сканерленді</string>
-    <string name="camera_permission_dialog_button">ОК</string>
-    <string name="camera_permission_dialog_message">microG қызметтеріне %1$s үшін кодты сканерлеу мақсатында құрылғыңыздың камерасына қол жеткізу қажет.\n\nҚосу үшін Баптауларда microG қызметтеріне камераға рұқсат беріңіз.</string>
-    <string name="camera_permission_dialog_title">Камераға рұқсат қажет</string>
     <string name="pref_app_install_settings_title">Қосымша орнатушы баптаулары</string>
     <string name="pref_app_install_switch_title">Қосымшаларды орнатуға рұқсат беру</string>
     <string name="pref_app_install_other_apps_note">Авторизация басқа дереккөздерден ұсынылған қосымшаларды орнатуға мүмкіндік береді.</string>

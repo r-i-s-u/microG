@@ -430,10 +430,6 @@
     <string name="family_management_invite_sent_date_format">بانگهێشتەکە لە %s ناردراوە</string>
     <string name="family_management_invite_send">بانگهێشتەکە ناردرا</string>
     <string name="family_management_pwd_error">وشەی نهێنی هەڵەیە، تکایە دووبارە بینوسەرەوە</string>
-    <string name="barcode_scanner_brand">سکانکراوە لەلایەن microG لە پێناوی %1$s</string>
-    <string name="camera_permission_dialog_button">باشە</string>
-    <string name="camera_permission_dialog_message">خزمەتگوزارییەکانی microG پێویستییان بە دەستڕاگەیشتنە بە کامێرای ئامێرەکەت بۆ سکانکردنی کۆدێک بۆ %1$s.\n\nبۆ چالاککردنی، تکایە مۆڵەتی کامێرا بدە بە خزمەتگوزارییەکانی microG لە ڕێکخستنەکاندا.</string>
-    <string name="camera_permission_dialog_title">مۆڵەتی کامێرا پێویستە</string>
     <string name="pref_app_install_settings_title">ڕێکخستنەکانی دامەزراندنی ئەپ</string>
     <string name="pref_app_install_switch_title">ڕێگە بدە بە دامەزراندنی ئەپ</string>
     <string name="pref_app_install_other_apps_note">ڕێپێدان ڕێگە دەدات بە دامەزراندنی ئەو ئەپڵیکەیشنانەی کە لە سەرچاوەکانی ترەوە دابین دەکرێن.</string>

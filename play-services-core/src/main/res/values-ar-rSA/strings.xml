@@ -432,10 +432,6 @@
     <string name="family_management_invite_sent_date_format">أُرسلت الدعوة في %s</string>
     <string name="family_management_invite_send">تم إرسال الدعوة</string>
     <string name="family_management_pwd_error">كلمة المرور خاطئة، يرجى إعادة إدخالها</string>
-    <string name="barcode_scanner_brand">تم مسح الرمز بواسطة microG نيابةً عن %1$s</string>
-    <string name="camera_permission_dialog_button">حسنًا</string>
-    <string name="camera_permission_dialog_message">تحتاج خدمات microG إلى الوصول إلى كاميرا جهازك لمسح رمز لصالح %1$s.\n\nلتمكين ذلك، يرجى منح إذن الكاميرا لخدمات microG في الإعدادات.</string>
-    <string name="camera_permission_dialog_title">إذن الكاميرا مطلوب</string>
     <string name="pref_app_install_settings_title">إعدادات أداة تثبيت التطبيقات</string>
     <string name="pref_app_install_switch_title">السماح بتثبيت التطبيقات</string>
     <string name="pref_app_install_other_apps_note">يسمح التفويض بتثبيت التطبيقات المقدمة من مصادر أخرى.</string>

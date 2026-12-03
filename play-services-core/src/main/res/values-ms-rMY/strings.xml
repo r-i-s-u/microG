@@ -371,10 +371,6 @@ Sila tetapkan kata laluan, PIN, atau kunci corak skrin."</string>
     <string name="family_management_invite_sent_date_format">Jemputan dihantar pada %s</string>
     <string name="family_management_invite_send">Jemputan dihantar</string>
     <string name="family_management_pwd_error">Kata laluan salah, sila masukkan semula</string>
-    <string name="barcode_scanner_brand">Diimbas oleh microG bagi pihak %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">perkhidmatan microG perlu mengakses kamera peranti anda untuk mengimbas kod bagi %1$s.\n\nUntuk mengaktifkan, sila berikan kebenaran kamera kepada perkhidmatan microG dalam Tetapan.</string>
-    <string name="camera_permission_dialog_title">Kebenaran kamera diperlukan</string>
     <string name="pref_app_install_settings_title">Tetapan Pemasang Apl</string>
     <string name="pref_app_install_switch_title">Benarkan Pemasangan Apl</string>
     <string name="pref_app_install_other_apps_note">Kebenaran membenarkan pemasangan aplikasi yang disediakan daripada sumber lain.</string>

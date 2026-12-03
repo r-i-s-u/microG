@@ -334,10 +334,6 @@
     <string name="family_management_invite_sent_date_format">Чакыруу %s күнү жөнөтүлдү</string>
     <string name="family_management_invite_send">Чакыруу жөнөтүлдү</string>
     <string name="family_management_pwd_error">Сырсөз ката, кайра киргизиңиз</string>
-    <string name="barcode_scanner_brand">%1$s үчүн microG тарабынан сканерленген</string>
-    <string name="camera_permission_dialog_button">ОК</string>
-    <string name="camera_permission_dialog_message">%1$s үчүн кодду сканерлөө үчүн microG кызматтарына түзүлүшүңүздүн камерасына кирүү керек.\n\nИштетүү үчүн, Жөндөөлөрдөн microG кызматтарына камерага уруксат бериңиз.</string>
-    <string name="camera_permission_dialog_title">Камерага уруксат талап кылынат</string>
     <string name="pref_app_install_settings_title">Тиркемени орнотуунун жөндөөлөрү</string>
     <string name="pref_app_install_switch_title">Тиркемени орнотууга уруксат берүү</string>
     <string name="pref_app_install_other_apps_note">Авторизация башка булактардан берилген тиркемелерди орнотууга мүмкүндүк берет.</string>

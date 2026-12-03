@@ -428,10 +428,6 @@ Batzuetan, ekintza honen ondoren aplikazio batzuk ezin dute berriro izen kaydedu
     <string name="family_management_invite_sent_date_format">Gonbidapena %s egunekoan bidali da</string>
     <string name="family_management_invite_send">Gonbidapena bidalia da</string>
     <string name="family_management_pwd_error">Pasworda okerra da, mesedez idatzi berriz</string>
-    <string name="barcode_scanner_brand">microG-k eskaneatu du %1$s-en izuetan</string>
-    <string name="camera_permission_dialog_button">Ados</string>
-    <string name="camera_permission_dialog_message">microG zerbitzuek zure gailuaren kameraren sarbidea behar dute %1$s kodearbatzeko.\n\nAktibatzeko, eman kameraren baimena microG zerbitzuei Araumezkoetan.</string>
-    <string name="camera_permission_dialog_title">Kameraren baimena beharrezkoa da</string>
     <string name="pref_app_install_settings_title">App Instalatzailearen Araumeak</string>
     <string name="pref_app_install_switch_title">Baimetu App Instalazioa</string>
     <string name="pref_app_install_other_apps_note">Baimenak beste iturki batzuetatik etorritako aplikazioak instalatzea ahalbidetzen du.</string>

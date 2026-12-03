@@ -30,7 +30,6 @@ dependencies {
     implementation project(':play-services-cast-core')
     implementation project(':play-services-cast-framework-core')
     implementation project(':play-services-conscrypt-provider-core')
-    implementation project(':play-services-cronet-core')
     implementation project(':play-services-droidguard-core')
     implementation project(':play-services-fido-core')
     implementation project(':play-services-fitness-core')
@@ -45,7 +44,6 @@ dependencies {
     implementation project(':play-services-safetynet-core')
     implementation project(':play-services-tapandpay-core')
     implementation project(':play-services-threadnetwork-core')
-    implementation project(':play-services-vision-core')
     implementation project(':play-services-wearable-core')
 
     implementation project(':play-services-core-proto')

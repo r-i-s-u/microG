@@ -302,12 +302,8 @@ Iltimos, parol, PIN-kod yoki grafik qulfni sozlang."</string>
     <string name="family_management_invite_sent_date_format">%s da taklif yuborildi</string>
     <string name="family_management_invite_send">Taklif yuborildi</string>
     <string name="family_management_pwd_error">Noto\'g\'ri parol, iltimos qayta kiriting</string>
-    <string name="barcode_scanner_brand">microG tomonidan %1$s nomidan skanerlandi</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG xizmatlari %1$s uchun kodni skanerlash uchun qurilmangiz kamerasiga kirish huquqiga ehtiyoj sezadi.
 
 Buni faollashtirish uchun Sozlamalarda microG xizmatlariga kamera ruxsatini bering.</string>
-    <string name="camera_permission_dialog_title">Kamera ruxsati talab qilinadi</string>
     <string name="pref_app_install_settings_title">App Installer sozlamalari</string>
     <string name="pref_app_install_switch_title">Ilova o\'rnatishga ruxsat berish</string>
     <string name="pref_app_install_other_apps_note">Autorizatsiya boshqa manbalardan taqdim etilgan ilovalarni o\'rnatishga ruxsat beradi.</string>

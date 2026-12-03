@@ -430,10 +430,6 @@
     <string name="family_management_invite_sent_date_format">%s に招待を送信しました</string>
     <string name="family_management_invite_send">招待を送信しました</string>
     <string name="family_management_pwd_error">パスワードが正しくありません。再入力してください</string>
-    <string name="barcode_scanner_brand">%1$s に代わって microG がスキャン</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG サービスは、%1$s のコードをスキャンするために、デバイスのカメラにアクセスする必要があります。\n\n有効にするには、設定で microG サービスにカメラのアクセス権限を付与してください。</string>
-    <string name="camera_permission_dialog_title">カメラ権限が必要です</string>
     <string name="pref_app_install_settings_title">アプリ インストーラーの設定</string>
     <string name="pref_app_install_switch_title">アプリのインストールを許可</string>
     <string name="pref_app_install_other_apps_note">承認により、他のソースから提供されたアプリのインストールが許可されます。</string>

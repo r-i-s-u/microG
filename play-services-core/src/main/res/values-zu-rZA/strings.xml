@@ -430,10 +430,6 @@ Ezinye izinhlelo zingase zingakwazi ukubhalisa futhi ngemuva kwalesi senzo. Kung
     <string name="family_management_invite_sent_date_format">Isimemo sathunyelwa ngomhlazane %s</string>
     <string name="family_management_invite_send">Isimemo sathunyelwe</string>
     <string name="family_management_pwd_error">Iphasiwedi ayilungile, sicela uyifake futhi</string>
-    <string name="barcode_scanner_brand">Kuskenwe ngu-microG egameni lika %1$s</string>
-    <string name="camera_permission_dialog_button">Kulungile</string>
-    <string name="camera_permission_dialog_message">Izinsizakalo ze-microG zidinga ukufinyelela kukhamera yedivayisi yakho ukuze iskene ikhodi ka %1$s.\n\nUkuze ukwenze lokhu, sicela unikeze imvume yekhamera ezinsizakalo ze-microG ku-Settings.</string>
-    <string name="camera_permission_dialog_title">Kudingeka imvume yekhamera</string>
     <string name="pref_app_install_settings_title">Izilungiselelo zokufaka i-App</string>
     <string name="pref_app_install_switch_title">Vumela ukufakwa kwe-App</string>
     <string name="pref_app_install_other_apps_note">Ukugunyazwa kuvumela ukufakwa kwezi-app ezivela kwezinye izimina.</string>

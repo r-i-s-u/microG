@@ -431,10 +431,6 @@
     <string name="family_management_invite_sent_date_format">Запрашэнне адпраўлена %s</string>
     <string name="family_management_invite_send">Запрашэнне адпраўлена</string>
     <string name="family_management_pwd_error">Няправільны пароль, калі ласка, увядзіце яго зноў</string>
-    <string name="barcode_scanner_brand">Сканавана microG ад імя %1$s</string>
-    <string name="camera_permission_dialog_button">Ок</string>
-    <string name="camera_permission_dialog_message">Службам microG патрабуецца доступ да камеры вашай прылады, каб сканаваць код для %1$s.\n\nКаб уключыць гэтую функцыю, надаць дазвол на выкарыстанне камеры для службаў microG у Настройках.</string>
-    <string name="camera_permission_dialog_title">Патрабуецца дазвол на выкарыстанне камеры</string>
     <string name="pref_app_install_settings_title">Настройкі ўсталявання праграм</string>
     <string name="pref_app_install_switch_title">Дазволіць усталяванне праграм</string>
     <string name="pref_app_install_other_apps_note">Аўтарызацыя дазваляе ўсталёўку праграм з іншых крыніц.</string>

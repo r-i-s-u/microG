@@ -285,10 +285,8 @@ Inténtalo otra vez mas tarde."</string>
     <string name="games_delete_snapshot_dialog_title">Eliminar partida guardada</string>
     <string name="games_snapshot_delete_btn_text">eliminar</string>
     <string name="games_snapshot_empty_text">Aún no se ha guardado ninguna partida</string>
-    <string name="camera_permission_dialog_button">Aceptar</string>
     <string name="games_delete_snapshot_dialog_ok">Aceptar</string>
     <string name="games_delete_snapshot_error">Falló la eliminación; inténtelo de nuevo más tarde</string>
-    <string name="camera_permission_dialog_title">Se requiere el permiso de la cámara</string>
     <string name="pref_vending_asset_device_sync_switch">Activar sincronización de información del dispositivo</string>
     <string name="games_snapshot_choose_btn_text">seleccionar</string>
     <string name="games_delete_snapshot_dialog_cancel">Cancelar</string>
@@ -301,8 +299,6 @@ Inténtalo otra vez mas tarde."</string>
     <string name="games_leaderboards_score_label">Puntuación: %1$s</string>
     <string name="games_leaderboard_list_title">Puntuaciones</string>
     <string name="games_leaderboard_score_empty_text">¡Increíble! No hay puntuaciones máximas públicas para este juego.</string>
-    <string name="barcode_scanner_brand">Escaneado por microG en nombre de %1$s</string>
-    <string name="camera_permission_dialog_message">Los servicios de microG necesitan acceder a la cámara del dispositivo para escanear un código de %1$s.\n\nPara activar esta función, conceda permiso de cámara a los servicios de microG en Configuración.</string>
     <string name="auth_action_reauth_notification_title">Se requiere acción en la cuenta</string>
     <string name="pref_auth_two_step_verification_title">Recibir indicaciones de verificación en dos pasos</string>
     <string name="pref_auth_two_step_verification_summary">Cuando se activa, el dispositivo puede recibir indicaciones de verificación de dos pasos de Google (se requiere Cloud Messaging).</string>

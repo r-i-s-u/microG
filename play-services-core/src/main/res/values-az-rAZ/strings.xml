@@ -429,10 +429,6 @@ Bəzi tətbiqlər bu proses sonrası təkrar qeydə alınmaya bilər. Tətbiqlə
     <string name="family_management_invite_sent_date_format">Dəvət %s tarixində göndərildi</string>
     <string name="family_management_invite_send">Dəvət göndərildi</string>
     <string name="family_management_pwd_error">Yanlış parol, bir zəhmət, təkrar daxil edin</string>
-    <string name="barcode_scanner_brand">%1$s adından microG tərəfindən yoxlanıldı</string>
-    <string name="camera_permission_dialog_button">Oldu</string>
-    <string name="camera_permission_dialog_message">%1$s üçün kodu skan etməkdən ötrü microG xidmətlərinin cihazınızın kamerasına giriş icazəsi lazımdır.\n\nAktivləşdirmək üçün, xahiş olunur, Tənzimləmələrdə microG xidmətlərinə kamera icazəsi verin.</string>
-    <string name="camera_permission_dialog_title">Kamera icazəsi tələb olunur</string>
     <string name="pref_app_install_settings_title">Tətbiq Quraşdırıcısı Tənzimləmələri</string>
     <string name="pref_app_install_switch_title">Tətbiqin Quraşdırılmasına İcazə Ver</string>
     <string name="pref_app_install_other_apps_note">İcazə vermə başqa mənbələrdən təqdim edilən tətbiqlərin quraşdırılmasına icazə verir.</string>

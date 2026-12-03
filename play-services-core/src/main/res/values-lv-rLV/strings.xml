@@ -351,10 +351,6 @@ iestatīšanas process var mēģināt savienoties ar Google, lai iespējotu liet
     <string name="family_management_invite_sent_date_format">Uzaicinājums nosūtīts %s</string>
     <string name="family_management_invite_send">Uzaicinājums nosūtīts</string>
     <string name="family_management_pwd_error">Nepareiza parole, lūdzu, ievadiet vēlreiz</string>
-    <string name="barcode_scanner_brand">Noskenējis microG %1$s vārdā</string>
-    <string name="camera_permission_dialog_button">Labi</string>
-    <string name="camera_permission_dialog_message">microG pakalpojumiem ir nepieciešama piekļuve jūsu ierīces kamerai, lai noskenētu kodu %1$s.\n\nLai to iespējotu, lūdzu, iestatījumos piešķiriet kameras piekļuvi microG pakalpojumiem.</string>
-    <string name="camera_permission_dialog_title">Nepieciešama kameras piekļuve</string>
     <string name="pref_app_install_settings_title">Lietotņu instalēšanas iestatījumi</string>
     <string name="pref_app_install_switch_title">Atļaut lietotņu instalēšanu</string>
     <string name="pref_app_install_other_apps_note">Autorizācija ļauj instalēt lietotnes no citiem avotiem.</string>

@@ -429,12 +429,8 @@ Algumas aplicações podem não ser capazes de se registar novamente após esta 
     <string name="family_management_invite_sent_date_format">Convite enviado em %s</string>
     <string name="family_management_invite_send">Convite enviado</string>
     <string name="family_management_pwd_error">Senha incorreta, digite novamente</string>
-    <string name="barcode_scanner_brand">Digitalizado pelo microG em nome de %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">os serviços microG precisam acessar a câmera do seu dispositivo para digitalizar um código para %1$s.
 
 Para ativar, conceda permissão de câmera aos serviços microG nas Configurações.</string>
-    <string name="camera_permission_dialog_title">Permissão de câmera necessária</string>
     <string name="pref_app_install_settings_title">Configurações do Instalador de Aplicativos</string>
     <string name="pref_app_install_switch_title">Permitir instalação de aplicativos</string>
     <string name="pref_app_install_other_apps_note">A autorização permite a instalação de aplicativos fornecidos de outras fontes.</string>

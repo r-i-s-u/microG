@@ -424,10 +424,6 @@ Sommige apps kunnen zich na deze actie mogelijk niet opnieuw registreren. Mogeli
     <string name="family_management_invite_sent_date_format">Uitnodiging verzonden op %s</string>
     <string name="family_management_invite_send">Uitnodiging verzonden</string>
     <string name="family_management_pwd_error">Onjuist wachtwoord, voer opnieuw in</string>
-    <string name="barcode_scanner_brand">Gescaand door microG namens %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG-services hebben toegang nodig tot de camera van uw apparaat om een code te scannen voor %1$s.\n\nSchakel dit in door cameratoestemming te geven aan microG-services in Instellingen.</string>
-    <string name="camera_permission_dialog_title">Cameratoestemming vereist</string>
     <string name="pref_app_install_settings_title">Instellingen voor app-installatie</string>
     <string name="pref_app_install_switch_title">App-installatie toestaan</string>
     <string name="pref_app_install_other_apps_note">Autorisatie maakt installatie van apps uit andere bronnen mogelijk.</string>

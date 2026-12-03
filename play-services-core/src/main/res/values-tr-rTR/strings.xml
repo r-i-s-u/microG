@@ -429,10 +429,6 @@ Bazı uygulamalar bu işlemden sonra tekrar kayıt olamayabilir. Bu uygulamalar�
     <string name="family_management_invite_sent_date_format">Davet %s tarihinde gönderildi</string>
     <string name="family_management_invite_send">Davet gönderildi</string>
     <string name="family_management_pwd_error">Yanlış şifre, lütfen tekrar girin</string>
-    <string name="barcode_scanner_brand">%1$s adına microG tarafından tarandı</string>
-    <string name="camera_permission_dialog_button">Tamam</string>
-    <string name="camera_permission_dialog_message">microG hizmetlerinin bir kod taramak için cihazınızın kamerasına erişmesi gerekiyor: %1$s.\n\nEtkinleştirmek için Ayarlar\'da microG hizmetlerine kamera izni verin.</string>
-    <string name="camera_permission_dialog_title">Kamera izni gerekli</string>
     <string name="pref_app_install_settings_title">Uygulama Yükleyici Ayarları</string>
     <string name="pref_app_install_switch_title">Uygulama Yüklemeye İzin Ver</string>
     <string name="pref_app_install_other_apps_note">Yetkilendirme, diğer kaynaklardan sağlanan uygulamaların kurulmasına izin verir.</string>

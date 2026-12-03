@@ -329,10 +329,6 @@
     <string name="games_delete_game_data_confirm_dialog_title">Apagar dados de %1$s</string>
     <string name="games_delete_game_data_confirm_dialog_message">Apagar permanentemente os seus dados de %1$s apagará as suas pontuações, progresso (jogos gravados) e configurações do jogo no Google Play Games.</string>
     <string name="games_popup_signin_welcome">Olá, %1$s?</string>
-    <string name="barcode_scanner_brand">Lido pelo microG no nome de %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">Os Serviços microG precisa de acesso à câmara do dispositivo para ler o código para %1$s.\n\nPara ativar, conceda a permissão de câmara aos Serviços microG nas Configurações.</string>
-    <string name="camera_permission_dialog_title">Permissão de câmara necessária</string>
     <string name="pref_vending_licensing_purchase_free_apps_summary">Apps grátis podem verificar que foram descarregadas do Google Play. Adicione apps grátis à sua biblioteca automaticamente para que essas verificações passem para si.</string>
     <string name="service_name_device_attestation">Certificação do dispositivo</string>
     <string name="prefcat_device_attestation_apps_title">Aplicações que usam certificação do dispositivo</string>

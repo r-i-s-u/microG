@@ -430,10 +430,6 @@ Sommige programme kan nie na hierdie aksie weer registreer nie. Jy moet moontlik
     <string name="family_management_invite_sent_date_format">Uitnodiging gestem UIT %s</string>
     <string name="family_management_invite_send">Uitnodiging gestuuur</string>
     <string name="family_management_pwd_error">Verkeerde wagwoord, voere asseblie oor</string>
-    <string name="barcode_scanner_brand">ABScan by microG namens %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG-dienste moet toegang tot die kamera van jou toestel om \'n kode to scan vir %1$s.\n\nMaak die dit, release asseblies die camera permissione ...</string>
-    <string name="camera_permission_dialog_title">Kamera -toestemming je nodig</string>
     <string name="pref_app_install_settings_title">Programmeringsinstallaasies</string>
     <string name="pref_app_install_switch_title">Laat app installasie toe</string>
     <string name="pref_app_install_other_apps_note">Authorization makes the application for the app af install names from us from ander instant.</string>

@@ -335,10 +335,6 @@
     <string name="family_management_invite_sent_date_format">ຄຳເຊີນຖືກສົ່ງໃນວັນທີ %s</string>
     <string name="family_management_invite_send">ສົ່ງຄຳເຊີນແລ້ວ</string>
     <string name="family_management_pwd_error">ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ, ກະລຸນາປ້ອນໃໝ່</string>
-    <string name="barcode_scanner_brand">ສະແກນໂດຍ microG ໃນນາມຂອງ %1$s</string>
-    <string name="camera_permission_dialog_button">ຕົກລົງ</string>
-    <string name="camera_permission_dialog_message">ບໍລິການ microG ຈຳເປັນຕ້ອງເຂົ້າເຖິງກ້ອງຂອງອຸປະກອນຂອງທ່ານ ເພື່ອສະແກນລະຫັດສຳລັບ %1$s.\n\nເພື່ອເປີດໃຊ້ງານ, ກະລຸນາອະນຸຍາດການເຂົ້າເຖິງກ້ອງໃຫ້ກັບບໍລິການ microG ໃນການຕັ້ງຄ່າ.</string>
-    <string name="camera_permission_dialog_title">ຕ້ອງໄດ້ຮັບການອະນຸຍາດນຳໃຊ້ກ້ອງ</string>
     <string name="pref_app_install_settings_title">ການຕັ້ງຄ່າຕົວຕິດຕັ້ງແອັບ</string>
     <string name="pref_app_install_switch_title">ອະນຸຍາດໃຫ້ຕິດຕັ້ງແອັບ</string>
     <string name="pref_app_install_other_apps_note">ການອະນຸຍາດຈະຊ່ວຍໃຫ້ສາມາດຕິດຕັ້ງແອັບທີ່ມາຈາກແຫຼ່ງອື່ນໄດ້.</string>

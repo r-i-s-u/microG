@@ -431,10 +431,6 @@ Nogle apps kan måske ikke registreres igen efter denne handling. Du skal måske
     <string name="family_management_invite_sent_date_format">Invitation sendt den %s</string>
     <string name="family_management_invite_send">Bluetooth</string>
     <string name="family_management_pwd_error">Hybrid</string>
-    <string name="barcode_scanner_brand">Scannet af microG på vegne af %1$s</string>
-    <string name="camera_permission_dialog_button">Dit system kan begrænse baggrundsprocesser. Tryk her for at åbne webstedet \'Don\'t Kill My App!\' og lær, hvordan du deaktiverer disse begrænsninger</string>
-    <string name="camera_permission_dialog_message">microG-tjenester har brug for adgang til din enheds kamera for at scanne en kode for %1$s.\n\nFor at aktivere skal du give kameratilladelse til microG-tjenester i Indstillinger.</string>
-    <string name="camera_permission_dialog_title">Kameratilladelse påkrævet</string>
     <string name="pref_app_install_settings_title">Sprog</string>
     <string name="pref_app_install_switch_title">Systemstandard</string>
     <string name="pref_app_install_other_apps_note">Autorisation tillader installation af apps fra andre kilder.</string>

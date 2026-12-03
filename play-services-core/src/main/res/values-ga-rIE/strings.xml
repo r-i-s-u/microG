@@ -435,10 +435,6 @@ Tá cur i bhfeidhm saor ó SafetyNet i microG GmsCore, ach éilíonn an príomho
     <string name="family_management_invite_sent_date_format">Cuireadh seolta ar %s</string>
     <string name="family_management_invite_send">Cuireadh seolta</string>
     <string name="family_management_pwd_error">Pasfhocal mícheart, cuir isteach arís é le do thoil</string>
-    <string name="barcode_scanner_brand">Scanadh ag microG thar ceann %1$s</string>
-    <string name="camera_permission_dialog_button">Ceart go leor</string>
-    <string name="camera_permission_dialog_message">Caithfidh seirbhísí microG rochtain a fháil ar cheamara do ghléis chun cód a scanadh le haghaidh %1$s.\n\nChun é a chumasú, tabhair cead ceamara do sheirbhísí microG sna Socruithe le do thoil.</string>
-    <string name="camera_permission_dialog_title">Cead ceamara ag teastáil</string>
     <string name="pref_app_install_settings_title">Socruithe Suiteálaí Aipeanna</string>
     <string name="pref_app_install_switch_title">Ceadaigh Suiteáil Aipeanna</string>
     <string name="pref_app_install_other_apps_note">Ceadaíonn údarú suiteáil aipeanna a chuirtear ar fáil ó fhoinsí eile.</string>

@@ -431,10 +431,6 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="family_management_invite_sent_date_format">მოწვევა გაგზავნილია %s-ში</string>
     <string name="family_management_invite_send">მოწვევა გაგზავნილია</string>
     <string name="family_management_pwd_error">არასწორი პაროლი, გთხოვთ, შეიყვანოთ ხელახლა</string>
-    <string name="barcode_scanner_brand">დასკანირებულია microG-ით %1$s-ის სახელით</string>
-    <string name="camera_permission_dialog_button">კარგი</string>
-    <string name="camera_permission_dialog_message">microG სერვისებს სჭირდება თქვენი მოწყობილობის კამერაზე წვდომა %1$s-ის კოდის დასასკანერებლად.\n\nგასააქტიურებლად, გთხოვთ, მიანიჭოთ კამერის ნებართვა microG სერვისებს პარამეტრებში.</string>
-    <string name="camera_permission_dialog_title">საჭიროა კამერის ნებართვა</string>
     <string name="pref_app_install_settings_title">აპლიკაციების ინსტალატორის პარამეტრები</string>
     <string name="pref_app_install_switch_title">აპლიკაციების ინსტალაციის დაშვება</string>
     <string name="pref_app_install_other_apps_note">ავტორიზაცია იძლევა სხვა წყაროებიდან მოწოდებული აპლიკაციების ინსტალაციის საშუალებას.</string>

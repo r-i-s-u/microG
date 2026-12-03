@@ -429,10 +429,6 @@
     <string name="family_management_invite_sent_date_format">%s पर आमंत्रण भेजा गया</string>
     <string name="family_management_invite_send">आमंत्रण भेजा गया</string>
     <string name="family_management_pwd_error">गलत पासवर्ड, कृपया पुनः दर्ज करें</string>
-    <string name="barcode_scanner_brand">microG द्वारा %1$s की ओर से स्कैन किया गया</string>
-    <string name="camera_permission_dialog_button">ठीक है</string>
-    <string name="camera_permission_dialog_message">microG सेवाओं को %1$s के लिए कोड स्कैन करने हेतु आपके डिवाइस के कैमरे तक पहुंच आवश्यक है.\n\nसक्षम करने के लिए, कृपया Settings में microG सेवाओं को कैमरा अनुमति दें।</string>
-    <string name="camera_permission_dialog_title">कैमरा अनुमति आवश्यक</string>
     <string name="pref_app_install_settings_title">ऐप इंस्टॉलर सेटिंग्स</string>
     <string name="pref_app_install_switch_title">ऐप इंस्टॉलेशन की अनुमति दें</string>
     <string name="pref_app_install_other_apps_note">प्राधिकरण अन्य स्रोतों से प्रदान किए गए ऐप्स की स्थापना की अनुमति देता है।</string>

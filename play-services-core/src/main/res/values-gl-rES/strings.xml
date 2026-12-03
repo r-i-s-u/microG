@@ -431,10 +431,6 @@ a configuración pode intentar conectarse a Google para permitir a descarga de a
     <string name="family_management_invite_sent_date_format">Invitación enviada o %s</string>
     <string name="family_management_invite_send">Invitación enviada</string>
     <string name="family_management_pwd_error">Contrasinal incorrecta, por favor reinténtao</string>
-    <string name="barcode_scanner_brand">Escaneado por microG en nome de %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">Os servizos de microG necesitan acceder á cámara do teu dispositivo para escanear un código para %1$s.\n\nPara activalo, concede o permiso da cámara aos servizos de microG nos Ajustes.</string>
-    <string name="camera_permission_dialog_title">Permiso de cámara requirido</string>
     <string name="pref_app_install_settings_title">Ajustes do instalador de aplicacións</string>
     <string name="pref_app_install_switch_title">Permitir a instalación de aplicacións</string>
     <string name="pref_app_install_other_apps_note">A autorización permite a instalación de aplicacións proporcionadas por outras fontes.</string>

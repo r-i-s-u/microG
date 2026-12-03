@@ -431,10 +431,6 @@
     <string name="family_management_invite_sent_date_format">دعوت‌نامه در %s ارسال شد</string>
     <string name="family_management_invite_send">دعوت‌نامه ارسال شد</string>
     <string name="family_management_pwd_error">گذرواژه نادرست است؛ دوباره وارد کنید</string>
-    <string name="barcode_scanner_brand">اسکن‌شده توسط microG به نمایندگی از %1$s</string>
-    <string name="camera_permission_dialog_button">تأیید</string>
-    <string name="camera_permission_dialog_message">سرویس‌های microG برای اسکن کد مربوط به %1$s به دوربین دستگاه شما نیاز دارد.\n\nبرای فعال‌کردن، در تنظیمات به سرویس‌های microG مجوز دوربین بدهید.</string>
-    <string name="camera_permission_dialog_title">مجوز دوربین لازم است</string>
     <string name="pref_app_install_settings_title">تنظیمات نصب‌کنندهٔ برنامه</string>
     <string name="pref_app_install_switch_title">اجازهٔ نصب برنامه</string>
     <string name="pref_app_install_other_apps_note">این مجوز امکان نصب برنامه‌های ارائه‌شده از منابع دیگر را می‌دهد.</string>

@@ -369,10 +369,6 @@
     <string name="family_management_invite_sent_date_format">Meghívó kiküldve %s napon</string>
     <string name="family_management_invite_send">Meghívó kiküldve</string>
     <string name="family_management_pwd_error">Hibás jelszó, próbálja újra</string>
-    <string name="barcode_scanner_brand">%1$s számára beolvasta a microG</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">A microG szolgáltatás számára szükséges a kamera hozzáférés, a %1$s kód olvasásához.\n\nA folytatáshoz engedélyezze a microG számára a kamera hozzáférést a Beállításokban.</string>
-    <string name="camera_permission_dialog_title">Kamera hozzáférés szükséges</string>
     <string name="pref_app_install_settings_title">App telepítési beállítások</string>
     <string name="pref_app_install_switch_title">App telepítés engedélyezése</string>
     <string name="pref_app_install_other_apps_note">Külső forrásokból származó appok telepítésének engedélyezése.</string>

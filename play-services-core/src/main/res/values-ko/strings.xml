@@ -259,9 +259,6 @@
     <string name="family_management_input_pwd">비밀번호를 입력하세요</string>
     <string name="family_management_invite_send">초대 보냄</string>
     <string name="family_management_pwd_error">잘못된 비밀번호입니다, 다시 입력하세요</string>
-    <string name="camera_permission_dialog_button">확인</string>
-    <string name="camera_permission_dialog_message">microG 서비스는 %1$s 코드를 스캔하기 위해 기기의 카메라에 접근해야 합니다.\n\n이 기능을 사용하려면 설정에서 microG 서비스에 카메라 권한을 허용해 주세요.</string>
-    <string name="camera_permission_dialog_title">카메라 권한 필요</string>
     <string name="pref_app_install_settings_title">앱 설치 설정</string>
     <string name="pref_app_install_switch_title">앱 설치 허용</string>
     <string name="service_name_google_location_sharing">Google 위치 공유</string>
@@ -379,7 +376,6 @@
     <string name="family_management_invite_slots_left">남은 초대 수:%1$d</string>
     <string name="family_management_delete_group_failure">홈 그룹 삭제에 실패했습니다</string>
     <string name="family_management_invite_sent_date_format">초대장은 %s에 발송되었습니다</string>
-    <string name="barcode_scanner_brand">%1$s를 대신하여 microG에서 스캔했습니다</string>
     <string name="pref_app_install_other_apps_note">권한을 부여하면 다른 출처에서 제공하는 앱을 설치할 수 있습니다.</string>
     <string name="pref_app_install_permission_instruction">설치된 앱이 제대로 작동하도록 하려면 microG Companion이 다른 소스에서 다운로드한 앱을 설치할 수 있도록 승인해 주세요.</string>
     <string name="prefcat_app_install_list_title">앱 설치 프로그램을 사용하는 앱</string>

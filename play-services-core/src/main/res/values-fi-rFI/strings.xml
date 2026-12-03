@@ -428,10 +428,6 @@ Jotkin sovellukset eivät välttämättä pysty rekisteröitymään uudelleen t�
     <string name="family_management_invite_sent_date_format">Kutsu lähetetty %s</string>
     <string name="family_management_invite_send">Kutsu lähetetty</string>
     <string name="family_management_pwd_error">Väärä salasana, yritä uudelleen</string>
-    <string name="barcode_scanner_brand">Skannattu microG:n toimesta %1$s puolesta</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG-palvelut tarvitsevat pääsyn laitteesi kameraan skmätäkseen koodan %1$s:the.\n\nOttaaksesi käyttöön, annra microG يلاتا</string>
-    <string name="camera_permission_dialog_title">Kameroiden käyttö:oikeus vaaditaan</string>
     <string name="pref_app_install_settings_title">Sovell-usasentimen asetukset</string>
     <string name="pref_app_install_switch_title">Salli sovellusten asentaminen</string>
     <string name="pref_app_install_other_apps_note">Valtuutus mahdollistaa muista lähteistä perä otule</string>

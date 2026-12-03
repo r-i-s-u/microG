@@ -333,10 +333,6 @@
     <string name="family_management_invite_sent_date_format">Урилгыг %s-нд илгээсэн</string>
     <string name="family_management_invite_send">Урилгыг илгээлээ</string>
     <string name="family_management_pwd_error">Нууц үг буруу байна, дахин оруулна уу</string>
-    <string name="barcode_scanner_brand">%1$s-ын нэрийн өмнөөс microG-ээр сканнердсэн</string>
-    <string name="camera_permission_dialog_button">ОК</string>
-    <string name="camera_permission_dialog_message">microG үйлчилгээ нь %1$s-ийн кодыг уншихад таны төхөөрөмжийн камерт хандах шаардлагатай.\n\nИдэвхжүүлэхийн тулд Тохиргоо хэсгээс microG үйлчилгээнд камерын зөвшөөрлийг олгоно уу.</string>
-    <string name="camera_permission_dialog_title">Камерын зөвшөөрөл шаардлагатай</string>
     <string name="pref_app_install_settings_title">Апп суулгагчийн тохиргоо</string>
     <string name="pref_app_install_switch_title">Апп суулгахыг зөвшөөрөх</string>
     <string name="pref_app_install_other_apps_note">Зөвшөөрөл нь бусад эх сурвалжаас ирсэн аппликейшн суулгах боломжийг олгоно.</string>

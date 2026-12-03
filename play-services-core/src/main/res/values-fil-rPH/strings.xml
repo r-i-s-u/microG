@@ -431,10 +431,6 @@ Maaaring hindi na muling makapagrehistro ang ilang aplikasyon pagkatapos ng pagk
     <string name="family_management_invite_sent_date_format">Ipinadala ang imbitasyon noong %s</string>
     <string name="family_management_invite_send">Ipinadala ang imbitasyon</string>
     <string name="family_management_pwd_error">Maling password, mangyaring subukang muli</string>
-    <string name="barcode_scanner_brand">Ini-scan ng microG para sa %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">Kailangan ng microG na i-access ang camera ng iyong device upang i-scan ang isang code para sa %1$s.\n\nPara paganahin, mangyaring bigyan ng pahintulot sa camera ang microG services sa Settings.</string>
-    <string name="camera_permission_dialog_title">Kailangan ang pahintulot sa camera</string>
     <string name="pref_app_install_settings_title">Mga Setting ng Installer ng App</string>
     <string name="pref_app_install_switch_title">Payagan ang Pag-install ng App</string>
     <string name="pref_app_install_other_apps_note">Pinapayagan ang Pag-install ng App mula sa Ibang Pinagmulan</string>

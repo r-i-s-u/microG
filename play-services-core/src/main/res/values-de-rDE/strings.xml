@@ -432,10 +432,6 @@ Einige Apps können danach möglicherweise nicht erneut registriert werden. Sie 
     <string name="family_management_invite_sent_date_format">Einladung wurde am %s versendet</string>
     <string name="family_management_invite_send">Einladung gesendet</string>
     <string name="family_management_pwd_error">Falsches Passwort, bitte geben Sie es erneut ein</string>
-    <string name="barcode_scanner_brand">Gescannt von microG im Namen von %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG-Dienste benötigt Zugriff auf die Kamera Ihres Geräts, um einen Code für %1$s zu scannen.\n\nUm dies zu aktivieren, erteilen Sie microG-Diensten die Kameraberechtigung in den Einstellungen.</string>
-    <string name="camera_permission_dialog_title">Kameraerlaubnis erforderlich</string>
     <string name="pref_app_install_settings_title">App-Installations-Einstellungen</string>
     <string name="pref_app_install_switch_title">App-Installation erlauben</string>
     <string name="pref_app_install_other_apps_note">Diese Berechtigung erlaubt die Installation von Apps aus anderen Quellen.</string>

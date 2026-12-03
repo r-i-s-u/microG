@@ -431,10 +431,6 @@
     <string name="family_management_invite_sent_date_format">Πρόσκληση στάλθηκε στις %s</string>
     <string name="family_management_invite_send">Η πρόσκληση στάλθηκε</string>
     <string name="family_management_pwd_error">Λάθος κωδικός πρόσβασης, παρακαλώ ξαναπληκτρολογήστε</string>
-    <string name="barcode_scanner_brand">Σαρώθηκε από το microG εκ μέρους του %1$s</string>
-    <string name="camera_permission_dialog_button">ΟΚ</string>
-    <string name="camera_permission_dialog_message">Οι υπηρεσίες microG χρειάζονται πρόσβαση στην κάμερα της συσκευής σας για να σαρώσουν έναν κωδικό για %1$s.\n\nΓια να ενεργοποιήσετε, παρακαλώ εκχωρήστε άδεια κάμερας στις υπηρεσίες microG στις Ρυθμίσεις.</string>
-    <string name="camera_permission_dialog_title">Απαιτείται άδεια κάμερας</string>
     <string name="pref_app_install_settings_title">Ρυθμίσεις εγκατάστασης εφαρμογών</string>
     <string name="pref_app_install_switch_title">Να επιτραπεί η εγκατάσταση εφαρμογών</string>
     <string name="pref_app_install_other_apps_note">Η εξουσιοδότηση επιτρέπει την εγκατάσταση εφαρμογών από άλλες πηγές.</string>

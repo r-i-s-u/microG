@@ -431,10 +431,6 @@ Kai kurios programėlės po šio veiksmo gali nebegalėti registruotis. Prieš s
     <string name="family_management_invite_sent_date_format">Kvietimas išsiųstas %s</string>
     <string name="family_management_invite_send">Kvietimas išsiųstas</string>
     <string name="family_management_pwd_error">Neteisingas slaptažodis, įveskite dar kartą</string>
-    <string name="barcode_scanner_brand">Nuskaityta microG, atstovaujant %1$s</string>
-    <string name="camera_permission_dialog_button">Gerai</string>
-    <string name="camera_permission_dialog_message">microG paslaugoms reikia prieigos prie jūsų įrenginio kameros, kad nuskaitytų kodą, skirtą %1$s.\n\nNorėdami įgalinti, suteikite microG paslaugoms kameros leidimą nustatymuose.</string>
-    <string name="camera_permission_dialog_title">Būtinas kameros leidimas</string>
     <string name="pref_app_install_settings_title">Programų diegimo nustatymai</string>
     <string name="pref_app_install_switch_title">Leisti programų diegimą</string>
     <string name="pref_app_install_other_apps_note">Įgaliojimas leidžia diegti programas iš kitų šaltinių.</string>

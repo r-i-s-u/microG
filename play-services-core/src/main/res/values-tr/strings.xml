@@ -280,8 +280,6 @@
     <string name="games_delete_snapshot_dialog_title">Kayıtlı oyunu sil</string>
     <string name="games_snapshot_delete_btn_text">sil</string>
     <string name="auth_action_reauth_notification_title">Hesapta eylem gerekiyor</string>
-    <string name="camera_permission_dialog_title">Kamera izni gerekiyor</string>
-    <string name="camera_permission_dialog_button">Tamam</string>
     <string name="games_popup_signin_welcome">Merhaba, %1$s</string>
     <string name="games_delete_game_data_confirm_dialog_title">%1$s için verileri sil</string>
     <string name="games_delete_profile_fail">Profiliniz silinemedi. Daha sonra tekrar deneyin.</string>
@@ -325,8 +323,6 @@
     <string name="pref_change_default_game_player">Oyunlar için kullanılacak hesabı değiştir</string>
     <string name="games_change_default_account_section_title">Oyunlar için varsayılan hesabı değiştir</string>
     <string name="games_change_per_game_title">Oyun için kullanılacak hesabı değiştir</string>
-    <string name="barcode_scanner_brand">%1$s adına microG tarafından taratıldı</string>
-    <string name="camera_permission_dialog_message">microG Servisleri\'nin %1$s için barkodları okuyabilmesi için cihazınızın kamera iznine ihtiyacı var.\n\nEtkinleştirmek için Ayarlar üzerinden microG Servisleri\'ne kamera iznini verin.</string>
     <string name="family_management_title">Aile</string>
     <string name="family_management_retry">Yeniden dene</string>
     <string name="family_management_load_error">İçerik yüklenirken hata</string>

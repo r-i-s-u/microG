@@ -427,10 +427,6 @@ Potser algunes aplicacions no puguin tornar a registrar-se després d'aquesta ac
     <string name="family_management_invite_sent_date_format">Invitació enviada el %s</string>
     <string name="family_management_invite_send">Invitació enviada</string>
     <string name="family_management_pwd_error">Contrasenya incorrecta, si us plau, torna a introduir-la</string>
-    <string name="barcode_scanner_brand">Escanejat per microG en nom de %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">els serveis de microG han de tenir accés a la càmera del vostre dispositiu per escanejar un codi per a %1$s.\n\nPer activar-ho, concediu el permís de la càmera als serveis de microG en els Ajustos.</string>
-    <string name="camera_permission_dialog_title">Es requereix el permís de la càmera</string>
     <string name="pref_app_install_settings_title">Ajustos de l\'instal·lador d\'aplicacions</string>
     <string name="pref_app_install_switch_title">Permetre la instal·lació d\'aplicacions</string>
     <string name="pref_app_install_other_apps_note">L\'autorització permet la instal·lació d\'aplicacions proporcionades per altres fonts.</string>

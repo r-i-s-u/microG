@@ -434,10 +434,6 @@ Egyes alkalmazások nem tudnak újraregisztrálni a műveletet követően. Ezekn
     <string name="family_management_invite_sent_date_format">Meghívó küldve %s-en</string>
     <string name="family_management_invite_send">Meghívó küldve</string>
     <string name="family_management_pwd_error">Helytelen jelszó, kérlek próbáld újra</string>
-    <string name="barcode_scanner_brand">A microG szkennelte a %1$s nevében</string>
-    <string name="camera_permission_dialog_button">Rendben</string>
-    <string name="camera_permission_dialog_message">A microG Companion kamerához való hozzáférés szükséges a kód szkenneléséhez a %1$s számára.\n\nA kamera engedélyezéséhez engedélyezd a kamera hozzáférést a microG Companion számára a Beállításokban.</string>
-    <string name="camera_permission_dialog_title">Kamera engedély szükséges</string>
     <string name="pref_app_install_settings_title">Alkalmazás telepítő beállításai</string>
     <string name="pref_app_install_switch_title">Engedélyezd az alkalmazás telepítését</string>
     <string name="pref_app_install_other_apps_note">Az engedély lehetővé teszi a más forrásból származó alkalmazások telepítését.</string>

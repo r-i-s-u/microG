@@ -300,16 +300,12 @@ Ceci peut prendre plusieurs minutes."</string>
     <string name="games_achievement_locked_content_description">verrouillée</string>
     <string name="games_leaderboard_score_empty_text">Incroyable ! Il n\'y a pas de meilleurs scores publics pour ce jeu.</string>
     <string name="pref_vending_licensing_split_install_summary">Autoriser les applis à télécharger et installer des composants additionnels</string>
-    <string name="camera_permission_dialog_title">Accès à la caméra nécessaire</string>
     <string name="pref_vending_split_install_switch">Installation à la demande de composants</string>
     <string name="pref_vending_feature_delivery">Google Play Feature Delivery</string>
     <string name="service_name_work_profile">Profil professionnel</string>
     <string name="pref_workprofile_intro">La création d\'un profil professionnel pour votre entreprise ou établissement peut nécessiter de se connecter à Google pour activer le téléchargement d\'applis pour ce profil.</string>
     <string name="pref_workprofile_create_account">Autoriser la configuration d\'un profil professionnel</string>
     <string name="pref_workprofile_disclaimer">Il est de votre responsabilité d\'assurer que votre utilisation de microG est conforme aux politiques d\'entreprise. Les fonctionnalités de microG sont fournies du mieux possible sans pouvoir garantir le résultat attendu.</string>
-    <string name="barcode_scanner_brand">Scanné par microG pour %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">Les services microG ont besoin d\'accéder à votre caméra pour scanner un code pour %1$s.\n\nPour cela, accordez aux services microG la permission d\'accéder à votre caméra dans Paramètres.</string>
     <string name="credentials_assisted_signin_add_account">Ajouter compte</string>
     <string name="credentials_assisted_choose_account_error_tips">Anomalie dans le compte</string>
     <string name="auth_action_reauth_notification_title">Action requise sur le compte</string>

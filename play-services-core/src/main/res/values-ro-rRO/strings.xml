@@ -431,10 +431,6 @@ Unele aplicații pot nu mai putea fi înregistrate din nou după această acțiu
     <string name="family_management_invite_sent_date_format">Invitație trimisă pe %s</string>
     <string name="family_management_invite_send">Invitație trimisă</string>
     <string name="family_management_pwd_error">Parolă greșită, vă rugăm să reintroduceți</string>
-    <string name="barcode_scanner_brand">Scanat de microG în numele lui %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">serviciile microG au nevoie de acces la camera dispozitivului dvs. pentru a scana un cod pentru %1$s.\n\nPentru a activa, vă rugăm să acordați permisiunea camerei serviciilor microG în Setări.</string>
-    <string name="camera_permission_dialog_title">Permisiunea camerei necesară</string>
     <string name="pref_app_install_settings_title">Setări instalator aplicații</string>
     <string name="pref_app_install_switch_title">Permiteți instalarea aplicațiilor</string>
     <string name="pref_app_install_other_apps_note">Autorizarea permite instalarea aplicațiilor furnizate din alte surse.</string>

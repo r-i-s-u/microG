@@ -330,10 +330,6 @@
     <string name="games_delete_game_data_confirm_dialog_title">Hapus data untuk %1$s</string>
     <string name="games_delete_game_data_confirm_dialog_message">Menghapus data Anda secara permanen untuk %1$s akan menghapus skor, progres (game yang disimpan), dan pengaturan game Anda di Google Play Games.</string>
     <string name="games_popup_signin_welcome">Halo, %1$s</string>
-    <string name="barcode_scanner_brand">Dipindai oleh microG atas nama %1$s</string>
-    <string name="camera_permission_dialog_button">Oke</string>
-    <string name="camera_permission_dialog_message">Layanan microG memerlukan akses ke kamera perangkat Anda untuk memindai kode untuk %1$s.\n\nUntuk mengaktifkannya, silakan berikan izin kamera kepada layanan microG di Pengaturan.</string>
-    <string name="camera_permission_dialog_title">Izin kamera diperlukan</string>
     <string name="service_name_google_location_sharing">Berbagi Lokasi Google</string>
     <string name="location_sharing_description">Kelola berbagi lokasi real-time Anda di seluruh aplikasi dan layanan Google dari perangkat ini</string>
     <string name="location_sharing_learn_more">Pelajari lebih lanjut tentang Berbagi Lokasi</string>

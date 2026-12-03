@@ -431,10 +431,6 @@ Vaši podaci neće biti izgubljeni"</string>
     <string name="family_management_invite_sent_date_format">Позив послат %s</string>
     <string name="family_management_invite_send">Породична група је обрисана</string>
     <string name="family_management_pwd_error">Брисање породичне групе није успело</string>
-    <string name="barcode_scanner_brand">Скенирано од стране microG-а у име %1$s</string>
-    <string name="camera_permission_dialog_button">У реду</string>
-    <string name="camera_permission_dialog_message">microG услуге морају да приступе камери вашег уређаја да би скенирале код за %1$s.\n\nДа бисте омогућили, молимо вас да дозволите дозволу за камеру microG услугама у Подешавањима.</string>
-    <string name="camera_permission_dialog_title">Позивница послата %s</string>
     <string name="pref_app_install_settings_title">Позивница је послата</string>
     <string name="pref_app_install_switch_title">Погрешна лозинка, покушајте поново</string>
     <string name="pref_app_install_other_apps_note">Скенирао microG у име %1$s</string>

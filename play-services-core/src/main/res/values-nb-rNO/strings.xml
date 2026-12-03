@@ -431,10 +431,6 @@ Noen apper kan kanskje ikke registrere seg på nytt etter denne handlingen. Du m
     <string name="family_management_invite_sent_date_format">Invitasjon sendt %s</string>
     <string name="family_management_invite_send">Invitasjon sendt</string>
     <string name="family_management_pwd_error">Feil passord, vennligst skriv inn på nytt</string>
-    <string name="barcode_scanner_brand">Skannet av microG på vegne av %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG-tjenester trenger tilgang til enhetens kamera for å skanne en kode for %1$s.\n\nFor å aktivere, vennligst gi microG-tjenester kameratillatelse i Innstillinger.</string>
-    <string name="camera_permission_dialog_title">Kameratillatelse kreves</string>
     <string name="pref_app_install_settings_title">App-installeringsinnstillinger</string>
     <string name="pref_app_install_switch_title">Tillat app-installasjon</string>
     <string name="pref_app_install_other_apps_note">Autorisasjon tillater installasjon av apper fra andre kilder.</string>

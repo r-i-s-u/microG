@@ -431,10 +431,6 @@ Niektóre aplikacje mogą nie być w stanie zarejestrować się ponownie. Koniec
     <string name="family_management_invite_sent_date_format">Zaproszenie wysłano %s</string>
     <string name="family_management_invite_send">Wysłano zaproszenie</string>
     <string name="family_management_pwd_error">Błędne hasło, wprowadź ponownie</string>
-    <string name="barcode_scanner_brand">Zeskanowano przez microG w imieniu %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">Usługi microG potrzebują dostępu do aparatu Twojego urządzenia, aby zeskanować kod dla %1$s.\n\nAby to umożliwić, przyznaj usługom microG uprawnienie dostępu do aparatu w Ustawieniach.</string>
-    <string name="camera_permission_dialog_title">Wymagane uprawnienie do aparatu</string>
     <string name="pref_app_install_settings_title">Ustawienia instalatora aplikacji</string>
     <string name="pref_app_install_switch_title">Zezwól na instalację aplikacji</string>
     <string name="pref_app_install_other_apps_note">Autoryzacja pozwala na instalację aplikacji pochodzących z innych źródeł.</string>

@@ -431,10 +431,6 @@
     <string name="family_management_invite_sent_date_format">ส่งคำเชิญเมื่อ %s</string>
     <string name="family_management_invite_send">ส่งคำเชิญแล้ว</string>
     <string name="family_management_pwd_error">รหัสผ่านผิด กรุณาป้อนใหม่</string>
-    <string name="barcode_scanner_brand">สแกนโดย microG ในนามของ %1$s</string>
-    <string name="camera_permission_dialog_button">ตกลง</string>
-    <string name="camera_permission_dialog_message">บริการ microG จำเป็นต้องเข้าถึงกล้องของอุปกรณ์ของคุณเพื่อสแกนโค้ดสำหรับ %1$s.\n\nหากต้องการเปิดใช้งาน โปรดอนุญาตสิทธิ์กล้องให้กับบริการ microG ในการตั้งค่า</string>
-    <string name="camera_permission_dialog_title">จำเป็นต้องได้รับอนุญาตให้ใช้กล้อง</string>
     <string name="pref_app_install_settings_title">การตั้งค่าโปรแกรมติดตั้งแอป</string>
     <string name="pref_app_install_switch_title">อนุญาตให้ติดตั้งแอป</string>
     <string name="pref_app_install_other_apps_note">การอนุญาตทำให้สามารถติดตั้งแอปที่มาจากแหล่งอื่นได้</string>

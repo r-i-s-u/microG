@@ -431,10 +431,6 @@ Vissa appar kanske inte kan registrera sig igen efter denna åtgärd. Du kan beh
     <string name="family_management_invite_sent_date_format">Invitation sent on %s</string>
     <string name="family_management_invite_send">Invitation sent</string>
     <string name="family_management_pwd_error">Wrong password, please re-enter</string>
-    <string name="barcode_scanner_brand">Scanned by microG on behalf of %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG services needs to access your device\'s camera to scan a code for %1$s.\n\nTo enable, please grant camera permission to microG services in Settings.</string>
-    <string name="camera_permission_dialog_title">Camera permission required</string>
     <string name="pref_app_install_settings_title">App Installer Settings</string>
     <string name="pref_app_install_switch_title">Allow App Installation</string>
     <string name="pref_app_install_other_apps_note">Authorization allows installation of apps provided from other sources.</string>

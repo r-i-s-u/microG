@@ -430,10 +430,6 @@
     <string name="family_management_invite_sent_date_format">የግብዣ መልዕክት በ %s ተልኳል</string>
     <string name="family_management_invite_send">ግብዣ ተልኳል</string>
     <string name="family_management_pwd_error">የተሳሳተ የይለፍ ቃል ነው፣ እባክዎ እንደገና ያስገቡ</string>
-    <string name="barcode_scanner_brand">በ%1$s ስም በmicroG ስካን ተደርጓል</string>
-    <string name="camera_permission_dialog_button">እሺ</string>
-    <string name="camera_permission_dialog_message">ለ%1$s ኮድን ስካን ለማድረግ የmicroG አገልግሎቶች የመሣሪያዎን ካሜራ ማግኘት አለባቸው።\n\nለማስቻል እባክዎን በቅንብሮች ውስጥ ለmicroG አገልግሎቶች የካሜራ ፈቃድ ይስጡ።</string>
-    <string name="camera_permission_dialog_title">የካሜራ ፈቃድ ያስፈልጋል</string>
     <string name="pref_app_install_settings_title">የመተግበሪያ መጫኛ ቅንብሮች</string>
     <string name="pref_app_install_switch_title">መተግበሪያዎችን መጫን ይፍቀዱ</string>
     <string name="pref_app_install_other_apps_note">ፈቃድ መስጠት ከሌሎች ምንጮች የሚመጡ መተግበሪያዎችን መጫን ያስችላል።</string>
