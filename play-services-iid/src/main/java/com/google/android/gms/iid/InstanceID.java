@@ -34,9 +34,7 @@ import java.security.KeyPairGenerator;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.HashMap;
-import java.util.HashSet;
 import java.util.Map;
-import java.util.Set;
 
 import static org.microg.gms.gcm.GcmConstants.EXTRA_DELETE;
 import static org.microg.gms.gcm.GcmConstants.EXTRA_SCOPE;
@@ -97,7 +95,6 @@ public class InstanceID {
     private static InstanceIdRpc rpc;
     private static String appPackageName;
     private static Map<String, InstanceID> instances = new HashMap<String, InstanceID>();
-    private static final Set<String> revalidatedTokens = new HashSet<>();
 
     private final String subtype;
     private KeyPair keyPair;
@@ -220,24 +217,20 @@ public class InstanceID {
         if (tokenTimestamp > System.currentTimeMillis() - 7 * 24 * 60 * 60 * 1000L) {
             String token = storeInstance.getToken(subtype, authorizedEntity, scope);
             if (token != null) {
-                String validationKey = appPackageName + "|" + subtype + "|" + authorizedEntity + "|" + scope;
-                boolean shouldRevalidate;
-                synchronized (revalidatedTokens) {
-                    shouldRevalidate = revalidatedTokens.add(validationKey);
+                // The client may still have a valid local token after GmsCore data was
+                // cleared. Re-register on each token lookup so opening the app restores
+                // GmsCore's server-side registration without requiring app-data reset.
+                try {
+                    String refreshedToken = requestToken(authorizedEntity, scope, extras);
+                    storeInstance.putToken(subtype, authorizedEntity, scope, refreshedToken);
+                    return refreshedToken;
+                } catch (IOException e) {
+                    // Do not tell the caller that registration succeeded when GmsCore could
+                    // not restore its server-side registration. Returning the stale token here
+                    // makes Firebase keep using it and suppresses its normal retry path.
+                    Log.w(TAG, "Unable to revalidate cached push token", e);
+                    throw e;
                 }
-                if (shouldRevalidate) {
-                    try {
-                        String refreshedToken = requestToken(authorizedEntity, scope, extras);
-                        storeInstance.putToken(subtype, authorizedEntity, scope, refreshedToken);
-                        return refreshedToken;
-                    } catch (IOException e) {
-                        synchronized (revalidatedTokens) {
-                            revalidatedTokens.remove(validationKey);
-                        }
-                        Log.w(TAG, "Unable to revalidate cached push token; returning cached token", e);
-                    }
-                }
-                return token;
             }
         }
         String token = requestToken(authorizedEntity, scope, extras);
