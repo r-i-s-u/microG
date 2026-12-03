@@ -41,10 +41,11 @@ import static android.content.pm.PackageManager.PERMISSION_GRANTED;
 import static com.google.android.gms.gcm.GoogleCloudMessaging.ERROR_SERVICE_NOT_AVAILABLE;
 import static org.microg.gms.common.Constants.GMS_PACKAGE_NAME;
 import static org.microg.gms.common.Constants.GSF_PACKAGE_NAME;
-import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTER;
 import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTER_PACKAGE;
+import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTER_LEGACY;
 import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTRATION;
 import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTRATION_PACKAGE;
+import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTRATION_LEGACY;
 import static org.microg.gms.gcm.GcmConstants.ACTION_GCM_SEND;
 import static org.microg.gms.gcm.GcmConstants.ACTION_GCM_SEND_PACKAGE;
 import static org.microg.gms.gcm.GcmConstants.EXTRA_APP;
@@ -55,8 +56,8 @@ import static org.microg.gms.gcm.GcmConstants.EXTRA_REGISTRATION_ID;
 import static org.microg.gms.gcm.GcmConstants.EXTRA_UNREGISTERED;
 import static org.microg.gms.gcm.GcmConstants.PERMISSION_GTALK;
 import static org.microg.gms.gcm.GcmConstants.PERMISSION_GTALK_PACKAGE;
-import static org.microg.gms.gcm.GcmConstants.PERMISSION_RECEIVE;
 import static org.microg.gms.gcm.GcmConstants.PERMISSION_RECEIVE_PACKAGE;
+import static org.microg.gms.gcm.GcmConstants.PERMISSION_RECEIVE_LEGACY;
 
 public class CloudMessagingRpc {
     private static final AtomicInteger messageIdCounter = new AtomicInteger(1);
@@ -71,7 +72,7 @@ public class CloudMessagingRpc {
                 return;
             }
             Intent intent = (Intent) msg.obj;
-            if (ACTION_C2DM_REGISTRATION.equals(intent.getAction()) || ACTION_C2DM_REGISTRATION_PACKAGE.equals(intent.getAction())) {
+            if (ACTION_C2DM_REGISTRATION.equals(intent.getAction()) || ACTION_C2DM_REGISTRATION_PACKAGE.equals(intent.getAction()) || ACTION_C2DM_REGISTRATION_LEGACY.equals(intent.getAction())) {
                 messengerResponseQueue.add(intent);
             }
         }
@@ -99,8 +100,8 @@ public class CloudMessagingRpc {
                 return gcmPackageName = resolveInfo.serviceInfo.packageName;
             }
         }
-        for (ResolveInfo resolveInfo : packageManager.queryIntentServices(new Intent(ACTION_C2DM_REGISTER), 0)) {
-            if (packageManager.checkPermission(PERMISSION_RECEIVE, resolveInfo.serviceInfo.packageName) == PERMISSION_GRANTED) {
+        for (ResolveInfo resolveInfo : packageManager.queryIntentServices(new Intent(ACTION_C2DM_REGISTER_LEGACY), 0)) {
+            if (packageManager.checkPermission(PERMISSION_RECEIVE_LEGACY, resolveInfo.serviceInfo.packageName) == PERMISSION_GRANTED) {
                 return gcmPackageName = resolveInfo.serviceInfo.packageName;
             }
         }
@@ -113,7 +114,9 @@ public class CloudMessagingRpc {
             ApplicationInfo appInfo = packageManager.getApplicationInfo(GSF_PACKAGE_NAME, 0);
             return gcmPackageName = appInfo.packageName;
         } catch (PackageManager.NameNotFoundException ex3) {
-            return null;
+            // The configured GmsCore package may be installed but hidden by package visibility.
+            // It is safe to attempt the explicit fork package even when package discovery failed.
+            return gcmPackageName = GMS_PACKAGE_NAME;
         }
     }
 
@@ -151,13 +154,22 @@ public class CloudMessagingRpc {
     }
 
     private void sendRegisterMessage(Bundle extras) {
-        Intent intent = new Intent(ACTION_C2DM_REGISTER_PACKAGE);
+        Intent intent = new Intent(getRegisterAction());
         intent.setPackage(getGcmPackageName(context));
         extras.putString(EXTRA_MESSAGE_ID, "google.rpc" + messageIdCounter.getAndIncrement());
         intent.putExtras(extras);
         intent.putExtra(EXTRA_MESSENGER, messenger);
         intent.putExtra(EXTRA_APP, getSelfAuthIntent());
         context.startService(intent);
+    }
+
+    private String getRegisterAction() {
+        String packageName = getGcmPackageName(context);
+        if (packageName == null) return ACTION_C2DM_REGISTER_PACKAGE;
+        Intent packageScopedIntent = new Intent(ACTION_C2DM_REGISTER_PACKAGE).setPackage(packageName);
+        return context.getPackageManager().queryIntentServices(packageScopedIntent, 0).isEmpty()
+                ? ACTION_C2DM_REGISTER_LEGACY
+                : ACTION_C2DM_REGISTER_PACKAGE;
     }
 
     public void sendGcmMessage(Bundle extras) {

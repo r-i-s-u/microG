@@ -34,6 +34,8 @@ public final class GcmConstants {
     public static final String ACTION_C2DM_REGISTER_PACKAGE = ACTION_C2DM_REGISTER;
     public static final String ACTION_C2DM_REGISTRATION_PACKAGE = ACTION_C2DM_REGISTRATION;
     public static final String ACTION_C2DM_UNREGISTER_PACKAGE = ACTION_C2DM_UNREGISTER;
+    public static final String ACTION_IID_TOKEN_REQUEST = BuildConfig.BASE_PACKAGE_NAME + ".iid.TOKEN_REQUEST";
+    public static final String ACTION_IID_TOKEN_REQUEST_LEGACY = "com.google.android.iid.TOKEN_REQUEST";
     public static final String ACTION_GCM_SEND_PACKAGE = BuildConfig.BASE_PACKAGE_NAME + ".android.gcm.intent.SEND";
     public static final String ACTION_GCM_SEND = "com.google.android.gcm.intent.SEND";
     public static final String ACTION_NOTIFICATION_OPEN = "com.google.android.gms.gcm.NOTIFICATION_OPEN";

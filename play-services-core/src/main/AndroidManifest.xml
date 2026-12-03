@@ -299,6 +299,10 @@
             <intent-filter>
                 <action android:name="${basePackageName}.android.c2dm.intent.REGISTER" />
                 <action android:name="${basePackageName}.android.c2dm.intent.UNREGISTER" />
+                <!-- Older Firebase SDKs keep the canonical C2DM action even when their
+                     GmsCore package is redirected to this fork. Keep the fork actions above. -->
+                <action android:name="com.google.android.c2dm.intent.REGISTER" />
+                <action android:name="com.google.android.c2dm.intent.UNREGISTER" />
 
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -310,6 +314,7 @@
             android:process=":persistent">
             <intent-filter>
                 <action android:name="${basePackageName}.iid.TOKEN_REQUEST" />
+                <action android:name="com.google.android.iid.TOKEN_REQUEST" />
             </intent-filter>
         </receiver>
 
