@@ -90,34 +90,11 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="perm_car_vendor_extension_description">"მიიღეთ წვდომა თქვენი ავტომობილის ვენდორის არხზე ავტომობილისთვის სპეციფიკური ინფორმაციის გასაცვლელად"</string>
     <string name="service_name_checkin">მოწყობილობის რეგისტრაცია</string>
     <string name="service_name_mcs">ღრუბლოვანი შეტყობინებები</string>
-    <string name="service_name_device_attestation">მოწყობილობის დადასტურება</string>
-    <string name="service_name_vending">Play Store-ის სერვისები</string>
-    <string name="service_name_work_profile">სამუშაო პროფილი</string>
-    <string name="games_title">Google Play Games</string>
-    <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> სურს Play Games-ის გამოყენება</string>
-    <string name="games_info_content">Play Games-ის გამოსაყენებლად საჭიროა Google Play Games აპლიკაციის ინსტალაცია. აპლიკაციამ შესაძლოა გააგრძელოს მუშაობა Play Games-ის გარეშე, თუმცა შესაძლოა ის მოულოდნელად იმოკვრდეს.</string>
-    <string name="pick_place_title">აირჩიეთ ადგილი</string>
-    <string name="place_picker_select_title">აირჩიეთ ეს მდებარეობა</string>
-    <string name="place_picker_nearby_places">ახლოს მდებარე ადგილები</string>
     <string name="network_type_mobile">მობილური ქსელი</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">როუმინგი</string>
     <string name="network_type_other">სხვა ქსელები</string>
     <!-- Self check -->
-    <string name="self_check_cat_fake_sig">ხელმოწერის სპუფინგის მხარდაჭერა</string>
-    <string name="self_check_cat_gms_packages">ინსტალირებული პაკეტები</string>
-    <string name="self_check_cat_system">სისტემა</string>
-    <string name="self_check_name_system_spoofs">სისტემური ხელმოწერის ფალსიფიკაცია: </string>
-    <string name="self_check_resolution_system_spoofs">გთხოვთ, გაეცნოთ დოკუმენტაციას იმ ნაბიჯების შესახებ, რომლებიც შესაძლოა საჭირო გახდეს.</string>
-    <string name="self_check_pkg_gms">microG-ის სერვისები</string>
-    <string name="self_check_pkg_vending">microG Companion / Play Store</string>
-    <string name="self_check_pkg_gsf">microG Services Framework</string>
-    <string name="self_check_name_app_installed"><xliff:g example="F-Droid">%1$s</xliff:g> დაინსტალირებულია: </string>
-    <string name="self_check_resolution_app_installed">დააინსტალირეთ აპლიკაცია <xliff:g example="F-Droid">%1$s</xliff:g> ან თავსებადი სხვა აპლიკაცია. გთხოვთ, გაეცნოთ დოკუმენტაციას იმის შესახებ, თუ რომელი აპლიკაციებია თავსებადი.</string>
-    <string name="self_check_name_correct_sig"><xliff:g example="F-Droid">%1$s</xliff:g>-ს აქვს სწორი ხელმოწერა: </string>
-    <string name="self_check_resolution_correct_sig">ან დაინსტალირებული <xliff:g example="F-Droid">%1$s</xliff:g> არ არის თავსებადი, ან მისი ხელმოწერის ფალსიფიკაცია (signature spoofing) არ არის აქტიური. გთხოვთ, გადაამოწმოთ დოკუმენტაცია იმის შესახებ, თუ რომელი აპლიკაციები და ROM-ებია თავსებადი.</string>
-    <string name="self_check_name_battery_optimizations">ბატარეის ოპტიმიზაცია იგნორირებულია:</string>
-    <string name="self_check_resolution_battery_optimizations">შეეხეთ აქ ბატარეის ოპტიმიზაციის გამოსართავად. ამის nicht გაკეთებამ შესაძლოა გამოიწვიოს აპლიკაციების არასწორი მუშაობა.</string>
     <!-- Settings strings -->
     <string name="prefcat_about">შესახებ</string>
     <string name="prefcat_details">დეტალები</string>
@@ -138,8 +115,6 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="pref_auth_strip_device_name_summary">გააქტიურების შემთხვევაში, ავტორიზაციის მოთხოვნები არ მოიცავს მოწყობილობის სახელს, რამაც შესაძლოა უფლებამოსილების არმქონე მოწყობილობებს შესვლის საშუალება მისცეს, თუმცა ამას შესაძლოა გაუთვალისწინებელი შედეგები მოჰყვეს.</string>
     <string name="pref_auth_two_step_verification_title">ორეტაპიანი ვერიფიკაციის შეტყობინებების მიღება</string>
     <string name="pref_auth_two_step_verification_summary">გააქტიურების შემთხვევაში, მოწყობილობას შეუძლია მიიღოს ორეტაპიანი ვერიფიკაციის შეტყობინებები Google-იდან (საჭიროა Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Google-ის მოწყობილობის ამ選びთის პასუხის გაცემის დაშვება</string>
-    <string name="pref_auth_allow_find_devices_summary">გააქტიურების შემთხვევაში, მოწყობილობას შეუძლია უპასუხოს Google-ის „მოიძიე ჩემი მოწყობილება“ შეტყობინებებს (საჭიროა Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">არეგისტრირებს თქვენს მოწყობილობას Google-ის სერვისებში და ქმნის მოწყობილობის უნიკალურ იდენტიფიკატორს. microG რეგისტრაციის მონაცემებიდან აშორებს საიდენტიფიკაციო ბიტებს, გარდა თქვენი Google-ის ანგარიშის სახელისა.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">არ არის რეგისტრირებული</string>
@@ -177,8 +152,6 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="prefcat_authentication">აუთენტიფიკაცია</string>
     <string name="pref_add_account_summary">Google ანგარიშის დამატება</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging არის push შეტყობინებების პროვაიდერი, რომელსაც მრავალი მესამე მხარის აპლიკაცია იყენებს. მის გამოსაყენებლად თქვენ უნდა ჩართოთ მოწყობილობის რეგისტრაცია.</string>
-    <string name="pref_gcm_confirm_new_apps_title">ახალი აპლიკაციების დადასტურება</string>
-    <string name="pref_gcm_confirm_new_apps_summary">მოგიკითხოთ ახალი აპლიკაციის რეგისტრაციამდე push შეტყობინებების მისაღებად</string>
     <string name="pref_about_title">microG-ს შესახებ</string>
     <string name="pref_hide_launcher_icon">ხატულის დამალვა ლაუნჩერში</string>
     <string name="hide_launcher_icon_dialog_message">აქტიურების შემთხვევაში, MicroG დამალული იქნება თქვენს აპლიკაციების გამშვებში. MicroG-ის გახსნა შესაძლებელია მოწყობილობის სისტემური აპლიკაციების სიიდან, აპლიკაციის ინფორმაციის განყოფილებიდან.</string>
@@ -233,7 +206,6 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="prefcat_push_apps_title">აპლიკაციები, რომლებიც იყენებენ push შეტყობინებებს</string>
     <string name="prefcat_push_apps_registered_title">რეგისტრირებული აპლიკაციები</string>
     <string name="prefcat_push_apps_unregistered_title">ურეგისტრირო აპლიკაციები</string>
-    <string name="prefcat_gcm_registers">რეგისტრაციები</string>
     <string name="prefcat_advanced">გაფართოებული</string>
     <string name="pref_gcm_remove_registers">ყველა რეგისტრირებული აპლიკაციის წაშლა</string>
     <string name="pref_gcm_remove_registers_summary">გამოიყენეთ ეს ოფცია მხოლოდ იმ შემთხვევაში, თუ გაქვთ პრობლემები აპლიკაციის რეგისტრაციასთან ან შეტყობინებების მიღებასთან</string>
@@ -245,22 +217,11 @@ Google-ის მოწყობილობის რეგისტრაც�
 ზოგიერთ აპლიკაციას შესაძლოა აღარ შეეძლოს რეგისტრაცია ამ მოქმედების შემდეგ. შესაძლოა დაგჭირდეთ ამ აპლიკაციების მონაცემების გასუფთავება, სანამ ისინი რეგისტრაციას ხელახლა მოითხოვენ"</string>
     <string name="gcm_remove_registers_toast_message">ყველა აპლიკაცია წაშლილია push შეტყობინებებიდან</string>
     <string name="prefcat_push_networks_title">ქსელები push შეტყობინებებისთვის</string>
-    <string name="safetynet_intro">Google SafetyNet არის მოწყობილობის სერტიფიცირების სისტემა, რომელიც უზრუნველყოფს მოწყობილობის სათანადო დაცვას და თავსებადობას Android CTS-თან. ზოგიერთი აპლიკაცია იყენებს SafetyNet-ს უსაფრთხოების მიზნით ან როგორც წინაპირობას მანიპულაციებისგან დაცვისთვის.\n\nmicroG GmsCore შეიცავს SafetyNet-ის თავისუფალ იმპლემენტაციას, თუმცა ოფიციალური სერვერი მოითხოვს, რომ SafetyNet მოთხოვნები იყოს ხელმოწერილი პროპრიეტარული DroidGuard სისტემით.</string>
-    <string name="safetynet_enable_switch">მოწყობილობის დადასტურების ნებართვა</string>
-    <string name="pref_safetynet_test_title">SafetyNet დადასტურების ტესტირება</string>
-    <string name="pref_recaptcha_test_title">ReCAPTCHA-ს ტესტირება</string>
-    <string name="pref_recaptcha_enterprise_test_title">ReCAPTCHA Enterprise-ის ტესტირება</string>
     <string name="pref_test_summary_passed">ყველა ტესტი წარმატებით დასრულდა</string>
     <string name="pref_test_summary_failed">ვერ მოხერხდა: %s</string>
     <string name="pref_test_summary_warn">გაფრთხილება: %s</string>
     <string name="pref_test_summary_running">მუშაობს…</string>
-    <string name="pref_droidguard_unsupported_summary">DroidGuard-ის შესრულება ამ მოწყობილობაზე მხარდაჭერილი არ არის. SafetyNet-ის სერვისები შესაძლოა არასწორად ამუშაონ.</string>
-    <string name="prefcat_safetynet_apps_title">აპლიკაციები, რომლებიც იყენებენ SafetyNet-ს</string>
-    <string name="prefcat_device_attestation_apps_title">აპლიკაციები, რომლებიც იყენებენ მოწყობილობის დადასტურებას</string>
-    <string name="pref_device_attestation_app_allow_requests_title">მოთხოვნების დაშვება</string>
-    <string name="pref_device_attestation_app_allow_requests_summary">ნებადართეთ აპლიკაციას მოითხოვოს მოწყობილობის დადასტურება</string>
     <string name="menu_clear_recent_requests">ბოლოდროინდელი მოთხოვნების გასუფთავება</string>
-    <string name="safetynet_last_run_at">ბოლო გამოყენება: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="profile_name_native">მშობლიური</string>
     <string name="profile_name_real">ნამდვილი</string>
     <string name="profile_name_user">საკუთარი: %s</string>
@@ -271,58 +232,13 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="pref_device_registration_import_custom_profile_summary">მოწყობილობის პროფილის იმპორტი ფაილიდან</string>
     <string name="pref_device_registration_select_profile_title">აირჩიეთ პროფილი</string>
     <string name="pref_device_registration_device_profile_category">მოწყობილობის პროფილის</string>
-    <string name="pref_safetynet_recent_uses">ბოლოდროინდელი გამოყენებები</string>
-    <string name="pref_safetynet_recent_attestation_summary">დადასტურება: %s</string>
-    <string name="pref_safetynet_recent_recaptcha_summary">ReCaptcha: %s</string>
-    <string name="pref_safetynet_recent_recaptcha_enterprise_summary">ReCaptcha Enterprise: %s</string>
-    <string name="pref_safetynet_recent_copy_json">JSON JWS მონაცემების კოპირება</string>
-    <string name="pref_safetynet_recent_advice">რჩევა</string>
-    <string name="pref_safetynet_recent_eval_type">შეფასების ტიპი</string>
-    <string name="pref_safetynet_recent_response_status">პასუხის სტატუსი</string>
-    <string name="pref_safetynet_recent_cat_response">პასუხის მონაცემები</string>
-    <string name="pref_safetynet_recent_cat_request">მოთხოვნის მონაცემები</string>
-    <string name="pref_safetynet_recent_nonce">Nonce (Hex)</string>
-    <string name="pref_safetynet_recent_request_time">მოთხოვნის დრო</string>
-    <string name="pref_safetynet_recent_request_type">მოთხოვნის ტიპი</string>
-    <string name="pref_safetynet_recent_cat_basic">ბაზისური მონაცემები</string>
-    <string name="pref_safetynet_recent_token">ტოკენი</string>
-    <string name="pref_safetynet_recent_copied">კოპირებულია დაფაზე!</string>
-    <string name="pref_safetynet_test_integrity_cts_passed">Integrity და CTS წარმატებით გაიარა</string>
-    <string name="pref_safetynet_test_cts_failed">CTS ჩააგდო</string>
-    <string name="pref_safetynet_test_integrity_failed">Integrity ჩააგდო</string>
-    <string name="pref_safetynet_test_not_completed">ჯერ არ დასრულებულა</string>
-    <string name="pref_safetynet_test_no_result">შედეგი არ არის</string>
-    <string name="pref_safetynet_test_invalid_json">არასწორი JSON</string>
     <string name="push_notifications_summary_off">გამორთულია</string>
     <string name="push_notifications_summary_automatic">ჩართულია / ავტომატური: %s</string>
     <string name="push_notifications_summary_manual">ჩართულია / მანუალური: %s</string>
     <string name="push_notifications_summary_values_seconds">%s წამი</string>
     <string name="push_notifications_summary_values_minutes">%s წუთი</string>
-    <string name="pref_vending_licensing_category">Google Play Licensing</string>
-    <string name="pref_vending_licensing_enable_switch">უპასუხეთ ლიცენზიის ვერიფიკაციის მოთხოვნებს</string>
-    <string name="pref_vending_license_enable_summary">ზოგიერთ აპლიკაციას სჭირდება იმის დადასტურება, რომ ისინი Google Play-ზე შეიძინეთ. აპლიკაციის მოთხოვნისას, microG-ს შეუძლია Google-იდან ჩამოტვირთოს შესყიდვის დამადასტურებელი საბუთი. თუ ეს ფუნქცია გამორთულია, ან არ არის დამატებული Google-ის ანგარიში, ლიცენზიის შემოწმების მოთხოვნები იგნორირდება.</string>
-    <string name="pref_vending_licensing_purchase_free_apps_switch">უფასო აპლიკაციების ავტომატურად დამატება ბიბლიოთეკაში</string>
-    <string name="pref_vending_licensing_purchase_free_apps_summary">უფასო აპლიკაციებმა შესაძლოა შეამოწმონ, ჩამოტვირთულა თუ არა ისინი Google Play-დან. ავტომატურად დაამატეთ უფასო აპლიკაციები თქვენი ანგარიშის ბიბლიოთეკაში, რათა ყოველთვის წარმატებით გაიაროთ შემოწმება ყველა იმ უფასო აპლიკაციისთვის, რომელიც ამჟამად ხელმისაწვდომია თქვენთვის.</string>
-    <string name="pref_vending_feature_delivery">Google Play Feature Delivery</string>
-    <string name="pref_vending_split_install_switch">კომპონენტების ინსტალაცია მოთხოვნისამებრ</string>
-    <string name="pref_vending_licensing_split_install_summary">აპლიკაციებისთვის დამატებითი კომპონენტების ჩამოტვირთვისა და ინსტალაციის ნებართვა</string>
     <string name="feedback_disabled">უკუკავშირის გაგზავნა ამჟამად შეუძლებელია</string>
     <string name="backup_disabled">სარეზერვო ასლის შექმნა ამჟამად შეუძლებელია</string>
-    <string name="pref_vending_billing_category">Google Play Billing</string>
-    <string name="pref_vending_billing_enable_switch">გადახდის მოთხოვნების დამუშავება</string>
-    <string name="pref_vending_billing_enable_summary">გააქტიურების შემდეგ, ზოგიერთმა აპლიკაციამ შესაძლოა განახორციელოს შესყიდვები ან გააფორმოს გამოწერა Google Play-ის გადახდის სერვისის მეშვეობით.</string>
-    <string name="pref_vending_billing_note_experimental">ეს ფუნქცია ექსპერიმენტულია და შესაძლოა ფულადი დანაკარგები გამოიწვიოს. თქვენ გაფრთხილებული ხართ.</string>
-    <string name="pref_vending_billing_note_licensing">ზოგიერთმა აპლიკაციამ შესაძლოა მოითხოვოს ლიცენზიის ვერიფიკაციის გააქტიურება შესყიდვების დასადასტურებლად.</string>
-    <string name="pref_vending_asset_delivery_category">Google Play Asset Delivery</string>
-    <string name="pref_vending_asset_delivery_switch">მოთხოვნით რესურსების მიწოდების გააქტიურება</string>
-    <string name="pref_vending_asset_delivery_summary">დამატებითი რესურსების ჩამოტვირთვა იმ აპლიკაციების მოთხოვნით, რომლებიც იყენებენ Play Asset Delivery-ს</string>
-    <string name="pref_vending_asset_device_sync_summary">აპლიკაციები, რომლებიც იყენებენ Play Asset Delivery-ს, ჩამოტვირთავენ დამატებით რესურსებს ამჟამად გამოყენებული მოწყობილობის ინფორმაციის საფუძველზე.</string>
-    <string name="pref_vending_asset_device_sync_switch">მოწყობილობის ინფორმაციის სინქრონიზაციის გააქტიურება</string>
-    <string name="pref_workprofile_create_account">სამუშაო ანგარიშის გამართვის ნებართვა</string>
-    <string name="pref_workprofile_intro">თქვენი სამუშაო ადგილის ან საგანმანათლებლო დაწესებულების სამუშაო პროფილის გამართვისას,
-        სისტემამ შესაძლოა სცადოს Google-თან დაკავშირება, რათა ამ პროფილისთვის აპლიკაციების ჩამოტვირთვა გახდეს შესაძლებელი.</string>
-    <string name="pref_workprofile_disclaimer">თქვენი პასუხისმგებლობაა დარწმუნდეთ, რომ microG-ის გამოყენება შეესაბამება კორპორატიულ პოლიტიკას.
-        microG მოწოდებულია მაქსიმალური შესაძლებლობების პრინციპით და ვერ განසაზღვრავს, რომ ის ზუსტად ისე იმუშავებს, როგორც მოსალოდნელია.</string>
     <string name="pref_auto_create_player">ნებადართული იყოს Play Games-ის ანგარიშის რეგისტრაცია</string>
     <string name="pref_auto_create_player_intro">თამაშების დროს, თქვენ გჭირდებათ Play Games-ის ანგარიში შესასვლელად და თამაშთან დაკავშირებული ფუნქციების, როგორიცაა მიღწევები, რეიტინგების ცხრილები, არქივები და ს.კ., ჩასაწერად. გამორთვის შემდეგ, Google-ის ანგარიშები, რომლებიც არ არის დაკავშირებული Play Games-ის ანგარიშთან, ავტომატურად არ დარეგისტრირდება და თამაშში შესვლა და თამაში შეუძლებელი იქნება.</string>
     <string name="pref_allow_upload_game_played">ნებადართული იყოს გათამაშებული თამაშების ატვირთვა</string>
@@ -348,61 +264,6 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="credentials_service_remote_custom_subtitle">უსაფრთხოების გასაღები, სმარტფონი ან პლანშეტი</string>
     <string name="limited_services_dialog_information">თქვენ იყენებთ microG-ის შეზღუდულ სერვისებს. ჩვეულებრივი microG სერვისებისგან განსხვავებით, ეს ვერსია მუშაობს მხოლოდ იმ აპლიკაციებთან, რომლებიც იყენებენ microG ბიბლიოთეკებს და არა Google Play-ის აპლიკაციებთან. ეს ნიშნავს, რომ აპლიკაციების უმეტესობა უგულებელყოფს ამ სერვისებს.</string>
     <string name="limited_services_dialog_information_ack">მესმის</string>
-    <string name="games_achievement_list_title">მიღწევები</string>
-    <string name="games_achievements_empty_text">ამ თამაშისთვის მიღწევები არ არსებობს</string>
-    <string name="games_api_access_denied">ამ მოწყობილობაზე არცერთ ანგარიშს არ აქვს წვდომა Games API-ებთან</string>
-    <string name="games_achievement_locked_content_description">დაკეტილი</string>
-    <string name="games_achievement_unlocked_content_description">განბლოკილი</string>
-    <string name="games_achievement_extra_text">%1$s XP</string>
-    <string name="games_leaderboard_empty_text">ამ თამაშისთვის რეიტინგების ცხრილები არ არსებობს</string>
-    <string name="games_leaderboard_list_title">რეიტინგები</string>
-    <string name="games_leaderboards_score_label">ქულა: %1$s</string>
-    <string name="games_snapshot_empty_text">თამაშის შენახული ვერსიები ჯერ არ არსებობს</string>
-    <string name="games_snapshot_choose_btn_text">აირჩიეთ</string>
-    <string name="games_snapshot_delete_btn_text">წაშლა</string>
-    <string name="games_delete_snapshot_dialog_title">შენახული თამაშის წაშლა</string>
-    <string name="games_delete_snapshot_dialog_message">დარწმუნებული ხართ, რომ გსურთ ამ შენახული თამაშის წაშლა?</string>
-    <string name="games_delete_snapshot_dialog_cancel">გაუქმება</string>
-    <string name="games_delete_snapshot_dialog_ok">OK</string>
-    <string name="games_delete_snapshot_error">წაშლა ვერ მოხერხდა, გთხოვთ სცადოთ მოგვიანებით</string>
-    <string name="games_state_description_signed_out">გამოსული ხართ სისტემიდან</string>
-    <string name="games_state_description_delete">წაშლა</string>
-    <string name="games_change_button_text">შეცვლა</string>
-    <string name="games_change_default_account_section_title">შეცვალეთ თამაშების ნაგულისხმევი ანგარიში</string>
-    <string name="games_change_default_account_description">ნაგულისხმევი ანგარიში: %1$s</string>
-    <string name="games_change_default_account_explanation">ეს ანგარიში გამოიყენება თამაშებში ავტომატურად შესასვლელად, თამაშის პროგრესის და პარამეტრების შესანახად. ნაგულისხმევი ანგარიშის შეცვლამ ან სისტემიდან გამოსვლამ შესაძლოა განისახლოს თქვენი პროგრესი და პარამეტრები იმ თამაშებისთვის, რომლებიც უკვე ითამაშეთ.</string>
-    <string name="games_change_per_game_title">შეცვალეთ ანგარიში თამაშების მიხედვით</string>
-    <string name="games_change_per_game_description">შერჩეული თამაშისთვის ანგარიშის შეცვლამ ან მისგან გამოსვლამ შესაძლოა განისაზღვროს თამაშის პროგრესისა და პარამეტრების განახლება.</string>
-    <string name="games_change_default_account_for_all_games_dialog_title">აირჩიეთ ვარიანტი ახალი ნაგულისხმევი ანგარიშისთვის</string>
-    <string name="games_change_default_account_for_all_games_dialog_description">მიმდინარე ნაგულისხმევი ანგარიში: %1$s</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_title">შეცვალეთ ნაგულისხმევი ანგარიში მხოლოდ ახალი თამაშებისთვის </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_description">თქვენ არ დაკარგავთ წვდომას იმ თამაშების პროგრესსა და პარამეტრებზე, რომლებიც უკვე ითამაშეთ. თუმცა, თქვენი პროგრესი განაწილდება ანგარიშებს შორის.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_title"> შეცვალეთ ნაგულისხმევი ანგარიში ყველა თამაშისთვის </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_description">შესაძლოა დაკარგოთ წვდომა იმ თამაშების პროგრესსა და პარამეტრებზე, რომლებიც ითამაშეთ. ცვლილებების გამოსაქმედებლად ჩვენ გადავტვირთავთ თამაშს.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_title"> გამოდით ყველა თამაშიდან </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_description">შესაძლოა დაკარგოთ წვდომა იმ თამაშების პროგრესსა და პარამეტრებზე, რომლებიც ითამაშეთ. ცვლილებების გამოსაქმედებლად ჩვენ გადავტვირთავთ თამაშს.</string>
-    <string name="games_change_per_game_dialog_title">აირჩიეთ ვარიანტი ამ თამაშისთვის</string>
-    <string name="games_change_per_game_dialog_description">ანგარიშის შეცვლამ ან გამოსვლამ შესაძლოა განის resetting-ოს თქვენი პროგრესი და თამაშის პარამეტრები</string>
-    <string name="games_change_per_game_dialog_option_use_player">გამოიყენეთ %1$s</string>
-    <string name="games_change_per_game_dialog_option_use_player_snackbar_success_message">ამ თამაშში შეხვალთ %1$s-ით</string>
-    <string name="games_change_per_game_dialog_option_sign_out">გასვლა</string>
-    <string name="games_change_per_game_dialog_option_sign_out_snackbar_success_message">ამ თამაშიდან უკვე გამოხვედით</string>
-    <string name="games_change_sign_out_of_all_games_snackbar_success_message">ყველა თამაშიდან უკვე გამოხვედით</string>
-    <string name="games_change_default_account_for_all_games_snackbar_success_message">თქვენ შეხვალთ ყველა თამაშში %1$s-ით</string>
-    <string name="games_change_default_account_for_new_games_snackbar_success_message">თქვენ შეხვალთ ახალ თამაშებში %1$s-ით</string>
-    <string name="games_account_display_content">მიმდინარე ანგარიში: %1$s</string>
-    <string name="games_delete_profile_header">წაშალეთ Play Games-ის ანგარიში &amp; ყველა მონაცემი</string>
-    <string name="games_delete_profile_explanation">სამუდამოდ წაშალეთ თქვენი Google Play Games-ის ანგარიში, XP და პროფილის ყველა მონაცემი. ამ მოქმედებამ შესაძლოა ასევე წაშალოს თქვენი ქულები, პროგრესი (შენახული თამაშები) და პარამეტრები იმ თამაშებში, რომლებიც თქვენ ითამაშეთ.</string>
-    <string name="games_delete_profile_button">წაშალეთ სამუდამოდ</string>
-    <string name="games_delete_game_data_header">ცალკეული თამაშის მონაცემების წაშლა</string>
-    <string name="games_delete_game_data_explanation">თქვენ შეგიძლიათ სამუდამოდ წაშალოთ ცალკეული მონაცემები იმ თამაშებისთვის, რომლებიც Google Play Games-ის გამოყენებით ითამაშეთ. ეს მოქმედება შლის თქვენს ქულებს, პროგრესს (შენახულ თამაშებს) და პარამეტრებს თქვენ მიერ არჩეული თამაშისთვის.</string>
-    <string name="games_delete_profile_dialog_title">დარწმუნებული ხართ, რომ გსურთ ამ ანგარიშის წაშლა?</string>
-    <string name="games_delete_profile_explanation_with_gamer_name">წაშალეთ სამუდამოდ თქვენი Google Play Games-ის ანგარიში გეიმერის სახელისთვის &lt;b&gt;%1$s&lt;/b&gt; (&lt;b&gt;%2$s&lt;/b&gt;), XP და პროფილის ყველა მონაცემი. ამ მოქმედებამ შესაძლოა ასევე წაშალოს თქვენი ქულები, პროგრესი (შენახული თამაშები) და პარამეტრები იმ თამაშებში, რომლებიც გითამაშიათ.</string>
-    <string name="games_delete_profile_dialog_message">ამ მოქმედების გაუქმება შეუძლებელია.</string>
-    <string name="games_delete_profile_fail">თქვენი პროფილის წაშლა ვერ მოხერხდა. სცადეთ მოგვიანებით.</string>
-    <string name="games_delete_game_data_confirm_dialog_title">მონაცემების წაშლა %1$s-ისთვის</string>
-    <string name="games_delete_game_data_confirm_dialog_message">%1$s-ისთვის მონაცემების სამუდამოდ წაშლა მოაშორებს თქვენს ქულებს, პროგრესს (შენახულ თამაშებს) და თამაშის პარამეტრებს Google Play Games-ში.</string>
-    <string name="games_popup_signin_welcome">გამარჯობა, %1$s</string>
     <string name="family_management_title">ოჯახი</string>
     <string name="family_management_retry">გაიმეორეთ</string>
     <string name="family_management_load_error">კონტენტის ჩატვირთვა ვერ მოხერხდა</string>
@@ -431,33 +292,10 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="family_management_invite_sent_date_format">მოწვევა გაგზავნილია %s-ში</string>
     <string name="family_management_invite_send">მოწვევა გაგზავნილია</string>
     <string name="family_management_pwd_error">არასწორი პაროლი, გთხოვთ, შეიყვანოთ ხელახლა</string>
-    <string name="barcode_scanner_brand">დასკანირებულია microG-ით %1$s-ის სახელით</string>
-    <string name="camera_permission_dialog_button">კარგი</string>
-    <string name="camera_permission_dialog_message">microG სერვისებს სჭირდება თქვენი მოწყობილობის კამერაზე წვდომა %1$s-ის კოდის დასასკანერებლად.\n\nგასააქტიურებლად, გთხოვთ, მიანიჭოთ კამერის ნებართვა microG სერვისებს პარამეტრებში.</string>
-    <string name="camera_permission_dialog_title">საჭიროა კამერის ნებართვა</string>
-    <string name="pref_app_install_settings_title">აპლიკაციების ინსტალატორის პარამეტრები</string>
     <string name="pref_app_install_switch_title">აპლიკაციების ინსტალაციის დაშვება</string>
     <string name="pref_app_install_other_apps_note">ავტორიზაცია იძლევა სხვა წყაროებიდან მოწოდებული აპლიკაციების ინსტალაციის საშუალებას.</string>
     <string name="pref_app_install_permission_instruction">იმისათვის, რომ თქვენს მიერ დაინსტალირებული აპლიკაციები გამართულად ამუშაონ, გთხოვთ, მიანიჭოთ microG Companion-ს ავტორიზაცია სხვა წყაროებიდან ჩამოტვირთული აპლიკაციების დასაინსტალირებლად.</string>
     <string name="prefcat_app_install_list_title">აპლიკაციები, რომლებიც იყენებენ აპლიკაციების ინსტალატორს</string>
-    <string name="service_name_google_location_sharing">Google-ის მდებარეობის გაზიარება</string>
-    <string name="location_sharing_description">მართეთ თქვენი მდებარეობის რეალურ დროში გაზიარება Google-ის აპლიკაციებსა და სერვისებს შორის ამ მოწყობილობიდან</string>
-    <string name="location_sharing_learn_more">გაიგეთ მეტი &quot;მდებარეობის გაზიარების&quot; შესახებ</string>
-    <string name="location_sharing_switch_text">გამოიყენეთ ადგილმდებარეობის გაზიარება</string>
-    <string name="location_sharing_turn_off_notify_hint">თუ ამ მოწყობილობისთვის გამორთავთ ადგილმდებარეობის გაზიარებას, ადამიანები, რომლებსაც უზიარებთ, არ zostდებიან შეტყობინებულები.</string>
-    <string name="location_sharing_off_previous_hint">მხოლოდ თქვენი ბოლო გაზიარებული ადგილმდებარეობა იქნება ხელმისაწვდომი, სანამ მას კვლავ არ ჩართავთ.</string>
-    <string name="location_sharing_disabled">ამ ანგარიშისთვის არ არის გააქტიურებული ადგილმდებარეობის გაზიარება</string>
-    <string name="location_sharing_turn_on_hint">მას შემდეგ, რაც Google-ის აპლიკაციიდან ან სერვისიდან დაიწყებთ ადგილმდებარეობის გაზიარებას, ამის მართვა შეძლებთ აქედან.\n\nადგილმდებარეობის გაზიარების დასაწყებად გადადით Google Maps-ში ან Family Link-ში.</string>
-    <string name="location_sharing_turn_off_title">ადგილმდებარეობის გაზიარების გამორთვა</string>
-    <string name="location_sharing_turn_off_hint">შესაძლოა, კვლავ აზიარებთ ადგილმდებარეობას სხვა მოწყობილობებიდან, რომლებზეც შესული ხართ იმავე Google ანგარიშით, ან არაგუგლური აპლიკაციების მეშვეობით. გადაამოწმეთ ადგილმდებარეობის გაზიარების პარამეტრები ყველგან, სადაც ეს შესაძლებელია.\n\nადამიანები, რომლებსაც გაუზიარეთ, კვლავინდებურად დაინახავენ თქვენს ბოლო გაზიარებულ ადგილმდებარეობას.</string>
-    <string name="location_sharing_turn_off_cancel">დატოვება</string>
-    <string name="location_sharing_turn_off_confirm">გამორთვა</string>
-    <string name="location_sharing_confirm_dialog_title">ლოკაციის გაზიარების ჩართვა</string>
-    <string name="location_sharing_confirm_dialog_text">ადამიანებს, რომლებსაც უზიარებთ თქვენს მდებარეობას, ყოველთვის შეუძლიათ ნახონ:
-·თქვენი სახელი და ფოტო
-·თქვენი მოწყობილობის ბოლო მდებარეობა, მაშინაც კი, როდესაც არ იყენებთ Google-ის სერვისს
-·თქვენი მოწყობილობის ელემენტის მუხტი და მუხტავა თუ არა იგი
-·თქვენი ჩასვლისა და გასვლის დრო, თუ ისინი დაამატებენ მდებარეობის გაზიარების შეტყობინებას</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">გასაღებების მართვა</string>
     <string name="pref_passkey_manager_empty_title">შენახული გასაღებები არ არის</string>
@@ -472,17 +310,7 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="pref_passkey_manager_transport_bluetooth">Bluetooth</string>
     <string name="pref_passkey_manager_transport_hybrid">ჰიბრიდული</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID: %1$s</string>
-    <string name="self_check_cat_patched_apps">პატჩირებული აპლიკაციები</string>
-    <string name="self_check_source_morphe">Morphe-ის პატჩები</string>
-    <string name="self_check_source_alternative">ალტერნატიული პატჩები</string>
-    <string name="self_check_resolution_patched_app_installed">აპლიკაციები, რომლებიც იყენებენ %1$s, ვერ მოიძებნა. გთხოვთ, დააპატჩეთ და დააინსტალიროთ მოდიფიცირებული აპლიკაცია</string>
-    <string name="self_check_name_notifications">შეტყობინებები ნებადართულია</string>
-    <string name="self_check_resolution_notifications">დააჭირეთ აქ შეტყობინებების პარამეტრების გასახსნელად. შეტყობინებები გამოიყენება GcmService-ის ფონურ რეჟიმში მუშაობისთვის, როდესაც ჩართულია ელემენტის ოპტიმიზაცია ან სხვა პირობების დროს</string>
-    <string name="self_check_name_oem_restriction">ფონური პროცესების შეზღუდვები</string>
-    <string name="self_check_resolution_oem_restriction">თქვენმა სისტემამ შესაძლოა შეზღუდოს ფონური პროცესები. დააჭირეთ აქ, რათა გახსნათ საიტი Don\'t Kill My App! და გაიგოთ, როგორ გათიშოთ ეს შეზღუდვები</string>
     <string name="morphe_sign_in_with_google_microg_label">შესვლა Google-ით microG-ს მეშვეობით</string>
-    <string name="self_check_patched_app_installed">მუშაობს %1$s-ით</string>
-    <string name="self_check_action_download_morphe">ჩამოტვირთეთ Morphe</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">დაინსტალირებულია არქიტექტურის არასწორი ვარიანტი</string>
     <string name="abi_mismatch_message">"MicroG-RE-ის ეს ვერსია მხოლოდ 64-ბიტიან (arm64) ბიბლიოთეკებს შეიცავს, თუმცა ეს მოწყობილობა იყენებს 32-ბიტიან მომხმარებლის სივრცეს.

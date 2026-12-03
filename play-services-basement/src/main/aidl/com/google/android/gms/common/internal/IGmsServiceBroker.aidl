@@ -18,7 +18,6 @@ interface IGmsServiceBroker {
     void getGamesService(IGmsCallbacks callback, int code, String packageName, String accountName, in String[] scopes, String gamePackageName, IBinder popupWindowToken, String desiredLocale, in Bundle params) = 8;
     void getAppStateService(IGmsCallbacks callback, int code, String packageName, String accountName, in String[] scopes) = 9;
     void getPlayLogService(IGmsCallbacks callback, int code, String packageName, in Bundle params) = 10;
-    void getAdMobService(IGmsCallbacks callback, int code, String packageName, in Bundle params) = 11;
     void getDroidGuardService(IGmsCallbacks callback, int code, String packageName, in Bundle params) = 12;
     void getLockboxService(IGmsCallbacks callback, int code, String packageName, in Bundle params) = 13;
     void getCastMirroringService(IGmsCallbacks callback, int code, String packageName, in Bundle params) = 14;

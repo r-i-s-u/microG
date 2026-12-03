@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="permission_service_adsense_description">به برنامه اجازه می‌دهد با هر حساب گوگل مرتبط به ادسنس دسترسی داشته باشد.</string>
     <string name="permission_service_all_description">به برنامه اجازه می‌دهد با هر حساب گوگل مرتبط به همه خدمات گوگل دسترسی داشته باشد.</string>
-    <string name="permission_service_adwords_label">ادوردز</string>
-    <string name="permission_service_adwords_description">به برنامه اجازه می‌دهد با هر حساب گوگل مرتبط به ادوردز دسترسی داشته باشد.</string>
     <string name="permission_service_ah_description">به برنامه اجازه می‌دهد با هر حساب گوگل مرتبط به موتور برنامه گوگل دسترسی داشته باشد.</string>
     <string name="permission_service_blogger_description">به برنامه اجازه می‌دهد با هر حساب گوگل مرتبط به بلاگر دسترسی داشته باشد.</string>
     <string name="permission_service_cl_label">تقویم گوگل</string>
@@ -61,15 +58,8 @@
     <string name="permission_scope_www.googleapis.com_auth_devstorage.read_only">مشاهده داده‌های شما در ذخیره‌سازی ابری گوگل</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.read_write">مدیریت داده‌های شما در ذخیره‌سازی ابری گوگل</string>
     <string name="permission_scope_www.googleapis.com_auth_coordinate.readonly">مشاهده کارهای مختصات گوگل شما</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.appdata">دسترسی به پوشه داده‌های برنامه</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.apps.readonly">مشاهده برنامه‌های درایو گوگل شما</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.file">مشاهده و مدیریت پرونده‌های درایو گوگل که با این برنامه باز یا ساخته شده‌اند</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.metadata.readonly">مشاهده فراداده‌های پرونده‌ها و سندها در درایو گوگل شما</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.readonly">مشاهده پرونده‌ها و سندهای درایو گوگل شما</string>
     <string name="permission_scope_www.googleapis.com_auth_freebase.readonly">مشاهده حساب فری‌بیس شما</string>
     <string name="permission_scope_www.googleapis.com_auth_freebase">ورود به فری‌بیس با حساب شما</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.install">دامنه ویژه برای اجازه به کاربران برای تأیید نصب برنامه</string>
-    <string name="permission_scope_www.googleapis.com_auth_games">دامنه برای دسترسی به داده‌های بازی‌های گوگل پلی.</string>
     <string name="permission_scope_www.googleapis.com_auth_gan">مدیریت داده‌های GAN شما</string>
     <string name="permission_scope_www.googleapis.com_auth_gan.readonly">مشاهده داده‌های GAN شما</string>
     <string name="permission_scope_www.googleapis.com_auth_gcm_for_chrome">پیام‌رسانی ابری برای کروم</string>
@@ -83,10 +73,7 @@
     <string name="permission_scope_www.googleapis.com_auth_gmail.modify">همه عملیات خواندن/نوشتن به جز حذف فوری و دائمی نخ‌ها و پیام‌ها، بدون گذر از زباله‌دان.</string>
     <string name="permission_scope_www.googleapis.com_auth_gmail.readonly">خواندن همه منابع و فراداده‌های آن‌ها—بدون عملیات نوشتن.</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">مدیریت مکان در سطح شهر شما</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">مشاهده داده‌های موتور نقشه‌های گوگل شما</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">مشاهده و مدیریت تجربه نقشه‌های گوگل برای همراه شما</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">مدیریت فعالیت اورکات شما</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">مشاهده و مدیریت داده‌های موتور نقشه‌های گوگل شما</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">مشاهده داده‌های اورکات شما</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">دانستن نام، اطلاعات پایه و فهرست افرادی که در گوگل‌پلاس با آن‌ها مرتبط هستید</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.me">دانستن هویت شما در گوگل</string>
@@ -110,7 +97,6 @@
     <string name="permission_scope_www.googleapis.com_auth_yt_analytics.readonly">مشاهده گزارش‌های آنالیتیکس یوتوب برای محتوای یوتوب شما</string>
     <string name="permission_service_android_label">خدمات اندروید</string>
     <string name="permission_service_android_description">به برنامه اجازه می‌دهد با هر حساب گوگل مرتبط به خدمات اندروید دسترسی داشته باشد.</string>
-    <string name="permission_service_adsense_label">ادسنس</string>
     <string name="permission_service_ah_label">موتور برنامه گوگل</string>
     <string name="permission_service_blogger_label">بلاگر</string>
     <string name="permission_service_cp_label">مخاطبین</string>
@@ -129,17 +115,12 @@
     <string name="permission_scope_www.googleapis.com_auth_apps.licensing">دسترسی خواندن/نوشتن به API مدیریت مجوز.</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.full_control">مدیریت داده‌ها و دسترسی‌ها در ذخیره‌سازی ابری گوگل</string>
     <string name="permission_scope_www.googleapis.com_auth_dfareporting">مشاهده و مدیریت گزارش‌های دابل‌کلیک برای تبلیغ‌کنندگان</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.scripts">تغییر رفتار اسکریپت‌های برنامه‌های گوگل شما</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive">مشاهده و مدیریت پرونده‌ها و سندهای درایو گوگل شما</string>
     <string name="permission_scope_www.googleapis.com_auth_tasks">مدیریت کارهای شما</string>
     <string name="perm_activity_recognition_description">به برنامه اجازه می‌دهد به‌روزرسانی‌های دوره‌ای سطح فعالیت شما را از گوگل دریافت کند، برای نمونه، اگر در حال پیاده‌روی، رانندگی، دوچرخه‌سواری یا ثابت هستید.</string>
     <string name="permission_scope_www.googleapis.com_auth_activity">مشاهده تاریخچه فعالیت برنامه‌های گوگل شما</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">مدیریت پیکربندی حساب خریدار اداکسچنج شما</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">مشاهده داده‌های اداکسچنج شما</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">مشاهده و مدیریت داده‌های اداکسچنج شما</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">مشاهده و مدیریت داده‌های میزبان ادسنس و حساب‌های مرتبط</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">مشاهده داده‌های ادسنس شما</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">مشاهده و مدیریت داده‌های ادسنس شما</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">مشاهده داده‌های آنالیتیکس گوگل شما</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">مشاهده و مدیریت داده‌های آنالیتیکس گوگل شما</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">دسترسی به توسعه‌دهنده اندروید گوگل پلی</string>

@@ -16,7 +16,6 @@ import androidx.annotation.Nullable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
 import com.google.android.gms.common.internal.safeparcel.SafeParcelable;
 import com.google.android.gms.common.internal.safeparcel.SafeParcelableCreatorAndWriter;
-import com.google.android.gms.fido.fido2.api.common.PublicKeyCredentialRequestOptions;
 import org.microg.gms.common.Hide;
 import org.microg.gms.utils.ToStringHelper;
 

@@ -16,7 +16,6 @@ import androidx.annotation.NonNull;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
 import com.google.android.gms.common.internal.safeparcel.SafeParcelable;
 import com.google.android.gms.common.internal.safeparcel.SafeParcelableCreatorAndWriter;
-import com.google.android.gms.fido.fido2.api.common.PublicKeyCredential;
 import org.microg.gms.common.Hide;
 
 import java.util.Arrays;
@@ -45,12 +44,10 @@ public class SignInCredential extends AbstractSafeParcelable {
     private final String googleIdToken;
     @Field(value = 8, getterName = "getPhoneNumber")
     private final String phoneNumber;
-    @Field(value = 9, getterName = "getPublicKeyCredential")
-    private final PublicKeyCredential publicKeyCredential;
 
     @Hide
     @Constructor
-    public SignInCredential(@Param(1) String id, @Param(2) String displayName, @Param(3) String givenName, @Param(4) String familyName, @Param(5) Uri profilePictureUri, @Param(6) String password, @Param(7) String googleIdToken, @Param(8) String phoneNumber, @Param(9) PublicKeyCredential publicKeyCredential) {
+    public SignInCredential(@Param(1) String id, @Param(2) String displayName, @Param(3) String givenName, @Param(4) String familyName, @Param(5) Uri profilePictureUri, @Param(6) String password, @Param(7) String googleIdToken, @Param(8) String phoneNumber) {
         this.id = id;
         this.displayName = displayName;
         this.givenName = givenName;
@@ -59,7 +56,6 @@ public class SignInCredential extends AbstractSafeParcelable {
         this.password = password;
         this.googleIdToken = googleIdToken;
         this.phoneNumber = phoneNumber;
-        this.publicKeyCredential = publicKeyCredential;
     }
 
     public String getDisplayName() {
@@ -102,13 +98,6 @@ public class SignInCredential extends AbstractSafeParcelable {
         return profilePictureUri;
     }
 
-    /**
-     * Returns {@code publicKeyCredential}.
-     */
-    public PublicKeyCredential getPublicKeyCredential() {
-        return publicKeyCredential;
-    }
-
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
@@ -124,12 +113,12 @@ public class SignInCredential extends AbstractSafeParcelable {
         if (!Objects.equals(password, that.password)) return false;
         if (!Objects.equals(googleIdToken, that.googleIdToken)) return false;
         if (!Objects.equals(phoneNumber, that.phoneNumber)) return false;
-        return Objects.equals(publicKeyCredential, that.publicKeyCredential);
+        return true;
     }
 
     @Override
     public int hashCode() {
-        return Arrays.hashCode(new Object[]{id, displayName, givenName, familyName, profilePictureUri, password, googleIdToken, phoneNumber, publicKeyCredential});
+        return Arrays.hashCode(new Object[]{id, displayName, givenName, familyName, profilePictureUri, password, googleIdToken, phoneNumber});
     }
 
     @Override

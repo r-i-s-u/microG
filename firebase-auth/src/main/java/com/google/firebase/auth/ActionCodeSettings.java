@@ -13,7 +13,7 @@ import org.microg.safeparcel.AutoSafeParcelable;
 
 /**
  * Structure that contains the required continue/state URL with optional Android and iOS bundle identifiers.
- * The stateUrl used to initialize this class is the link/deep link/fallback url used while constructing the Firebase dynamic link.
+ * The stateUrl used to initialize this class is the fallback URL used when handling email actions.
  */
 @PublicApi
 public class ActionCodeSettings extends AutoSafeParcelable {
@@ -44,10 +44,6 @@ public class ActionCodeSettings extends AutoSafeParcelable {
     @Field(9)
     @PublicApi(exclude = true)
     public int requestType;
-    @Field(10)
-    @PublicApi(exclude = true)
-    public String dynamicLinkDomain;
-
     private ActionCodeSettings() {
     }
 
@@ -110,8 +106,6 @@ public class ActionCodeSettings extends AutoSafeParcelable {
         private boolean androidInstallApp;
         private String androidMinimumVersion;
         private boolean canHandleCodeInApp;
-        private String dynamicLinkDomain;
-
         public ActionCodeSettings build() {
             ActionCodeSettings settings = new ActionCodeSettings();
             settings.url = url;
@@ -119,7 +113,6 @@ public class ActionCodeSettings extends AutoSafeParcelable {
             settings.androidPackageName = androidPackageName;
             settings.androidInstallApp = androidInstallApp;
             settings.handleCodeInApp = canHandleCodeInApp;
-            settings.dynamicLinkDomain = dynamicLinkDomain;
             return settings;
         }
 
@@ -134,15 +127,6 @@ public class ActionCodeSettings extends AutoSafeParcelable {
             this.androidPackageName = androidPackageName;
             this.androidInstallApp = installIfNotAvailable;
             this.androidMinimumVersion = minimumVersion;
-            return this;
-        }
-
-        /**
-         * Sets the optional FDL domain, overriding the default FDL domain that would be used.
-         * Must be one of the 5 domains configured in the Firebase console.
-         */
-        public Builder setDynamicLinkDomain(String dynamicLinkDomain) {
-            this.dynamicLinkDomain = dynamicLinkDomain;
             return this;
         }
 
@@ -168,8 +152,8 @@ public class ActionCodeSettings extends AutoSafeParcelable {
         /**
          * Sets the URL, which has different meanings in different contexts. For email actions, this is the state/continue URL.
          * When the app is not installed, this is the web continue URL with any developer provided state appended (the continueURL query parameter).
-         * When the app is installed, this is contained in the Firebase dynamic link payload.
-         * In the case where the code is sent directly to the app and the app is installed, this is the continueURL query parameter in the dynamic link payload.
+         * When the app is installed, this is contained in the action link payload.
+         * When the code is sent directly to the app, this is the continueURL query parameter.
          * Otherwise, when the code is handled by the widget itself, it is the payload itself.
          */
         public Builder setUrl(String url) {

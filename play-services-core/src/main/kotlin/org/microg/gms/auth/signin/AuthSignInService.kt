@@ -42,8 +42,6 @@ import org.microg.gms.auth.AuthPrefs
 import org.microg.gms.common.AccountUtils
 import org.microg.gms.common.GmsService
 import org.microg.gms.common.PackageUtils
-import org.microg.gms.games.GAMES_PACKAGE_NAME
-import org.microg.gms.games.GamesConfigurationService
 import org.microg.gms.utils.singleInstanceOf
 import org.microg.gms.utils.warnOnTransactionIssues
 import kotlin.coroutines.resume
@@ -84,16 +82,6 @@ class AuthSignInServiceImpl(
         lifecycleScope.launchWhenStarted {
             try {
                 var currentAccount = account ?: options?.account
-                if (options?.scopes?.any { it.scopeUri.contains(Scopes.GAMES) } == true) {
-                    currentAccount = currentAccount ?: GamesConfigurationService.getDefaultAccount(context, packageName)
-                    if (currentAccount == null && GamesConfigurationService.loadPlayedGames(context)?.any { it == packageName } == false) {
-                        currentAccount = GamesConfigurationService.getDefaultAccount(context, GAMES_PACKAGE_NAME)
-                    }
-                    if (currentAccount == null) {
-                        sendResult(null, Status(CommonStatusCodes.SIGN_IN_REQUIRED))
-                        return@launchWhenStarted
-                    }
-                }
                 val account = currentAccount ?: SignInConfigurationService.getDefaultAccount(context, packageName)
                 Log.d(TAG, "silentSignIn: account -> ${account?.name}")
                 if (account != null && options?.isForceCodeForRefreshToken != true) {
@@ -127,9 +115,6 @@ class AuthSignInServiceImpl(
                         Log.d(TAG, "$packageName:signOut authOption:($it)")
                         performSignOut(context, packageName, it, account)
                     }
-                }
-                if (options?.scopes?.any { it.scopeUri.contains(Scopes.GAMES) } == true) {
-                    GamesConfigurationService.setDefaultAccount(context, packageName, null)
                 }
                 AccountUtils.get(context).removeSelectedAccount(packageName)
                 SignInConfigurationService.setAuthInfo(context, packageName, null, null)

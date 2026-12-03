@@ -20,12 +20,6 @@
     <string name="about_version_str">ትግበራ %1$s</string>
     <string name="about_default_license">መብቱ በሙሉ የተጠበቀ ነው።</string>
     <string name="prefcat_setup">ቅንጅት</string>
-    <string name="self_check_title">ራስን መፈተሻ</string>
-    <string name="self_check_desc">ስርዓቱ microGን ለመጠቀም በትክክል ተዘርግቷል ወይም አይደለም የሚለውን ያረጋግጡ።</string>
-    <string name="self_check_cat_permissions">የተሰጡ ፈቃዶች</string>
-    <string name="self_check_name_permission">ለ %1$s የተሰጠ ፈቃድ፦</string>
-    <string name="self_check_name_permission_interact_across_profiles">ከስራ ፕሮፋይል ጋር ለመገናኘት የተሰጠ ፈቃድ፦</string>
-    <string name="self_check_resolution_permission">ፈቃድ ለመስጠት እዚህ ይጫኑ። ፈቃድ አለመስጠት መተግበሪያዎች በትክክል እንዳይሰሩ ሊያደርግ ይችላል።</string>
     <string name="about_root_title">የmicroG UI ማሳያ</string>
     <string name="about_root_summary">ማጠቃለያ</string>
     <string name="about_root_version">ትግበራ v0.1.0</string>

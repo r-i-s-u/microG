@@ -84,34 +84,11 @@ Stel een wachtwoord, PIN of patroonvergrendelscherm in."</string>
     <string name="perm_car_vendor_extension_description">"Toegang tot het vendor kanaal van uw auto om auto-specifieke informatie uit te wisselen"</string>
     <string name="service_name_checkin">Apparaatregistratie</string>
     <string name="service_name_mcs">Cloud Messaging</string>
-    <string name="service_name_device_attestation">Apparaatattestatie</string>
-    <string name="service_name_vending">Google Play services</string>
-    <string name="service_name_work_profile">Werkprofiel</string>
-    <string name="games_title">Google Play Games</string>
-    <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> zou graag Play Games willen gebruiken</string>
-    <string name="games_info_content">Om Play Games te gebruiken, is het nodig om de Google Play Games-app te installeren. De applicatie kan functioneren zonder Play Games, maar het kan onverwacht gedrag vertonen.</string>
-    <string name="pick_place_title">Kies een plek</string>
-    <string name="place_picker_select_title">Selecteer deze locatie</string>
-    <string name="place_picker_nearby_places">Nabijgelegen plekken</string>
     <string name="network_type_mobile">Mobiel netwerk</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
     <string name="network_type_other">Andere netwerken</string>
     <!-- Self check -->
-    <string name="self_check_cat_fake_sig">Ondersteuning voor het vervalsen van handtekeningen</string>
-    <string name="self_check_cat_gms_packages">Geïnstalleerde pakketten</string>
-    <string name="self_check_cat_system">Systeem</string>
-    <string name="self_check_name_system_spoofs">Systeem vervalst handtekening: </string>
-    <string name="self_check_resolution_system_spoofs">Raadpleeg de documentatie over welke stappen mogelijk vereist zijn.</string>
-    <string name="self_check_pkg_gms">microG Services</string>
-    <string name="self_check_pkg_vending">microG Companion / Play Store</string>
-    <string name="self_check_pkg_gsf">microG Services Framework</string>
-    <string name="self_check_name_app_installed"><xliff:g example="F-Droid">%1$s</xliff:g> geïnstalleerd: </string>
-    <string name="self_check_resolution_app_installed">Installeer de applicatie <xliff:g example="F-Droid">%1$s</xliff:g> of een compatibele applicatie. Raadpleeg de documentatie voor een overzicht van compatibele applicaties.</string>
-    <string name="self_check_name_correct_sig"><xliff:g example="F-Droid">%1$s</xliff:g> heeft de juiste signatuur: </string>
-    <string name="self_check_resolution_correct_sig">Ofwel is de geïnstalleerde <xliff:g example="F-Droid">%1$s</xliff:g> niet compatibel of signatuurspoofing is niet actief voor deze. Controleer de documentatie voor welke applicaties en ROMs compatibel zijn.</string>
-    <string name="self_check_name_battery_optimizations">Batterij optimalisaties genegeerd:</string>
-    <string name="self_check_resolution_battery_optimizations">Tik hier om batterij optimalisaties uit te schakelen. Het niet doen hiervan kan leiden tot storingen bij applicaties.</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Over</string>
     <string name="prefcat_details">Details</string>
@@ -132,8 +109,6 @@ Stel een wachtwoord, PIN of patroonvergrendelscherm in."</string>
     <string name="pref_auth_strip_device_name_summary">Wanneer deze functie is ingeschakeld, bevatten authenticatieverzoeken niet de naam van het apparaat. Dit kan ertoe leiden dat onbevoegde apparaten zich aanmelden, maar kan onvoorziene gevolgen hebben.</string>
     <string name="pref_auth_two_step_verification_title">Twee-staps verificatie meldingen ontvangen</string>
     <string name="pref_auth_two_step_verification_summary">Wanneer ingeschakeld, kan het apparaat twee-staps verificatie meldingen van Google ontvangen (Cloud Messaging is vereist).</string>
-    <string name="pref_auth_allow_find_devices_title">Reacties toestaan op Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Wanneer ingeschakeld, kan het apparaat reageren op Find My Device meldingen van Google (Cloud Messaging is vereist).</string>
     <string name="pref_checkin_enable_summary">Registreert uw apparaat bij Google-services en maakt een unieke apparaat-ID aan. microG verwijdert identificerende bits, anders dan uw Google-accountnaam, uit registratiegegevens.</string>
     <string name="pref_device_registration_android_id">Android-ID</string>
     <string name="checkin_not_registered">Niet geregistreerd</string>
@@ -171,8 +146,6 @@ Stel een wachtwoord, PIN of patroonvergrendelscherm in."</string>
     <string name="prefcat_authentication">Authenticatie</string>
     <string name="pref_add_account_summary">Account toevoegen</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging is een push notificatie provider die door veel third-party applicaties wordt gebruikt. Om dit te gebruiken, moet u apparaatregistratie inschakelen.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Bevestig nieuwe apps</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Vraag vooraf of je pushmeldingen wilt ontvangen voordat je een nieuwe app registreert</string>
     <string name="pref_about_title">Over microG</string>
     <string name="pref_hide_launcher_icon">Verberg pictogram in launcher</string>
     <string name="hide_launcher_icon_dialog_message">Als dit is ingeschakeld, wordt MicroG verborgen in je app-launcher. MicroG kan worden geopend via de app-info die je in de lijst met systeemapps van je apparaat vindt.</string>
@@ -228,7 +201,6 @@ Doorgaan?</string>
     <string name="prefcat_push_apps_title">Apps die pushmeldingen gebruiken</string>
     <string name="prefcat_push_apps_registered_title">Geregistreerde apps</string>
     <string name="prefcat_push_apps_unregistered_title">Serienummer</string>
-    <string name="prefcat_gcm_registers">Registers</string>
     <string name="prefcat_advanced">Geavanceerd</string>
     <string name="pref_gcm_remove_registers">Verwijder alle geregistreerde apps</string>
     <string name="pref_gcm_remove_registers_summary">Verwijder alle geregistreerde apps</string>
@@ -240,22 +212,11 @@ Je hebt een nieuw securityToken en AndroidID nodig om apps te registreren. Contr
 Sommige apps kunnen zich na deze actie mogelijk niet opnieuw registreren. Mogelijk moet je de gegevens van deze apps wissen voordat ze zich opnieuw kunnen registreren"</string>
     <string name="gcm_remove_registers_toast_message">Alle apps zijn verwijderd uit de pushmeldingen</string>
     <string name="prefcat_push_networks_title">Netwerken die gebruikt kunnen worden voor pushmeldingen</string>
-    <string name="safetynet_intro">Google SafetyNet is een apparaatcertificeringssysteem, dat ervoor zorgt dat het apparaat correct beveiligd is en compatibel is met Android CTS. Sommige applicaties gebruiken SafetyNet om veiligheidsredenen of als vereiste voor tamper-bescherming.\n\nmicroG GmsCore bevat een gratis implementatie van SafetyNet, maar de officiële server vereist SafetyNet verzoeken die zijn ondertekend met behulp van het propriëtaire DroidGuard systeem.</string>
-    <string name="safetynet_enable_switch">Apparaatattestatie toestaan</string>
-    <string name="pref_safetynet_test_title">SafetyNet attestatie testen</string>
-    <string name="pref_recaptcha_test_title">ReCAPTCHA testen</string>
-    <string name="pref_recaptcha_enterprise_test_title">ReCAPTCHA Enterprise testen</string>
     <string name="pref_test_summary_passed">Alle tests geslaagd</string>
     <string name="pref_test_summary_failed">Mislukt: %s</string>
     <string name="pref_test_summary_warn">Waarschuwing: %s</string>
     <string name="pref_test_summary_running">Wordt uitgevoerd…</string>
-    <string name="pref_droidguard_unsupported_summary">DroidGuard uitvoering wordt niet ondersteund op dit apparaat. SafetyNet services kunnen onjuist functioneren.</string>
-    <string name="prefcat_safetynet_apps_title">Apps die SafetyNet gebruiken</string>
-    <string name="prefcat_device_attestation_apps_title">Apps die Apparaatattestatie gebruiken</string>
-    <string name="pref_device_attestation_app_allow_requests_title">Verzoeken toestaan</string>
-    <string name="pref_device_attestation_app_allow_requests_summary">Laat de app apparaatattestatie verzoeken toestaan</string>
     <string name="menu_clear_recent_requests">Recente verzoeken wissen</string>
-    <string name="safetynet_last_run_at">Laatste gebruik: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="profile_name_native">Native</string>
     <string name="profile_name_real">Aangepaste: %s</string>
     <string name="profile_name_user">Automatisch: %s</string>
@@ -266,56 +227,13 @@ Sommige apps kunnen zich na deze actie mogelijk niet opnieuw registreren. Mogeli
     <string name="pref_device_registration_import_custom_profile_summary">Importeer het apparaatprofiel vanuit een bestand</string>
     <string name="pref_device_registration_select_profile_title">Selecteer profiel</string>
     <string name="pref_device_registration_device_profile_category">Apparaatprofiel</string>
-    <string name="pref_safetynet_recent_uses">Attestatie: %s</string>
-    <string name="pref_safetynet_recent_attestation_summary">ReCaptcha: %s</string>
-    <string name="pref_safetynet_recent_recaptcha_summary">ReCaptcha Enterprise: %s</string>
-    <string name="pref_safetynet_recent_recaptcha_enterprise_summary">ReCaptcha Enterprise: %s</string>
-    <string name="pref_safetynet_recent_copy_json">Advies</string>
-    <string name="pref_safetynet_recent_advice">Evaluatietype</string>
-    <string name="pref_safetynet_recent_eval_type">Antwoordstatus</string>
-    <string name="pref_safetynet_recent_response_status">Antwoordgegevens</string>
-    <string name="pref_safetynet_recent_cat_response">Verzoekgegevens</string>
-    <string name="pref_safetynet_recent_cat_request">Nonce (Hex)</string>
-    <string name="pref_safetynet_recent_nonce">Tijd van het verzoek</string>
-    <string name="pref_safetynet_recent_request_time">Verkstype</string>
-    <string name="pref_safetynet_recent_request_type">Basisgegevens</string>
-    <string name="pref_safetynet_recent_cat_basic">Basisgegevens</string>
-    <string name="pref_safetynet_recent_token">Token</string>
-    <string name="pref_safetynet_recent_copied">Gekopieerd naar klembord!</string>
-    <string name="pref_safetynet_test_integrity_cts_passed">Integriteit en CTS geslaagd</string>
-    <string name="pref_safetynet_test_cts_failed">CTS mislukt</string>
-    <string name="pref_safetynet_test_integrity_failed">Integriteit mislukt</string>
-    <string name="pref_safetynet_test_not_completed">Nog niet voltooid</string>
-    <string name="pref_safetynet_test_no_result">Geen resultaat</string>
-    <string name="pref_safetynet_test_invalid_json">Ongeldige JSON</string>
     <string name="push_notifications_summary_off">UIT</string>
     <string name="push_notifications_summary_automatic">AAN / Automatisch: %s</string>
     <string name="push_notifications_summary_manual">AAN / Handmatig: %s</string>
     <string name="push_notifications_summary_values_seconds">%s seconden</string>
     <string name="push_notifications_summary_values_minutes">%s minuten</string>
-    <string name="pref_vending_licensing_category">Google Play Licentivering</string>
-    <string name="pref_vending_licensing_enable_switch">Licentieverificatie verzoeken afhandelen</string>
-    <string name="pref_vending_license_enable_summary">Zodra ingeschakeld, kunnen sommige apps aankopen voltooien of abonnementen starten via de Google Play Licentiering service.</string>
-    <string name="pref_vending_licensing_purchase_free_apps_switch">Automatisch gratis apps toevoegen aan bibliotheek</string>
-    <string name="pref_vending_licensing_purchase_free_apps_summary">Gratis apps kunnen controleren of ze zijn gedownload van Google Play. Voeg gratis apps automatisch toe aan uw accountbibliotheek om altijd te controleren of momenteel beschikbare gratis apps beschikbaar zijn.</string>
-    <string name="pref_vending_feature_delivery">Google Play Asset Delivery</string>
-    <string name="pref_vending_split_install_switch">On-demand component installatie inschakelen</string>
-    <string name="pref_vending_licensing_split_install_summary">Apps toestaan om extra componenten te downloaden en te installeren</string>
     <string name="feedback_disabled">Apps die Play Asset Delivery gebruiken, zullen extra assets downloaden op basis van de informatie van het momenteel gebruikte apparaat.</string>
     <string name="backup_disabled">Apparaatinformatie synchroniseren</string>
-    <string name="pref_vending_billing_category">Schakel apparaatinformatie synchronisatie in</string>
-    <string name="pref_vending_billing_enable_switch">Laat apps toestaan om apparaatinformatie te gebruiken</string>
-    <string name="pref_vending_billing_enable_summary">Google Play Billing</string>
-    <string name="pref_vending_billing_note_experimental">Factuurverzoeken afhandelen</string>
-    <string name="pref_vending_billing_note_licensing">Zodra ingeschakeld, kunnen sommige apps aankopen voltooien of abonnementen starten via de Google Play Billing service.</string>
-    <string name="pref_vending_asset_delivery_category">Deze functie is experimenteel en kan leiden tot financieel verlies. U bent gewaarschuwd.</string>
-    <string name="pref_vending_asset_delivery_switch">Sommige apps kunnen u ook vragen om licentieverificatie in te schakelen om uw aankopen te verifiëren.</string>
-    <string name="pref_vending_asset_delivery_summary">Google Play Asset Delivery</string>
-    <string name="pref_vending_asset_device_sync_summary">On-demand asset delivery inschakelen</string>
-    <string name="pref_vending_asset_device_sync_switch">Download extra assets wanneer apps dat aanvragen die Play Asset Delivery gebruiken</string>
-    <string name="pref_workprofile_create_account">Apps gebruiken Play Asset Delivery om extra assets te downloaden op basis van de informatie van het momenteel gebruikte apparaat.</string>
-    <string name="pref_workprofile_intro">Apparaatinformatie synchroniseren</string>
-    <string name="pref_workprofile_disclaimer">Schakel apparaatinformatie synchronisatie in</string>
     <string name="pref_auto_create_player">Account aanmaken</string>
     <string name="pref_auto_create_player_intro">Wanneer u een werkprofiel voor uw werkplek of onderwijsinstelling instelt,\n probeert de setup verbinding te maken met Google om apps naar dat profiel te kunnen downloaden.</string>
     <string name="pref_allow_upload_game_played">Het is uw verantwoordelijkheid om ervoor te zorgen dat uw gebruik van microG in overeenstemming is met bedrijfsbeleid.\n microG wordt geleverd op best-effort basis en kan niet garanderen dat het zich precies gedraagt zoals verwacht.</string>
@@ -341,61 +259,6 @@ Sommige apps kunnen zich na deze actie mogelijk niet opnieuw registreren. Mogeli
     <string name="credentials_service_remote_custom_subtitle">Smartphone of tablet</string>
     <string name="limited_services_dialog_information">Apps die Play Game gebruiken</string>
     <string name="limited_services_dialog_information_ack">Geen prestaties voor dit spel</string>
-    <string name="games_achievement_list_title">Geen account op dit apparaat kan toegang krijgen tot de Game API’s</string>
-    <string name="games_achievements_empty_text">vergrendeld</string>
-    <string name="games_api_access_denied">Geen leaderboards voor dit spel</string>
-    <string name="games_achievement_locked_content_description">vergrendeld</string>
-    <string name="games_achievement_unlocked_content_description">XP %1$s</string>
-    <string name="games_achievement_extra_text">%1$s XP</string>
-    <string name="games_leaderboard_empty_text">Schakel apparaatinformatie synchronisatie in</string>
-    <string name="games_leaderboard_list_title">Ranglijsten</string>
-    <string name="games_leaderboards_score_label">Score: %1$s</string>
-    <string name="games_snapshot_empty_text">Er zijn nog geen spelopslagen opgeslagen</string>
-    <string name="games_snapshot_choose_btn_text">selecteren</string>
-    <string name="games_snapshot_delete_btn_text">verwijderen</string>
-    <string name="games_delete_snapshot_dialog_title">Verwijder opgeslagen spel</string>
-    <string name="games_delete_snapshot_dialog_message">Weet u zeker dat u dit opgeslagen spel wilt verwijderen?</string>
-    <string name="games_delete_snapshot_dialog_cancel">Annuleren</string>
-    <string name="games_delete_snapshot_dialog_ok">OK</string>
-    <string name="games_delete_snapshot_error">Verwijderen mislukt, probeer het later opnieuw</string>
-    <string name="games_state_description_signed_out">Afgemeld</string>
-    <string name="games_state_description_delete">Verwijderen</string>
-    <string name="games_change_button_text">Wijzigen</string>
-    <string name="games_change_default_account_section_title">Wijzig het standaardaccount voor games</string>
-    <string name="games_change_default_account_description">Standaardaccount: %1$s</string>
-    <string name="games_change_default_account_explanation">Dit account wordt gebruikt om u automatisch aan te melden bij games, uw gamevoortgang op te slaan en uw instellingen op te slaan. Het wijzigen van het standaardaccount of uitloggen kan uw voortgang en instellingen voor games die u heeft gespeeld resetten.</string>
-    <string name="games_change_per_game_title">Wijzig het account per game</string>
-    <string name="games_change_per_game_description">Het wijzigen van het account voor een geselecteerde game of uitloggen kan uw voortgang en instellingen voor de game resetten.</string>
-    <string name="games_change_default_account_for_all_games_dialog_title">Selecteer een optie voor het nieuwe standaardaccount</string>
-    <string name="games_change_default_account_for_all_games_dialog_description">Huidig standaardaccount: %1$s</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_title">Wijzig het standaardaccount alleen voor nieuwe games </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_description">U verliest geen toegang tot voortgang en instellingen voor games die u heeft gespeeld. Maar uw voortgang wordt verdeeld over accounts.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_title"> Wijzig het standaardaccount voor alle games </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_description">U kunt toegang verliezen tot voortgang en instellingen voor games die u heeft gespeeld. We herstarten de game om uw wijzigingen toe te passen.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_title"> Afmelden bij alle games </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_description">U kunt toegang verliezen tot voortgang en instellingen voor games die u heeft gespeeld. We herstarten de game om uw wijzigingen toe te passen.</string>
-    <string name="games_change_per_game_dialog_title">Selecteer een optie voor deze game</string>
-    <string name="games_change_per_game_dialog_description">Het wijzigen van het account of uitloggen kan uw voortgang en instellingen voor de game resetten</string>
-    <string name="games_change_per_game_dialog_option_use_player">Gebruik %1$s</string>
-    <string name="games_change_per_game_dialog_option_use_player_snackbar_success_message">U wordt aangemeld bij deze game met %1$s</string>
-    <string name="games_change_per_game_dialog_option_sign_out">Afmelden</string>
-    <string name="games_change_per_game_dialog_option_sign_out_snackbar_success_message">U bent nu afgemeld bij deze game</string>
-    <string name="games_change_sign_out_of_all_games_snackbar_success_message">U bent nu afgemeld bij alle games</string>
-    <string name="games_change_default_account_for_all_games_snackbar_success_message">U wordt aangemeld bij alle games met %1$s</string>
-    <string name="games_change_default_account_for_new_games_snackbar_success_message">U wordt aangemeld bij nieuwe games met %1$s</string>
-    <string name="games_account_display_content">Huidig account: %1$s</string>
-    <string name="games_delete_profile_header">Verwijder Play Games-account &amp; alle gegevens</string>
-    <string name="games_delete_profile_explanation">Verwijder uw Google Play Games-account, XP en alle profielgegevens permanent. Deze actie kan ook uw scores, voortgang (opgeslagen games) en instellingen in games die u heeft gespeeld verwijderen.</string>
-    <string name="games_delete_profile_button">Permanent verwijderen</string>
-    <string name="games_delete_game_data_header">Individuele gamegegevens verwijderen</string>
-    <string name="games_delete_game_data_explanation">U kunt individuele gegevens voor games die u heeft gespeeld met Google Play Games permanent verwijderen. Deze actie verwijdert uw scores, voortgang (opgeslagen games) en instellingen voor de game die u selecteert.</string>
-    <string name="games_delete_profile_dialog_title">Weet u zeker dat u dit account wilt verwijderen?</string>
-    <string name="games_delete_profile_explanation_with_gamer_name">Verwijder permanent uw Google Play Games-account voor gamernaam &lt;b&gt;%1$s&lt;/b&gt; (&lt;b&gt;%2$s&lt;/b&gt;), XP en alle profielgegevens. Deze actie kan ook uw scores, voortgang (opgeslagen games) en instellingen in games die u heeft gespeeld verwijderen.</string>
-    <string name="games_delete_profile_dialog_message">Deze actie kan niet ongedaan worden gemaakt.</string>
-    <string name="games_delete_profile_fail">Kan uw profiel niet verwijderen. Probeer het later opnieuw.</string>
-    <string name="games_delete_game_data_confirm_dialog_title">Verwijder gegevens voor %1$s</string>
-    <string name="games_delete_game_data_confirm_dialog_message">Het permanent verwijderen van uw gegevens voor %1$s verwijdert uw scores, voortgang (opgeslagen games) en game-instellingen in Google Play Games.</string>
-    <string name="games_popup_signin_welcome">Hallo daar, %1$s</string>
     <string name="family_management_title">Gezin</string>
     <string name="family_management_retry">Opnieuw proberen</string>
     <string name="family_management_load_error">Laden van inhoud mislukt</string>
@@ -424,37 +287,10 @@ Sommige apps kunnen zich na deze actie mogelijk niet opnieuw registreren. Mogeli
     <string name="family_management_invite_sent_date_format">Uitnodiging verzonden op %s</string>
     <string name="family_management_invite_send">Uitnodiging verzonden</string>
     <string name="family_management_pwd_error">Onjuist wachtwoord, voer opnieuw in</string>
-    <string name="barcode_scanner_brand">Gescaand door microG namens %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">microG-services hebben toegang nodig tot de camera van uw apparaat om een code te scannen voor %1$s.\n\nSchakel dit in door cameratoestemming te geven aan microG-services in Instellingen.</string>
-    <string name="camera_permission_dialog_title">Cameratoestemming vereist</string>
-    <string name="pref_app_install_settings_title">Instellingen voor app-installatie</string>
     <string name="pref_app_install_switch_title">App-installatie toestaan</string>
     <string name="pref_app_install_other_apps_note">Autorisatie maakt installatie van apps uit andere bronnen mogelijk.</string>
     <string name="pref_app_install_permission_instruction">Om ervoor te zorgen dat uw geïnstalleerde apps correct werken, autoriseer microG Companion om apps te installeren die van andere bronnen zijn gedownload.</string>
     <string name="prefcat_app_install_list_title">Apps die App Installer gebruiken</string>
-    <string name="service_name_google_location_sharing">Google-locatiedeling</string>
-    <string name="location_sharing_description">Beheer uw realtime locatiedeling via Google-apps en -services vanaf dit apparaat</string>
-    <string name="location_sharing_learn_more">Meer informatie over &quot;Locatiedeling&quot;</string>
-    <string name="location_sharing_switch_text">Gebruik locatiedeling</string>
-    <string name="location_sharing_turn_off_notify_hint">Als u locatiedeling voor dit apparaat uitschakelt, worden mensen met wie u deelt niet op de hoogte gesteld.</string>
-    <string name="location_sharing_off_previous_hint">Alleen uw laatste gedeelde locatie is beschikbaar totdat u het weer inschakelt.</string>
-    <string name="location_sharing_disabled">Geen actieve locatiedelingen voor dit account</string>
-    <string name="location_sharing_turn_on_hint">Zodra u uw locatie deelt vanuit een Google-app of -service, kunt u Locatiedeling vanaf hier beheren.
-
-Ga naar Google Maps of Family Link om uw locatie te delen.</string>
-    <string name="location_sharing_turn_off_title">Locatiedeling uitschakelen</string>
-    <string name="location_sharing_turn_off_hint">U kunt nog steeds uw locatie delen via andere apparaten die zijn aangemeld bij hetzelfde Google-account of via niet-Google-apps. Controleer uw locatiedeling-instellingen overal waar dit van toepassing is.
-
-Mensen met wie u deelt, blijven uw laatste gedeelde locatie zien.</string>
-    <string name="location_sharing_turn_off_cancel">Blijf aan</string>
-    <string name="location_sharing_turn_off_confirm">Uitschakelen</string>
-    <string name="location_sharing_confirm_dialog_title">Locatiedeling inschakelen</string>
-    <string name="location_sharing_confirm_dialog_text">Mensen met wie u uw locatie deelt, kunnen altijd zien:
-·Uw naam en foto
-·De recente locatie van uw apparaat, zelfs wanneer u geen Google-service gebruikt
-·De batterijvermogen van uw apparaat, en of het oplaadt
-·Uw aankomst- en vertrektijd, als ze een melding voor locatiedeling toevoegen</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Beheer passkeys</string>
     <string name="pref_passkey_manager_empty_title">Geen opgeslagen passkeys</string>
@@ -469,18 +305,7 @@ Mensen met wie u deelt, blijven uw laatste gedeelde locatie zien.</string>
     <string name="pref_passkey_manager_transport_bluetooth">Bluetooth</string>
     <string name="pref_passkey_manager_transport_hybrid">Hybride</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID: %1$s</string>
-    <string name="self_check_cat_patched_apps">Gepatchte apps</string>
-    <string name="self_check_source_morphe">Morphe-patches</string>
-    <string name="self_check_source_alternative">Meldingen toegestaan</string>
-    <string name="self_check_resolution_patched_app_installed">Apps die %1$s gebruiken niet gevonden. Installeer de gewijzigde app</string>
-    <string name="self_check_name_notifications">Meldingen toegestaan</string>
-    <string name="self_check_resolution_notifications">Tik hier om de meldingsinstellingen te openen. 
-Meldingen worden gebruikt om GcmService op de achtergrond te laten draaien wanneer batterijoptimalisatie is ingeschakeld of onder andere omstandigheden</string>
-    <string name="self_check_name_oem_restriction">Google Services</string>
-    <string name="self_check_resolution_oem_restriction">Uw systeem kan achtergrondprocessen beperken. Tik hier om de site Don\'t Kill My App! te openen en te leren hoe u deze beperkingen kunt uitschakelen</string>
     <string name="morphe_sign_in_with_google_microg_label">Inloggen met Google via microG</string>
-    <string name="self_check_patched_app_installed">Wordt uitgevoerd met %1$s</string>
-    <string name="self_check_action_download_morphe">Tap hier om deze permissie toe te kennen. Deze permissie is vereist om pop-up waarschuwingen te tonen op bovenliggende apps</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">Verkeerde architectuurvariant geïnstalleerd</string>
     <string name="abi_mismatch_message">"Deze MicroG-RE-build bevat alleen 64-bit (arm64) bibliotheken, maar dit apparaat draait een 32-bit userspace.

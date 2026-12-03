@@ -1,21 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Visa och hantera din AdSense-data</string>
     <string name="permission_scope_www.googleapis.com_auth_taskqueue.consumer">Använd uppgifter från dina uppgiftsköer</string>
     <string name="permission_service_blogger_label">Blogger</string>
     <string name="permission_scope_www.googleapis.com_auth_tracks">Google Maps Tracks API, Detta omfång ger läs- och skrivåtkomst till ditt projekts data.</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.full_control">Hantera din data och dina behörigheter i Google Cloud Storage</string>
     <string name="permission_scope_www.googleapis.com_auth_freebase.readonly">Visa ditt Freebase-konto</string>
     <string name="permission_service_blogger_description">Tillåter en app att komma åt Blogger via något tillhörande Google-konto.</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.readonly">Visa filer och dokument på Google Drive</string>
     <string name="permission_scope_www.googleapis.com_auth_gmail.readonly">Läs alla resurser och deras metadata – inga skrivåtgärder.</string>
     <string name="permission_service_sitemaps_label">Google Webmaster Tools</string>
-    <string name="permission_service_adwords_label">AdWords</string>
     <string name="permission_service_gbase_description">Tillåter en app att komma åt Google Bas via något tillhörande Google-konto.</string>
     <string name="permission_scope_www.googleapis.com_auth_coordinate.readonly">Visa dina Google Coordinate-jobb</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.file">Visa och hantera Google Drive-filer som du har öppnat eller skapat med den här appen</string>
     <string name="permission_service_speechpersonalization_label">Personlig taligenkänning</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.appdata">Ger åtkomst till mappen Programdata</string>
     <string name="permission_service_youtube_label">YouTube</string>
     <string name="permission_service_news_label">Google News</string>
     <string name="permission_service_speechpersonalization_description">Tillåter en app att komma åt personlig taligenkänning via något associerat Google-konto.</string>
@@ -23,10 +18,7 @@
     <string name="permission_service_sitemaps_description">Tillåter en app att komma åt Google Webmaster Tools via något associerat Google-konto.</string>
     <string name="permission_scope_www.googleapis.com_auth_taskqueue">Hantera dina uppgifter</string>
     <string name="permission_service_finance_description">Tillåter en app att komma åt Google Finans genom alla tillhörande Google-konton.</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Visa och hantera din data från Google Maps Engine</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Visa din data från Google Maps Engine</string>
     <string name="permission_scope_www.googleapis.com_auth_activity">Visa aktivitetshistoriken för dina Google-appar</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive">Visa och hantera filer och dokument på Google Drive</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Visa din Google Analytics-data</string>
     <string name="permission_service_writely_description">Tillåter en app att komma åt Google Docs via något associerat Google-konto.</string>
     <string name="permission_service_writely_label">Google Docs</string>
@@ -44,7 +36,6 @@
     <string name="permission_scope_www.googleapis.com_auth_analytics">Visa och hantera din Google Analytics-data</string>
     <string name="permission_service_health_label">Google Health</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">Hantera din Orkut-aktivitet</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.apps.readonly">Visa dina Google Drive-appar</string>
     <string name="permission_scope_www.googleapis.com_auth_gmail.compose">Skapa, läs, uppdatera och ta bort utkast. Skicka meddelanden och utkast.</string>
     <string name="permission_scope_www.googleapis.com_auth_blogger.readonly">Visa ditt Blogger-konto</string>
     <string name="permission_service_android_label">Android-tjänster</string>
@@ -65,13 +56,9 @@
     <string name="permission_service_local_label">Google Maps</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">Hantera konfigurationen av ditt Ad Exchange-köparkonto</string>
     <string name="permission_scope_www.googleapis.com_auth_gcm_for_chrome">CloudMessaging för chrome</string>
-    <string name="permission_service_adsense_description">Tillåter en app att komma åt AdSense via något tillhörande Google-konto.</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Visa och hantera din Ad Exchange-data</string>
     <string name="permission_scope_www.googleapis.com_auth_shoppingapi">Visa din produktdata</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Visa och hantera din AdSense-värddata och kopplade konton</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.scripts">Ändra beteendet för Google Apps Script-skript</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.read_write">Hantera din data i Google Cloud Storage</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Visa och hantera din Google Maps för mobilupplevelse</string>
     <string name="permission_service_grandcentral_description">Tillåter en app att komma åt Google Voice via något associerat Google-konto.</string>
     <string name="permission_service_cl_description">Tillåter en app att komma åt Google Kalender via något associerat Google-konto.</string>
     <string name="permission_service_cl_label">Google Kalender</string>
@@ -88,14 +75,11 @@
     <string name="permission_service_ig_description">Tillåter en app att komma åt iGoogle via något tillhörande Google-konto.</string>
     <string name="permission_scope_www.googleapis.com_auth_fusiontables">Hantera dina Fusion Tables</string>
     <string name="permission_scope_www.googleapis.com_auth_gan.readonly">Visa din GAN-data</string>
-    <string name="permission_service_adsense_label">AdSense</string>
     <string name="permission_scope_www.googleapis.com_auth_siteverification.verify_only">Hantera dina nya webbplatsverifieringar med Google</string>
     <string name="permission_service_orkut_description">Tillåter en app att komma åt Orkut via något associerat Google-konto.</string>
     <string name="permission_service_sierrasandbox_label">Google Checkout Sandbox accounts</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.metadata.readonly">Visa metadata för filer och dokument på Google Drive</string>
     <string name="permission_service_sierra_description">Tillåter en app att komma åt Google Checkout-konton via något tillhörande Google-konto.</string>
     <string name="permission_service_lh2_description">Tillåter en app att komma åt Picasa webbalbum via något associerat Google-konto.</string>
-    <string name="permission_scope_www.googleapis.com_auth_games">Omfång för att komma åt data från Google Play Games.</string>
     <string name="permission_service_wifi_description">Tillåter en app att komma åt Google Wi-Fi via något associerat Google-konto.</string>
     <string name="permission_service_all_description">Tillåter en app att komma åt alla Google-tjänster via något tillhörande Google-konto.</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.read_only">Visa din data i Google Cloud Storage</string>
@@ -107,8 +91,6 @@
     <string name="permission_service_YouTubeUser_label">YouTube användarnamn</string>
     <string name="permission_service_mail_label">Google Mail</string>
     <string name="permission_service_dodgeball_label">Dodgeball</string>
-    <string name="permission_service_adwords_description">Tillåter en app att komma åt AdWords via något tillhörande Google-konto.</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.install">Särskilt omfång som används för att låta användare godkänna installationen av en app</string>
     <string name="permission_service_news_description">Tillåter en app att komma åt Google News via något tillhörande Google-konto.</string>
     <string name="permission_scope_www.googleapis.com_auth_fusiontables.readonly">Visa dina Fusion Tables</string>
     <string name="permission_scope_www.googleapis.com_auth_gmail.modify">Alla läs-/skrivåtgärder utom omedelbar, permanent borttagning av trådar och meddelanden, kringgår papperskorgen.</string>
@@ -143,7 +125,6 @@
     <string name="permission_service_dodgeball_description">Tillåter en app att komma åt Dodgeball via något tillhörande Google-konto.</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.best">Hantera bästa tillgängliga plats och platshistorik</string>
     <string name="permission_service_cp_description">Tillåter en app att komma åt dina kontakter via något tillhörande Google-konto.</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Visa din AdSense-data</string>
     <string name="permission_scope_www.googleapis.com_auth_youtube.readonly">Visa ditt YouTube-konto</string>
     <string name="permission_scope_www.googleapis.com_auth_cloudprint">Visa och hantera din data från Google Cloud Print</string>
     <string name="permission_scope_www.googleapis.com_auth_apps.order.readonly">Förutom det övergripande OAuth-omfånget för läsning/skrivning använder du det skrivskyddade OAuth-omfånget när du hämtar kundens data.</string>

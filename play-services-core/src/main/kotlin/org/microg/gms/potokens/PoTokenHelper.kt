@@ -17,8 +17,6 @@ import com.android.volley.TimeoutError
 import com.android.volley.VolleyError
 import com.android.volley.toolbox.RequestFuture
 import com.android.volley.toolbox.Volley
-import com.google.android.gms.droidguard.DroidGuard
-import com.google.android.gms.droidguard.internal.DroidGuardResultsRequest
 import com.google.android.gms.potokens.CipherKey
 import com.google.android.gms.potokens.GetPoIntegrityTokenRequest
 import com.google.android.gms.potokens.GetPoIntegrityTokenResponse
@@ -28,7 +26,6 @@ import com.google.android.gms.potokens.KeySet
 import com.google.android.gms.potokens.PoTokenInfo
 import com.google.android.gms.potokens.PoTokenResult
 import com.google.android.gms.potokens.PoTokenResultWrap
-import com.google.android.gms.tasks.Tasks
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
@@ -107,35 +104,10 @@ class PoTokenHelper(val context: Context) {
         return ByteArray(0)
     }
 
-    private fun getDroidGuardResult(
-        context: Context,
-        request: DroidGuardResultsRequest,
-        map: Map<String, String>
-    ): String? {
-        try {
-            val resultTask = DroidGuard.getClient(context).getResults(KEY_TOKEN, map, request)
-            return Tasks.await(resultTask, 15, TimeUnit.SECONDS)
-        } catch (e: Throwable) {
-            Log.w(TAG, "PoTokenHelper getDroidGuardResult exception: $e")
-        }
-        return null
-    }
-
     private fun getPoIntegrityToken(keySet: KeySet): GetPoIntegrityTokenResponse? {
         try {
-            val droidGuardResultsRequest = DroidGuardResultsRequest().apply {
-                bundle.putByteArray(KEY_FAST, keySet.encode())
-                bundle.putStringArrayList(KEY_FALLBACK, arrayListOf(KEY_FAST))
-            }
             val randKeyBuf = ByteArray(0x20).also { SecureRandom().nextBytes(it) }
-            val randKey = Base64.encodeToString(randKeyBuf, Base64.NO_WRAP)
-            val map: MutableMap<String, String> = HashMap()
-            map["b"] = randKey
-            val dgResult =
-                getDroidGuardResult(context, droidGuardResultsRequest, map)?.encodeToByteArray()?.toByteString()
-            if (dgResult == null || dgResult.size == 0) {
-                Log.w(TAG, "getPoIntegrityToken: dgResult is null or empty")
-            }
+            val dgResult: okio.ByteString? = null
             val tokenRequest =
                 GetPoIntegrityTokenRequest(dgResult = dgResult, dgRandKey = randKeyBuf.toByteString(), mode = 1)
             return postPoTokenForGms(tokenRequest)

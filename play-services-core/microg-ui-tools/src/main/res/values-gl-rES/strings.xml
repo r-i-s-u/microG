@@ -20,12 +20,6 @@
     <string name="about_version_str">Versión %1$s</string>
     <string name="about_default_license">Tódolos dereitos reservados.</string>
     <string name="prefcat_setup">Configuran</string>
-    <string name="self_check_title">Autoevaluación</string>
-    <string name="self_check_desc">Verifica se o sistema está configurado correctamente para usar microG.</string>
-    <string name="self_check_cat_permissions">Permisos concedidos</string>
-    <string name="self_check_name_permission">Permiso para %1$s:</string>
-    <string name="self_check_name_permission_interact_across_profiles">Permiso para interactuar co perfil de traballo:</string>
-    <string name="self_check_resolution_permission">Preme aquí para conceder o permiso. Non conceder o permiso pode provocar un mal funcionamento das aplicacións.</string>
     <string name="about_root_title">Demostración da IU de microG</string>
     <string name="about_root_summary">Sumario</string>
     <string name="about_root_version">Versión v0.1.0</string>

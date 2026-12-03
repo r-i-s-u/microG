@@ -9,13 +9,7 @@
 
     <string name="prefcat_setup">Thiết lập</string>
 
-    <string name="self_check_title">Tự kiểm tra</string>
-    <string name="self_check_desc">Kiểm tra xem hệ thống của bạn đã sẵn sàng để dùng microG chưa.</string>
 
-    <string name="self_check_cat_permissions">Cấp quyền</string>
-    <string name="self_check_name_permission">Quyền %1$s:</string>
-    <string name="self_check_name_permission_interact_across_profiles">Quyền tương tác với hồ sơ công việc:</string>
-    <string name="self_check_resolution_permission">Chạm vào đây để cấp quyền. Nếu không, một số ứng dụng có thể chạy không ổn định.</string>
 
     <string name="about_root_title">Demo giao diện microG</string>
     <string name="about_root_summary">Giới thiệu</string>

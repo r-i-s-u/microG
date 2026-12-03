@@ -20,12 +20,6 @@
     <string name="about_version_str">Verzija %1$s</string>
     <string name="about_default_license">Sva prava pridržana.</string>
     <string name="prefcat_setup">Postavke</string>
-    <string name="self_check_title">Samoprobjera</string>
-    <string name="self_check_desc">Provjerite da li je sistem ispravno konfigurisan za korištenje microG.</string>
-    <string name="self_check_cat_permissions">Odobrene dozvole</string>
-    <string name="self_check_name_permission">Dozvola za %1$s:</string>
-    <string name="self_check_name_permission_interact_across_profiles">Dozvola za interakciju sa poslovnim profilom:</string>
-    <string name="self_check_resolution_permission">Dodirnite ovdje da odobrite dozvolu. Neodobravanje dozvole može dovesti do nepravilnog rada aplikacija.</string>
     <string name="about_root_title">microG UI demo</string>
     <string name="about_root_summary">Sažetak</string>
     <string name="about_root_version">Verzija v0.1.0</string>

@@ -68,9 +68,6 @@ public class AccountAuthenticator extends AbstractAccountAuthenticator {
             i.putExtra(KEY_ACCOUNT_AUTHENTICATOR_RESPONSE, response);
             result.putParcelable(KEY_INTENT, i);
             return result;
-        } else if (accountType.equals(AuthConstants.WORK_ACCOUNT_TYPE)) {
-            result.putInt(AccountManager.KEY_ERROR_CODE, AccountManager.ERROR_CODE_UNSUPPORTED_OPERATION);
-            result.putString(AccountManager.KEY_ERROR_MESSAGE, context.getString(org.microg.gms.auth.workaccount.R.string.auth_work_authenticator_add_manual_error));
         } else {
             result.putInt(AccountManager.KEY_ERROR_CODE, AccountManager.ERROR_CODE_UNSUPPORTED_OPERATION);
         }
@@ -87,11 +84,6 @@ public class AccountAuthenticator extends AbstractAccountAuthenticator {
 
     @Override
     public Bundle getAccountRemovalAllowed(AccountAuthenticatorResponse response, Account account) throws NetworkErrorException {
-        if (account.type.equals(AuthConstants.WORK_ACCOUNT_TYPE)) {
-            final Bundle result = new Bundle();
-            result.putBoolean(AccountManager.KEY_BOOLEAN_RESULT, SDK_INT < 22);
-            return result;
-        }
         return super.getAccountRemovalAllowed(response, account);
     }
 

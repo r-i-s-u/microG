@@ -65,18 +65,6 @@
         android:protectionLevel="normal" />
 
     <permission
-        android:name="${basePackageName}.android.gms.permission.AD_ID"
-        android:label="@string/perm_ad_id_label"
-        android:description="@string/perm_ad_id_description"
-        android:protectionLevel="normal" />
-    <permission
-        android:name="${basePackageName}.android.gms.permission.AD_ID_NOTIFICATION"
-        android:label="@string/perm_ad_id_notification_label"
-        android:description="@string/perm_ad_id_notification_description"
-        android:protectionLevel="normal" />
-
-
-    <permission
         android:name="${basePackageName}.android.gms.auth.api.phone.permission.SEND"
         android:protectionLevel="signature" />
 
@@ -123,11 +111,6 @@
         android:description="@string/perm_car_vendor_extension_description"
         android:permissionGroup="${basePackageName}.android.gms.permission.CAR_INFORMATION"
         android:protectionLevel="dangerous" />
-    <permission
-        android:name="${basePackageName}.android.gms.locationsharingreporter.periodic.STATUS_UPDATE"
-        android:protectionLevel="signature"/>
-    <uses-permission android:name="${basePackageName}.android.gms.locationsharingreporter.periodic.STATUS_UPDATE"/>
-
     <permission
         android:name="${basePackageName}.android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE"
         android:protectionLevel="signature"/>
@@ -230,7 +213,6 @@
         android:label="${appLabel}"
         android:localeConfig="@xml/locales_config"
         android:multiArch="true"
-        android:networkSecurityConfig="@xml/network_security_config"
         android:theme="@style/Theme.App">
 
         <library android:name="${basePackageName}.android.gms" />
@@ -249,76 +231,11 @@
             android:exported="true"
             android:permission="${basePackageName}.gms.PROVISION" />
 
-        <!-- Location -->
-
-        <activity
-            android:name="org.microg.gms.ui.PlacePickerActivity"
-            android:exported="true"
-            android:label="@string/pick_place_title"
-            android:process=":ui"
-            android:theme="@style/Theme.AppCompat.DayNight.NoActionBar">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.location.places.ui.PICK_PLACE" />
-
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
-
-        <activity
-            android:name=".locationsharingreporter.service.settings.LocationSharingSettingsActivity"
-            android:enabled="true"
-            android:process=":ui"
-            android:excludeFromRecents="true"
-            android:taskAffinity="org.microg.gms.settings"
-            android:exported="false" />
-
-        <activity
-            android:name=".locationsharingreporter.service.settings.LocationShareConfirmActivity"
-            android:enabled="true"
-            android:process=":ui"
-            android:theme="@style/ThemeTranslucentCommon"
-            android:launchMode="singleInstance"
-            android:excludeFromRecents="true"
-            android:exported="false" />
-
-        <service
-            android:name="org.microg.gms.places.GeoDataService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.location.places.GeoDataApi" />
-                <action android:name="${basePackageName}.android.gms.location.places.PlacesApi" />
-            </intent-filter>
-        </service>
-
-        <service
-            android:name="org.microg.gms.places.PlaceDetectionService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.location.places.PlaceDetectionApi" />
-            </intent-filter>
-        </service>
-
-        <service
-            android:name="org.microg.gms.wearable.location.WearableLocationService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.wearable.MESSAGE_RECEIVED" />
-                <data
-                    android:host="*"
-                    android:pathPrefix="/com/google/android/location/fused/wearable"
-                    android:scheme="wear" />
-            </intent-filter>
-        </service>
-
         <!-- Services Framework -->
 
         <provider
             android:name="org.microg.gms.gservices.GServicesProvider"
             android:authorities="${basePackageName}.android.gsf.gservices"
-            android:exported="true" />
-        <provider
-            android:name="org.microg.gms.settings.GoogleSettingsProvider"
-            android:authorities="${basePackageName}.settings"
             android:exported="true" />
         <provider
             android:name="org.microg.gms.feeds.SubscribedFeedsProvider"
@@ -505,24 +422,7 @@
 
         <!-- Wearable -->
 
-        <service
-            android:name="org.microg.gms.wearable.WearableService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.wearable.BIND" />
-            </intent-filter>
-        </service>
 
-        <activity
-            android:name="com.google.android.gms.wearable.consent.TermsOfServiceActivity"
-            android:process=":ui"
-            android:exported="true"
-            android:configChanges="screenSize|orientation|keyboardHidden">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.wearable.TOS"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-            </intent-filter>
-        </activity>
 
         <!-- Auth -->
 
@@ -541,21 +441,6 @@
                 android:value="1" />
         </service>
 
-        <service
-            android:name="org.microg.gms.auth.WorkAccountAuthenticatorService"
-            android:enabled="false"
-            android:exported="false">
-            <intent-filter>
-                <action android:name="android.accounts.AccountAuthenticator"/>
-            </intent-filter>
-
-            <meta-data
-                android:name="android.accounts.AccountAuthenticator"
-                android:resource="@xml/auth_work_authenticator"/>
-            <meta-data
-                android:name="android.accounts.AccountAuthenticator.customTokens"
-                android:value="1"/>
-        </service>
 
         <activity
             android:name="org.microg.tools.AccountPickerActivity"
@@ -626,24 +511,7 @@
             android:authorities="${basePackageName}.android.gms.auth.accounts"
             android:exported="true" />
 
-        <activity
-            android:name="org.microg.gms.auth.credentials.CredentialPickerActivity"
-            android:exported="true"
-            android:process=":ui">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.auth.api.credentials.PICKER" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
 
-        <service
-            android:name="org.microg.gms.auth.credentials.CredentialsService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="com.google.android.gms.auth.api.credentials.service.START" />
-                <action android:name="${basePackageName}.android.gms.auth.api.credentials.service.START" />
-            </intent-filter>
-        </service>
 
         <service
             android:name="org.microg.gms.auth.proxy.AuthProxyService"
@@ -683,15 +551,6 @@
         </activity>
 
         <service
-            android:name=".locationsharingreporter.service.LocationSharingReporterApiService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.locationsharingreporter.service.START" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </service>
-
-        <service
             android:name="org.microg.gms.signin.SignInService"
             android:exported="true">
             <intent-filter>
@@ -714,21 +573,7 @@
             android:name="org.microg.gms.auth.signin.SignInConfigurationService"
             android:exported="false" />
 
-        <service
-            android:name="org.microg.gms.auth.credentials.identity.AuthorizationService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.auth.api.identity.service.authorization.START" />
-            </intent-filter>
-        </service>
 
-        <service
-            android:name="org.microg.gms.auth.credentials.identity.IdentitySignInService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.auth.api.identity.service.signin.START" />
-            </intent-filter>
-        </service>
 
         <service
             android:name="org.microg.gms.auth.folsom.KeyRetrievalService"
@@ -742,19 +587,8 @@
             android:exported="false"
             android:process=":ui"/>
 
-        <activity
-            android:name="org.microg.gms.auth.credentials.identity.IdentityFidoProxyActivity"
-            android:exported="false"
-            android:process=":ui"
-            android:theme="@style/Theme.App.Translucent"
-            android:excludeFromRecents="true"/>
 
-        <activity
-            android:name="org.microg.gms.auth.credentials.identity.IdentityCredentialChooserActivity"
-            android:exported="false"
-            android:process=":ui"
-            android:theme="@style/Theme.App.Translucent"
-            android:excludeFromRecents="true"/>
+
 
         <activity
             android:theme="@style/Theme.App"
@@ -786,134 +620,20 @@
             tools:targetApi="21"/>
 
         <!-- Credential Provider Services -->
-        <service
-            android:name="com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService"
-            android:exported="true"
-            android:permission="android.permission.BIND_CREDENTIAL_PROVIDER_SERVICE"
-            tools:targetApi="34">
-            <intent-filter>
-                <action android:name="android.service.credentials.CredentialProviderService"/>
-            </intent-filter>
-            <meta-data
-                android:name="android.credentials.provider"
-                android:resource="@xml/credentials_provider_passkey" />
-        </service>
-
-        <service
-            android:name="com.google.android.gms.auth.api.credentials.credman.service.RemoteService"
-            android:exported="true"
-            android:permission="android.permission.BIND_CREDENTIAL_PROVIDER_SERVICE"
-            tools:targetApi="34">
-            <intent-filter>
-                <action android:name="android.service.credentials.CredentialProviderService"/>
-            </intent-filter>
-            <meta-data
-                android:name="android.credentials.provider"
-                android:resource="@xml/credentials_provider_remote" />
-        </service>
-        
-        <service
-            android:name="com.google.android.gms.auth.api.credentials.credman.service.GoogleIdService"
-            android:exported="true"
-            android:icon="@mipmap/ic_launcher"
-            android:label="@string/morphe_sign_in_with_google_microg_label"
-            android:permission="android.permission.BIND_CREDENTIAL_PROVIDER_SERVICE"
-            tools:targetApi="34">
-            <intent-filter>
-                <action android:name="android.service.credentials.CredentialProviderService"/>
-            </intent-filter>
-            <meta-data
-                android:name="android.credentials.provider"
-                android:resource="@xml/credentials_provider_google_id" />
-        </service>
 
 
-        <activity
-            android:name="org.microg.gms.auth.credentials.provider.PublicKeyProxyActivity"
-            android:exported="false"
-            android:process=":ui"
-            android:theme="@style/Theme.App.Translucent"
-            android:excludeFromRecents="true"
-            tools:targetApi="34" />
 
-        <activity
-            android:name="org.microg.gms.auth.credentials.provider.SignInProxyActivity"
-            android:exported="false"
-            android:process=":ui"
-            android:theme="@style/Theme.App.Translucent"
-            android:excludeFromRecents="true"
-            tools:targetApi="34">
-            <intent-filter>
-                <action android:name="${basePackageName}.gms.auth.credentials.GOOGLE_ID_PROXY_INTENT"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-            </intent-filter>
-        </activity>
+
+
 
         <!-- Games -->
 
-        <activity
-            android:name="org.microg.gms.games.ui.GamePlayDataActivity"
-            android:process=":ui"
-            android:exported="false"
-            android:theme="@style/Theme.App"/>
 
-        <activity
-            android:name="org.microg.gms.games.ui.InGameUiActivity"
-            android:process=":ui"
-            android:configChanges="keyboardHidden|keyboard|orientation|screenSize|smallestScreenSize|layoutDirection"
-            android:excludeFromRecents="false"
-            android:exported="true"
-            android:launchMode="singleTask"
-            android:theme="@style/Theme.App">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.games.SHOW_SELECT_SNAPSHOT"/>
-                <action android:name="${basePackageName}.android.gms.games.VIEW_ACHIEVEMENTS" />
-                <action android:name="${basePackageName}.android.gms.games.VIEW_LEADERBOARDS" />
-                <action android:name="${basePackageName}.android.gms.games.VIEW_LEADERBOARD_SCORES" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
 
-        <activity
-            android:name="org.microg.gms.games.GamesSignInActivity"
-            android:enabled="true"
-            android:exported="false"
-            android:process=":ui"
-            android:configChanges="keyboardHidden|keyboard|orientation|screenSize"
-            android:theme="@style/Theme.App.Translucent"/>
 
-        <activity
-            android:name="org.microg.gms.games.UpgradeActivity"
-            android:exported="true"
-            android:process=":ui"
-            android:theme="@style/Theme.AppCompat.DayNight.Dialog">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.games.PLAY_GAMES_UPGRADE" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
 
-        <service
-            android:name="org.microg.gms.games.GamesService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.games.service.START" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </service>
 
-        <service
-            android:name="org.microg.gms.games.GamesConnectService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.games.internal.connect.service.START" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </service>
 
-        <service
-            android:name="org.microg.gms.games.GamesConfigurationService"
-            android:exported="false" />
 
         <!-- Chimera -->
         <provider
@@ -958,7 +678,6 @@
             </intent-filter>
             <intent-filter>
                 <action android:name="${basePackageName}.android.gms.settings.ADM_SETTINGS"/>
-                <action android:name="${basePackageName}.android.gms.settings.FIND_MY_DEVICE_SETTINGS"/>
                 <action android:name="android.intent.action.MAIN"/>
 
                 <category android:name="android.intent.category.DEFAULT"/>
@@ -1032,12 +751,6 @@
             android:targetActivity="org.microg.gms.ui.MainSettingsActivity">
         </activity-alias>
 
-        <activity-alias
-            android:name="com.google.android.gms.mdm.settings.FindMyDeviceSettingsActivity"
-            android:exported="true"
-            android:targetActivity="org.microg.gms.ui.MainSettingsActivity">
-        </activity-alias>
-
         <activity
             android:name="org.microg.gms.ui.AskPushPermission"
             android:configChanges="orientation|screenSize|keyboard|keyboardHidden"
@@ -1049,12 +762,6 @@
         <activity
             android:name="org.microg.gms.ui.GoogleMoreFragment$AsActivity"
             android:label="@string/gms_settings_name"
-            android:process=":ui"
-            android:taskAffinity="org.microg.gms.settings" />
-
-        <activity
-            android:name="org.microg.gms.ui.SelfCheckFragment$AsActivity"
-            android:label="@string/self_check_title"
             android:process=":ui"
             android:taskAffinity="org.microg.gms.settings" />
 
@@ -1095,20 +802,6 @@
 
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
-            </intent-filter>
-        </activity>
-
-        <activity
-            android:name="org.microg.gms.ui.LocationSettingsActivity"
-            android:exported="true"
-            android:process=":ui"
-            android:taskAffinity="org.microg.gms.settings">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.location.settings.LOCATION_REPORTING_SETTINGS" />
-                <action android:name="${basePackageName}.android.gms.location.settings.LOCATION_REPORTING_SETTINGS" />
-                <action android:name="${basePackageName}.android.gms.location.settings.LOCATION_SHARING"/>
-
-                <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
 
@@ -1288,14 +981,6 @@
             android:name=".gcm.http.GoogleHttpService"
             android:exported="true" />
 
-        <service
-            android:name="org.microg.gms.ads.GService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.ads.gservice.START" />
-            </intent-filter>
-        </service>
-
         <!-- family -->
 
         <activity
@@ -1352,17 +1037,6 @@
             </intent-filter>
         </service>
         <service
-            android:name="org.microg.gms.drive.api.DriveApiService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.drive.ApiService.START" />
-                <action android:name="${basePackageName}.android.gms.drive.ApiService.STOP" />
-                <action android:name="${basePackageName}.android.gms.drive.ApiService.RESET_AFTER_BOOT" />
-
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </service>
-        <service
             android:name="org.microg.gms.reminders.RemindersService"
             android:exported="true">
             <intent-filter>
@@ -1379,13 +1053,6 @@
             </intent-filter>
         </service>
 
-        <service
-            android:name="org.microg.gms.firebase.dynamiclinks.DynamicLinksService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="com.google.firebase.dynamiclinks.service.START" />
-            </intent-filter>
-        </service>
 
         <service
             android:name="org.microg.gms.udc.FacsCacheService"
@@ -1427,39 +1094,6 @@
             </intent-filter>
         </service>
 
-        <service android:name=".semanticlocation.SemanticLocationService" android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.semanticlocation.service.START_ODLH" />
-            </intent-filter>
-        </service>
-
-        <service android:name=".semanticlocationhistory.SemanticLocationHistoryService" android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.semanticlocationhistory.service.START" />
-            </intent-filter>
-        </service>
-
-        <service android:name=".semanticlocationhistory.db.backup.OdlhBackupService"
-            android:exported="false" />
-
-        <receiver android:name=".semanticlocationhistory.db.backup.OdlhBackupReceiver"
-            android:exported="false">
-            <intent-filter>
-                <action android:name="android.intent.action.BOOT_COMPLETED" />
-                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
-            </intent-filter>
-        </receiver>
-
-        <activity
-            android:name="com.google.android.location.settings.LocationHistorySettingsActivity"
-            android:theme="@android:style/Theme.Translucent.NoTitleBar"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.location.settings.LOCATION_HISTORY"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-            </intent-filter>
-        </activity>
-
         <service
             android:name="org.microg.gms.audit.AuditService"
             android:exported="true">
@@ -1484,58 +1118,6 @@
                 <action android:name="${basePackageName}.android.gms.common.service.START" />
             </intent-filter>
         </service>
-
-        <activity
-            android:name="org.microg.gms.mlkit.BarcodeScanningActivity"
-            android:exported="true"
-            android:process=":ui"
-            android:excludeFromRecents="true"
-            android:theme="@style/Theme.AppCompat.DayNight.NoActionBar">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.mlkit.ACTION_SCAN_BARCODE" />
-
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
-
-        <service
-            android:name="com.google.android.gms.maps.auth.ApiTokenService"
-            android:exported="true"/>
-
-        <service
-            android:name="org.microg.gms.findmydevice.spot.management.ManagementService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.findmydevice.spot.service.management.START" />
-            </intent-filter>
-        </service>
-
-        <service
-            android:name="org.microg.gms.findmydevice.spot.locationreporting.LocationReportService"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="${basePackageName}.android.gms.findmydevice.spot.service.locationreport.START" />
-            </intent-filter>
-        </service>
-
-        <service
-            android:name="org.microg.gms.findmydevice.AlarmRingService"
-            android:exported="false"
-            android:foregroundServiceType="mediaPlayback" />
-
-        <service
-            android:name="org.microg.gms.findmydevice.gcm.GcmReceiverService"
-            android:exported="false"
-            android:process=":persistent"/>
-
-        <receiver
-            android:name="org.microg.gms.findmydevice.gcm.GcmReceiver"
-            android:exported="false"
-            android:process=":persistent">
-            <intent-filter>
-                <action android:name="${basePackageName}.gms.gcm.MESSAGE_RECEIVE" />
-            </intent-filter>
-        </receiver>
 
         <service
             android:name="org.microg.gms.auth.gcm.GcmReceiverService"
@@ -1576,10 +1158,6 @@
                 <action android:name="${basePackageName}.android.contextmanager.service.ContextManagerService.START" />
                 <action android:name="com.google.android.gms.accounts.ACCOUNT_SERVICE" />
                 <action android:name="${basePackageName}.android.gms.accounts.ACCOUNT_SERVICE" />
-                <action android:name="${basePackageName}.android.gms.ads.identifier.service.EVENT_ATTESTATION" />
-                <action android:name="${basePackageName}.android.gms.ads.service.CACHE" />
-                <action android:name="${basePackageName}.android.gms.ads.service.CONSENT_LOOKUP" />
-                <action android:name="${basePackageName}.android.gms.ads.service.HTTP" />
                 <action android:name="${basePackageName}.android.gms.appstate.service.START" />
                 <action android:name="${basePackageName}.android.gms.appusage.service.START" />
                 <action android:name="${basePackageName}.android.gms.asterism.service.START" />
@@ -1617,19 +1195,6 @@
                 <action android:name="${basePackageName}.android.gms.deviceconnection.service.START" />
                 <action android:name="${basePackageName}.android.gms.enterprise.loader.service.START" />
                 <action android:name="${basePackageName}.android.gms.facs.internal.service.START" />
-                <action android:name="${basePackageName}.android.gms.fido.credentialstore.internal_service.START" />
-                <action android:name="${basePackageName}.android.gms.fido.fido2.regular.START" />
-                <action android:name="${basePackageName}.android.gms.fido.fido2.zeroparty.START" />
-                <action android:name="${basePackageName}.android.gms.fido.sourcedevice.service.START" />
-                <action android:name="${basePackageName}.android.gms.fido.targetdevice.internal_service.START" />
-                <action android:name="${basePackageName}.android.gms.fido.u2f.privileged.START" />
-                <action android:name="${basePackageName}.android.gms.fido.u2f.thirdparty.START" />
-                <action android:name="${basePackageName}.android.gms.fido.u2f.zeroparty.START" />
-                <action android:name="${basePackageName}.android.gms.fitness.BleApi" />
-                <action android:name="${basePackageName}.android.gms.fitness.GoalsApi" />
-                <action android:name="${basePackageName}.android.gms.fitness.GoogleFitnessService.START" />
-                <action android:name="${basePackageName}.android.gms.fitness.InternalApi" />
-                <action android:name="${basePackageName}.android.gms.fitness.SensorsApi" />
                 <action android:name="${basePackageName}.android.gms.fonts.service.START" />
                 <action android:name="${basePackageName}.android.gms.freighter.service.START" />
                 <action android:name="${basePackageName}.android.gms.growth.service.START" />
@@ -1645,19 +1210,10 @@
                 <action android:name="${basePackageName}.android.gms.learning.predictor.START" />
                 <action android:name="${basePackageName}.android.gms.learning.trainer.START" />
                 <action android:name="${basePackageName}.android.gms.learning.training.background.START" />
-                <action android:name="${basePackageName}.android.gms.locationsharing.api.START" />
-                <action android:name="${basePackageName}.android.gms.locationsharingreporter.service.START" />
                 <action android:name="${basePackageName}.android.gms.lockbox.service.START" />
                 <action android:name="${basePackageName}.android.gms.matchstick.lighter.service.START" />
                 <action android:name="${basePackageName}.android.gms.mdm.services.DeviceManagerApiService.START" />
                 <action android:name="${basePackageName}.android.gms.mdns.service.START" />
-                <action android:name="${basePackageName}.android.gms.nearby.bootstrap.service.NearbyBootstrapService.START" />
-                <action android:name="${basePackageName}.android.gms.nearby.connection.service.START" />
-                <action android:name="${basePackageName}.android.gms.nearby.fastpair.START" />
-                <action android:name="${basePackageName}.android.gms.nearby.messages.service.NearbyMessagesService.START" />
-                <action android:name="${basePackageName}.android.gms.nearby.sharing.service.NearbySharingService.START" />
-                <action android:name="${basePackageName}.android.gms.nearby.sharing.START_SERVICE" />
-                <action android:name="${basePackageName}.android.gms.nearby.exposurenotification.START" />
                 <action android:name="${basePackageName}.android.gms.notifications.service.START" />
                 <action android:name="${basePackageName}.android.gms.ocr.service.internal.START" />
                 <action android:name="${basePackageName}.android.gms.ocr.service.START" />
@@ -1684,7 +1240,6 @@
                 <action android:name="${basePackageName}.android.gms.smartdevice.postsetup.PostSetupService.START" />
                 <action android:name="${basePackageName}.android.gms.smartdevice.setup.accounts.AccountsService.START" />
                 <action android:name="${basePackageName}.android.gms.smartdevice.wifi.START_WIFI_HELPER_SERVICE" />
-                <action android:name="${basePackageName}.android.gms.social.location.activity.service.START" />
                 <action android:name="${basePackageName}.android.gms.statementservice.EXECUTE" />
                 <action android:name="${basePackageName}.android.gms.stats.ACTION_UPLOAD_DROPBOX_ENTRIES" />
                 <action android:name="${basePackageName}.android.gms.speech.service.START" />
@@ -1704,23 +1259,17 @@
                 <action android:name="${basePackageName}.android.gms.update.START_SERVICE" />
                 <action android:name="${basePackageName}.android.gms.update.START_SINGLE_USER_API_SERVICE" />
                 <action android:name="${basePackageName}.android.gms.update.START_TV_API_SERVICE" />
-                <action android:name="${basePackageName}.android.gms.userlocation.service.START" />
                 <action android:name="${basePackageName}.android.gms.vehicle.cabin.service.START" />
                 <action android:name="${basePackageName}.android.gms.vehicle.climate.service.START" />
                 <action android:name="${basePackageName}.android.gms.vehicle.info.service.START" />
                 <action android:name="${basePackageName}.android.gms.walletp2p.service.firstparty.BIND" />
                 <action android:name="${basePackageName}.android.gms.walletp2p.service.zeroparty.BIND" />
-                <action android:name="${basePackageName}.android.gms.wearable.BIND" />
-                <action android:name="${basePackageName}.android.gms.wearable.DATA_CHANGED" />
-                <action android:name="${basePackageName}.android.gms.wearable.NODE_CHANGED" />
                 <action android:name="${basePackageName}.android.mdd.service.START" />
                 <action android:name="${basePackageName}.android.mdh.service.START" />
                 <action android:name="${basePackageName}.android.mdh.service.listener.START" />
                 <action android:name="${basePackageName}.android.mobstore.service.START" />
 
-                <action
-                    android:name="${basePackageName}.android.gms.wearable.BIND_LISTENER"
-                    tools:ignore="WearableBindListener" />
+
             </intent-filter>
         </service>
 

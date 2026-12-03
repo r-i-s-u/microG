@@ -20,12 +20,6 @@
     <string name="about_version_str">Inguqulo %1$s</string>
     <string name="about_default_license">Yonke imalume igcinwe.</string>
     <string name="prefcat_setup">Ususa</string>
-    <string name="self_check_title">Ukuzihlola</string>
-    <string name="self_check_desc">Hlola ukuthi uhlelo lolu lungiswe ngendlela efanele ukuze lusebenzise i-microG.</string>
-    <string name="self_check_cat_permissions">Imvume inikeziwe</string>
-    <string name="self_check_name_permission">Imvume ku-%1$s:</string>
-    <string name="self_check_name_permission_interact_across_profiles">Imvume yokusebenzisana ne-work profile:</string>
-    <string name="self_check_resolution_permission">Thinta lapha ukuze unikwe imvume. Ukunganiiki imvume kungaholela ekutheni izinhlelo zisebenze ngendlela engalungile.</string>
     <string name="about_root_title">i-microG UI Demo</string>
     <string name="about_root_summary">Isifinyezo</string>
     <string name="about_root_version">Inguqulo v0.1.0</string>

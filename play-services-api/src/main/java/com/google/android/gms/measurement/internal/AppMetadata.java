@@ -45,14 +45,10 @@ public class AppMetadata extends AutoSafeParcelable {
     public long instantiationTime;
     @Field(15)
     public int appType;
-    @Field(value = 16, defaultValue = "true")
-    public boolean adIdReportingEnabled = true;
     @Field(value = 17, defaultValue = "true")
     public boolean ssaidCollectionEnabled = true;
     @Field(18)
     public boolean deferredAnalyticsCollection;
-    @Field(19)
-    public String admobAppId;
     @Field(21)
     @Nullable
     public Boolean allowAdPersonalization;

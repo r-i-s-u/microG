@@ -4,21 +4,6 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <PreferenceCategory
-        android:layout="@layout/preference_material_category_small"
-        app:allowDividerAbove="false"
-        app:title="@string/prefcat_gcm_registers">
-
-        <SwitchPreferenceCompat
-            android:defaultValue="false"
-            android:key="gcm_confirm_new_apps"
-            android:layout="@layout/preference_material_single"
-            android:persistent="false"
-            android:summary="@string/pref_gcm_confirm_new_apps_summary"
-            android:title="@string/pref_gcm_confirm_new_apps_title"
-            app:iconSpaceReserved="false" />
-    </PreferenceCategory>
-
-    <PreferenceCategory
         android:key="prefcat_networks"
         android:layout="@layout/preference_material_category"
         android:title="@string/prefcat_push_networks_title"

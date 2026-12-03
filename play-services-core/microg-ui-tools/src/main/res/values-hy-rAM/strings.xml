@@ -20,12 +20,6 @@
     <string name="about_version_str">Տարբերակ %1$s</string>
     <string name="about_default_license">Բոլոր իրավունքները պահպանված են:</string>
     <string name="prefcat_setup">Կարգավորում</string>
-    <string name="self_check_title">Ինքնաստուգում</string>
-    <string name="self_check_desc">Ստուգեք՝ արդյոք համակարգը ճիշտ է կարգավորված microG-ն օգտագործելու համար:</string>
-    <string name="self_check_cat_permissions">Տրված թույլտվություններ</string>
-    <string name="self_check_name_permission">Թույլտվություն %1$s-ին՝</string>
-    <string name="self_check_name_permission_interact_across_profiles">Թույլտվություն աշխատանքային պրոֆիլի հետ փոխազդելու համար՝</string>
-    <string name="self_check_resolution_permission">Հպեք այստեղ՝ թույլտվությունը տրամադրելու համար: Թույլտվության բացակայությունը կարող է հանգեցնել հավելվածների ոչ ճիշտ աշխատանքի:</string>
     <string name="about_root_title">microG UI Դեմո</string>
     <string name="about_root_summary">Ամփոփում</string>
     <string name="about_root_version">Տարբերակ v0.1.0</string>

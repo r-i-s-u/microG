@@ -283,10 +283,6 @@
     <string name="pref_vending_split_install_switch">On-demand na pag-install ng component</string>
     <string name="pref_vending_licensing_split_install_summary">Payagan ang mga app na mag-download at mag-install ng mga karagdagang component</string>
     <string name="pref_workprofile_create_account">Payagan ang pag-setup ng account sa trabaho</string>
-    <string name="barcode_scanner_brand">Na-scan ng microG sa ngalan ng %1$s</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="camera_permission_dialog_message">Kailangan i-access ng mga serbisyo ng microG ang camera ng iyong device para mag-scan ng code para sa %1$s.\n\nUpang paganahin, pakibigay ang pahintulot ng camera sa mga serbisyo ng microG sa Mga Setting.</string>
-    <string name="camera_permission_dialog_title">Kinakailangan ang pahintulot ng Camera</string>
     <string name="pref_workprofile_disclaimer">Responsibilidad mong tiyakin na ang iyong paggamit ng microG ay naaayon sa mga patakaran ng korporasyon. Ibinibigay ang microG sa batayan ng pinakamahusay na pagsisikap at hindi magagarantiya na kumilos nang eksakto tulad ng inaasahan.</string>
     <string name="pref_workprofile_intro">Kapag nagse-set up ng profile sa trabaho para sa iyong lugar ng pag-trabaho o institusyong pang-edukasyon, maaaring subukan ng setup na kumonekta sa Google para i-enable ang pag-download mga app sa profile na iyan.</string>
     <string name="credentials_assisted_choose_account_error_tips">Abnormalidad ng account</string>

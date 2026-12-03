@@ -41,15 +41,6 @@
     <string name="perm_provision_description">Дазволіць прыкладанню настраіваць сэрвісы microG без ўмяшання карыстальніка</string>
     <string name="service_name_checkin">Рэгістрацыя прылады</string>
     <string name="service_name_mcs">Воблачныя паведамленні</string>
-    <string name="service_name_snet">Google SafetyNet</string>
-    <string name="games_title">Google Play Гульні</string>
-    <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> хоча выкарыстоўваць Play Гульні</string>
-    <string name="games_info_content">Каб выкарыстоўваць магчымасці Play Гульні, трэба ўсталяваць прыкладанне Google Play Гульні. Прыкладанне можа працаваць і без яго, але магчымыя праблемы у яго рабоце.</string>
-    <string name="pick_place_title">Вылучыце месца</string>
-    <string name="pick_place_desc">Сродак выбару месца часова недаступны.</string>
-    <string name="place_picker_select_title">Выберыце гэта месцазнаходжанне</string>
-    <string name="place_picker_nearby_places">Бліжэйшыя месцы</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG: Адсутнічае дазвол для <xliff:g example="have full network acccess">%1$s</xliff:g></string>
     <string name="network_type_mobile">Мабільная сетка</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -57,31 +48,12 @@
     <string name="network_type_other">Іншыя сеткі</string>
     <!-- Self check -->
 
-    <string name="self_check_cat_fake_sig">Падтрымка падмены подпісу</string>
-    <string name="self_check_cat_gms_packages">Устаноўленыя пакеты</string>
-    <string name="self_check_cat_system">Сістэма</string>
-    <string name="self_check_name_fake_sig_perm">Сістэма падтрымлівае падмену подпісу:</string>
-    <string name="self_check_resolution_fake_sig_perm">Ваша прашыўка не мае натыўнай падтрымкі падмены подпісу. Вы можаце выкарыстаць Xposed або іншыя метады, каб актываваць падмену подпісу. Калі ласка, азнаёмцеся з дакументацыяй, якая прашыўка падтрымлівае падмену подпісу і як выкарыстоўваць microG ў прашыўцы, якая не падтрымлівае.</string>
-    <string name="self_check_name_perm_granted">Сістэма дазваляе падмену подпісу:</string>
-    <string name="self_check_resolution_perm_granted">Ваша прашыўка падтрымлівае падмену подпісу, але патрабуе дадатковых дзеянняў для яе актывацыі. Калі ласка, азнаёмцеся з дакументацыяй, дзе апісана што трэба зрабіць.</string>
-    <string name="self_check_name_system_spoofs">Сістэма падмяняе подпісы:</string>
-    <string name="self_check_resolution_system_spoofs">Калі ласка, азнаёмцеся з дакументацыяй, дзе апісана што трэба зрабіць.</string>
-    <string name="self_check_pkg_gms">Play Services (GmsCore)</string>
-    <string name="self_check_pkg_vending">Play Store (Phonesky)</string>
-    <string name="self_check_pkg_gsf">Services Framework (GSF)</string>
-    <string name="self_check_name_app_installed"><xliff:g example="F-Droid">%1$s</xliff:g> усталяваны: </string>
-    <string name="self_check_resolution_app_installed">Усталюйце прыкладанне <xliff:g example="F-Droid">%1$s</xliff:g> або сумяшчальнае. Калі ласка, азнаёмцеся з дакументацыяй, дзе апісана якія прыкладанні сумяшчальныя.</string>
-    <string name="self_check_name_correct_sig"><xliff:g example="F-Droid">%1$s</xliff:g> мае правільны подпіс: </string>
-    <string name="self_check_resolution_correct_sig">Альбо усталяваны <xliff:g example="F-Droid">%1$s</xliff:g> не сумяшчальны, альбо падмена подпісу не актыўная для яго. Калі ласка, азнаёмцеся з дакументацыяй, дзе апісана якія прыкладанні або прашыўкі сумяшчальныя.</string>
-    <string name="self_check_name_battery_optimizations">Аптымізацыя энергаспажывання адключаная:</string>
-    <string name="self_check_resolution_battery_optimizations">Націсніце тут, каб дазволіць прыкладанням працаваць у фоне. Без гэтага некаторыя праграмы могуць працаваць са збоямі.</string>
     <!-- Settings strings -->
 
     <string name="prefcat_about">Аб праграме</string>
     <string name="prefcat_components">Кампоненты</string>
     <string name="prefcat_configuration">Канфігурацыя</string>
     <string name="prefcat_google_services">Google сэрвісы</string>
-    <string name="prefcat_location_service">Служба вызначэння месцазнаходжання</string>
     <string name="prefcat_services">Сэрвісы</string>
     <string name="prefcat_test">Тэст</string>
     <string name="cond_gcm_bat_title">Актыўная аптымізацыя энергаспажывання</string>
@@ -109,8 +81,6 @@
     <string name="pref_gcm_heartbeat_summary">"Інтэрвал у секундах, для выкарыстання сервераў Google. Павелічэнне гэтага ліку скароціць спажыванне батарэі, але можа прывесці да затрымак push-паведамленняў.\nСастарэла, будзе зменена ў наступным рэлізе."</string>
     <string name="pref_gcm_apps_title">Прыкладанні, якія выкарыстоўваюць воблачны абмен паведамленнямі</string>
     <string name="pref_gcm_apps_summary">Спіс прыкладанняў, якія прывязаныя да воблачнага абмену паведамленнямі.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Пацверджваць новыя прыкладанні</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Пытаць дазвол перад прывязкай новых прыкладанняў для атрымання push-паведамленняў</string>
     <string name="pref_gcm_ping_interval">Інтэрвал праверкі: <xliff:g example="10 минут">%1$s</xliff:g></string>
     <string name="pref_about_title">Аб сэрвісах microG</string>
     <string name="pref_about_summary">Інфармацыя аб версіі і выкарыстоўваныя бібліятэкі</string>
@@ -138,18 +108,11 @@
     <string name="prefcat_push_apps_registered_title">Зарэгістраваныя прыкладанні</string>
     <string name="prefcat_push_apps_unregistered_title">Незарэгістраваныя прыкладанні</string>
     <string name="prefcat_push_networks_title">Сеткі для прыёму push-паведамленняў</string>
-    <string name="safetynet_intro">Google SafetyNet гэта сістэма сертыфікацыі прылады, якая гарантуе, што прылада карэктна абаронена і сумяшчальна з Android CTS. Пэўныя праграмы выкарыстоўваюць SafetyNet з меркаванняў бяспекі або ў якасці папярэдняй сістэмы абароны ад узлому.\n\nmicroG GmsCore змяшчае свабодную рэалізацыю SafetyNet, але афіцыйны сервер патрабуе, каб запыты былі падпісаны з дапамогай прапрыетарнай сістэмы DroidGuard.</string>
-    <string name="safetynet_enable_switch">Дазволіць праверку статусу прылады</string>
-    <string name="pref_safetynet_test_title">Праверка атэстацыі SafetyNet</string>
-    <string name="pref_recaptcha_test_title">Тэст ReCAPTCHA</string>
     <string name="pref_test_summary_passed">Усе праверкі пройдзены</string>
     <string name="pref_test_summary_failed">: %s</string>
     <string name="pref_test_summary_warn">Папярэджанне: %s</string>
     <string name="pref_test_summary_running">Выкананне…</string>
-    <string name="pref_droidguard_operation_mode">Рэжым работы</string>
-    <string name="prefcat_safetynet_apps_title">Прыкладанні якія выкарыстоўваюць SafetyNet</string>
     <string name="menu_clear_recent_requests">Ачысціць нядаўнія запыты</string>
-    <string name="safetynet_last_run_at">Апошняе выкарыстанне: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="profile_name_native">Прылада</string>
     <string name="profile_name_real">Рэальны</string>
     <string name="profile_name_user">Карыстальніцкі: %s</string>
@@ -160,46 +123,17 @@
     <string name="pref_device_registration_import_custom_profile_summary">Імпартаваць карыстальніцкі профіль прылады з файла</string>
     <string name="pref_device_registration_select_profile_title">Абраць профіль</string>
     <string name="pref_device_registration_device_profile_category">Профіль прылады</string>
-    <string name="pref_safetynet_recent_copy_json">Скапіяваць дадзеныя JSON JWS</string>
-    <string name="pref_safetynet_recent_advice">Парада</string>
-    <string name="pref_safetynet_recent_eval_type">Метад праверкі</string>
-    <string name="pref_safetynet_recent_response_status">Статус адказу</string>
-    <string name="pref_safetynet_recent_cat_response">Дадзеныя адказу</string>
-    <string name="pref_safetynet_recent_cat_request">Дадзеныя запыту</string>
-    <string name="pref_safetynet_recent_nonce">Аднаразовы код (Hex)</string>
-    <string name="pref_safetynet_recent_request_time">Час запыту</string>
-    <string name="pref_safetynet_recent_request_type">Тып запыту</string>
-    <string name="pref_safetynet_recent_cat_basic">Асноўныя дадзеныя</string>
-    <string name="pref_safetynet_recent_token">Токен</string>
     <string name="pref_auth_include_android_id_title">Адпраўка інфармацыі аб прыладзе</string>
-    <string name="pref_recaptcha_enterprise_test_title">Тэст ReCAPTCHA Enterprise</string>
-    <string name="pref_droidguard_unsupported_summary">Запуск DroidGuard не падтрымліваюцца на гэтай прыладзе. Сэрвісы SafetyNet могуць не працаваць.</string>
-    <string name="pref_safetynet_recent_recaptcha_summary">ReCaptcha: %s</string>
-    <string name="pref_safetynet_recent_recaptcha_enterprise_summary">ReCaptcha Enterprise: %s</string>
-    <string name="pref_safetynet_recent_copied">Скапіявана ў буфер абмену!</string>
-    <string name="pref_safetynet_test_cts_failed">Тэст CTS не пройдзены</string>
-    <string name="pref_safetynet_test_integrity_failed">Праверка цэласнасці правалена</string>
-    <string name="pref_safetynet_test_no_result">Няма выніку</string>
     <string name="push_notifications_summary_off">ВЫКЛ</string>
     <string name="push_notifications_summary_automatic">УКЛ / Аўтаматычна: %s</string>
     <string name="push_notifications_summary_manual">УКЛ / Уручную: %s</string>
     <string name="push_notifications_summary_values_seconds">%s секунд</string>
     <string name="push_notifications_summary_values_minutes">%s хвілін</string>
-    <string name="pref_vending_summary_licensing_off">Апрацоўка ліцэнзій Выкл.</string>
-    <string name="pref_vending_summary_licensing_on">Апрацоўка ліцэнзій Укл.</string>
-    <string name="pref_vending_license_enable_summary">Некаторыя прыкладанні патрабуюць пацверджання таго, што вы набылі іх у Google Play. Па запыце прыкладання microG можа загрузіць пацверджанне пакупкі ад Google. Калі адключана або ўліковы запіс Google не дададзены, запыты на праверку ліцэнзіі ігнаруюцца.</string>
     <string name="signin_confirm_title">Дазволіць <xliff:g example="F-Droid">%1$s</xliff:g> увайсці ў акаўнт</string>
     <string name="feedback_disabled">Адпраўка водгукаў у цяперашні час немагчымая</string>
     <string name="signin_picker_subtitle">каб працягнуць у <xliff:g example="F-Droid">%1$s</xliff:g></string>
     <string name="signin_subtext_sharing">Каб працягнуць, microG падзеліцца вашым імем, адрасам электроннай пошты, і выявай профіля вашага акаўнта Google з <xliff:g example="F-Droid">%1$s</xliff:g>.</string>
     <string name="pref_auth_include_android_id_summary">Калі адключана, запыты аўтэнтыфікацыі не будуць прывязаны да рэгістрацыі прылады, што дазваляе неаўтарызаваным прыладам ўваходзіць у ва ўліковы запіс, але гэта можа прывесці да непрадбачаных наступстваў.</string>
-    <string name="pref_safetynet_recent_uses">Нядаўнія выкарыстання</string>
-    <string name="pref_safetynet_recent_attestation_summary">Атэстацыя: %s</string>
-    <string name="pref_safetynet_test_integrity_cts_passed">Тэсты цэласнасці і CTS пройдзены</string>
-    <string name="pref_safetynet_test_not_completed">Яшчэ не завершаны</string>
-    <string name="pref_safetynet_test_invalid_json">Няверны JSON</string>
-    <string name="pref_vending_licensing_enable_switch">Апрацоўваць ліцэнзіі</string>
-    <string name="service_name_vending">Сэрвісы Play Store</string>
     <string name="signin_picker_title">Выберыце ўліковы запіс</string>
     <string name="signin_picker_add_account_label">Дадаць іншы акаўнт</string>
     <string name="signin_confirm_button_text">Дазволіць і падзяліцца</string>
@@ -224,12 +158,6 @@
     <string name="prefcat_accounts_current_accounts_title">Акаўнты</string>
     <string name="pref_accounts_summary">Даданне і кіраванне ўліковымі запісамі Google</string>
     <string name="prefcat_accounts_settings_title">Налады</string>
-    <string name="pref_vending_billing_note_experimental">Гэтая функцыя эксперыментальная і можа прывесці да страты грошай.</string>
-    <string name="pref_vending_licensing_category">Ліцэнзаванне Google Play</string>
-    <string name="pref_vending_billing_category">Плацяжы Google Play</string>
-    <string name="pref_vending_billing_enable_summary">Калі ўключана, некаторыя прыкладанні змогуць здзяйсняць пакупкі ці падпіскі праз службу Google Play Billing.</string>
-    <string name="pref_vending_billing_enable_switch">Апрацоўваць плацяжы</string>
-    <string name="pref_vending_billing_note_licensing">Некаторым прыкладанням можа спатрэбіцца, каб вы ўключылі праверку ліцэнзіі для праверкі вашых плацяжоў.</string>
     <string name="credentials_assisted_confirmation_header">Уваход у сістэму</string>
     <string name="credentials_assisted_continue_as_user_button_label">Працягнуць як %1$s</string>
     <string name="credentials_assisted_signin_consent_header">Увайсці як %1$s</string>
@@ -243,8 +171,4 @@
     <string name="credentials_assisted_signin_consent">Калі працягнеце, Google прадаставіць %1$s ваша імя, адрас электроннай пошты і фатаграфію профіля. Азнаёмцеся з палітыкай прыватнасці і з умовамі выкарыстання %1$s.</string>
     <string name="auth_package_override_request_title">Дазволіць <b><xliff:g example="F-Droid">%1$s</xliff:g></b> прывілеяваны доступ да <xliff:g example="account@example.com">%2$s</xliff:g>\?</string>
     <string name="auth_package_override_request_message"><b><xliff:g example="F-Droid">%1$s</xliff:g></b> спрабуе атрымаць доступ да ўліковага запісу пад выглядам <b><xliff:g example="F-Droid">%2$s</xliff:g> ад <xliff:g example="F-Droid Inc.">%3$s</xliff:g></b>. Гэта дасць прывілеяваны доступ да вашага ўліковага запісу.</string>
-    <string name="pref_vending_licensing_purchase_free_apps_switch">Аўтаматычна дабаўляць бясплатныя прыкладанні ў бібліятэку</string>
-    <string name="pref_vending_licensing_purchase_free_apps_summary">Бясплатныя прыкладанні могуць правяраць, ці загружаліся яны з Google Play. Аўтаматычнае даданне бясплатных дадаткаў у бібліятэку вашага акаўнта дазваляе заўсёды праходзіць праверку для ўсіх даступных вам бясплатных прыкладанняў.</string>
-    <string name="pref_vending_split_install_switch">Уключыць спампоўванне пэўных функцый прыкладання па патрабаванні.</string>
-    <string name="pref_vending_licensing_split_install_summary">Выкарыстоўваючы падзеленую ўстаноўку, прыкладанне будзе спампоўваць пэўныя модулі функцый у залежнасці ад бягучага выкарыстання.</string>
 </resources>

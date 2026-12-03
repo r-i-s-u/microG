@@ -25,7 +25,6 @@ import org.microg.gms.auth.AuthConstants
 import org.microg.gms.auth.signin.SignInConfigurationService
 import org.microg.gms.common.GmsService
 import org.microg.gms.common.PackageUtils
-import org.microg.gms.games.GamesConfigurationService
 import org.microg.gms.utils.warnOnTransactionIssues
 
 private const val TAG = "SignInService"
@@ -66,11 +65,7 @@ class SignInServiceImpl(val context: Context, override val lifecycle: Lifecycle,
         Log.d(TAG, "signIn($request)")
         runCatching {
             lifecycleScope.launchWhenStarted {
-                val defaultAccount = if (scopes.any { it.scopeUri.contains(Scopes.GAMES) }) {
-                    GamesConfigurationService.getDefaultAccount(context, packageName)
-                } else {
-                    SignInConfigurationService.getDefaultAccount(context, packageName)
-                }
+                val defaultAccount = SignInConfigurationService.getDefaultAccount(context, packageName)
                 val accountManager = AccountManager.get(context)
                 val account = request?.request?.account?.let { if (it.name == AuthConstants.DEFAULT_ACCOUNT) defaultAccount else it }
                 val result = if (account == null || !accountManager.getAccountsByType(account.type).contains(account)){

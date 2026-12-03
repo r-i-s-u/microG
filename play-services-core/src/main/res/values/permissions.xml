@@ -21,10 +21,6 @@
 
     <string name="permission_service_android_label">Android services</string>
     <string name="permission_service_android_description">Allows app to access Android services through any associated Google account.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
-    <string name="permission_service_adsense_description">Allows app to access AdSense through any associated Google account.</string>
-    <string name="permission_service_adwords_label">AdWords</string>
-    <string name="permission_service_adwords_description">Allows app to access AdWords through any associated Google account.</string>
     <string name="permission_service_ah_label">Google App Engine</string>
     <string name="permission_service_ah_description">Allows app to access Google App Engine through any associated Google account.</string>
     <string name="permission_service_blogger_label">Blogger</string>
@@ -97,9 +93,6 @@
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">Manage your Ad Exchange buyer account configuration</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">View your Ad Exchange data</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">View and manage your Ad Exchange data</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">View and manage your AdSense host data and associated accounts</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">View your AdSense data</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">View and manage your AdSense data</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">View your Google Analytics data</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">View and manage your Google Analytics data</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Access to the Google Play Android Developer</string>
@@ -127,19 +120,10 @@
     <string name="permission_scope_www.googleapis.com_auth_devstorage.read_only">View your data in Google Cloud Storage</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.read_write">Manage your data in Google Cloud Storage</string>
     <string name="permission_scope_www.googleapis.com_auth_dfareporting">View and manage DoubleClick for Advertisers reports</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.appdata">Allows access to the Application Data folder</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.apps.readonly">View your Google Drive apps</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.file">View and manage Google Drive files that you have opened or created with this app</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.install">Special scope used to let users approve installation of an app</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.metadata.readonly">View metadata for files and documents in your Google Drive</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.readonly">View the files and documents in your Google Drive</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.scripts">Modify your Google Apps Script scripts\' behavior</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive">View and manage the files and documents in your Google Drive</string>
     <string name="permission_scope_www.googleapis.com_auth_freebase.readonly">view your Freebase account</string>
     <string name="permission_scope_www.googleapis.com_auth_freebase">Sign in to Freebase with your account</string>
     <string name="permission_scope_www.googleapis.com_auth_fusiontables">Manage your Fusion Tables</string>
     <string name="permission_scope_www.googleapis.com_auth_fusiontables.readonly">View your Fusion Tables</string>
-    <string name="permission_scope_www.googleapis.com_auth_games">Scope for accessing data from Google Play Games.</string>
     <string name="permission_scope_www.googleapis.com_auth_gan">Manage your GAN data</string>
     <string name="permission_scope_www.googleapis.com_auth_gan.readonly">View your GAN data</string>
     <string name="permission_scope_www.googleapis.com_auth_gcm_for_chrome">CloudMessaging for chrome</string>
@@ -151,9 +135,6 @@
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">Manage your city-level location and location history</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.best">Manage your best-available location</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">Manage your city-level location</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">View and manage your Google Maps Engine data</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">View your Google Maps Engine data</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">View and manage your Google Maps for mobile experience</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">Manage your Orkut activity</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">View your Orkut data</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">Know your name, basic info, and list of people you\'re connected to on Google+</string>

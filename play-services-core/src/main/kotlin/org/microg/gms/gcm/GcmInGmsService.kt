@@ -232,9 +232,8 @@ class GcmInGmsService : LifecycleService() {
 class GcmRegistrationReceiver : WakefulBroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         val shouldReceiveTwoStepVerification = AuthPrefs.shouldReceiveTwoStepVerification(context)
-        val allowedFindDevicesRequest = AuthPrefs.allowedFindDevices(context)
-        if (!shouldReceiveTwoStepVerification && !allowedFindDevicesRequest) {
-            Log.d(TAG, "GcmRegistrationReceiver onReceive: <Two-Step> Switch not allowed & <Find-Device> Switch not allowed")
+        if (!shouldReceiveTwoStepVerification) {
+            Log.d(TAG, "GcmRegistrationReceiver onReceive: <Two-Step> Switch not allowed")
             return
         }
         Log.d(TAG, "GcmRegistrationReceiver onReceive: action: ${intent.action}")

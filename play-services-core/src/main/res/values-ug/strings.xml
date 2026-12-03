@@ -43,44 +43,20 @@
     <string name="perm_car_fuel_label">ماشىنا يېقىلغۇ سەۋىيەسى</string>
     <string name="service_name_checkin">Google ئۈسكۈنە تىزىملىتىش</string>
     <string name="service_name_mcs">بۇلۇت ئۇچۇرلىشىش</string>
-    <string name="service_name_snet">Google SafetyNet</string>
-    <string name="service_name_vending">Play دۇكان مۇلازىمىتى</string>
-    <string name="games_title">Google Play ئويۇنى</string>
     <string name="perm_car_fuel_description">ماشىنىڭىزنىڭ يېقىلغۇ سەۋىيەسىنىڭ ئۇچۇرىنى زىيارەت قىلىدۇ</string>
-    <string name="games_info_content">Play ئويۇنىنى ئىشلىتىشتە Google Play ئەپنى ئورنىتىش زۆرۈر. ئەپ Play ئويۇنى ئورنىتىلمىسىمۇ داۋاملىق ئىجرا قىلىنىشى مۇمكىن، ئەمما كۈتۈلمىگەن مەسىلە كۆرۈلۈشى مۇمكىن.</string>
     <string name="perm_car_mileage_label">ماشىنا مۇساپىسى</string>
     <string name="perm_car_mileage_description">ماشىنىڭىزنىڭ مۇساپە ئۇچۇرىنى زىيارەت قىلىدۇ</string>
     <string name="perm_car_vendor_extension_label">ماشىنا سودىگىرىنىڭ قانىلى</string>
     <string name="perm_car_vendor_extension_description">ماشىنىنىڭ مۇئەييەن ئۇچۇرىنى ئالماشتۇرۇشتا ماشىنىڭىزنىڭ ساتقۇچى سودىگىرىنىڭ قانىلىنى زىيارەت قىلىدۇ</string>
-    <string name="pick_place_title">ئورۇن تاللىنىدۇ</string>
-    <string name="pick_place_desc">ئورۇن تاللىغۇچنى ئىشلەتكىلى بولمايدۇ.</string>
-    <string name="self_check_cat_fake_sig">ئىمزا نىقابلاشنى قوللاش</string>
-    <string name="self_check_cat_gms_packages">ئورنىتىلغان بوغچا</string>
-    <string name="self_check_cat_system">سىستېما</string>
-    <string name="place_picker_select_title">بۇ ئورۇننى تاللاڭ</string>
-    <string name="place_picker_nearby_places">ئەتراپتىكى جاي</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="network_type_mobile">كۆچمە تور</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">كەزمە</string>
     <string name="network_type_other">باشقا تور</string>
-    <string name="self_check_name_fake_sig_perm">سىستېما ئىمزا نىقابلاشنى قوللايدۇ:</string>
-    <string name="self_check_resolution_fake_sig_perm">سىزنىڭ ROM ڭىز ئىمزا نىقابلاشنى قوللىمايدۇ. سىز Xposed ياكى ئىمزا نىقابلاشنى قوللايدىغان سىستېمىنى ئىشلەتسىڭىز بولىدۇ. قوللانمىنى تەكشۈرۈپ قايسى ROM نىڭ ئىمزا نىقابلاشنى قوللايدىغانلىقىنى تەكشۈرۈپ ھەمدە قوللىمايدىغان ROM دا microG ئىشلىتىشنى ئۆگىنىڭ.</string>
-    <string name="self_check_name_perm_granted">سىستېما ئىمزا نىقابلاش ئىجازىتىنى بەردى:</string>
-    <string name="self_check_name_system_spoofs">سىستېما ئىمزانى نىقابلايدۇ:</string>
-    <string name="self_check_resolution_system_spoofs">قايسى قەدەم باسقۇچنىڭ زۆرۈرلۈكىنى قوللانمىدىن تەكشۈرۈڭ.</string>
-    <string name="self_check_pkg_gms">microG مۇلازىمىتى</string>
-    <string name="self_check_resolution_perm_granted">بۇ سىستېمىڭىزنىڭ ئىمزا نىقابلاشنى قوللاش مۇمكىنچىلىكىنىڭ كۈچلۈكلۈكىنى بىلدۈرىدۇ ئەمما يەنىمۇ ئىلگىرىلىگەن ھالدا مەشغۇلات قىلىپ ئاكتىپلاش كېرەك. قايسى قەدەم باسقۇچلارنىڭ زۆرۈرلۈكىنى قوللانمىدىن تەكشۈرۈڭ.</string>
-    <string name="self_check_pkg_vending">microG بۆلىكى/ Play دۇكىنى</string>
-    <string name="self_check_pkg_gsf">microG مۇلازىمەت قۇرۇلمىسى</string>
-    <string name="self_check_name_battery_optimizations">توكدان ئەلالاشتۇرۇشقا پەرۋا قىلمىدى:</string>
-    <string name="self_check_resolution_battery_optimizations">بۇ جاي چېكىلسە توكدان ئەلالاشتۇرۇشنى چەكلەيدۇ. بۇنداق قىلمىغاندا ئەپ قىلمىشىدا مەسىلە كۆرۈلۈشى مۇمكىن.</string>
     <string name="pref_auth_strip_device_name_summary">قوزغىتىلغاندا، سالاھىيەت دەلىللەش ئىلتىماسى ئۈسكۈنە ئىسمىنى ئۆز ئىچىگە ئالمايدۇ، سالاھىيىتى دەلىللەنمىگەن ئۈسكۈنىدە تىزىمغا كىرىشكە يول قويۇشى مۇمكىن، ئەمما ئويلىشىلمىغان ئاقىۋەت كېلىپ چىقىشى مۇمكىن.</string>
     <string name="prefcat_about">ھەققىدە</string>
     <string name="prefcat_components">بۆلەك</string>
     <string name="prefcat_configuration">سەپلىمە</string>
     <string name="prefcat_google_services">Google مۇلازىمىتى</string>
-    <string name="prefcat_location_service">ئورۇن مۇلازىمىتى</string>
     <string name="prefcat_services">مۇلازىمەت</string>
     <string name="prefcat_test">سىناق</string>
     <string name="cond_gcm_bat_title">توكدان ئەلالاشتۇرۇش قوزغىتىلدى</string>
@@ -114,8 +90,6 @@
     <string name="pref_about_summary">نەشر ئۇچۇرى ۋە ئىشلەتكەن ئامبارلار</string>
     <string name="gcm_app_error_unregistering">تىزىملىتىشنى بىكار قىلغاندا خاتالىق كۆرۈلدى</string>
     <string name="pref_gcm_apps_summary">نۆۋەتتە بۇلۇت ئۇچۇرلىشىشقا تىزىملاتقان ئەپ تىزىمى.</string>
-    <string name="pref_gcm_confirm_new_apps_title">يېڭى ئەپنى جەزملەش</string>
-    <string name="pref_gcm_confirm_new_apps_summary">يېڭى ئەپ يەتكۈزۈش ئۇقتۇرۇشىنى تىزىملىتىشتىن ئىلگىرى سورايدۇ</string>
     <string name="pref_about_title">microG مۇلازىمىتى ھەققىدە</string>
     <string name="gcm_app_not_installed_anymore">ئۆچۈرۈلگەن</string>
     <string name="gcm_unregister_app">تىزىملىتىشنى بىكار قىل</string>
@@ -134,18 +108,10 @@
     <string name="prefcat_push_apps_title">يەتكۈزۈش ئۇقتۇرۇشى ئىشلىتىدىغان ئەپ</string>
     <string name="prefcat_push_apps_registered_title">تىزىملاتقان ئەپ</string>
     <string name="prefcat_push_apps_unregistered_title">تىزىملاتمىغان ئەپ</string>
-    <string name="safetynet_intro">Google SafetyNet ئۈسكۈنە گۇۋاھنامە سىستېمىسى، ئۈسكۈنىنىڭ مۇۋاپىق بىخەتەرلىككە ئىگە ئىكەنلىكى ۋە Android CTS بىلەن ماسلىشىشىغا كاپالەتلىك قىلىدۇ. بەزى ئەپلەر بىخەتەرلىك سەۋەبىدىن ياكى ئۆزگەرتىشنىڭ ئالدىنى ئېلىش ئالدىنقى شەرتى بىلەن SafetyNet نى ئىشلىتىدۇ.\n\nmicroG GmsCore دا SafetyNet نىڭ ئەركىن ئەمەلىيلىشىشى جايلاشتۇرۇلغان، ئەمما رەسمىي مۇلازىمېتىر SafetyNet ئۆزىنىڭ مەخسۇس DroidGuard سىستېما ئىمزاسىنى ئىشلىتىشنى تەلەپ قىلىدۇ.</string>
-    <string name="safetynet_enable_switch">ئۈسكۈنە دەلىللەشكە يول قويىدۇ</string>
-    <string name="pref_safetynet_test_title">SafetyNet دەلىللەشنى سىنايدۇ</string>
-    <string name="pref_recaptcha_test_title">ReCAPTCHA نى سىنايدۇ</string>
-    <string name="pref_recaptcha_enterprise_test_title">ReCAPTCHA Enterprise نى سىنايدۇ</string>
     <string name="pref_test_summary_passed">بارلىق سىناقتىن ئۆتتى</string>
     <string name="pref_test_summary_failed">مەغلۇپ بولدى: %s</string>
     <string name="pref_test_summary_warn">ئاگاھلاندۇرۇش: %s</string>
     <string name="pref_test_summary_running">ئىجرا قىلىنىۋاتىدۇ…</string>
-    <string name="pref_droidguard_operation_mode">مەشغۇلات ھالىتى</string>
-    <string name="prefcat_safetynet_apps_title">SafetyNet ئىشلىتىدىغان ئەپ</string>
-    <string name="pref_droidguard_unsupported_summary">بۇ ئۈسكۈنە DroidGuard ئىجرا قىلىشنى قوللىمايدۇ. SafetyNet مۇلازىمىتى نورمالسىز بولۇشى مۇمكىن.</string>
     <string name="menu_clear_recent_requests">يېقىنقى ئىلتىماسنى تازىلايدۇ</string>
     <string name="profile_name_native">يەرلىك</string>
     <string name="profile_name_real">ھەقىقىي</string>
@@ -157,75 +123,18 @@
     <string name="profile_name_system">سىستېما: %s</string>
     <string name="pref_device_registration_import_custom_profile_title">ئىختىيارى سەپلىمە ھۆججەت ئەكىرىدۇ</string>
     <string name="pref_device_registration_device_profile_category">ئۈسكۈنە سەپلىمىسى</string>
-    <string name="pref_safetynet_recent_uses">يېقىندا ئىشلەتكىنى</string>
-    <string name="pref_safetynet_recent_attestation_summary">ئىسپات: %s</string>
-    <string name="pref_safetynet_recent_recaptcha_summary">ReCaptcha: %s</string>
-    <string name="pref_safetynet_recent_copy_json">JSON JWS سانلىق مەلۇماتىنى كۆچۈرىدۇ</string>
-    <string name="pref_safetynet_recent_advice">تەۋسىيە</string>
-    <string name="pref_safetynet_recent_eval_type">باھالاش تۈرى</string>
-    <string name="pref_safetynet_recent_response_status">ئىنكاس ھالىتى</string>
-    <string name="pref_safetynet_recent_recaptcha_enterprise_summary">ReCaptcha Enterprise: %s</string>
-    <string name="pref_safetynet_recent_cat_response">ئىنكاس سانلىق مەلۇماتى</string>
-    <string name="pref_safetynet_recent_cat_request">سانلىق مەلۇمات ئىلتىماسى</string>
-    <string name="pref_safetynet_recent_nonce">بىر قېتىم (ئون ئالتىلىك سىستېما)</string>
-    <string name="pref_safetynet_test_integrity_cts_passed">مۇكەممەللىك ۋە CTS تەكشۈرۈشىدىن ئۆتتى</string>
-    <string name="pref_safetynet_test_cts_failed">CTS تەكشۈرۈشىدىن ئۆتەلمىدى</string>
-    <string name="pref_safetynet_test_integrity_failed">مۇكەممەللىك تەكشۈرۈشى مەغلۇپ بولدى</string>
-    <string name="pref_safetynet_recent_request_time">ئىلتىماس ۋاقتى</string>
-    <string name="pref_safetynet_test_not_completed">تېخى تاماملانمىدى</string>
-    <string name="pref_safetynet_recent_request_type">ئىلتىماس تۈرى</string>
-    <string name="pref_safetynet_recent_cat_basic">ئاساسىي سانلىق مەلۇمات</string>
-    <string name="pref_safetynet_recent_token">پەرمان تاختا</string>
-    <string name="pref_safetynet_recent_copied">چاپلاش تاختىسىغا كۆچۈرۈلدى!</string>
-    <string name="pref_safetynet_test_no_result">نەتىجە يوق</string>
-    <string name="pref_safetynet_test_invalid_json">ئىناۋەتسىز JSON</string>
     <string name="push_notifications_summary_off">تاقاق</string>
     <string name="push_notifications_summary_automatic">ئوچۇق/ئاپتوماتىك: %s</string>
     <string name="push_notifications_summary_manual">ئوچۇق/قولدا: %s</string>
     <string name="push_notifications_summary_values_seconds">%s سېكۇنت</string>
     <string name="push_notifications_summary_values_minutes">%s مىنۇت</string>
-    <string name="pref_vending_summary_licensing_off">ئىجازەت دەلىللەش تاقاق</string>
-    <string name="pref_vending_summary_licensing_on">ئىجازەت دەلىللەش ئوچۇق</string>
-    <string name="pref_vending_licensing_category">Google Play ئىجازىتى</string>
-    <string name="pref_vending_license_enable_summary">بەزى ئەپلەر سىزنىڭ Google Play دە سېتىۋالغانلىقىڭىزنى دەلىللەشنى تەلەپ قىلىدۇ. ئەپ تەلەپ قىلغاندا microG سېتىۋالغانلىق ئىسپاتىنى Google دىن چۈشۈرەلەيدۇ. ئەگەر بۇ تەڭشەك چەكلەنسە ياكى ئەگەر Google ھېساباتى قوشۇلمىغان بولسا، ئىجازەتنامە دەلىللەشنىڭ تەلىپىگە سەل قارىلىدۇ.</string>
-    <string name="pref_vending_licensing_enable_switch">ئىجازەتنامە تەكشۈرۈش ئىلتىماس جاۋابى</string>
-    <string name="pref_vending_licensing_purchase_free_apps_switch">ھەقسىز ئەپنى ئامبارغا ئۆزلۈكىدىن قوشىدۇ</string>
-    <string name="pref_vending_licensing_purchase_free_apps_summary">ھەقسىز ئەپ ئۇلارنىڭ ئىلگىرى Google Play دىن چۈشۈرۈلگەن ياكى چۈشۈرۈلمىگەنلىكىنى تەكشۈرۈشى مۇمكىن. ھەقسىز ئەپنى ھېسابات ئامبىرىڭىزغا ئۆزلۈكىدىن قوشسا سىزنىڭ نۆۋەتتىكى ئىشلىتەلەيدىغان ھەممە ھەقسىز ئەپلىرىڭىزنى ھەمىشە تەكشۈرۈشتىن ئۆتكۈزۈۋېتىدۇ.</string>
     <string name="feedback_disabled">نۆۋەتتە قايتۇرما ئىنكاسنى ئىشلەتكىلى بولمايدۇ</string>
     <string name="backup_disabled">نۆۋەتتە زاپاسلاش ئىقتىدارىنى ئىشلەتكىلى بولمايدۇ</string>
-    <string name="pref_vending_billing_category">Google Play ھېسابات سىستېمىسى</string>
-    <string name="pref_vending_billing_enable_switch">ھېسابات سىستېما ئىلتىماسىنى بىر تەرەپ قىلىدۇ</string>
-    <string name="pref_vending_billing_enable_summary">قوزغىتىلسا، بەزى ئەپلەر Google Play نىڭ ھېسابات سىستېما مۇلازىمىتى ئارقىلىق ئەپ ئىچىدە مال سېتىۋېلىشنى تاماملاپ ياكى مۇشتەرى بولۇشنى باشلىيالايدۇ.</string>
-    <string name="pref_vending_billing_note_experimental">بۇ ئىقتىدار تەجرىبە خاراكتېرلىك، پۇلنىڭ يوقىلىپ كېتىشىنى كەلتۈرۈپ چىقىرىشى مۇمكىن. ئاگاھلاندۇرۇلدىڭىز.</string>
-    <string name="pref_vending_billing_note_licensing">بەزى ئەپلەر مال سېتىۋېلىشنى دەلىللەش ئۈچۈن سىزدىن گۇۋاھنامە دەلىللەشنى قوزغىتىشنى تەلەپ قىلىشى مۇمكىن.</string>
-    <string name="pref_vending_asset_delivery_category">Google Play مۈلۈك يەتكۈزۈش</string>
-    <string name="pref_vending_asset_delivery_switch">ئېھتىياجغا ئاساسەن مۈلۈك يەتكۈزۈشنى قوزغىتىدۇ</string>
-    <string name="pref_vending_asset_delivery_summary">Play مۈلۈك يەتكۈزۈش ئارقىلىق ئەپ ئىلتىماس يوللىغاندا نورمىدىن ئارتۇق مۈلۈكنى چۈشۈرىدۇ</string>
-    <string name="pref_vending_asset_device_sync_summary">Play مۈلۈك يەتكۈزۈش ئارقىلىق ئەپ ئىلتىماس يوللىغاندا نۆۋەتتە ئىشلىتىلىۋاتقان ئۈسكۈنىنىڭ ئۇچۇرى ئاساسىدا نورمىدىن ئارتۇق مۈلۈكنى چۈشۈرىدۇ.</string>
-    <string name="pref_vending_asset_device_sync_switch">ئۈسكۈنە ئۇچۇرىنى قەدەمداشلاشنى قوزغىتىدۇ</string>
     <string name="credentials_assisted_cancel">ۋاز كەچ</string>
     <string name="credentials_assisted_continue">داۋاملاشتۇر</string>
     <string name="credentials_assisted_confirmation_header">تىزىمغا كىرىۋاتىدۇ</string>
     <string name="credentials_assisted_continue_as_user_button_label">%1$s سۈپىتىدە داۋاملاشتۇرىدۇ</string>
     <string name="credentials_assisted_sign_back_title">Google ئارقىلىق %1$s‎ غا قايتا تىزىمغا كىرىدۇ</string>
-    <string name="games_achievement_list_title">ئۇتۇق</string>
-    <string name="games_achievements_empty_text">بۇ ئويۇننىڭ ئۇتۇقى يوق</string>
-    <string name="games_api_access_denied">بۇ ئۈسكۈنىدە ئويۇن API نى زىيارەت قىلالايدىغان ھېسابات يوق</string>
-    <string name="games_achievement_locked_content_description">قۇلۇپلانغان</string>
-    <string name="games_achievement_unlocked_content_description">قۇلۇپ ئېچىلدى</string>
-    <string name="games_achievement_extra_text">%1$s XP</string>
-    <string name="games_leaderboard_empty_text">بۇ ئويۇندا شەرەپ تاختىسى يوق</string>
-    <string name="games_leaderboard_score_empty_text">ئادەمنىڭ ئىشەنگۈسى كەلمەيدۇ! بۇ ئويۇننىڭ ئاشكارا يۇقىرى نومۇرى يوق.</string>
-    <string name="games_leaderboard_list_title">دەرىجىسى</string>
-    <string name="games_leaderboards_score_label">نومۇرى: %1$s</string>
-    <string name="games_snapshot_empty_text">تېخى ھېچقانداق ئويۇن ساقلانمىغان</string>
-    <string name="games_snapshot_choose_btn_text">تاللا</string>
-    <string name="games_snapshot_delete_btn_text">ئۆچۈر</string>
-    <string name="games_delete_snapshot_dialog_title">ساقلانغان ئويۇننى ئۆچۈرىدۇ</string>
-    <string name="games_delete_snapshot_dialog_message">ساقلانغان بۇ ئويۇننى راستتىنلا ئۆچۈرەمسىز؟</string>
-    <string name="games_delete_snapshot_dialog_cancel">ۋاز كەچ</string>
-    <string name="games_delete_snapshot_error">ئۆچۈرەلمىدى، سەل تۇرۇپ قايتا سىناڭ</string>
-    <string name="games_delete_snapshot_dialog_ok">جەزملە</string>
     <string name="limited_services_app_name">Microg چەكلىك مۇلازىمىتى</string>
     <string name="gms_settings_name">Microg تەڭشىكى</string>
     <string name="gms_settings_summary">microG مۇلازىمىتى تەڭشىكى.</string>
@@ -246,14 +155,9 @@
     <string name="signin_picker_subtitle"><xliff:g example="F-Droid">%1$s</xliff:g> نى داۋاملاشتۇرۇشتا</string>
     <string name="signin_confirm_title">سىزنىڭ <xliff:g example="F-Droid">%1$s</xliff:g> قا تىزىمغا كىرىشىڭىزگە يول قويىدۇ</string>
     <string name="signin_subtext_sharing">داۋاملاشتۇرۇلسا، microG سىزنىڭ Google ھېساباتىڭىزنىڭ ئىسمى، ئېلخەت ئادرېسى ۋە تەرجىمىھال رەسىمىنى <xliff:g example="F-Droid">%1$s</xliff:g> غا ھەمبەھىرلەيدۇ.</string>
-    <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> Play ئويۇنىنى ئىشلەتمەكچى</string>
     <string name="lacking_permission_toast">microG مۇلازىمىتى: <xliff:g example="have full network acccess">%1$s</xliff:g> ئىجازىتى كەم</string>
     <string name="prefs_account_privacy">شەخسىي ئۇچۇر ۋە شەخسىيەت</string>
     <string name="prefs_account_security">تىزىمغا كىرىش ۋە بىخەتەرلىك</string>
-    <string name="self_check_name_app_installed"><xliff:g example="F-Droid">%1$s</xliff:g> ئورنىتىلدى:</string>
-    <string name="self_check_resolution_app_installed"><xliff:g example="F-Droid">%1$s</xliff:g> ئەپ ياكى ماسلىشىدىغاندىن بىرنى ئورنىتىڭ. قايسى ئەپنىڭ ماس كېلىدىغانلىقىنى قوللانمىدىن تەكشۈرۈڭ.</string>
-    <string name="self_check_name_correct_sig"><xliff:g example="F-Droid">%1$s</xliff:g> دا توغرا ئىمزا بار:</string>
-    <string name="self_check_resolution_correct_sig">ئورنىتىلغان <xliff:g example="F-Droid">%1$s</xliff:g> ماسلاشمايدۇ ياكى ئىمزا نىقابلاشنى قوزغاتمىدىڭىز. قايسى ئەپ ۋە ROM نىڭ ماسلىشىدىغانلىقىنى قوللانمىدىن تەكشۈرۈڭ.</string>
     <string name="checkin_last_registration">ئاخىرقى تىزىملاتقان ۋاقىت: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_gcm_ping_interval">Ping ئارىلىقى: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="gcm_last_message_at">ئاخىرقى ئۇچۇر: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -262,7 +166,6 @@
     <string name="gcm_messages_counter">ئۇچۇر: <xliff:g example="123">%1$d</xliff:g> (<xliff:g example="12345">%2$d</xliff:g> بايت)</string>
     <string name="gcm_network_state_connected">باغلانغان ۋاقتى: <xliff:g example="2 hours ago">%1$s</xliff:g></string>
     <string name="gcm_allow_app_popup"><xliff:g example="F-Droid">%1$s</xliff:g> نىڭ يەتكۈزۈش ئۇقتۇرۇشى تىزىملىتىشىغا يول قويامدۇ؟</string>
-    <string name="safetynet_last_run_at">ئاخىرقى ئىشلەتكەن ۋاقتى: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="credentials_assisted_signin_consent_header">%1$s سۈپىتىدە تىزىمغا كىرىۋاتىدۇ</string>
     <string name="credentials_assisted_signin_consent">داۋاملاشتۇرۇلسا، Google ئىسىم، ئېلخەت ئادرېسى ۋە تەرجىمىھال رەسىمىنى %1$s غا ھەمبەھىرلەيدۇ. %1$s نىڭ شەخسىيەت تۈزۈمى ۋە مۇلازىمەت ماددىلىرىنى كۆرۈڭ.</string>
     <string name="credentials_assisted_signin_description">سىز Google ھېساباتىڭىزدا Google ئارقىلىق تىزىمغا كىرىش ئىقتىدارىنى باشقۇرالايدۇ.</string>
@@ -271,19 +174,8 @@
     <string name="credentials_assisted_signin_button_text_long">Google ئارقىلىق تىزىمغا كىرىڭ</string>
     <string name="limited_services_dialog_information">سىز microG چەكلىك مۇلازىمەت نەشرىنى ئىشلىتىۋاتىسىز. ئادەتتىكى microG مۇلازىمىتى بىلەن ئوخشىمايدىغىنى، مەزكۇر نەشرى پەقەت microG ئامبىرىنى ئىشلىتىدىغان ئەپكىلا ماس كېلىدۇ، Google Play دىكى ئەپكە ئەمەس. كۆپىنچە ئەپلەر بۇ مۇلازىمەتلەرگە پەرۋا قىلمايدىغانلىقىنى بىلدۈرىدۇ.</string>
     <string name="limited_services_dialog_information_ack">چۈشەندىم</string>
-    <string name="pref_vending_split_install_switch">ئېھتىياجغا قاراپ بۆلەك ئورنىتىش</string>
-    <string name="camera_permission_dialog_button">جەزملە</string>
-    <string name="pref_workprofile_create_account">خىزمەت ھېساباتىنى تەڭشەشكە يول قويىدۇ</string>
-    <string name="pref_vending_licensing_split_install_summary">ئەپنىڭ قوشۇمچە بۆلەكنى چۈشۈرۈپ ۋە ئورنىتىشىغا يول قويىدۇ</string>
-    <string name="barcode_scanner_brand">«%1$s» غا ۋاكالىتەن microG تارىغان</string>
-    <string name="pref_workprofile_disclaimer">microG نى ئىشلىتىش شىركىتىڭىزنىڭ تۈزۈمىگە ئۇيغۇن بولۇشىنى جەزملەش سىزنىڭ مەسئۇلىيىتىڭىز. microG ئەڭ زور تىرىشچانلىق كۆرسىتىپ تەمىنلەنگەن، پۈتۈنلەي كۆڭۈلدىكىدەك ئىجرا قىلىنىشىغا كاپالەتلىك قىلمايدۇ.</string>
-    <string name="service_name_work_profile">خىزمەت تەرجىمىھالى</string>
-    <string name="pref_workprofile_intro">خىزمە ئورنىڭىز ياكى مائارىپ ئورۇنلىرىغا خىزمەت تەرجىمىھالى تەڭشىگەندە، تەڭشەش پىروگراممىسى Google غا باغلىنىپ تەرجىمىھالغا كېرەكلىك ئەپلەرنى چۈشۈرۈشنى سىنىشى مۇمكىن.</string>
-    <string name="pref_vending_feature_delivery">Google Play ئىقتىدار يەتكۈزۈش</string>
     <string name="credentials_assisted_choose_account_error_tips">ھېسابات نورمالسىزلىقى</string>
     <string name="credentials_assisted_signin_add_account">ھېسابات قوش</string>
-    <string name="camera_permission_dialog_title">كامېرا ئىجازىتى زۆرۈر</string>
-    <string name="camera_permission_dialog_message">microG مۇلازىمىتى %1$s نىڭ كودىنى تاراش ئۈچۈن ئۈسكۈنىڭىزنىڭ كامېراسىنى زىيارەت قىلىشقا ئېھتىياجلىق.\n\nقوزغىتىشتا، تەڭشەكتىن microG غا كامېرا زىيارەت ئىجازىتى بېرىڭ.</string>
     <string name="auth_action_reauth_notification_title">ھېسابات مەشغۇلاتى زۆرۈر</string>
     <string name="pref_auth_two_step_verification_title">ئىككى قەدەملىك دەلىللەش ئۇچۇرىنى قويۇل قىلىدۇ</string>
     <string name="pref_auth_two_step_verification_summary">قوزغىتىلغاندا، ئۈسكۈنە Google (بۇلۇت ئۇچۇرلىشىش زۆرۈر) دىن ئىككى قەدەملىك دەلىللەش ئۇقتۇرۇشىنى تاپشۇرۇۋالالايدۇ.</string>
@@ -296,44 +188,6 @@
     <string name="pref_change_default_game_player_summary">كۆڭۈلدىكى ئويۇن ھېساباتىنى ئۆزگەرتىپ ۋە ئويۇنغا ئاساسەن ھېساباتنى ئۆزگەرتىدۇ.</string>
     <string name="pref_delete_game_account_data">Play ئويۇن سانلىق مەلۇماتىنى ئۆچۈر</string>
     <string name="pref_delete_game_account_data_summary">Play ئويۇن ھېساباتى ۋە بارلىق سانلىق مەلۇمات شۇنداقلا ئايرىم ئويۇن سانلىق مەلۇماتىنى ئۆچۈرىدۇ.</string>
-    <string name="games_state_description_signed_out">تىزىمدىن چىقتى</string>
-    <string name="games_state_description_delete">ئۆچۈر</string>
-    <string name="games_change_button_text">ئۆزگەرت</string>
-    <string name="games_change_default_account_section_title">ئويۇننىڭ كۆڭۈلدىكى ھېساباتىنى ئۆزگەرتىدۇ</string>
-    <string name="games_change_default_account_description">كۆڭۈلدىكى ھېساب: %1$s</string>
-    <string name="games_change_default_account_explanation">بۇ ھېسابات ئويۇنغا ئۆزلۈكىدىن تىزىمغا كىرىش ۋە ئويۇن ئىلگىرىلىشى ۋە تەڭشىكىنى ساقلاشقا ئىشلىتىلىدۇ. كۆڭۈلدىكى ھېسابات ئۆزگەرتىلسە ياكى تىزىمدىن چىقسا سىز ئوينىغان ئويۇننىڭ ئىلگىرىلىشى ۋە تەڭشىكى ئەسلىگە قايتۇرۇلۇشى مۇمكىن.</string>
-    <string name="games_change_per_game_title">ھېسابنى ئويۇن بويىچە ئۆزگەرت</string>
-    <string name="games_change_per_game_description">تاللانغان ئويۇننىڭ ھېسابى ئۆزگەرتىلسە ياكى تىزىمدىن چىقسا ئويۇن ئىلگىرىلىشى ۋە تەڭشىكى ئەسلىگە قايتۇرۇلۇشى مۇمكىن.</string>
-    <string name="games_change_default_account_for_all_games_dialog_title">يېڭى كۆڭۈلدىكى ھېسابقا بىر تاللانما تاللىنىدۇ</string>
-    <string name="games_change_default_account_for_all_games_dialog_description">نۆۋەتتىكى كۆڭۈلدىكى ھېساب: %1$s</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_title">پەقەت يېڭى ئويۇننىڭ كۆڭۈلدىكى ھېسابىنىلا ئۆزگەرتىدۇ</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_description">سىز ئوينىغان ئويۇننىڭ ئىلگىرىلىشى ۋە تەڭشىكىنى يەنىلا كۆرەلەيسىز. ئەمما ئىلگىرىلىشىڭىز ئەسلى ھېسابات بىلەن يېڭى ھېسابات ئارىسىدا ئايرىم-ئايرىم ساقلىنىدۇ.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_title">ھەممە ئويۇننىڭ كۆڭۈلدىكى ھېسابىنى ئۆزگەرتىدۇ</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_description">سىز ئوينىغان ئويۇننىڭ ئىلگىرىلىشى ۋە تەڭشىكىنى زىيارەت قىلىشتىن مەھرۇم قېلىشىڭىز مۇمكىن. ئۆزگەرتىشىڭىزنى قوللىنىش ئۈچۈن سىستېما ئويۇننى قايتا قوزغىتىدۇ.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_title">ھەممە ئويۇندىن تىزىمدىن چىقىدۇ</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_description">سىز ئوينىغان ئويۇننىڭ ئىلگىرىلىشى ۋە تەڭشىكىنى زىيارەت قىلىشتىن مەھرۇم قېلىشىڭىز مۇمكىن. ئۆزگەرتىشىڭىزنى قوللىنىش ئۈچۈن سىستېما ئويۇننى قايتا قوزغىتىدۇ.</string>
-    <string name="games_change_per_game_dialog_title">بۇ ئويۇنغا بىر تاللانما تاللىنىدۇ</string>
-    <string name="games_change_per_game_dialog_description">ئويۇننىڭ ھېسابى ئۆزگەرتىلسە ياكى تىزىمدىن چىقسا ئويۇن ئىلگىرىلىشى ۋە تەڭشىكى ئەسلىگە قايتۇرۇلۇشى مۇمكىن</string>
-    <string name="games_change_per_game_dialog_option_use_player">%1$s ئىشلەت</string>
-    <string name="games_change_per_game_dialog_option_use_player_snackbar_success_message">بۇ ئويۇنغا %1$s دەپ كىرىسىز</string>
-    <string name="games_change_per_game_dialog_option_sign_out">تىزىمدىن چىق</string>
-    <string name="games_change_per_game_dialog_option_sign_out_snackbar_success_message">ھازىر بۇ ئويۇندىن چىقتىڭىز</string>
-    <string name="games_change_sign_out_of_all_games_snackbar_success_message">ھازىر ھەممە ئويۇندىن چىقتىڭىز</string>
-    <string name="games_change_default_account_for_all_games_snackbar_success_message">سىز ھەممە ئويۇنغا %1$s دەپ تىزىمغا كىرىسىز</string>
-    <string name="games_change_default_account_for_new_games_snackbar_success_message">سىز يېڭى ئويۇنغا %1$s دەپ تىزىمغا كىرىسىز</string>
-    <string name="games_account_display_content">نۆۋەتتىكى ھېساب: %1$s</string>
-    <string name="games_delete_profile_header">Play ئويۇن ھېسابى ۋە ھەممە سانلىق مەلۇماتنى ئۆچۈر</string>
-    <string name="games_delete_profile_explanation">سىزنىڭ Google Play ئويۇن ھېسابىڭىز، تەجرىبە قىممىتى ۋە بارلىق تەرجىمىھال سانلىق مەلۇماتىڭىزنى مەڭگۈلۈك ئۆچۈرىدۇ. بۇ مەشغۇلات يەنە سىز ئوينىغان ئويۇندىكى نومۇر، ئىلگىرىلەش (ساقلانغان ئويۇن) ۋە تەڭشەكنىمۇ ئۆچۈرۈشى مۇمكىن.</string>
-    <string name="games_delete_profile_button">مەڭگۈلۈك ئۆچۈر</string>
-    <string name="games_delete_game_data_header">ئايرىم ئويۇن سانلىق مەلۇماتىنى ئۆچۈر</string>
-    <string name="games_delete_game_data_explanation">سىز Google Play ئويۇنىدا ئوينىغان ئايرىم ئويۇن سانلىق مەلۇماتىنى مەڭگۈلۈك ئۆچۈرەلەيسىز. بۇ مەشغۇلات سىز تاللىغان ئويۇننىڭ ئويۇن نومۇرى، ئىلگىرىلىشى (ساقلانغان ئويۇن) ۋە تەڭشەكنى قوشۇپ بىللە ئۆچۈرىدۇ.</string>
-    <string name="games_delete_profile_dialog_title">بۇ ھېسابنى راستتىنلا ئۆچۈرەمسىز؟</string>
-    <string name="games_delete_profile_explanation_with_gamer_name">سىزنىڭ Google Play ئويۇن ھېسابىڭىزدىكى<b>%1$s</b> (<b>%2$s</b>) ئاتلىق ھېسابتىكى تەجرىبە قىممىتى ۋە بارلىق تەرجىمىھال سانلىق مەلۇماتىڭىزنى مەڭگۈلۈك ئۆچۈرىدۇ. بۇ مەشغۇلات يەنە سىز ئوينىغان ئويۇندىكى نومۇر، ئىلگىرىلەش (ساقلانغان ئويۇن) ۋە تەڭشەكنىمۇ ئۆچۈرۈشى مۇمكىن.</string>
-    <string name="games_delete_profile_dialog_message">بۇ مەشغۇلاتتىن يېنىۋالغىلى بولمايدۇ.</string>
-    <string name="games_delete_profile_fail">تەرجىمىھالىڭىزنى ئۆچۈرەلمەيدۇ. سەل تۇرۇپ قايتا سىناڭ.</string>
-    <string name="games_delete_game_data_confirm_dialog_title">%1$s نىڭ سانلىق مەلۇماتىنى ئۆچۈر</string>
-    <string name="games_delete_game_data_confirm_dialog_message">سىزنىڭ %1$s سانلىق مەلۇماتىنى مەڭگۈلۈك ئۆچۈرگەندىن كېيىن، Google Play ئويۇندىكى ئويۇن نومۇرى، ئىلگىرىلىشى (ساقلانغان ئويۇن) ۋە ئويۇن تەڭشىكىنى چىقىرىۋېتىدۇ.</string>
-    <string name="games_popup_signin_welcome">خۇش كەلدىڭىز، %1$s</string>
     <string name="family_management_title">ئائىلە</string>
     <string name="family_management_retry">قايتا سىنا</string>
     <string name="family_management_load_error">مەزمۇننى يۈكلىيەلمىدى</string>
@@ -362,28 +216,8 @@
     <string name="family_management_invite_sent_date_format">تەكلىپنامە %s يوللاندى</string>
     <string name="family_management_invite_send">تەكلىپنامە يوللاندى</string>
     <string name="family_management_pwd_error">ئىم خاتا، قايتا كىرگۈزۈڭ</string>
-    <string name="pref_app_install_settings_title">ئەپ ئورناتقۇچ تەڭشىكى</string>
     <string name="pref_app_install_switch_title">ئەپ ئورنىتىشقا يول قويىدۇ</string>
     <string name="pref_app_install_other_apps_note">سالاھىيەت دەلىللەش باشقا مەنبەدىن تەمىنلەنگەن ئەپنى ئورنىتىشقا يول قويىدۇ.</string>
     <string name="pref_app_install_permission_instruction">ئورناتقان ئەپنىڭ ئادەتتىكىدەك ئىشلىشى ئۈچۈن، microG ھەمكارلاشقۇچىنىڭ باشقا مەنبەدىن چۈشۈرگەن ئەپنى ئورنىتىشىغا يول قويۇڭ.</string>
     <string name="prefcat_app_install_list_title">ئەپ ئورناتقۇچ ئىشلىتىدىغان ئەپ</string>
-    <string name="service_name_google_location_sharing">Google ئورۇن ھەمبەھىر</string>
-    <string name="location_sharing_description">بۇ ئۈسكۈنىدىكى Google ئەپ ۋە مۇلازىمەتنىڭ شۇئان ئورۇن ئۇچۇرىنى ھەمبەھىرلەشنى باشقۇرىدۇ</string>
-    <string name="location_sharing_learn_more">ئورۇن ھەمبەھىر ھەققىدىكى مول بىلىم</string>
-    <string name="location_sharing_switch_text">ئورۇن ھەمبەھىرنى ئىشلىتىدۇ</string>
-    <string name="location_sharing_turn_off_notify_hint">ئەگەر بۇ ئۈسكۈنىنىڭ ئورۇن ھەمبەھىرلەش ئىقتىدارى تاقالسا، سىز ئورۇن ئۇچۇرىنى ھەمبەھىرلىگەن كىشىگە ئۇقتۇرۇلمايدۇ.</string>
-    <string name="location_sharing_off_previous_hint">سىز ئۇنى قايتا ئاچمىغۇچە ئاخىرقى قېتىم ھەمبەھىرلىگەن ئورۇن ئۇچۇرىنىلا ئىشلەتكىلى بولىدۇ.</string>
-    <string name="location_sharing_disabled">بۇ ھېسابنىڭ ئورۇن ئۇچۇرىنى ھەمبەھىرلەش پائالىيىتى يوق</string>
-    <string name="location_sharing_turn_on_hint">سىز Google ئەپ ياكى مۇلازىمەتتىن ئورۇن ئۇچۇرىنى ھەمبەھىرلىگەندىن باشلاپ، بۇ جايدىن ئورۇن ھەمبەھىرلەشنى باشقۇرغىلى بولىدۇ.\n\nئورۇن ئۇچۇرىنى ھەمبەھىرلەشتە، Google خەرىتە ياكى ئائىلە ئۇلانمىسىغا يۆتكىلىڭ.</string>
-    <string name="location_sharing_turn_off_title">ئورۇن ھەمبەھىرنى تاقايدۇ</string>
-    <string name="location_sharing_turn_off_hint">سىز باشقا بىر ئۈسكۈنىڭىزدىن ئوخشاش بىر Google ھېسابىڭىز ياكى غەيرى Google ئەپتىن ئورنىڭىزنى ھەمبەھىرلەۋاتقان بولۇشىڭىز مۇمكىن. ئورۇن ھەمبەھىرلەشنى ئىشلىتىش ئېھتىمالى بار ھەر قانداق جايدىن ئورۇن ھەمبەھىرلەش تەڭشىكىنى تەكشۈرۈڭ.\n\nسىز ئورۇن ئۇچۇرىڭىزنى ھەمبەھىرلىگەن كىشى ئاخىرقى ھەمبەھىرلىگەن ئورۇن ئۇچۇرىڭىزنى كۆرەلەيدۇ.</string>
-    <string name="location_sharing_turn_off_cancel">ئوچۇق قالدۇر</string>
-    <string name="location_sharing_turn_off_confirm">تاقا</string>
-    <string name="location_sharing_confirm_dialog_title">ئورۇن ھەمبەھىرلەشنى قوزغىتىدۇ</string>
-    <string name="location_sharing_confirm_dialog_text">سىز ئورۇن ئۇچۇرىڭىزنى ھەمبەھىرلىگەن كىشىنىڭ كۆرەلەيدىغىنى:\n· ئات ۋە سۈرىتىڭىز\n· ھەتتا سىز Google مۇلازىمىتىنى ئىشلەتمىگەن تەقدىردىمۇ ئۈسكۈنىڭىزنىڭ يېقىنقى ئورنى\n· ئەگەر توكلىنىۋاتقان بولسا ئۈسكۈنىڭىز توكدانىنىڭ توكى \n· ئەگەر ئۇلار ئورۇن ھەمبەھىرلەش ئۇقتۇرۇشىنى قوشقان بولسا سىز يېتىپ كەلگەن ۋە ئايرىلغان ۋاقىت</string>
-    <string name="service_name_device_attestation">ئۈسكۈنە دەلىللەش</string>
-    <string name="prefcat_device_attestation_apps_title">ئۈسكۈنە دەلىللەشنى ئىشلىتىدىغان ئەپ</string>
-    <string name="pref_device_attestation_app_allow_requests_title">ئىلتىماسقا يول قوي</string>
-    <string name="pref_device_attestation_app_allow_requests_summary">ئەپنىڭ ئۈسكۈنە دەلىللەش ئىلتىماسىغا يول قويىدۇ</string>
-    <string name="pref_auth_allow_find_devices_title">Google ئۈسكۈنە ئىزدىگۈچكە ئىنكاس قايتۇرۇشقا يول قويىدۇ</string>
 </resources>

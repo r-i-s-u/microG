@@ -2,7 +2,6 @@
 <resources>
     <string name="permission_service_all_label">Tüm Google servisleri</string>
     <string name="permission_service_all_description">Uygulamanın, ilgili herhangi bir Google hesabı aracılığıyla tüm Google servislerine erişmesine izin verir.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
     <string name="permission_service_ah_label">Google App Engine</string>
     <string name="permission_service_blogger_label">Blogger</string>
     <string name="permission_service_blogger_description">Uygulamanın, ilgili herhangi bir Google hesabı aracılığıyla Blogger\'a erişmesine izin verir.</string>
@@ -27,9 +26,6 @@
     <string name="permission_service_groups2_description">Uygulamanın, ilgili herhangi bir Google hesabı aracılığıyla Google Gruplar\'a erişmesine izin verir.</string>
     <string name="permission_service_android_label">Android servisleri</string>
     <string name="permission_service_android_description">Uygulamanın, ilgili herhangi bir Google hesabı aracılığıyla Android servislerine erişmesine izin verir.</string>
-    <string name="permission_service_adsense_description">Uygulamanın, ilgili herhangi bir Google hesabı aracılığıyla AdSense\'e erişmesine izin verir.</string>
-    <string name="permission_service_adwords_label">AdWords</string>
-    <string name="permission_service_adwords_description">Uygulamanın, ilgili herhangi bir Google hesabı aracılığıyla AdWords\'e erişmesine izin verir.</string>
     <string name="permission_service_ah_description">Uygulamanın, ilgili herhangi bir Google hesabı aracılığıyla Google App Engine\'e erişmesine izin verir.</string>
     <string name="permission_service_ig_description">Uygulamanın, ilgili herhangi bir Google hesabı aracılığıyla iGoogle\'a erişmesine izin verir.</string>
     <string name="permission_service_jotspot_label">JotSpot</string>
@@ -78,9 +74,6 @@
     <string name="permission_service_speechpersonalization_description">Uygulamanın, ilgili herhangi bir Google hesabı aracılığıyla Kişiselleştirilmiş Konuşma Tanıma\'ya erişmesine izin verir.</string>
     <string name="permission_service_youtube_description">Uygulamanın, ilgili herhangi bir Google hesabı aracılığıyla YouTube\'a erişmesine izin verir.</string>
     <string name="permission_service_YouTubeUser_label">YouTube kullanıcı adları</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">AdSense barındırıcı verilerinizi ve ilişkili hesaplarınızı görüntüleyin ve yönetin</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">AdSense verilerinizi görüntüleyin</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">AdSense verilerinizi görüntüleyin ve yönetin</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Google Analytics verilerinizi görüntüleyin</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">Google Analytics verilerinizi görüntüleyin ve yönetin</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Google Play Android Geliştiricisine Erişim</string>
@@ -101,14 +94,7 @@
     <string name="permission_scope_www.googleapis.com_auth_devstorage.full_control">Google Bulut Depolama\'daki verilerinizi ve izinlerinizi yönetin</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.read_write">Google Bulut Depolama\'daki verilerinizi yönetme</string>
     <string name="permission_scope_www.googleapis.com_auth_dfareporting">DoubleClick for Advertisers raporlarını görüntüleme ve yönetme</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.appdata">Application Data klasörüne erişme izni</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.apps.readonly">Google Drive uygulamalarınızı görüntüleyin</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.file">Bu uygulamayla açtığınız veya oluşturduğunuz Google Drive dosyalarını görüntüleyin ve yönetin</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.metadata.readonly">Google Drive\'ınızdaki dosya ve dokümanlara ilişkin meta verileri görüntüleyin</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.readonly">Google Drive\'ınızdaki dosya ve belgeleri görüntüleyin</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive">Google Drive\'ınızdaki dosya ve belgeleri görüntüleyin ve yönetin</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.read_only">Verilerinizi Google Bulut Depolama\'da görüntüleyin</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.install">Kullanıcıların bir uygulamanın kurulumunu onaylamasına izin vermek için kullanılan özel kapsam</string>
     <string name="permission_scope_www.googleapis.com_auth_appengine.admin">App Engine yönetici erişimi.</string>
     <string name="permission_scope_www.googleapis.com_auth_apps.order.readonly">Genel okuma/yazma OAuth yetkisinin yanı sıra, müşterinin verisini getirirken yalnızca okuma OAuth yetkisini kullan.</string>
     <string name="permission_scope_www.googleapis.com_auth_bigquery.readonly">Google BigQuery\'deki verinizi görme</string>
@@ -124,9 +110,6 @@
     <string name="permission_scope_www.googleapis.com_auth_gmail.modify">Tüm yazma/okuma işlemleri fakat derhal, çöp kutusuna atmadan kalıcı silme işlemleri hariç.</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.best">Kullanılabilir en iyi konumunuzu ve konum geçmişinizi yönetme</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">Şehir seviyesindeki konumunuzu ve konum geçmişinizi yönetme</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Google Maps Engine verinizi görüntüleme ve yönetme</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Google Maps Engine verinizi görüntüleme</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Mobil deneyim için Google Haritalar\'ınızı görüntüleme ve yönetme</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">Orkut aktivitenizi yönetme</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">Orkut verinizi görme</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">Adınızı, temel bilginizi ve Google+\'daki bağlantılarınızı öğrenme</string>
@@ -150,8 +133,6 @@
     <string name="permission_scope_www.googleapis.com_auth_gan">GAN verinizi yönetme</string>
     <string name="permission_scope_www.googleapis.com_auth_gmail.readonly">Tüm kaynakları ve metaverilerini oku — yazma erişimi olmadan.</string>
     <string name="permission_scope_www.googleapis.com_auth_bigquery">Google BigQuery\'deki verinizi görme veya yönetme</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.scripts">Google Apps Script komutlarının davranışını değiştirme</string>
-    <string name="permission_scope_www.googleapis.com_auth_games">Google Play Oyunlar verinize erişme yetkisi.</string>
     <string name="permission_scope_www.googleapis.com_auth_tasks.readonly">Görevlerinizi görüntüleme</string>
     <string name="permission_scope_www.googleapis.com_auth_structuredcontent">Shopping Content API\'a okuma/yazma erişimi.</string>
     <string name="permission_scope_www.googleapis.com_auth_tracks">Google Maps Tracks API, Bu yetki, projenizin verisine okuma ve yazma erişimi sağlar.</string>

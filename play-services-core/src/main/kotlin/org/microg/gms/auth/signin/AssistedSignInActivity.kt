@@ -130,7 +130,6 @@ class AssistedSignInActivity : AppCompatActivity() {
             googleSignInAccount.photoUrl,
             null,
             googleSignInAccount.idToken,
-            null,
             null
         )
         setResult(RESULT_OK, Intent().apply {

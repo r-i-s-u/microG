@@ -41,10 +41,4 @@ object AuthPrefs {
         }
     }
 
-    @JvmStatic
-    fun allowedFindDevices(context: Context): Boolean {
-        return SettingsContract.getSettings(context, Auth.getContentUri(context), arrayOf(Auth.FIND_DEVICES)) { c ->
-            c.getInt(0) != 0
-        }
-    }
 }

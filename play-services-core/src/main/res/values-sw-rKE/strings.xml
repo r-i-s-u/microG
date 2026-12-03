@@ -67,27 +67,7 @@ Tafadhali sanidi nywila, PIN, au kufunga skrini kwa mchoro."</string>
     <string name="perm_car_vendor_extension_description">"Fikia njia ya muuzaji wa gari lako ili kubadilishana taarifa maalum za gari"</string>
     <string name="service_name_checkin">Usajili wa Kifaa</string>
     <string name="service_name_mcs">Ujumbe wa Wingu</string>
-    <string name="service_name_device_attestation">Uthibitisho wa Kifaa</string>
-    <string name="service_name_vending">Huduma za Play Store</string>
-    <string name="service_name_work_profile">Wasifu wa kazi</string>
-    <string name="games_title">Google Play Games</string>
-    <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> angependa kutumia Play Games</string>
-    <string name="games_info_content">Ili kutumia Play Games, inahitajika kusakinisha programu ya Google Play Games. Programu inaweza kuendelea bila Play Games, lakini inawezekana itafanye kazi isivyo kawaida.</string>
-    <string name="pick_place_title">Chagua mahali</string>
-    <string name="place_picker_select_title">Chagua eneo hili</string>
-    <string name="place_picker_nearby_places">Maeneo ya karibu</string>
     <!-- Self check -->
-    <string name="self_check_name_system_spoofs">System spoofs signature: </string>
-    <string name="self_check_resolution_system_spoofs">Tafadhali angalia nyaraka kuhusu hatua zinazoweza kuhitajika.</string>
-    <string name="self_check_pkg_gms">Huduma za microG</string>
-    <string name="self_check_pkg_vending">microG Companion / Play Store</string>
-    <string name="self_check_pkg_gsf">Mfumo wa Huduma wa microG</string>
-    <string name="self_check_name_app_installed"><xliff:g example="F-Droid">%1$s</xliff:g> imesakinishwa: </string>
-    <string name="self_check_resolution_app_installed">Sakinisha programu ya <xliff:g example="F-Droid">%1$s</xliff:g> au inayooana. Tafadhali angalia nyaraka ili kujua programu zipi zinaooana.</string>
-    <string name="self_check_name_correct_sig"><xliff:g example="F-Droid">%1$s</xliff:g> ina saini sahihi: </string>
-    <string name="self_check_resolution_correct_sig">Aidha <xliff:g example="F-Droid">%1$s</xliff:g> iliyosakinishwa haioani au ughushi wa saini haujawashwa kwake. Tafadhali angalia nyaraka ili kujua programu na ROM zipi zinaooana.</string>
-    <string name="self_check_name_battery_optimizations">Uboreshaji wa betri umeupuuzwa:</string>
-    <string name="self_check_resolution_battery_optimizations">Gusa hapa ili kuzima uboreshaji wa betri. Kutofanya hivyo kunaweza kusababisha programu kufanya kazi isivyo kawaida.</string>
     <!-- Settings strings -->
     <string name="cond_gcm_bat_summary">Uliwezesha Cloud Messaging lakini una maboresho ya betri ambayo yanatumika kwa Huduma za microG. Ili arifa za push zifike, unapaswa kupuuza maboresho ya betri.</string>
     <string name="prefs_account">Mapendeleo ya akaunti</string>
@@ -99,8 +79,6 @@ Tafadhali sanidi nywila, PIN, au kufunga skrini kwa mchoro."</string>
     <string name="pref_auth_strip_device_name_summary">Inapowezeshwa, maombi ya uthibitishaji hayatajumuisha jina la kifaa, jambo ambalo linaweza kuruhusu vifaa visivyoidhinishwa kuingia, lakini linaweza kuwa na matokeo yasiyotabirika.</string>
     <string name="pref_auth_two_step_verification_title">Pokea prompts za uthibitishaji wa hatua mbili</string>
     <string name="pref_auth_two_step_verification_summary">Inapowezeshwa, kifaa kinaweza kupokea prompts za uthibitishaji wa hatua mbili kutoka Google (Cloud Messaging inahitajika).</string>
-    <string name="pref_auth_allow_find_devices_title">Ruhusu kujibu Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Inapowezeshwa, kifaa kinaweza kujibu arifa za Find My Device kutoka Google (Cloud Messaging inahitajika).</string>
     <string name="pref_checkin_enable_summary">Inasajili kifaa chako kwenye huduma za Google na kutengeneza kitambulisho cha kipekee cha kifaa. microG huondoa sehemu za utambulisho isipokuwa jina la akaunti yako ya Google kutoka kwenye data ya usajili.</string>
     <string name="checkin_last_registration">Usajili wa mwisho: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_accounts_title">Akaunti</string>
@@ -157,69 +135,13 @@ Tafadhali sanidi nywila, PIN, au kufunga skrini kwa mchoro."</string>
     <string name="gcm_allow_app_popup">Ruhusu <xliff:g example="F-Droid">%1$s</xliff:g> kusajili arifa za push?</string>
     <string name="pref_push_app_allow_register_summary">Ruhusu programu kujisajili kwa arifa za push.</string>
     <string name="pref_push_app_wake_for_delivery_summary">Washa programu ikiwa iko nyuma ili kupokea ujumbe wa push unaoingia.</string>
-    <string name="safetynet_intro">Google SafetyNet ni mfumo wa uthibitishaji wa kifaa, unaohakikisha kuwa kifaa kimeimarishwa vyema na kinapatana na Android CTS. Baadhi ya programu hutumia SafetyNet kwa sababu za kiusalama au kama sharti la ulinzi dhidi ya uingiliaji.\n\nmicroG GmsCore ina utekelezaji wa bure wa SafetyNet, lakini seva rasmi inahitaji maombi ya SafetyNet yasainiwe kwa kutumia mfumo wa proprietary wa DroidGuard.</string>
-    <string name="safetynet_enable_switch">Ruhusu uthibitishaji wa kifaa</string>
-    <string name="pref_safetynet_test_title">Jaribu uthibitishaji wa SafetyNet</string>
-    <string name="pref_recaptcha_test_title">Jaribu ReCAPTCHA</string>
-    <string name="pref_recaptcha_enterprise_test_title">Jaribu ReCAPTCHA Enterprise</string>
     <string name="pref_test_summary_passed">Imepita majaribio yote</string>
     <string name="pref_test_summary_failed">Imeshindwa: %s</string>
     <string name="pref_test_summary_warn">Onyo: %s</string>
     <string name="pref_test_summary_running">Inatekeleza…</string>
-    <string name="pref_droidguard_unsupported_summary">Utekelezaji wa DroidGuard hauungwi mkono kwenye kifaa hiki. Huduma za SafetyNet zinaweza kutofanya kazi ipasavyo.</string>
-    <string name="prefcat_safetynet_apps_title">Programu zinazotumia SafetyNet</string>
-    <string name="prefcat_device_attestation_apps_title">Programu zinazotumia Uthibitishaji wa Kifaa</string>
-    <string name="pref_device_attestation_app_allow_requests_title">Ruhusu maombi</string>
-    <string name="pref_device_attestation_app_allow_requests_summary">Ruhusu programu kuomba uthibitisho wa kifaa</string>
     <string name="menu_clear_recent_requests">Futa maombi ya hivi karibuni</string>
-    <string name="safetynet_last_run_at">Matumizi ya mwisho: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
-    <string name="pref_safetynet_recent_uses">Matumizi ya hivi karibuni</string>
-    <string name="pref_safetynet_recent_attestation_summary">Uthibitisho: %s</string>
-    <string name="pref_safetynet_recent_recaptcha_summary">ReCaptcha: %s</string>
-    <string name="pref_safetynet_recent_recaptcha_enterprise_summary">ReCaptcha Enterprise: %s</string>
-    <string name="pref_safetynet_recent_copy_json">Nakili data ya JSON JWS</string>
-    <string name="pref_safetynet_recent_advice">Ushauri</string>
-    <string name="pref_safetynet_recent_eval_type">Aina ya tathmini</string>
-    <string name="pref_safetynet_recent_response_status">Hali ya jibu</string>
-    <string name="pref_safetynet_recent_cat_response">Data ya jibu</string>
-    <string name="pref_safetynet_recent_cat_request">Data ya ombi</string>
-    <string name="pref_safetynet_recent_nonce">Nonce (Hex)</string>
-    <string name="pref_safetynet_recent_request_time">Wakati wa ombi</string>
-    <string name="pref_safetynet_recent_request_type">Aina ya ombi</string>
-    <string name="pref_safetynet_recent_cat_basic">Data ya msingi</string>
-    <string name="pref_safetynet_recent_token">Tokeni</string>
-    <string name="pref_safetynet_recent_copied">Imenakiliwa kwenye ubao wa kunakili!</string>
-    <string name="pref_safetynet_test_integrity_cts_passed">Integrity na CTS zimefaulu</string>
-    <string name="pref_safetynet_test_cts_failed">CTS imefeli</string>
-    <string name="pref_safetynet_test_integrity_failed">Integrity imefeli</string>
-    <string name="pref_safetynet_test_not_completed">Haijakamilika bado</string>
-    <string name="pref_safetynet_test_no_result">Hakuna matokeo</string>
-    <string name="pref_safetynet_test_invalid_json">JSON isiyo sahihi</string>
-    <string name="pref_vending_licensing_category">Leseni ya Google Play</string>
-    <string name="pref_vending_licensing_enable_switch">Jibu maombi ya uhakiki wa leseni</string>
-    <string name="pref_vending_license_enable_summary">Baadhi ya programu zinahitaji uthibitisho kwamba ulinunua programu hizo kwenye Google Play. Inapohitajika na programu, microG inaweza kupakua uthibitisho wa ununuzi kutoka Google. Ikiwa imezimwa, au ikiwa hakuna akaunti ya Google iliyoongezwa, maombi ya uthibitisho wa leseni yanapuuzwa.</string>
-    <string name="pref_vending_licensing_purchase_free_apps_switch">Ongeza programu za bure kwenye maktaba kiotomatiki</string>
-    <string name="pref_vending_licensing_purchase_free_apps_summary">Programu za bure zinaweza kuangalia ikiwa zilipakuliwa kutoka Google Play. Ongeza programu za bure kwenye maktaba ya akaunti yako kiotomatiki ili kila wakati upite ukaguzi kwa programu zote za bure zinazopatikana kwako hivi sasa.</string>
-    <string name="pref_vending_feature_delivery">Uwasilishaji wa Vipengele vya Google Play</string>
-    <string name="pref_vending_split_install_switch">Ufungaji wa vipengele kulingana na mahitaji</string>
-    <string name="pref_vending_licensing_split_install_summary">Ruhusu programu kupakua na kufunga vipengele vya ziada</string>
     <string name="feedback_disabled">Maoni hayawezekani kwa sasa</string>
     <string name="backup_disabled">Hifadhi nakala hayawezekani kwa sasa</string>
-    <string name="pref_vending_billing_category">Malipo ya Google Play</string>
-    <string name="pref_vending_billing_enable_switch">Shughulikia maombi ya malipo</string>
-    <string name="pref_vending_billing_enable_summary">Ikishawezeshwa, baadhi ya programu zinaweza kukamilisha manunuzi au kuanzisha usajili kupitia huduma ya Google Play Billing.</string>
-    <string name="pref_vending_billing_note_experimental">Kipengele hiki ni cha majaribio na kinaweza kusababisha kupotea kwa pesa. Umeonywa.</string>
-    <string name="pref_vending_billing_note_licensing">Baadhi ya programu zinaweza kukutaka pia uwezeshe uhakiki wa leseni ili kuhakiki manunuzi yako.</string>
-    <string name="pref_vending_asset_delivery_category">Usambazaji wa Rasilimali wa Google Play</string>
-    <string name="pref_vending_asset_delivery_switch">Wezesha usambazaji wa rasilimali unapoombwa</string>
-    <string name="pref_vending_asset_delivery_summary">Pakua rasilimali za ziada zinapohitajika na programu zinazotumia Play Asset Delivery</string>
-    <string name="pref_vending_asset_device_sync_summary">Programu zinazotumia Play Asset Delivery zitapakua rasilimali za ziada kulingana na taarifa za kifaa kinachotumika sasa.</string>
-    <string name="pref_vending_asset_device_sync_switch">Wezesha usawazishaji wa taarifa za kifaa</string>
-    <string name="pref_workprofile_create_account">Ruhusu usanidi wa akaunti ya kazi</string>
-    <string name="pref_workprofile_intro">Unaposanidi wasifu wa kazi kwa ajili ya mahali pako pa kazi au taasisi ya elimu,
-sanidi mayajaribu kuunganishwa na Google ili kuwezesha kupakua programu kwenye wasifu huo.</string>
-    <string name="pref_workprofile_disclaimer">Ni jukumu lako kuhakikisha kwamba matumizi yako ya microG yanaendana na sera za kampuni.
-        microG hutolewa kwa juhudi bora na haiwezi kuhakikisha kuwa itafanya kazi kama inavyotarajiwa.</string>
     <string name="pref_auto_create_player">Ruhusu usajili wa akaunti ya Play Games</string>
     <string name="pref_auto_create_player_intro">Unapocheza michezo, unahitaji kutumia akaunti ya Play Games ili kuingia na kurekodi kazi zinazohusiana na michezo, kama vile mafanikio, mbao za uongozi, faili za hifadhi, n.k. Baada ya kuzima, akaunti za Google ambazo hazijaunganishwa na akaunti ya Play Games hazitasajiliwa kiotomatiki, na mchezo hautoweza kuingia na kuchezwa.</string>
     <string name="pref_allow_upload_game_played">Ruhusu kupakia mchezo uliochezwa</string>
@@ -245,61 +167,6 @@ sanidi mayajaribu kuunganishwa na Google ili kuwezesha kupakua programu kwenye w
     <string name="credentials_service_remote_custom_subtitle">Ufunguo wa usalama, simu janja au tableti</string>
     <string name="limited_services_dialog_information">Unatumia Huduma za Kikomo za microG. Tofauti na Huduma za kawaida za microG, toleo hili hufanya kazi tu na programu zinazotumia maktaba za microG, si zile za Google Play. Hii inamaanisha kuwa programu nyingi zitapuuza huduma hizi.</string>
     <string name="limited_services_dialog_information_ack">Naelewa</string>
-    <string name="games_achievement_list_title">Mafanikio</string>
-    <string name="games_achievements_empty_text">Hakuna mafanikio kwa mchezo huu</string>
-    <string name="games_api_access_denied">Hakuna akaunti kwenye kifaa hiki inayoweza kufikia Games API</string>
-    <string name="games_achievement_locked_content_description">imefungwa</string>
-    <string name="games_achievement_unlocked_content_description">imefunguliwa</string>
-    <string name="games_achievement_extra_text">%1$s XP</string>
-    <string name="games_leaderboard_empty_text">Hakuna ubao wa viongozi kwa mchezo huu</string>
-    <string name="games_leaderboard_list_title">Nafasi</string>
-    <string name="games_leaderboards_score_label">Alama: %1$s</string>
-    <string name="games_snapshot_empty_text">Hakuna michezo iliyohifadhiwa bado</string>
-    <string name="games_snapshot_choose_btn_text">chagua</string>
-    <string name="games_snapshot_delete_btn_text">futua</string>
-    <string name="games_delete_snapshot_dialog_title">Futa mchezo uliohifadhiwa</string>
-    <string name="games_delete_snapshot_dialog_message">Je, una uhakika unataka kufuta mchezo huu uliohifadhiwa?</string>
-    <string name="games_delete_snapshot_dialog_cancel">Ghairi</string>
-    <string name="games_delete_snapshot_dialog_ok">Sawa</string>
-    <string name="games_delete_snapshot_error">Kufuta kumefeli, tafadhali jaribu tena baadaye</string>
-    <string name="games_state_description_signed_out">Umeondoka</string>
-    <string name="games_state_description_delete">Futa</string>
-    <string name="games_change_button_text">Badili</string>
-    <string name="games_change_default_account_section_title">Badili akaunti ya chaguo-msingi kwa ajili ya michezo</string>
-    <string name="games_change_default_account_description">Akaunti ya chaguo-msingi: %1$s</string>
-    <string name="games_change_default_account_explanation">Akaunti hii hutumiwa kukuingiza kiotomatiki kwenye michezo, kuhifadhi maendeleo yako ya mchezo, na kuhifadhi mipangilio yako. Kubadili akaunti ya chaguo-msingi au kujisajili nje kunaweza kurudisha upya maendeleo na mipangilio yako kwa michezo uliyocheza.</string>
-    <string name="games_change_per_game_title">Badili akaunti kulingana na mchezo</string>
-    <string name="games_change_per_game_description">Kubadili akaunti kwa mchezo uliyochagua au kujisajili kutoka kwake kunaweza kurudisha upya maendeleo na mipangilio yako kwa mchezo huo.</string>
-    <string name="games_change_default_account_for_all_games_dialog_title">Chagua chaguo kwa ajili ya akaunti mpya ya chaguo-msingi</string>
-    <string name="games_change_default_account_for_all_games_dialog_description">Akaunti ya sasa ya chaguo-msingi: %1$s</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_title">Badilisha akaunti ya chaguo-msingi kwa michezo mipya pekee </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_description">Hutapoteza ufikiaji wa maendeleo na mipangilio ya michezo uliyocheza. Lakini maendeleo yako yatagawanywa kati ya akaunti.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_title"> Badilisha akaunti ya chaguo-msingi kwa michezo yote </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_description">Unaweza kupoteza ufikiaji wa maendeleo na mipangilio ya michezo uliyocheza. Tutaanza upya mchezo ili kutumia mabadiliko yako.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_title"> Toka kwenye michezo yote </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_description">Unaweza kupoteza ufikiaji wa maendeleo na mipangilio ya michezo uliyocheza. Tutaanza upya mchezo ili kutumia mabadiliko yako.</string>
-    <string name="games_change_per_game_dialog_title">Chagua chaguo kwa mchezo huu</string>
-    <string name="games_change_per_game_dialog_description">Kubadilisha akaunti au kujisaini kutoka kunaweza kurejesha maendeleo na mipangilio yako ya mchezo</string>
-    <string name="games_change_per_game_dialog_option_use_player">Tumia %1$s</string>
-    <string name="games_change_per_game_dialog_option_use_player_snackbar_success_message">Utakuwa umejisaini kwenye mchezo huu kwa kutumia %1$s</string>
-    <string name="games_change_per_game_dialog_option_sign_out">Ondoka</string>
-    <string name="games_change_per_game_dialog_option_sign_out_snackbar_success_message">Sasa umeondoka kwenye mchezo huu</string>
-    <string name="games_change_sign_out_of_all_games_snackbar_success_message">Sasa umeondoka kwenye michezo yote</string>
-    <string name="games_change_default_account_for_all_games_snackbar_success_message">Utakuwa umeingia kwenye michezo yote kwa kutumia %1$s</string>
-    <string name="games_change_default_account_for_new_games_snackbar_success_message">Utakuwa umeingia kwenye michezo mipya kwa kutumia %1$s</string>
-    <string name="games_account_display_content">Akaunti ya sasa: %1$s</string>
-    <string name="games_delete_profile_header">Futa akaunti ya Play Games &amp; data zote</string>
-    <string name="games_delete_profile_explanation">Futa moja kwa moja akaunti yako ya Google Play Games, XP, na data zote za wasifu. Hatua hii inaweza pia kufuta alama zako, maendeleo (michezo iliyohifadhiwa), na mipangilio katika michezo uliyocheza.</string>
-    <string name="games_delete_profile_button">Futa moja kwa moja</string>
-    <string name="games_delete_game_data_header">Futa data ya mchezo mmoja mmoja</string>
-    <string name="games_delete_game_data_explanation">Unaweza kufuta moja kwa moja data za michezo uliyocheza ukitumia Google Play Games. Hatua hii itafuta alama zako, maendeleo (michezo iliyohifadhiwa), na mipangilio ya mchezo utakaouchagua.</string>
-    <string name="games_delete_profile_dialog_title">Je, una uhakika unataka kufuta akaunti hii?</string>
-    <string name="games_delete_profile_explanation_with_gamer_name">Futa moja kwa moja akaunti yako ya Google Play Games kwa jina la mchezaji &lt;b&gt;%1$s&lt;/b&gt; (&lt;b&gt;%2$s&lt;/b&gt;), XP, na data zote za wasifu. Hatua hii inaweza pia kufuta alama zako, maendeleo (michezo iliyohifadhiwa), na mipangilio katika michezo uliyocheza.</string>
-    <string name="games_delete_profile_dialog_message">Hatua hii haiwezi kurudishwa.</string>
-    <string name="games_delete_profile_fail">Hakuwezekana kufuta wasifu wako. Jaribu tena baadaye.</string>
-    <string name="games_delete_game_data_confirm_dialog_title">Futa data za %1$s</string>
-    <string name="games_delete_game_data_confirm_dialog_message">Kufuta moja kwa moja data zako za %1$s kutaondoa alama zako, maendeleo (michezo iliyohifadhiwa), na mipangilio ya mchezo katika Google Play Games.</string>
-    <string name="games_popup_signin_welcome">Habari, %1$s</string>
     <string name="family_management_title">Familia</string>
     <string name="family_management_retry">Jaribu tena</string>
     <string name="family_management_load_error">Kupakia maudhui kumefeli</string>
@@ -328,29 +195,10 @@ sanidi mayajaribu kuunganishwa na Google ili kuwezesha kupakua programu kwenye w
     <string name="family_management_invite_sent_date_format">Mwaliko ulitumwa mnamo %s</string>
     <string name="family_management_invite_send">Mwaliko umetumwa</string>
     <string name="family_management_pwd_error">Nenosiri si sahihi, tafadhali weka tena</string>
-    <string name="barcode_scanner_brand">Imeskaniwa na microG kwa niaba ya %1$s</string>
-    <string name="camera_permission_dialog_button">Sawa</string>
-    <string name="camera_permission_dialog_message">huduma za microG zinahitaji kufikia kamera ya kifaa chako ili kuscan msimbo kwa ajili ya %1$s.\n\nIli kuwezesha, tafadhali toa ruhusa ya kamera kwa huduma za microG katika Mipangilio.</string>
-    <string name="camera_permission_dialog_title">Ruhusa ya kamera inahitajika</string>
-    <string name="pref_app_install_settings_title">Mipangilio ya Kisakinishi cha Programu</string>
     <string name="pref_app_install_switch_title">Ruhusu Usakinishaji wa Programu</string>
     <string name="pref_app_install_other_apps_note">Idhini inaruhusu usakinishaji wa programu zinazotolewa kutoka vyanzo vingine.</string>
     <string name="pref_app_install_permission_instruction">Ili kuhakikisha kuwa programu zako zilizosakinishwa zinafanya kazi ipasavyo, tafadhali idhinisha microG Companion kusakinisha programu zilizopakuliwa kutoka vyanzo vingine.</string>
     <string name="prefcat_app_install_list_title">Programu zinazotumia Kisakinishi cha Programu</string>
-    <string name="service_name_google_location_sharing">Ushiriki wa Mahali wa Google</string>
-    <string name="location_sharing_description">Dhibiti ushiriki wa Mahali wa wakati halisi kupitia programu na huduma za Google kutoka kwenye kifaa hiki</string>
-    <string name="location_sharing_learn_more">Jifunze zaidi kuhusu &quot;Ushiriki wa Mahali&quot;</string>
-    <string name="location_sharing_switch_text">Tumia Ushiriki wa Mahali</string>
-    <string name="location_sharing_turn_off_notify_hint">Ukizima Ushiriki wa Mahali kwa kifaa hiki, watu unaoshiriki nao hawatataarifiwa.</string>
-    <string name="location_sharing_off_previous_hint">Ni mahali pako la mwisho tuliloshiriki pekee patakayopatikana hadi utakapowasha tena.</string>
-    <string name="location_sharing_disabled">Hakuna ushiriki wa mahali ulio hai kwa akaunti hii</string>
-    <string name="location_sharing_turn_on_hint">Mara tu utakapozana kushiriki mahali pako kutoka kwenye programu au huduma ya Google, unaweza kudhibiti Ushiriki wa Mahali kutoka hapa.\n\nIli kuanza kushiriki mahali pako, nenda kwenye Google Maps au Family Link.</string>
-    <string name="location_sharing_turn_off_title">Zima Ushiriki wa Mahali</string>
-    <string name="location_sharing_turn_off_hint">Unaweza kuwa bado unashiriki mahali pako kutoka kwenye vifaa vingine vilivyosainiwa kwenye Akaunti ya Google hiyo hiyo au kutoka kwenye programu zisizo za Google. Hakikisha unakagua mipangilio yako ya ushiriki wa mahali popote inapoweza kutumika.\n\nWatu unaoshiriki nao wataendelea kuona mahali pako pa mwisho tuliloshiriki.</string>
-    <string name="location_sharing_turn_off_cancel">Wacha iwe wazi</string>
-    <string name="location_sharing_turn_off_confirm">Zima</string>
-    <string name="location_sharing_confirm_dialog_title">Wezesha Ushiriki wa Mahali</string>
-    <string name="location_sharing_confirm_dialog_text">Watu unaoshiriki nao mahali pako wanaweza kuona kila wakati:\n·Jina na picha yako\n·Mahali pako hivi karibuni, hata unapokuwa hautumii huduma ya Google\n·Nguvu ya betri ya kifaa chako, na ikiwa inachajiwa\n·Muda wako wa kuwasili na kuondoka, ikiwa wataongeza taarifa ya Ushiriki wa Mahali</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Dhibiti passkey</string>
     <string name="pref_passkey_manager_empty_title">Hakuna passkey zilizohifadhiwa</string>
@@ -365,6 +213,5 @@ sanidi mayajaribu kuunganishwa na Google ili kuwezesha kupakua programu kwenye w
     <string name="pref_passkey_manager_transport_bluetooth">Bluetooth</string>
     <string name="pref_passkey_manager_transport_hybrid">Mseto</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID: %1$s</string>
-    <string name="self_check_resolution_oem_restriction">Mfumo wako unaweza kuzuia michakato ya nyuma. Gusa hapa ili kufungua tovuti ya Don\'t Kill My App! na ujifunze jinsi ya kuzima vizuizi hivi</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
 </resources>

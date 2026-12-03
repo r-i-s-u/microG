@@ -70,9 +70,6 @@
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Itinerància</string>
     <string name="network_type_other">Altres xarxes</string>
-    <string name="self_check_cat_fake_sig">Suport per a la falsificació de signatures</string>
-    <string name="self_check_cat_gms_packages">Paquets instal·lats</string>
-    <string name="self_check_cat_system">Sistema</string>
     <string name="service_name_checkin">Registre del dispositiu a Google</string>
     <string name="service_name_mcs">Missatgeria al núvol</string>
 </resources>

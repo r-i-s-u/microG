@@ -4,10 +4,6 @@
     <string name="permission_service_all_description">앱이 모든 관련된 Google 계정을 통해 모든 Google 서비스에 접근할 수 있도록 합니다.</string>
     <string name="permission_service_android_label">Android 서비스</string>
     <string name="permission_service_android_description">앱이 모든 관련된 Google 계정을 통해 모든 Android 서비스에 접근할 수 있도록 합니다.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
-    <string name="permission_service_adsense_description">앱이 모든 관련된 Google 계정을 통해 AdSense에 접근할 수 있도록 합니다.</string>
-    <string name="permission_service_adwords_label">AdWords</string>
-    <string name="permission_service_adwords_description">앱이 관련된 모든 Google 계정을 통해 AdWords에 접근할 수 있도록 허용합니다.</string>
     <string name="permission_service_ah_label">Google 앱 엔진</string>
     <string name="permission_service_blogger_label">Blogger</string>
     <string name="permission_service_cl_label">Google 캘린더</string>
@@ -78,9 +74,6 @@
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">Ad Exchange 구매자 계정 설정 관리</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">Ad Exchange 데이터 보기</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Ad Exchange 데이터 보기 및 관리</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">AdSense 호스트 데이터 및 관련 계정 보기 및 관리</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">AdSense 데이터 보기</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">AdSense 데이터 보기 및 관리</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Google 애널리틱스 데이터 보기</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">Google 애널리틱스 데이터 보기 및 관리</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Google Play Android 개발자 액세스</string>

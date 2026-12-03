@@ -3,11 +3,8 @@
     <string name="permission_service_all_label">Allar Google-þjónustur</string>
     <string name="permission_service_all_description">Heimilar forriti aðgang að öllum Google-þjónustum í gegnum tengdan Google-aðgang.</string>
     <string name="permission_service_android_description">Heimilar forriti aðgang að Android-þjónustum í gegnum tengdan Google-aðgang.</string>
-    <string name="permission_service_adsense_description">Heimilar forriti aðgang að AdSense í gegnum tengdan Google-aðgang.</string>
     <string name="permission_service_blogger_label">Blogger-blogg</string>
     <string name="permission_service_android_label">Android-þjónustur</string>
-    <string name="permission_service_adwords_label">AdWords</string>
-    <string name="permission_service_adwords_description">Heimilar forriti aðgang að AdWords í gegnum tengdan Google-aðgang.</string>
     <string name="permission_service_dodgeball_label">Dodgeball</string>
     <string name="permission_service_ig_label">iGoogle</string>
     <string name="permission_service_mail_label">Google-póstur</string>
@@ -38,7 +35,6 @@
     <string name="permission_service_youtube_description">Heimilar forriti aðgang að YouTube í gegnum tengdan Google-aðgang.</string>
     <string name="permission_service_YouTubeUser_label">YouTube-notendanöfn</string>
     <string name="permission_service_YouTubeUser_description">Heimilar forriti aðgang að YouTube-notandanöfnum í gegnum tengdan Google-aðgang.</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Skoðaðu AdSense-gögnin þín</string>
     <string name="permission_scope_www.googleapis.com_auth_blogger">Sýslaðu með Blogger-aðganginn þinn</string>
     <string name="permission_scope_www.googleapis.com_auth_books">Sýslaðu með bækurnar þínar</string>
     <string name="permission_scope_www.googleapis.com_auth_calendar">Sýslaðu með dagatölin þín</string>
@@ -49,7 +45,6 @@
     <string name="permission_scope_www.googleapis.com_auth_fusiontables">Sýslaðu með Fusion-töflurnar þínar</string>
     <string name="permission_scope_www.googleapis.com_auth_gan">Sýslaðu með GAN-gögnin þín</string>
     <string name="permission_scope_www.googleapis.com_auth_youtube.upload">Sýslaðu með YouTube-myndskeiðin þín</string>
-    <string name="permission_service_adsense_label">Google AdSense-auglýsingar</string>
     <string name="permission_service_cp_label">Google tengiliðir</string>
     <string name="permission_service_blogger_description">Heimilar forriti aðgang að Blogger í gegnum tengdan Google-aðgang.</string>
     <string name="permission_service_cp_description">Heimilar forriti aðgang að Google Contacts í gegnum tengdan Google-aðgang.</string>
@@ -84,8 +79,6 @@
     <string name="permission_scope_www.googleapis.com_auth_blogger.readonly">Skoðaðu Blogger-aðganginn þinn</string>
     <string name="permission_scope_www.googleapis.com_auth_coordinate.readonly">Skoðaðu Google Coordinate verkin þín</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.full_control">Sýslaðu með gögnin þín og heimildir í Google Cloud geymsluskýinu</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.appdata">Leyfa aðgang að Application Data forritamöppu</string>
-    <string name="permission_scope_www.googleapis.com_auth_drive.apps.readonly">Skoðaðu Google Drive forritin þín</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.read_only">Skoðaðu gögnin þín í Google Cloud geymsluskýinu</string>
     <string name="permission_scope_www.googleapis.com_auth_freebase">Skráðu þig inn í Freebase með notandaaðgangnum þínum</string>
     <string name="permission_scope_www.googleapis.com_auth_fusiontables.readonly">Sýslaðu með Fusion-töflurnar Skoðaðu</string>

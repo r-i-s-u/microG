@@ -25,13 +25,7 @@
 
     <string name="prefcat_setup">ตั้งค่า</string>
 
-    <string name="self_check_title">โมดูลการตรวจสอบด้วยตนเอง</string>
-    <string name="self_check_desc">ตรวจสอบว่าระบบได้รับการตั้งค่าอย่างถูกต้องเพื่อใช้งาน microG หรือไม่</string>
 
-    <string name="self_check_cat_permissions">ได้รับสิทธิ์แล้ว</string>
-    <string name="self_check_name_permission">สิทธิ์ในการเข้าถึง %1$s:</string>
-    <string name="self_check_name_permission_interact_across_profiles">สิทธิ์ในการโต้ตอบกับโปรไฟล์งานของบริษัท:</string>
-    <string name="self_check_resolution_permission">แตะที่นี้เพื่อทำการให้สิทธิ์ การไม่ให้สิทธิ์อาจจะส่งผลให้เกิดพฤติกรรมไม่เหมาะสม</string>
 
     <string name="about_root_title">สาธิตส่วนต่อประสานกับผู้ใช้ของ microG</string>
     <string name="about_root_summary">สรุป</string>

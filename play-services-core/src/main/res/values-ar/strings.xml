@@ -45,29 +45,10 @@
     <string name="perm_car_vendor_extension_label">قناة مورد السيارة</string>
     <string name="service_name_checkin">تسجيل الجهاز عند جوجل</string>
     <string name="service_name_mcs">الرسائل السحابية</string>
-    <string name="service_name_snet">جوجل سيفتي-نت</string>
-    <string name="games_title">ألعاب جوجل بلاي</string>
-    <string name="service_name_vending">خدمات متجر جوجل بلاي</string>
-    <string name="pick_place_title">اختر مكانًا</string>
-    <string name="pick_place_desc">أداة اختيار المكان غير متاحة بعد.</string>
-    <string name="place_picker_select_title">حدد هذا الموقع</string>
     <string name="lacking_permission_toast">خدمات مايكرو-جي: بحاجة إذن ل<xliff:g example="have full network acccess">%1$s</xliff:g></string>
-    <string name="place_picker_location_lat_lng">‭(%1$.7f, %2$.7f)</string>
     <string name="network_type_mobile">الشبكة الخلوية</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">تجوال</string>
-    <string name="self_check_cat_gms_packages">الحزم المثبتة</string>
-    <string name="self_check_cat_system">النظام</string>
-    <string name="self_check_name_fake_sig_perm">النظام يدعم تزوير التوقيع الرقمي:</string>
-    <string name="self_check_resolution_fake_sig_perm">نظامك لا يدعم تزوير التوقيع بشكل طبعي. يمكنك استخدام Xposed أو برامج أخرى لتزوير التوقيع الرقمي. يرجى مراجعة المستندات لمعرفة الأنظمة التي تدعم تزوير التوقيع الرقمي وكيفية استخدام مايكرو-جي على الأنظمة التي لا تدعمه.</string>
-    <string name="self_check_name_system_spoofs">\"النظام يُزوِّر التوقيع الرقمي:</string>
-    <string name="self_check_resolution_system_spoofs">يرجى مراجعة المستندات لمعرفة الخطوات التي قد تكون مطلوبة.</string>
-    <string name="self_check_pkg_gms">خدمات مايكرو-جي</string>
-    <string name="self_check_pkg_vending">مرافق مايكرو-جي / متجر جوجل بلاي</string>
-    <string name="self_check_pkg_gsf">إطار الخدمات مايكرو-جي</string>
-    <string name="self_check_name_app_installed"><xliff:g example="F-Droid">%1$s</xliff:g> مثبت: </string>
-    <string name="self_check_resolution_app_installed">ثبت تطبيق <xliff:g example="F-Droid">%1$s</xliff:g> أو تطبيق متوافق. يرجى مراجعة المستندات لمعرفة التطبيقات المتوافقة.</string>
-    <string name="self_check_name_correct_sig"><xliff:g example="F-Droid">%1$s</xliff:g> يحمل التوقيع الرقمي الصحيح: </string>
     <string name="gms_settings_summary">إعداد خدمات مايكرو-جي.</string>
     <string name="just_a_sec">اصبر قليلًا…</string>
     <string name="google_account_label">جوجل</string>
@@ -79,21 +60,11 @@
     <string name="perm_car_fuel_description">الوصول إلى معلومة الوقود المتبقي</string>
     <string name="perm_car_mileage_label">المسافة المقطوعة للسيارة</string>
     <string name="perm_car_vendor_extension_description">الوصول إلى قناة مورد سيارتك لتبادل المعلومات الخاصة بالسيارة</string>
-    <string name="games_info_title">يريد <xliff:g example="F-Droid">%1$s</xliff:g> أن يستخدم ألعاب جوجل بلاي</string>
-    <string name="games_info_content">لاستخدام ألعاب جوجل بلاي، من الضروري تثبيت تطبيق ألعاب جوجل بلاي. قد يواصل التطبيق العمل من دون ألعاب جوجل بلاي، لكن من الممكن أن يتصرف بشكل غير متوقع.</string>
     <string name="network_type_other">شبكات أخرى</string>
-    <string name="place_picker_nearby_places">أماكن قريبة</string>
-    <string name="self_check_cat_fake_sig">دعم تزوير التوقيع الرقمي</string>
-    <string name="self_check_name_perm_granted">النظام يمنح إذن تزوير التوقيع الرقمي:</string>
-    <string name="self_check_resolution_perm_granted">هذه علامة قوية على أن النظام يدعم تزوير التوقيع الرقمي، ولكن يتطلب إجراءات إضافية لتفعيله. يرجى مراجعة المستندات لمعرفة الخطوات التي قد تكون مطلوبة.</string>
-    <string name="self_check_resolution_correct_sig">إما أن تطبيق <xliff:g example="F-Droid">%1$s</xliff:g> المثبت غير متوافق أو أن توقيع التزوير الرقمي غير مفعل له. يرجى مراجعة المستندات لمعرفة التطبيقات واﻷنظمة المتوافقة.</string>
-    <string name="self_check_name_battery_optimizations">تم تجاهل توفير شحن البطارية:</string>
-    <string name="self_check_resolution_battery_optimizations">اضغط هنا ﻹيقاف توفير شحن البطارية. عدم القيام بذلك قد يؤدي إلى تصرفات غير متوقعة للتطبيقات.</string>
     <string name="prefcat_about">نبذة عن</string>
     <string name="prefcat_components">مكونات</string>
     <string name="prefcat_configuration">ضبط</string>
     <string name="prefcat_google_services">خدمات جوجل</string>
-    <string name="prefcat_location_service">خدمة الموقع</string>
     <string name="prefcat_services">خدمات</string>
     <string name="prefcat_test">اختبار</string>
     <string name="cond_gcm_bat_title">توفير شحن البطارية مفعل</string>
@@ -126,8 +97,6 @@
     <string name="pref_add_account_summary">إضافة حساب جوجل</string>
     <string name="pref_gcm_enable_mcs_summary">الرسائل السحابية هي مزوّدٌ لإشعارات الدفع الذي تستخدمه العديد من التطبيقات الخارجية. لاستخدامه، يجب عليك تفعيل تسجيل الجهاز.</string>
     <string name="pref_gcm_heartbeat_title">فترة التحقق الدوري للرسائل السحابية</string>
-    <string name="pref_gcm_confirm_new_apps_summary">طلب التأكيد قبل تسجيل تطبيق جديد لاستقبال إشعارات الدفع</string>
-    <string name="pref_gcm_confirm_new_apps_title">تأكيد التطبيقات الجديدة</string>
     <string name="pref_gcm_ping_interval">فترة التحقق: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_about_title">نبذه عن خدمات مايكرو-جي</string>
     <string name="pref_about_summary">معلومات اﻹصدار والمكتبات الرمجية المستخدمة</string>
@@ -163,9 +132,6 @@
     <string name="prefcat_push_networks_title">الشبكات المستخدمة لإشعارات الدفع</string>
     <string name="limited_services_app_name">خدمات مايكرو-جي المحدودة</string>
     <string name="auth_action_notification_channel_name">تنبيهات حساب جوجل</string>
-    <string name="pref_vending_split_install_switch">تثبيت المكونات عند الطلب</string>
-    <string name="pref_vending_licensing_split_install_summary">السماح للتطبيقات بتنزيل مكونات إضافية وتثبيتها</string>
-    <string name="service_name_work_profile">ملف العمل</string>
     <string name="auth_action_notification_title">إجراء الحساب مطلوب</string>
     <string name="auth_action_notification_content">يحتاج حسابك في جوجل إعدادًا إضافيًا.</string>
     <string name="auth_action_activity_header">إنهاء إعداد حساب جوجل</string>
@@ -182,18 +148,13 @@
     <string name="auth_action_step_enable_checkin_description">يحتاج جهازك إلى التسجيل في جوجل مرة واحدة على الأقل.\n\nيمكنك تعطيل تسجيل جهاز جوجل بعد اكمال إعداد الحساب.</string>
     <string name="auth_action_step_perform_content_description">انقر لتنفيذ الخطوة</string>
     <string name="auth_action_step_enable_lockscreen_description">تتم إدارة حسابك على جوجل بواسطة مكان عملك أو مؤسستك التعليمية. قرر مسؤولك أن الأجهزة تحتاج إلى قفل شاشة آمن قبل أن تتمكن من الوصول إلى بيانات الحساب.\n\nيُرجى إعداد كلمة مرور أو رقم تعريف شخصي أو قفل شاشة بنمط معين.</string>
-    <string name="safetynet_intro">نظام جوجل سيفتي-نت هو نظام اعتماد للجهاز، يضمن أن الجهاز مؤَمْن بشكل صحيح ومتوافق مع نظام اندرويد CTS. تستخدم بعض التطبيقات سيفتي-نت لأسباب أمنية أو كشرط أساسي للحماية من العبث.\n\nيحتوي مايكرو-جي GmsCore على تطبيق مجاني لسيفتي-نت، لكن الخادم الرسمي يتطلب توقيع طلبات سيفتي-نت باستخدام نظام درويد-جارد الإحتكاري.</string>
     <string name="auth_action_reauth_notification_title">إجراء الحساب مطلوب</string>
     <string name="push_notifications_summary_values_seconds">%s ثانية</string>
     <string name="push_notifications_summary_values_minutes">%s دقيقة</string>
     <string name="push_notifications_summary_off">معطل</string>
     <string name="push_notifications_summary_automatic">مفعل / تلقائي: %s</string>
     <string name="push_notifications_summary_manual">مفعل / يدوي: %s</string>
-    <string name="pref_safetynet_recent_copied">تم النسخ إلى الحافظة!</string>
     <string name="credentials_assisted_cancel">إلغاء</string>
-    <string name="games_delete_snapshot_dialog_ok">موافق</string>
-    <string name="games_change_per_game_dialog_option_sign_out">تسجيل الخروج</string>
     <string name="family_management_input_pwd">يرجى إدخال كلمة المرور الخاصة بك</string>
-    <string name="camera_permission_dialog_button">موافق</string>
     <string name="family_management_delete_group_confirm">موافق</string>
 </resources>

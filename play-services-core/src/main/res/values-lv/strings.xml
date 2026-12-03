@@ -17,10 +17,5 @@
     <string name="prefcat_accounts_current_accounts_title">Konti</string>
     <string name="pref_add_account_title">Konts</string>
     <string name="sorry">Atvainojiet…</string>
-    <string name="camera_permission_dialog_button">Labi</string>
-    <string name="games_delete_snapshot_dialog_ok">Labi</string>
-    <string name="games_delete_snapshot_dialog_cancel">Atcelt</string>
-    <string name="games_snapshot_delete_btn_text">dzēst</string>
-    <string name="games_snapshot_choose_btn_text">atlasīt</string>
     <string name="prefcat_components">Komponenti</string>
 </resources>

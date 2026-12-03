@@ -4,7 +4,6 @@
  */
 package org.microg.gms.gcm
 
-import android.app.Activity
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
@@ -22,7 +21,6 @@ import org.microg.gms.checkin.LastCheckinInfo
 import org.microg.gms.common.ForegroundServiceContext
 import org.microg.gms.common.PackageUtils
 import org.microg.gms.gcm.GcmConstants.*
-import org.microg.gms.ui.AskPushPermission
 import java.util.concurrent.atomic.AtomicBoolean
 import kotlin.coroutines.resume
 import kotlin.coroutines.suspendCoroutine
@@ -55,25 +53,9 @@ private suspend fun ensureCheckinIsUpToDate(context: Context) {
 suspend fun ensureAppRegistrationAllowed(context: Context, database: GcmDatabase, packageName: String) {
     if (!GcmPrefs.get(context).isEnabled) throw RuntimeException("GCM disabled")
     val app = database.getApp(packageName)
-    if (app == null && GcmPrefs.get(context).confirmNewApps) {
-        val accepted: Boolean = suspendCoroutine { continuation ->
-            val i = Intent(context, AskPushPermission::class.java)
-            i.putExtra(AskPushPermission.EXTRA_REQUESTED_PACKAGE, packageName)
-            i.putExtra(AskPushPermission.EXTRA_RESULT_RECEIVER, object : ResultReceiver(null) {
-                override fun onReceiveResult(resultCode: Int, resultData: Bundle?) {
-                    continuation.resume(resultCode == Activity.RESULT_OK)
-                }
-            })
-            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-            i.addFlags(Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS)
-            i.addFlags(Intent.FLAG_ACTIVITY_BROUGHT_TO_FRONT)
-            context.startActivity(i)
-        }
-        if (!accepted) {
-            throw RuntimeException("Push permission not granted to $packageName")
-        }
-    } else if (app?.allowRegister == false) {
-        throw RuntimeException("Push permission not granted to $packageName")
+    if (app?.allowRegister == false) throw RuntimeException("Push registration disabled for $packageName")
+    if (app?.requiresConfirmation == true) {
+        database.noteAppKnown(packageName, true)
     }
 }
 

@@ -20,12 +20,6 @@
     <string name="about_version_str">वर्शन %1$s</string>
     <string name="about_default_license">सर्वाधिकार सुरक्षित।</string>
     <string name="prefcat_setup">सेटअप</string>
-    <string name="self_check_title">सेल्फ़-चेक</string>
-    <string name="self_check_desc">जाँचें कि सिस्टम microG इस्तेमाल करने के लिए ठीक से सेट अप है या नहीं।</string>
-    <string name="self_check_cat_permissions">दी गई अनुमतियाँ</string>
-    <string name="self_check_name_permission">%1$s के लिए अनुमति:</string>
-    <string name="self_check_name_permission_interact_across_profiles">वर्क प्रोफ़ाइल के साथ इंटरैक्ट करने की अनुमति:</string>
-    <string name="self_check_resolution_permission">अनुमति देने के लिए यहाँ टैप करें। अनुमति न देने पर हो सकता है कि ऐप्लिकेशन ठीक से काम न करें।</string>
     <string name="about_root_title">microG UI डेमो</string>
     <string name="about_root_summary">सारांश</string>
     <string name="about_root_version">वर्शन v0.1.0</string>

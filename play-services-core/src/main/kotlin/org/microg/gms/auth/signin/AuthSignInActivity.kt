@@ -219,7 +219,7 @@ class AuthSignInActivity : AppCompatActivity() {
                 googleSignInAccount.givenName,
                 null, null,
                 googleSignInAccount.idToken,
-                null, null
+                null
             )
             val credentialToBytes = SafeParcelableSerializer.serializeToBytes(credential)
             bundle.putByteArray(AuthConstants.SIGN_IN_CREDENTIAL, credentialToBytes)

@@ -32,7 +32,6 @@ import org.microg.gms.auth.consent.CONSENT_MESSENGER
 import org.microg.gms.auth.consent.CONSENT_RESULT
 import org.microg.gms.auth.consent.CONSENT_URL
 import org.microg.gms.auth.consent.ConsentSignInActivity
-import org.microg.gms.games.GamesConfigurationService
 import org.microg.gms.people.DatabaseHelper
 import org.microg.gms.utils.toHexString
 import java.security.MessageDigest
@@ -177,9 +176,6 @@ suspend fun performSignIn(context: Context, packageName: String, options: Google
             databaseHelper.close()
         }
     } else listOf(null, null, null, null)
-    if (options?.includeGame == true) {
-        GamesConfigurationService.setDefaultAccount(context, packageName, account)
-    }
     SignInConfigurationService.setAuthInfo(context, packageName, account, options?.toJson())
     val googleSignInAccount = GoogleSignInAccount(
         id,

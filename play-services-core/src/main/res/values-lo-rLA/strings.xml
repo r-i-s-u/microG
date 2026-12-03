@@ -67,27 +67,7 @@
     <string name="perm_car_vendor_extension_description">"ເຂົ້າເຖິງຊ່ອງທາງຜູ້ສະໜອງລົດຂອງທ່ານ ເພື່ອແລກປ່ຽນຂໍ້ມູນສະເພາະຂອງລົດ"</string>
     <string name="service_name_checkin">ການລົງທະບຽນອຸປະກອນ</string>
     <string name="service_name_mcs">ການສົ່ງຂໍ້ຄວາມຜ່ານຄລາວ</string>
-    <string name="service_name_device_attestation">ການຢືນຢັນອຸປະກອນ</string>
-    <string name="service_name_vending">ການບໍລິການຂອງ Play Store</string>
-    <string name="service_name_work_profile">ໂປຣໄຟລ໌ການເຮັດວຽກ</string>
-    <string name="games_title">Google Play Games</string>
-    <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> ຕ້ອງການໃຊ້ Play Games</string>
-    <string name="games_info_content">ເພື່ອໃຊ້ Play Games ແມ່ນຈຳເປັນຕ້ອງຕິດຕັ້ງແອັບ Google Play Games. ແອັບພລິເຄຊັນອາດຈະດຳເນີນການຕໍ່ໄດ້ໂດຍບໍ່ມີ Play Games, ແຕ່ມັນເປັນໄປໄດ້ວ່າຈະເຮັດວຽກຜິດປົກກະຕິ.</string>
-    <string name="pick_place_title">ເລືອກສະຖານທີ່</string>
-    <string name="place_picker_select_title">ເລືອກຕຳແໜ່ງນີ້</string>
-    <string name="place_picker_nearby_places">ສະຖານທີ່ໃກ້ຄຽງ</string>
     <!-- Self check -->
-    <string name="self_check_name_system_spoofs">ລະບົບປອມແປງລາຍເຊັນ: </string>
-    <string name="self_check_resolution_system_spoofs">ກະລຸນາກວດສອບເອກະສານກ່ຽວກັບຂັ້ນຕອນທີ່ອາດຈະຈຳເປັນ.</string>
-    <string name="self_check_pkg_gms">ການບໍລິການຂອງ microG</string>
-    <string name="self_check_pkg_vending">microG Companion / Play Store</string>
-    <string name="self_check_pkg_gsf">ໂຄງຮ່າງບໍລິການ microG</string>
-    <string name="self_check_name_app_installed">ຕິດຕັ້ງ <xliff:g example="F-Droid">%1$s</xliff:g> ແລ້ວ: </string>
-    <string name="self_check_resolution_app_installed">ຕິດຕັ້ງແອັບພລິເຄຊັນ <xliff:g example="F-Droid">%1$s</xliff:g> ຫຼື ແອັບທີ່ເຂົ້າກັນໄດ້. ກະລຸນາກວດສອບເອກະສານກ່ຽວກັບແອັບພລິເຄຊັນທີ່ເຂົ້າກັນໄດ້.</string>
-    <string name="self_check_name_correct_sig"><xliff:g example="F-Droid">%1$s</xliff:g> ມີລາຍເຊັນທີ່ຖືກຕ້ອງ: </string>
-    <string name="self_check_resolution_correct_sig"><xliff:g example="F-Droid">%1$s</xliff:g> ທີ່ຕິດຕັ້ງບໍ່ເຂົ້າກັນ ຫຼື ການປອມແປງລາຍເຊັນບໍ່ໄດ້ຖືກເປີດໃຊ້ງານ. ກະລຸນາກວດສອບເອກະສານກ່ຽວກັບແອັບພລິເຄຊັນ ແລະ ROM ທີ່ເຂົ້າກັນໄດ້.</string>
-    <string name="self_check_name_battery_optimizations">ການປັບແຕ່ງແບັດເຕີຣີຖືກລະເວັ້ນ:</string>
-    <string name="self_check_resolution_battery_optimizations">ແຕະທີ່ນີ້ເພື່ອປິດການປັບແຕ່ງແບັດເຕີຣີ. ຖ້າບໍ່ເຮັດແບບນີ້ ອາດຈະເຮັດໃຫ້ແອັບພລິເຄຊັນເຮັດວຽກຜິດພາດ.</string>
     <!-- Settings strings -->
     <string name="cond_gcm_bat_summary">ທ່ານໄດ້ເປີດໃຊ້ງານ Cloud Messaging ແຕ່ໄດ້ເປີດການປັບປຸງແບັດເຕີຣີສຳລັບ microG Services. ເພື່ອໃຫ້ການແຈ້ງເຕືອນ push ສົ່ງມາເຖິງ ທ່ານຄວນເລືອກບໍ່ໃຫ້ປັບປຸງແບັດເຕີຣີ.</string>
     <string name="prefs_account">ການຕັ້ງຄ່າບັນຊີ</string>
@@ -99,8 +79,6 @@
     <string name="pref_auth_strip_device_name_summary">ເມື່ອເປີດໃຊ້ງານ, ຄຳຮ້ອງຂໍການຢືນຢັນຕົວຕົນຈະບໍ່ລວມເອົາຊື່ຂອງອຸປະກອນ, ເຊິ່ງອາດເຮັດໃຫ້ອຸປະກອນທີ່ບໍ່ໄດ້ຮັບອະນຸຍາດສາມາດລົງຊື່ເຂົ້າໃຊ້ໄດ້, ແຕ່ອາດມີຜົນກະທົບທີ່ບໍ່ຄາດຄິດ.</string>
     <string name="pref_auth_two_step_verification_title">ຮັບການແຈ້ງເຕືອນການຢືນຢັນຕົວຕົນສອງຂັ້ນຕອນ</string>
     <string name="pref_auth_two_step_verification_summary">ເມື່ອເປີດໃຊ້ງານ, ອຸປະກອນສາມາດຮັບການແຈ້ງເຕືອນການຢືນຢັນຕົວຕົນສອງຂັ້ນຕອນຈາກ Google (ຈຳເປັນຕ້ອງມີ Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">ອະນຸຍາດໃຫ້ຕອບສະໜອງຕໍ່ Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">ເມື່ອເປີດໃຊ້ງານ, ອຸປະກອນສາມາດຕອບສະໜອງຕໍ່ການແຈ້ງເຕືອນ Find My Device ຈາກ Google (ຕ້ອງໃຊ້ Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">ລົງທະບຽນອຸປະກອນຂອງທ່ານກັບບໍລິການຂອງ Google ແລະ ສ້າງລະຫັດລະບຸຕົວຕົນຂອງອຸປະກອນທີ່ບໍ່ຊ້ຳກັນ. microG ຈະຕັດບິດທີ່ລະບຸຕົວຕົນອື່ນໆ ອອກຈາກຂໍ້ມູນການລົງທະບຽນ ຍົກເວັ້ນຊື່ບັນຊີ Google ຂອງທ່ານ.</string>
     <string name="checkin_last_registration">ການລົງທະບຽນຄັ້ງຫຼ້າສຸດ: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_accounts_title">ບັນຊີ</string>
@@ -164,69 +142,13 @@
     <string name="gcm_allow_app_popup">ອະນຸຍາດໃຫ້ <xliff:g example="F-Droid">%1$s</xliff:g> ລົງທະບຽນເພື່ອຮັບການແຈ້ງເຕືອນແບບພຸຊບໍ?</string>
     <string name="pref_push_app_allow_register_summary">ອະນຸຍາດໃຫ້ແອັບລົງທະບຽນເພື່ອຮັບການແຈ້ງເຕືອນ push.</string>
     <string name="pref_push_app_wake_for_delivery_summary">ເລີ່ມໃຊ້ງານແອັບໃນຂະນະທີ່ຢູ່ເບื้องຫຼັງ ເພື່ອຮັບຂໍ້ຄວາມ push ທີ່ເຂົ້າມາ.</string>
-    <string name="safetynet_intro">Google SafetyNet ແມ່ນລະບົບການຢັ້ງຢືນອຸປະກອນ, ເພື່ອຮັບປະກັນວ່າອຸປະກອນນັ້ນມີຄວາມປອດໄພຢ່າງຖືກຕ້ອງ ແລະ ສາມາດໃຊ້ງານຮ່ວມກັບ Android CTS ໄດ້. ບາງແອັບພລິເຄຊັນໃຊ້ SafetyNet ເພື່ອເຫດຜົນທາງດ້ານຄວາມປອດໄພ ຫຼື ເປັນເງື່ອນໄຂເບື້ອງຕົ້ນສຳລັບການປ້ອງກັນການດັດແກ້.\n\nmicroG GmsCore ມີການນຳໃຊ້ SafetyNet ແບບຟຣີ, ແຕ່ເຊີບເວີທາງການຮຽກຮ້ອງໃຫ້ການຮ້ອງຂໍ SafetyNet ຕ້ອງໄດ້ຮັບການເຊັນໂດຍໃຊ້ລະບົບ DroidGuard ທີ່ມີລິຂະສິດ.</string>
-    <string name="safetynet_enable_switch">ອະນຸຍາດການຢັ້ງຢືນອຸປະກອນ</string>
-    <string name="pref_safetynet_test_title">ທົດສອບການຢັ້ງຢືນ SafetyNet</string>
-    <string name="pref_recaptcha_test_title">ທົດສອບ ReCAPTCHA</string>
-    <string name="pref_recaptcha_enterprise_test_title">ທົດສອບ ReCAPTCHA Enterprise</string>
     <string name="pref_test_summary_passed">ຜ່ານການທົດສອບທັງໝົດ</string>
     <string name="pref_test_summary_failed">ລົ້ມເຫຼວ: %s</string>
     <string name="pref_test_summary_warn">ຄຳເຕືອນ: %s</string>
     <string name="pref_test_summary_running">ກຳລັງດຳເນີນການ…</string>
-    <string name="pref_droidguard_unsupported_summary">ການເຮັດວຽກຂອງ DroidGuard ບໍ່ໄດ້ຮັບການຮອງຮັບໃນອຸປະກອນນີ້. ບໍລິການ SafetyNet ອາດຈະເຮັດວຽກຜິດພາດ.</string>
-    <string name="prefcat_safetynet_apps_title">ແອັບທີ່ໃຊ້ SafetyNet</string>
-    <string name="prefcat_device_attestation_apps_title">ແອັບທີ່ໃຊ້ການຢັ້ງຢືນອຸປະກອນ</string>
-    <string name="pref_device_attestation_app_allow_requests_title">ອະນຸຍາດການຮ້ອງຂໍ</string>
-    <string name="pref_device_attestation_app_allow_requests_summary">ອະນຸຍາດໃຫ້ແອັບຮ້ອງຂໍການຢືນຢັນອຸປະກອນ</string>
     <string name="menu_clear_recent_requests">ລຶບການຮ້ອງຂໍຫຼ້າສຸດ</string>
-    <string name="safetynet_last_run_at">ໃຊ້ງານຫຼ້າສຸດ: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
-    <string name="pref_safetynet_recent_uses">ການໃຊ້ງານຫຼ້າສຸດ</string>
-    <string name="pref_safetynet_recent_attestation_summary">ການຢືນຢັນ: %s</string>
-    <string name="pref_safetynet_recent_recaptcha_summary">ReCaptcha: %s</string>
-    <string name="pref_safetynet_recent_recaptcha_enterprise_summary">ReCaptcha Enterprise: %s</string>
-    <string name="pref_safetynet_recent_copy_json">ຄັດລອກຂໍ້ມູນ JSON JWS</string>
-    <string name="pref_safetynet_recent_advice">ຄຳແນະນຳ</string>
-    <string name="pref_safetynet_recent_eval_type">ປະເພດການປະເມີນ</string>
-    <string name="pref_safetynet_recent_response_status">ສະຖານະການຕອບສະໜອງ</string>
-    <string name="pref_safetynet_recent_cat_response">ຂໍ້ມູນການຕອບສະໜອງ</string>
-    <string name="pref_safetynet_recent_cat_request">ຂໍ້ມູນການຮ້ອງຂໍ</string>
-    <string name="pref_safetynet_recent_nonce">Nonce (Hex)</string>
-    <string name="pref_safetynet_recent_request_time">ເວລາຂອງການຮ້ອງຂໍ</string>
-    <string name="pref_safetynet_recent_request_type">ປະເພດການຮ້ອງຂໍ</string>
-    <string name="pref_safetynet_recent_cat_basic">ຂໍ້ມູນພື້ນຖານ</string>
-    <string name="pref_safetynet_recent_token">ໂທເຄັນ</string>
-    <string name="pref_safetynet_recent_copied">ຄັດລອກໄປยังຄລິບບອດແລ້ວ!</string>
-    <string name="pref_safetynet_test_integrity_cts_passed">Integrity ແລະ CTS ຜ່ານການທົດສອບ</string>
-    <string name="pref_safetynet_test_cts_failed">CTS ບໍ່ຜ່ານ</string>
-    <string name="pref_safetynet_test_integrity_failed">Integrity ບໍ່ຜ່ານ</string>
-    <string name="pref_safetynet_test_not_completed">ຍັງບໍ່ທັນສຳເລັດ</string>
-    <string name="pref_safetynet_test_no_result">ບໍ່ມີຜົນລັບ</string>
-    <string name="pref_safetynet_test_invalid_json">JSON ບໍ່ຖືກຕ້ອງ</string>
-    <string name="pref_vending_licensing_category">ການໃຫ້ອະນຸຍາດຂອງ Google Play</string>
-    <string name="pref_vending_licensing_enable_switch">ຕອບສະໜອງຄຳຂໍການຢືນຢັນໃບອະນຸຍາດ</string>
-    <string name="pref_vending_license_enable_summary">ບາງແອັບຕ້ອງການການຢືນຢັນວ່າທ່ານໄດ້ຊື້ແອັບເຫຼົ່ານັ້ນໃນ Google Play. ເມື່ອແອັບຮ້ອງຂໍ, microG ສາມາດດາວໂຫຼດຫຼັກຖານການຊື້ຈາກ Google ໄດ້. ຖ້າປິດການໃຊ້ງານ, ຫຼື ຖ້າບໍ່ມີການເພີ່ມບັນຊີ Google, ຄຳຮ້ອງຂໍການຢືນຢັນໃບອະນຸຍາດຈະຖືກລະເລີຍ.</string>
-    <string name="pref_vending_licensing_purchase_free_apps_switch">ເພີ່ມແອັບຟຣີເຂົ້າໃນຄັງແອັບໂດຍອັດຕະໂນມັດ</string>
-    <string name="pref_vending_licensing_purchase_free_apps_summary">ແອັບຟຣີອາດຈະກວດສອບວ່າພວກມັນຖືກດາວໂຫຼດມາຈາກ Google Play ຫຼື ບໍ່. ເພີ່ມແອັບຟຣີເຂົ້າໃນຄັງບັນຊີຂອງທ່ານໂດຍອັດຕະໂນມັດ ເພື່ອໃຫ້ຜ່ານການກວດສອບສຳລັບທຸກແອັບຟຣີທີ່ທ່ານສາມາດໃຊ້ງານໄດ້ໃນປັດຈຸບັນ.</string>
-    <string name="pref_vending_feature_delivery">ການສົ່ງມອບຄຸນສົມບັດຂອງ Google Play</string>
-    <string name="pref_vending_split_install_switch">ການຕິດຕັ້ງສ່ວນປະກອບຕາມການຮ້ອງຂໍ</string>
-    <string name="pref_vending_licensing_split_install_summary">ອະນຸຍາດໃຫ້ແອັບດາວໂຫຼດ ແລະ ຕິດຕັ້ງສ່ວນປະກອບເພີ່ມເຕີມ</string>
     <string name="feedback_disabled">ປັດຈຸບັນບໍ່ສາມາດສົ່ງຄຳຄິດເຫັນໄດ້</string>
     <string name="backup_disabled">ປັດຈຸບັນບໍ່ສາມາດສຳຮອງຂໍ້ມູນໄດ້</string>
-    <string name="pref_vending_billing_category">ການຊຳລະເງິນຂອງ Google Play</string>
-    <string name="pref_vending_billing_enable_switch">ຈັດການຄຳຮ້ອງການຊຳລະເງິນ</string>
-    <string name="pref_vending_billing_enable_summary">ເມື່ອເປີດໃຊ້ງານແລ້ວ, ບາງແອັບສາມາດດຳເນີນການຊື້ ຫຼື ເລີ່ມການສະໝັກໃຊ້ຜ່ານບໍລິການ Google Play Billing ໄດ້.</string>
-    <string name="pref_vending_billing_note_experimental">ຄຸນສົມບັດນີ້ແມ່ນການທົດລອງ ແລະ ອາດເຮັດໃຫ້ເສຍເງິນໄດ້. ທ່ານໄດ້ຮັບການແຈ້ງເຕືອນແລ້ວ.</string>
-    <string name="pref_vending_billing_note_licensing">ບາງແອັບອາດຈະຮຽກຮ້ອງໃຫ້ທ່ານເປີດໃຊ້ການກວດສອບໃບອະນຸຍາດ ເພື່ອກວດສອບການຊື້ຂອງທ່ານນຳດ້ວຍ.</string>
-    <string name="pref_vending_asset_delivery_category">Google Play Asset Delivery</string>
-    <string name="pref_vending_asset_delivery_switch">ເປີດໃຊ້ການສົ່ງມອບຊັບສິນຕາມຄວາມຕ້ອງການ</string>
-    <string name="pref_vending_asset_delivery_summary">ດາວໂຫຼດຊັບສິນເພີ່ມເຕີມເມື່ອມີການຮ້ອງຂໍຈາກແອັບທີ່ໃຊ້ Play Asset Delivery</string>
-    <string name="pref_vending_asset_device_sync_summary">ແອັບພລິເຄຊັນທີ່ໃຊ້ Play Asset Delivery ຈະດາວໂຫຼດຊັບສິນເພີ່ມເຕີມໂດຍອີງຕາມຂໍ້ມູນຂອງອຸປະກອນທີ່ກຳລັງໃຊ້ງານໃນປັດຈຸບັນ.</string>
-    <string name="pref_vending_asset_device_sync_switch">ເປີດໃຊ້ການຊິງຄ໌ຂໍ້ມູນອຸປະກອນ</string>
-    <string name="pref_workprofile_create_account">ອະນຸຍາດໃຫ້ຕັ້ງຄ່າບັນຊີວຽກ</string>
-    <string name="pref_workprofile_intro">ເມື່ອຕັ້ງຄ່າໂປຣໄຟລ໌ວຽກສຳລັບບ່ອນເຮັດວຽກ ຫຼື ສະຖາບັນການສຶກສາຂອງທ່ານ,
-        ການຕັ້ງຄ່າອາດຈະພະຍາຍາມເຊື່ອມຕໍ່ກັບ Google ເພື່ອເປີດໃຊ້ການດາວໂຫຼດແອັບລົງໃນໂປຣໄຟລ໌ນັ້ນ.</string>
-    <string name="pref_workprofile_disclaimer">ມັນແມ່ນຄວາມຮັບຜິດຊອບຂອງທ່ານທີ່ຈະຮັບປະກັນວ່າການນຳໃຊ້ microG ຂອງທ່ານແມ່ນສອດຄ່ອງກັບນະໂຍບາຍຂອງອົງກອນ.
-        microG ຖືກສະໜອງໃຫ້ບົນພື້ນຖານຄວາມພະຍາຍາມສູງສຸດ ແລະ ບໍ່ສາມາດຮັບປະກັນວ່າຈະເຮັດວຽກໄດ້ຕາມທີ່ຄາດໄວ້ທຸກປະການ.</string>
     <string name="pref_auto_create_player">ອະນຸຍາດໃຫ້ລົງທະບຽນບັນຊີ Play Games</string>
     <string name="pref_auto_create_player_intro">ເມື່ອຫຼິ້ນເກມ, ທ່ານຈຳເປັນຕ້ອງໃຊ້ບັນຊີ Play Games ເພື່ອເຂົ້າສູ່ລະບົບ ແລະ ບັນທຶກຟັງຊັນທີ່ກ່ຽວຂ້ອງກັບເກມ, ເຊັ່ນ: ຜົນສຳເລັດ,ຕາຕະລາງຈັດອັນດັບ, ຄັງເກັບຂໍ້ມູນ ແລະ ອື່ນໆ. ຫຼັງຈາກປິດການໃຊ້ງານ, ບັນຊີ Google ທີ່ບໍ່ໄດ້ຜູກມັດກັບບັນຊີ Play Games ຈະບໍ່ຖືກລົງທະບຽນໂດຍອັດຕະໂນມັດ, ແລະ ເກມຈະບໍ່ສາມາດເຂົ້າສູ່ລະບົບ ແລະ ຫຼິ້ນໄດ້.</string>
     <string name="pref_allow_upload_game_played">ອະນຸຍາດໃຫ້ອັບໂຫຼດເກມທີ່ຫຼິ້ນ</string>
@@ -252,61 +174,6 @@
     <string name="credentials_service_remote_custom_subtitle">ກຸນແຈຄວາມປອດໄພ, ສະມາດໂຟນ ຫຼື ແທັບເລັດ</string>
     <string name="limited_services_dialog_information">ທ່ານກຳລັງໃຊ້ microG Limited Services. ບໍ່ຄືກັບ microG Services ປົກກະຕິ, ແບບນີ້ຈະເຮັດວຽກໄດ້ສະເພາະກັບແອັບທີ່ໃຊ້ຫໍສະໝຸດ microG ເທົ່ານັ້ນ, ບໍ່ແມ່ນແອັບໃນ Google Play. ນີ້ໝາຍຄວາມວ່າ ແອັບພລິເຄຊັນສ່ວນໃຫຍ່ຈະບໍ່ສົນໃຈການບໍລິການເຫຼົ່ານີ້.</string>
     <string name="limited_services_dialog_information_ack">ຂ້ອຍເຂົ້າໃຈແລ້ວ</string>
-    <string name="games_achievement_list_title">ຜົນສຳເລັດ</string>
-    <string name="games_achievements_empty_text">ບໍ່ມີຜົນສຳເລັດສຳລັບເກມນີ້</string>
-    <string name="games_api_access_denied">ບໍ່ມີບັນຊີໃນອຸປະກອນນີ້ທີ່ສາມາດເຂົ້າເຖິງ Games APIs ໄດ້</string>
-    <string name="games_achievement_locked_content_description">ລັອກໄວ້</string>
-    <string name="games_achievement_unlocked_content_description">ປົດລັອກແລ້ວ</string>
-    <string name="games_achievement_extra_text">%1$s XP</string>
-    <string name="games_leaderboard_empty_text">ບໍ່ມີຕາຕະລາງຈັດອັນດັບສຳລັບເກມນີ້</string>
-    <string name="games_leaderboard_list_title">ການຈັດອັນດັບ</string>
-    <string name="games_leaderboards_score_label">ຄະແນນ: %1$s</string>
-    <string name="games_snapshot_empty_text">ຍັງບໍ່ມີການບັນທຶກເກມ</string>
-    <string name="games_snapshot_choose_btn_text">ເລືອກ</string>
-    <string name="games_snapshot_delete_btn_text">ລຶບ</string>
-    <string name="games_delete_snapshot_dialog_title">ລຶບເກມທີ່ບັນທຶກໄວ້</string>
-    <string name="games_delete_snapshot_dialog_message">ທ່ານແນ່ໃຈຫຼືບໍ່ວ່າຕ້ອງການລຶບເກມທີ່ບັນທຶກໄວ້ນີ້?</string>
-    <string name="games_delete_snapshot_dialog_cancel">ຍົກເລີກ</string>
-    <string name="games_delete_snapshot_dialog_ok">ຕົກລົງ</string>
-    <string name="games_delete_snapshot_error">ການລຶບລົ້ມເຫຼວ, ກະລຸນາລອງໃໝ່ໃນພາຍຫຼັງ</string>
-    <string name="games_state_description_signed_out">ອອກຈາກລະບົບແລ້ວ</string>
-    <string name="games_state_description_delete">ລຶບ</string>
-    <string name="games_change_button_text">ປ່ຽນ</string>
-    <string name="games_change_default_account_section_title">ປ່ຽນບັນຊີເລີ່ມຕົ້ນສຳລັບເກມ</string>
-    <string name="games_change_default_account_description">ບັນຊີເລີ່ມຕົ້ນ: %1$s</string>
-    <string name="games_change_default_account_explanation">ບັນຊີນີ້ຖືກໃຊ້ເພື່ອລົງຊື່ເຂົ້າໃຊ້ເກມໂດຍອັດຕະໂນມັດ, ບັນທຶກຄວາມຄືບໜ້າຂອງເກມ ແລະ ບັນທຶກການຕັ້ງຄ່າຂອງທ່ານ. ການປ່ຽນບັນຊີເລີ່ມຕົ້ນ ຫຼື ການອອກຈາກລະບົບອາດຈະເຮັດໃຫ້ຄວາມຄືບໜ້າ ແລະ ການຕັ້ງຄ່າສຳລັບເກມທີ່ທ່ານໄດ້ຫຼິ້ນຖືກຣີເຊັດໃໝ່.</string>
-    <string name="games_change_per_game_title">ປ່ຽນບັນຊີຕາມເກມ</string>
-    <string name="games_change_per_game_description">ການປ່ຽນບັນຊີສຳລັບເກມທີ່ເລືອກ ຫຼື ການອອກຈາກລະບົບອາດຈະເຮັດໃຫ້ຄວາມຄືບໜ້າ ແລະ ການຕັ້ງຄ່າສຳລັບເກມນັ້ນຖືກຣີເຊັດໃໝ່.</string>
-    <string name="games_change_default_account_for_all_games_dialog_title">ເລືອກຕົວເລືອກສຳລັບບັນຊີເລີ່ມຕົ້ນໃໝ່</string>
-    <string name="games_change_default_account_for_all_games_dialog_description">ບັນຊີເລີ່ມຕົ້ນປັດຈຸບັນ: %1$s</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_title">ປ່ຽນບັນຊີເລີ່ມຕົ້ນສະເພາະເກມໃໝ່ເທົ່ານັ້ນ </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_description">ທ່ານຈະບໍ່ສູນເສຍການເຂົ້າເຖິງຄວາມຄືບໜ້າ ແລະ ການຕັ້ງຄ່າສຳລັບເກມທີ່ທ່ານເຄີຍຫຼິ້ນ. ແຕ່ຄວາມຄືບໜ້າຂອງທ່ານຈະຖືກແບ່ງລະຫວ່າງບັນຊີ.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_title"> ປ່ຽນບັນຊີເລີ່ມຕົ້ນສຳລັບທຸກເກມ </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_description">ທ່ານອາດຈະສູນເສຍການເຂົ້າເຖິງຄວາມຄືບໜ້າ ແລະ ການຕັ້ງຄ່າສຳລັບເກມທີ່ທ່ານເຄີຍຫຼິ້ນ. ພວກເຮົາຈະເລີ່ມເກມໃໝ່ເພື່ອນຳໃຊ້ການປ່ຽນແປງຂອງທ່ານ.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_title"> ອອກຈາກລະບົບຂອງທຸກເກມ </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_description">ທ່ານອາດຈະສູນເສຍການເຂົ້າເຖິງຄວາມຄືບໜ້າ ແລະ ການຕັ້ງຄ່າສຳລັບເກມທີ່ທ່ານເຄີຍຫຼິ້ນ. ພວກເຮົາຈະເລີ່ມເກມໃໝ່ເພື່ອນຳໃຊ້ການປ່ຽນແປງຂອງທ່ານ.</string>
-    <string name="games_change_per_game_dialog_title">ເລືອກຕົວເລືອກສຳລັບເກມນີ້</string>
-    <string name="games_change_per_game_dialog_description">ການປ່ຽນບັນຊີ ຫຼື ການອອກຈາກລະບົບ ອາດຈະເຮັດໃຫ້ຄວາມຄືບໜ້າ ແລະ ການຕັ້ງຄ່າສຳລັບເກມຂອງທ່ານຖືກຣີເຊັດ</string>
-    <string name="games_change_per_game_dialog_option_use_player">ໃຊ້ %1$s</string>
-    <string name="games_change_per_game_dialog_option_use_player_snackbar_success_message">ທ່ານຈະຖືກເຂົ້າສູ່ລະບົບໃນເກມນີ້ດ້ວຍ %1$s</string>
-    <string name="games_change_per_game_dialog_option_sign_out">ອອກຈາກລະບົບ</string>
-    <string name="games_change_per_game_dialog_option_sign_out_snackbar_success_message">ຕອນນີ້ທ່ານໄດ້ອອກຈາກລະບົບຂອງເກມນີ້ແລ້ວ</string>
-    <string name="games_change_sign_out_of_all_games_snackbar_success_message">ຕອນນີ້ທ່ານໄດ້ອອກຈາກລະບົບຂອງທຸກເກມແລ້ວ</string>
-    <string name="games_change_default_account_for_all_games_snackbar_success_message">ທ່ານຈະໄດ້ເຂົ້າສູ່ລະບົບຂອງທຸກເກມດ້ວຍ %1$s</string>
-    <string name="games_change_default_account_for_new_games_snackbar_success_message">ທ່ານຈະໄດ້ເຂົ້າສູ່ລະບົບຂອງເກມໃໝ່ດ້ວຍ %1$s</string>
-    <string name="games_account_display_content">ບັນຊີປັດຈຸບັນ: %1$s</string>
-    <string name="games_delete_profile_header">ລຶບບັນຊີ Play Games &amp; ຂໍ້ມູນທັງໝົດ</string>
-    <string name="games_delete_profile_explanation">ລຶບບັນຊີ Google Play Games, XP ແລະ ຂໍ້ມູນໂປຣໄຟລ໌ທັງໝົດແບບຖາວອນ. ການດຳເນີນການນີ້ອາດຈະລຶບຄະແນນ, ຄວາມຄືບໜ້າ (ເກມທີ່ບັນທຶກໄວ້) ແລະ ການຕັ້ງຄ່າໃນເກມທີ່ທ່ານເຄີຍຫຼິ້ນນຳອີກ.</string>
-    <string name="games_delete_profile_button">ລຶບແບບຖາວອນ</string>
-    <string name="games_delete_game_data_header">ລຶບຂໍ້ມູນເກມແຕ່ລະເກມ</string>
-    <string name="games_delete_game_data_explanation">ທ່ານສາມາດລຶບຂໍ້ມູນແຕ່ລະເກມທີ່ທ່ານໄດ້ຫຼິ້ນໂດຍໃຊ້ Google Play Games ໄດ້ຢ່າງຖາວອນ. ການດຳເນີນການນີ້ຈະລຶບຄະແນນ, ຄວາມຄືບໜ້າ (ເກມທີ່ບັນທຶກໄວ້) ແລະ ການຕັ້ງຄ່າສຳລັບເກມທີ່ທ່ານເລືອກ.</string>
-    <string name="games_delete_profile_dialog_title">ທ່ານແນ່ໃຈບໍວ່າຕ້ອງການລຶບບັນຊີນີ້?</string>
-    <string name="games_delete_profile_explanation_with_gamer_name">ລຶບບັນຊີ Google Play Games ຂອງທ່ານສຳລັບຊື່ນັກຫຼິ້ນເກມ &lt;b&gt;%1$s&lt;/b&gt; (&lt;b&gt;%2$s&lt;/b&gt;), XP ແລະ ຂໍ້ມູນໂປຣໄຟລ໌ທັງໝົດຢ່າງຖາວອນ. ການດຳເນີນການນີ້ອາດຈະລຶບຄະແນນ, ຄວາມຄືບໜ້າ (ເກມທີ່ບັນທຶກໄວ້) ແລະ ການຕັ້ງຄ່າໃນເກມທີ່ທ່ານໄດ້ຫຼິ້ນນຳອີກ.</string>
-    <string name="games_delete_profile_dialog_message">ການດຳເນີນການນີ້ບໍ່ສາມາດຍົກເລີກໄດ້.</string>
-    <string name="games_delete_profile_fail">ບໍ່ສາມາດລຶບໂປຣໄຟລ໌ຂອງທ່ານໄດ້. ກະລຸນາລອງໃໝ່ໃນພາຍຫຼັງ.</string>
-    <string name="games_delete_game_data_confirm_dialog_title">ລຶບຂໍ້ມູນສຳລັບ %1$s</string>
-    <string name="games_delete_game_data_confirm_dialog_message">ການລຶບຂໍ້ມູນສຳລັບ %1$s ຢ່າງຖາວອນ ຈະລຶບຄະແນນ, ຄວາມຄືບໜ້າ (ເກມທີ່ບັນທຶກໄວ້) ແລະ ການຕັ້ງຄ່າເກມໃນ Google Play Games ຂອງທ່ານອອກ.</string>
-    <string name="games_popup_signin_welcome">ສະບາຍດີ, %1$s</string>
     <string name="family_management_title">ຄອບຄົວ</string>
     <string name="family_management_retry">ລອງໃໝ່</string>
     <string name="family_management_load_error">ໂຫຼດເນື້ອຫາບໍ່ສຳເລັດ</string>
@@ -335,29 +202,10 @@
     <string name="family_management_invite_sent_date_format">ຄຳເຊີນຖືກສົ່ງໃນວັນທີ %s</string>
     <string name="family_management_invite_send">ສົ່ງຄຳເຊີນແລ້ວ</string>
     <string name="family_management_pwd_error">ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ, ກະລຸນາປ້ອນໃໝ່</string>
-    <string name="barcode_scanner_brand">ສະແກນໂດຍ microG ໃນນາມຂອງ %1$s</string>
-    <string name="camera_permission_dialog_button">ຕົກລົງ</string>
-    <string name="camera_permission_dialog_message">ບໍລິການ microG ຈຳເປັນຕ້ອງເຂົ້າເຖິງກ້ອງຂອງອຸປະກອນຂອງທ່ານ ເພື່ອສະແກນລະຫັດສຳລັບ %1$s.\n\nເພື່ອເປີດໃຊ້ງານ, ກະລຸນາອະນຸຍາດການເຂົ້າເຖິງກ້ອງໃຫ້ກັບບໍລິການ microG ໃນການຕັ້ງຄ່າ.</string>
-    <string name="camera_permission_dialog_title">ຕ້ອງໄດ້ຮັບການອະນຸຍາດນຳໃຊ້ກ້ອງ</string>
-    <string name="pref_app_install_settings_title">ການຕັ້ງຄ່າຕົວຕິດຕັ້ງແອັບ</string>
     <string name="pref_app_install_switch_title">ອະນຸຍາດໃຫ້ຕິດຕັ້ງແອັບ</string>
     <string name="pref_app_install_other_apps_note">ການອະນຸຍາດຈະຊ່ວຍໃຫ້ສາມາດຕິດຕັ້ງແອັບທີ່ມາຈາກແຫຼ່ງອື່ນໄດ້.</string>
     <string name="pref_app_install_permission_instruction">ເພື່ອໃຫ້ແນ່ໃຈວ່າແອັບທີ່ທ່ານຕິດຕັ້ງເຮັດວຽກໄດ້ຢ່າງຖືກຕ້ອງ, ກະລຸນາອະນຸຍາດໃຫ້ microG Companion ຕິດຕັ້ງແອັບທີ່ດາວໂຫຼດມາຈາກແຫຼ່ງອື່ນ.</string>
     <string name="prefcat_app_install_list_title">ແອັບທີ່ໃຊ້ຕົວຕິດຕັ້ງແອັບ</string>
-    <string name="service_name_google_location_sharing">ການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງຂອງ Google</string>
-    <string name="location_sharing_description">ຈັດການການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງແບບສົດໆ ຜ່ານແອັບ ແລະ ບໍລິການຂອງ Google ຈາກອຸປະກອນນີ້</string>
-    <string name="location_sharing_learn_more">ຮຽນຮູ້ເພີ່ມເຕີມກ່ຽວກັບ &quot;ການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງ&quot;</string>
-    <string name="location_sharing_switch_text">ໃຊ້ການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງ</string>
-    <string name="location_sharing_turn_off_notify_hint">ຖ້າທ່ານປິດການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງສຳລັບອຸປະກອນນີ້, ຄົນທີ່ທ່ານແບ່ງປັນນຳຈະບໍ່ໄດ້ຮັບການແຈ້ງເຕືອນ.</string>
-    <string name="location_sharing_off_previous_hint">ມີພຽງຕຳແໜ່ງທີ່ຕັ້ງທີ່ແບ່ງປັນຫຼ້າສຸດຂອງທ່ານເທົ່ານັ້ນທີ່ຈະສາມາດເບິ່ງໄດ້ ຈົນກວ່າທ່ານຈະເປີດມັນຄືນໃໝ່.</string>
-    <string name="location_sharing_disabled">ບໍ່ມີການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງທີ່ເປີດໃຊ້ງານຢູ່ສຳລັບບັນຊີນີ້</string>
-    <string name="location_sharing_turn_on_hint">ເມື່ອທ່ານເລີ່ມແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງຈາກແອັບ ຫຼື ບໍລິການຂອງ Google, ທ່ານສາມາດຈັດການການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງໄດ້ຈາກບ່ອນນີ້.\n\nເພື່ອເລີ່ມແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງຂອງທ່ານ, ໃຫ້ໄປທີ່ Google Maps ຫຼື Family Link.</string>
-    <string name="location_sharing_turn_off_title">ປິດການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງ</string>
-    <string name="location_sharing_turn_off_hint">ທ່ານອາດຈະຍັງແບ່ງປັນຕຳແໜ່ງຂອງທ່ານຈາກອຸປະກອນອື່ນໆທີ່ລົງຊື່ເຂົ້າໃຊ້ໃນບັນຊີ Google ດຽວກັນ ຫຼື ຈາກແອັບທີ່ບໍ່ແມ່ນຂອງ Google. ໃຫ້ກວດສອບການຕັ້ງຄ່າການແບ່ງປັນຕຳແໜ່ງຂອງທ່ານໃນທຸກບ່ອນທີ່ອາດຈະກ່ຽວຂ້ອງ.\n\nບຸກຄົນທີ່ທ່ານແບ່ງປັນນຳຈະຍັງຄົງເຫັນຕຳແໜ່ງທີ່ແບ່ງປັນຫຼ້າສຸດຂອງທ່ານ.</string>
-    <string name="location_sharing_turn_off_cancel">ເປີດໄວ້</string>
-    <string name="location_sharing_turn_off_confirm">ປິດ</string>
-    <string name="location_sharing_confirm_dialog_title">ເປີດໃຊ້ການແບ່ງປັນຕຳແໜ່ງ</string>
-    <string name="location_sharing_confirm_dialog_text">ບຸກຄົນທີ່ທ່ານແບ່ງປັນຕຳແໜ່ງນຳສາມາດເຫັນສິ່ງເຫຼົ່ານີ້ໄດ້ສະເໝີ:\n·ຊື່ ແລະ ຮູບພາບຂອງທ່ານ\n·ຕຳແໜ່ງຫຼ້າສຸດຂອງອຸປະກອນຂອງທ່ານ, ເຖິງແມ່ນວ່າທ່ານຈະບໍ່ໄດ້ໃຊ້ບໍລິການຂອງ Google ກໍຕາມ\n·ລະດັບແບັດເຕີຣີຂອງອຸປະກອນຂອງທ່ານ ແລະ ບອກວ່າກຳລັງຊາດຢູ່ຫຼືບໍ່\n·ເວລາທີ່ທ່ານມາຮອດ ແລະ ເວລາອອກເດີນທາງ, ຖ້າພວກເຂົາເພີ່ມການແຈ້ງເຕືອນການແບ່ງປັນຕຳແໜ່ງ</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">ຈັດການ passkey</string>
     <string name="pref_passkey_manager_empty_title">ບໍ່ມີ passkey ທີ່ບັນທຶກໄວ້</string>
@@ -372,7 +220,6 @@
     <string name="pref_passkey_manager_transport_bluetooth">ບລູທູດ (Bluetooth)</string>
     <string name="pref_passkey_manager_transport_hybrid">ແບບປະສົມ (Hybrid)</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ໄອດີ (ID): %1$s</string>
-    <string name="self_check_resolution_oem_restriction">ລະບົບຂອງທ່ານອາດຈະຈຳກັດຂະບວນການເບื้องຫຼັງ. ແຕະທີ່ນີ້ເພື່ອເປີດໄຊທ໌ Don\'t Kill My App! ແລະ ຮຽນຮູ້ວິທີປິດການຈຳກັດເຫຼົ່ານີ້</string>
     <string name="morphe_sign_in_with_google_microg_label">ລົງຊື່ເຂົ້າໃຊ້ດ້ວຍ Google ຜ່ານ microG</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">ຕິດຕັ້ງເວີຊັນສະຖາປັດຕະຍະກຳທີ່ບໍ່ຖືກຕ້ອງ</string>

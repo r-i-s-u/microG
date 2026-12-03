@@ -12,7 +12,6 @@ import org.microg.gms.utils.toHexString
 
 enum class GooglePackagePermission {
     ACCOUNT, // Find accounts
-    AD_ID, // Advertising ID
     APP_CERT, // Receive certificate confirming valid app installation (incl. Spatula)
     AUTH, // Sign in to Google account without user interface confirmation
     CREDENTIALS, // Access to credentials
@@ -21,7 +20,6 @@ enum class GooglePackagePermission {
     OWNER, // Details about own accounts (name, email, photo)
     PEOPLE, // Details about contacts
     REPORTING, // Access reporting service
-    SAFETYNET, // Access SafetyNet UUID
     WALLET,
 }
 
@@ -49,7 +47,7 @@ private val KNOWN_GOOGLE_APP_CERT_HASHES = listOf(
 // Google apps certificate. Note that this has lower priority than the
 // KNOWN_GOOGLE_PACKAGES list, so if any app needs more permissions than this,
 // this can be handled through KNOWN_GOOGLE_PACKAGES.
-private val PERMISSIONS_APP = setOf(ACCOUNT, APP_CERT, AUTH, OWNER, PEOPLE, REPORTING, SAFETYNET)
+private val PERMISSIONS_APP = setOf(ACCOUNT, APP_CERT, AUTH, OWNER, PEOPLE, REPORTING)
 
 private const val SHA1 = "SHA1"
 private const val SHA256 = "SHA-256"

@@ -38,7 +38,7 @@ public class GoogleSignIn {
 
     /**
      * Gets a {@link GoogleSignInAccount} object to use with other authenticated APIs. Please specify the additional configurations required by the
-     * authenticated API, e.g. {@link com.google.android.gms.fitness.FitnessOptions} indicating what data types you'd like to access.
+     * authenticated API scopes for the data you'd like to access.
      */
     @NonNull
     public static GoogleSignInAccount getAccountForExtension(@NonNull Context context, @NonNull GoogleSignInOptionsExtension extension) {

@@ -129,7 +129,6 @@ object SettingsContract {
 
         const val FULL_LOG = "gcm_full_log"
         const val LAST_PERSISTENT_ID = "gcm_last_persistent_id"
-        const val CONFIRM_NEW_APPS = "gcm_confirm_new_apps"
         const val ENABLE_GCM = "gcm_enable_mcs_service"
 
         const val NETWORK_MOBILE = "gcm_network_mobile"
@@ -144,7 +143,6 @@ object SettingsContract {
         val PROJECTION = arrayOf(
             FULL_LOG,
             LAST_PERSISTENT_ID,
-            CONFIRM_NEW_APPS,
             ENABLE_GCM,
             NETWORK_MOBILE,
             NETWORK_WIFI,
@@ -166,7 +164,6 @@ object SettingsContract {
         const val INCLUDE_ANDROID_ID = "auth_include_android_id"
         const val STRIP_DEVICE_NAME = "auth_strip_device_name"
         const val TWO_STEP_VERIFICATION = "auth_two_step_verification"
-        const val FIND_DEVICES = "auth_allow_find_devices"
 
         val PROJECTION = arrayOf(
             TRUST_GOOGLE,
@@ -174,7 +171,6 @@ object SettingsContract {
             INCLUDE_ANDROID_ID,
             STRIP_DEVICE_NAME,
             TWO_STEP_VERIFICATION,
-            FIND_DEVICES
         )
     }
 
@@ -192,38 +188,6 @@ object SettingsContract {
         )
     }
 
-    object SafetyNet {
-        const val ID = "safety-net"
-        fun getContentUri(context: Context) = Uri.withAppendedPath(getAuthorityUri(context), ID)
-        fun getContentType(context: Context) = "vnd.android.cursor.item/vnd.${getAuthority(context)}.$ID"
-
-        const val ENABLED = "safetynet_enabled"
-
-        val PROJECTION = arrayOf(
-            ENABLED
-        )
-    }
-
-    object DroidGuard {
-        const val ID = "droidguard"
-        fun getContentUri(context: Context) = Uri.withAppendedPath(getAuthorityUri(context), ID)
-        fun getContentType(context: Context) = "vnd.android.cursor.item/vnd.${getAuthority(context)}.$ID"
-
-        const val ENABLED = "droidguard_enabled"
-        const val MODE = "droidguard_mode"
-        const val NETWORK_SERVER_URL = "droidguard_network_server_url"
-        const val FORCE_LOCAL_DISABLED = "droidguard_force_local_disabled"
-        const val HARDWARE_ATTESTATION_BLOCKED = "droidguard_block_hw_attestation"
-
-        val PROJECTION = arrayOf(
-            ENABLED,
-            MODE,
-            NETWORK_SERVER_URL,
-            FORCE_LOCAL_DISABLED,
-            HARDWARE_ATTESTATION_BLOCKED,
-        )
-    }
-
     object Profile {
         const val ID = "profile"
         fun getContentUri(context: Context) = Uri.withAppendedPath(getAuthorityUri(context), ID)
@@ -235,96 +199,6 @@ object SettingsContract {
         val PROJECTION = arrayOf(
             PROFILE,
             SERIAL
-        )
-    }
-
-    object Location {
-        const val ID = "location"
-        fun getContentUri(context: Context) = Uri.withAppendedPath(getAuthorityUri(context), ID)
-        fun getContentType(context: Context) = "vnd.android.cursor.item/vnd.${getAuthority(context)}.$ID"
-
-        const val WIFI_ICHNAEA = "location_wifi_mls"
-        const val WIFI_MOVING = "location_wifi_moving"
-        const val WIFI_LEARNING = "location_wifi_learning"
-        const val WIFI_CACHING = "location_wifi_caching"
-        const val CELL_ICHNAEA = "location_cell_mls"
-        const val CELL_LEARNING = "location_cell_learning"
-        const val CELL_CACHING = "location_cell_caching"
-        const val GEOCODER_NOMINATIM = "location_geocoder_nominatim"
-        const val ICHNAEA_ENDPOINT = "location_ichnaea_endpoint"
-        const val ONLINE_SOURCE = "location_online_source"
-        const val ICHNAEA_CONTRIBUTE = "location_ichnaea_contribute"
-        const val MAPS_TIMELINE = "location_timeline"
-        const val MAPS_TIMELINE_UPLOAD = "location_timeline_upload"
-
-        val PROJECTION = arrayOf(
-            WIFI_ICHNAEA,
-            WIFI_MOVING,
-            WIFI_LEARNING,
-            WIFI_CACHING,
-            CELL_ICHNAEA,
-            CELL_LEARNING,
-            CELL_CACHING,
-            GEOCODER_NOMINATIM,
-            ICHNAEA_ENDPOINT,
-            ONLINE_SOURCE,
-            ICHNAEA_CONTRIBUTE,
-            MAPS_TIMELINE,
-            MAPS_TIMELINE_UPLOAD,
-        )
-    }
-
-    object Vending {
-        const val ID = "vending"
-        fun getContentUri(context: Context) = Uri.withAppendedPath(getAuthorityUri(context), ID)
-        fun getContentType(context: Context) = "vnd.android.cursor.item/vnd.${getAuthority(context)}.$ID"
-
-        const val LICENSING = "vending_licensing"
-        const val LICENSING_PURCHASE_FREE_APPS = "vending_licensing_purchase_free_apps"
-        const val SPLIT_INSTALL = "vending_split_install"
-        const val BILLING = "vending_billing"
-        const val ASSET_DELIVERY = "vending_asset_delivery"
-        const val ASSET_DEVICE_SYNC = "vending_device_sync"
-        const val APPS_INSTALL = "vending_apps_install"
-        const val APPS_INSTALLER_LIST = "vending_apps_installer_list"
-        const val PLAY_INTEGRITY_APP_LIST = "vending_play_integrity_apps"
-
-        val PROJECTION = arrayOf(
-            LICENSING,
-            LICENSING_PURCHASE_FREE_APPS,
-            SPLIT_INSTALL,
-            BILLING,
-            ASSET_DELIVERY,
-            ASSET_DEVICE_SYNC,
-            APPS_INSTALL,
-            APPS_INSTALLER_LIST,
-            PLAY_INTEGRITY_APP_LIST
-        )
-    }
-
-    object WorkProfile {
-        const val ID = "workprofile"
-        fun getContentUri(context: Context) = Uri.withAppendedPath(getCrossProfileSharedAuthorityUri(context), ID)
-        fun getContentType(context: Context) = "vnd.android.cursor.item/vnd.${getAuthority(context)}.$ID"
-
-        const val CREATE_WORK_ACCOUNT = "workprofile_allow_create_work_account"
-
-        val PROJECTION = arrayOf(
-            CREATE_WORK_ACCOUNT
-        )
-    }
-
-    object GameProfile {
-        const val ID = "gameprofile"
-        fun getContentUri(context: Context) = Uri.withAppendedPath(getCrossProfileSharedAuthorityUri(context), ID)
-        fun getContentType(context: Context) = "vnd.android.cursor.item/vnd.${getAuthority(context)}.$ID"
-
-        const val ALLOW_CREATE_PLAYER = "game_allow_create_player"
-        const val ALLOW_UPLOAD_GAME_PLAYED = "allow_upload_game_played"
-
-        val PROJECTION = arrayOf(
-            ALLOW_CREATE_PLAYER,
-            ALLOW_UPLOAD_GAME_PLAYED
         )
     }
 

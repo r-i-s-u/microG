@@ -20,12 +20,6 @@
     <string name="about_version_str">Versjon %1$s</string>
     <string name="about_default_license">Alle rettigheter forbeholdt.</string>
     <string name="prefcat_setup">Oppsett</string>
-    <string name="self_check_title">Selv-sjekk</string>
-    <string name="self_check_desc">Sjekk om systemet er riktig satt opp for å bruke microG.</string>
-    <string name="self_check_cat_permissions">Tillatelser gitt</string>
-    <string name="self_check_name_permission">Tillatelse til %1$s:</string>
-    <string name="self_check_name_permission_interact_across_profiles">Tillatelse til å samhandle med arbeidsprofil:</string>
-    <string name="self_check_resolution_permission">Trykk her for å gi tillatelse. Det å ikke gi tillatelsen kan resultere i apper som oppfører seg feil.</string>
     <string name="about_root_title">microG UI-demo</string>
     <string name="about_root_summary">Sammendrag</string>
     <string name="about_root_version">Versjon v0.1.0</string>

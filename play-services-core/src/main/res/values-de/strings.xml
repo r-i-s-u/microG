@@ -44,45 +44,17 @@ Dies kann etwas dauern."</string>
     <string name="perm_provision_description">Erlaubt der app, microG-Dienste ohne Benutzerinteraktion zu konfigurieren</string>
     <string name="service_name_checkin">Google-Geräte-Registrierung</string>
     <string name="service_name_mcs">Cloud-Messaging</string>
-    <string name="service_name_snet">Google SafetyNet</string>
-    <string name="games_title">Google-Play-Spiele</string>
-    <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> möchte Play Games benutzen</string>
-    <string name="games_info_content">Um Play Games zu nutzen, ist die Installation der Google-Play-Games-App erforderlich. Diese App funktioniert eventuell auch ohne Play Games, verhält sich dabei unter Umständen aber ungewöhnlich.</string>
-    <string name="pick_place_title">Ort auswählen</string>
-    <string name="pick_place_desc">Ortsauswahl ist noch nicht verfügbar.</string>
-    <string name="place_picker_select_title">Diesen Ort auswählen</string>
-    <string name="place_picker_nearby_places">Orte in der Nähe</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG: Berechtigung für "<xliff:g example="Auf alle Netzwerke zugreifen">%1$s</xliff:g>" fehlt</string>
     <string name="network_type_mobile">Mobiles Internet</string>
     <string name="network_type_wifi">WLAN</string>
     <string name="network_type_roaming">Roaming</string>
     <string name="network_type_other">Sonstige Netwerke</string>
     <!-- Self check -->
-    <string name="self_check_cat_fake_sig">Signaturtäuschungs-Unterstützung</string>
-    <string name="self_check_cat_gms_packages">Installierte Pakete</string>
-    <string name="self_check_cat_system">System</string>
-    <string name="self_check_name_fake_sig_perm">System unterstützt Signaturtäuschung:</string>
-    <string name="self_check_resolution_fake_sig_perm">Dein ROM hat keine integrierte Unterstützung für Signaturtäuschung. Du kannst aber auch externe Systeme zur Signaturtäuschung nutzen. Bitte schaue in die Dokumentation für Informationen zur Signaturtäuschung und wie du microG auf ROMs nutzt, die sie nicht unterstützen.</string>
-    <string name="self_check_name_perm_granted">Berechtigung zur Signaturtäuschung erteilt:</string>
-    <string name="self_check_resolution_perm_granted">Dies ist ein guter Hinweis darauf, dass dein ROM Signaturtäuschung unterstützt, jedoch zunächst eine Aktion notwendig ist, um sie zu aktivieren. Bitte lies die Dokumentation, um herauszufinden, welche Aktion dies ist.</string>
-    <string name="self_check_name_system_spoofs">System täuscht Signatur:</string>
-    <string name="self_check_resolution_system_spoofs">Bitte lies die Dokumentation für weitere Anweisungen.</string>
-    <string name="self_check_pkg_gms">microG-Dienste</string>
-    <string name="self_check_pkg_vending">microG Companion / Play Store</string>
-    <string name="self_check_pkg_gsf">microG-Dienste-Framework</string>
-    <string name="self_check_name_app_installed"><xliff:g example="F-Droid">%1$s</xliff:g> installiert:</string>
-    <string name="self_check_resolution_app_installed">Installiere die App <xliff:g example="F-Droid">%1$s</xliff:g> oder eine kompatible. Bitte schaue in der Dokumentation nach, um herauszufinden, welche Apps kompatibel sind.</string>
-    <string name="self_check_name_correct_sig"><xliff:g example="F-Droid">%1$s</xliff:g> hat die richtige Signatur:</string>
-    <string name="self_check_resolution_correct_sig">Entweder ist das installierte <xliff:g example="F-Droid">%1$s</xliff:g> nicht mit microG kompatibel oder Signaturtäuschung wurde dafür nicht aktiviert. Mehr Infos in der Dokumentation.</string>
-    <string name="self_check_name_battery_optimizations">Batterieoptimierung deaktiviert:</string>
-    <string name="self_check_resolution_battery_optimizations">Hier drücken, um Batterieoptimierungen für microG zu deaktivieren. Wenn das nicht geschieht, funktionieren einige Apps nicht ordnungsgemäß.</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Infos</string>
     <string name="prefcat_components">Komponenten</string>
     <string name="prefcat_configuration">Konfiguration</string>
     <string name="prefcat_google_services">Google-Dienste</string>
-    <string name="prefcat_location_service">Standortdienst</string>
     <string name="prefcat_services">Dienste</string>
     <string name="prefcat_test">Test</string>
     <string name="cond_gcm_bat_title">Batterieoptimierung aktiv</string>
@@ -110,8 +82,6 @@ Dies kann etwas dauern."</string>
     <string name="pref_gcm_heartbeat_summary">Das Intervall in Sekunden, in dem das System die Google-Server kontaktiert. Ein höheres Intervall wird die Akkunutzung reduzieren, kann jedoch Push-Nachrichten verzögern.\nVeraltet, wird in zukünftiger Version ersetzt.</string>
     <string name="pref_gcm_apps_title">Apps die Cloud Messaging benutzen</string>
     <string name="pref_gcm_apps_summary">Liste der für Cloud Messaging registierten Apps.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Neue Apps bestätigen</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Frage nach, bevor neue Apps sich für Push-Nachrichten registrieren</string>
     <string name="pref_gcm_ping_interval">Abfrage-Intervall: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_about_title">Über microG</string>
     <string name="pref_about_summary">Versionsinformation und genutzte Bibliotheken</string>
@@ -140,10 +110,6 @@ Dies kann etwas dauern."</string>
     <string name="prefcat_push_apps_registered_title">Registrierte Apps</string>
     <string name="prefcat_push_apps_unregistered_title">Nicht-registrierte Apps</string>
     <string name="prefcat_push_networks_title">Für Push-Benachrichtigungen zu verwendende Netzwerke</string>
-    <string name="safetynet_intro">Google SafetyNet ist ein System, um Geräte zu zertifizieren und so sicherzustellen, dass sie ausreichend geschützt und kompatibel mit Android sind. Einige Anwendungen benutzen SafetyNet aus Sicherheitsgründen oder um einen Kopierschutz zu erzwingen.\n\nmicroG GmsCore enthält eine freie Implementierung von SafetyNet, jedoch verlangen die Google-Server, dass die Anfragen durch das proprietäre DroidGuard signiert sind.</string>
-    <string name="safetynet_enable_switch">Geräte-Zertifizierung erlauben</string>
-    <string name="pref_safetynet_test_title">SafetyNet-Zertifizierung testen</string>
-    <string name="pref_droidguard_operation_mode">Betriebsmodus</string>
     <string name="signin_picker_add_account_label">Weiteres Konto hinzufügen</string>
     <string name="signin_confirm_button_text">Erlauben und teilen</string>
     <string name="pref_auth_include_android_id_title">Authentifizierung mit Geräteregistrierung</string>
@@ -152,8 +118,6 @@ Dies kann etwas dauern."</string>
     <string name="pref_test_summary_failed">Fehlgeschlagen: %s</string>
     <string name="pref_test_summary_warn">Warnung: %s</string>
     <string name="pref_test_summary_running">Läuft…</string>
-    <string name="prefcat_safetynet_apps_title">Apps, die SafetyNet verwenden</string>
-    <string name="safetynet_last_run_at">Letzte Nutzung: <xliff:g example="Gestern, 14:20">%1$s</xliff:g></string>
     <string name="profile_name_native">Nativ</string>
     <string name="profile_name_real">Real</string>
     <string name="profile_name_user">Benutzerdefiniert: %s</string>
@@ -161,48 +125,18 @@ Dies kann etwas dauern."</string>
     <string name="pref_device_registration_import_custom_profile_title">Benutzerdefiniertes Profil importieren</string>
     <string name="pref_device_registration_serial_title">Seriennummer</string>
     <string name="pref_device_registration_select_profile_title">Profil auswählen</string>
-    <string name="pref_safetynet_recent_uses">Kürzliche Verwendungen</string>
-    <string name="pref_safetynet_recent_attestation_summary">Attestierung: %s</string>
-    <string name="pref_safetynet_recent_eval_type">Evaluationstyp</string>
-    <string name="pref_safetynet_recent_response_status">Antwortstatus</string>
-    <string name="pref_safetynet_recent_cat_response">Antwortdaten</string>
-    <string name="pref_safetynet_recent_cat_request">Daten anfordern</string>
-    <string name="pref_safetynet_recent_nonce">Nonce (Hex)</string>
-    <string name="pref_safetynet_recent_request_time">Uhrzeit der Anfrage</string>
-    <string name="pref_safetynet_recent_request_type">Anfragetyp</string>
     <string name="push_notifications_summary_values_minutes">%s Minuten</string>
-    <string name="pref_vending_licensing_enable_switch">Lizenzprüfungsanfragen beantworten</string>
-    <string name="pref_vending_summary_licensing_on">Lizenzvergabe ein</string>
-    <string name="pref_vending_summary_licensing_off">Lizenzvergabe aus</string>
     <string name="gcm_allow_app_popup"><xliff:g example="F-Droid">%1$s</xliff:g> die Registrierung für Push-Benachrichtigungen erlauben?</string>
-    <string name="service_name_vending">Play-Store-Dienste</string>
     <string name="menu_clear_recent_requests">Kürzlich gestellte Anfragen löschen</string>
-    <string name="pref_droidguard_unsupported_summary">Die Ausführung von DroidGuard wird auf diesem Gerät nicht unterstützt. SafetyNet-Dienste verhalten sich möglicherweise fehlerhaft.</string>
     <string name="profile_name_auto">Automatisch: %s</string>
     <string name="pref_device_registration_import_custom_profile_summary">Geräteprofil aus Datei importieren</string>
-    <string name="pref_safetynet_recent_advice">Hinweis</string>
     <string name="pref_device_registration_device_profile_category">Geräteprofil</string>
-    <string name="pref_safetynet_recent_recaptcha_summary">ReCaptcha: %s</string>
-    <string name="pref_safetynet_recent_cat_basic">Grundlegende Daten</string>
-    <string name="pref_safetynet_test_cts_failed">CTS fehlgeschlagen</string>
-    <string name="pref_safetynet_test_integrity_failed">Integrität fehlgeschlagen</string>
-    <string name="pref_safetynet_test_not_completed">Noch nicht abgeschlossen</string>
-    <string name="pref_safetynet_test_no_result">Kein Ergebnis</string>
-    <string name="pref_safetynet_test_invalid_json">Ungültiges JSON</string>
     <string name="push_notifications_summary_off">AUS</string>
     <string name="push_notifications_summary_automatic">EIN / Automatisch: %s</string>
-    <string name="pref_safetynet_recent_token">Token</string>
-    <string name="pref_safetynet_test_integrity_cts_passed">Integrität und CTS bestanden</string>
     <string name="push_notifications_summary_manual">EIN / Manuell: %s</string>
-    <string name="pref_safetynet_recent_copy_json">JSON-JWS-Daten kopieren</string>
-    <string name="pref_safetynet_recent_copied">In die Zwischenablage kopiert!</string>
     <string name="push_notifications_summary_values_seconds">%s Sekunden</string>
     <string name="signin_picker_subtitle">weiter zu <xliff:g example="F-Droid">%1$s</xliff:g></string>
     <string name="signin_subtext_sharing">Um fortzufahren, wird microG Name, E-Mail-Adresse und Profilbild deines Google-Kontos mit <xliff:g example="F-Droid">%1$s</xliff:g> teilen.</string>
-    <string name="pref_vending_license_enable_summary">Einige Apps erfordern einen Nachweis, dass du sie auf Google Play gekauft hast. Wenn dies von einer App verlangt wird, kann microG einen Kaufnachweis von Google herunterladen. Wenn deaktiviert oder kein Google-Konto hinzugefügt wurde, werden Anfragen zur Lizenzverifizierung ignoriert.</string>
-    <string name="pref_vending_licensing_purchase_free_apps_switch">Kostenfreie Apps automatisch zur Mediathek hinzufügen</string>
-    <string name="pref_vending_licensing_purchase_free_apps_summary">Kostenfreie Apps können prüfen, ob sie aus dem Google-Play-Store bezogen wurden. Wenn du kostenfreie Apps automatisch zur Konto-Mediathek hinzufügst, wird dieser Test für alle Apps bestanden, die kostenlos und für dich derzeit verfügbar sind.</string>
-    <string name="pref_recaptcha_test_title">ReCAPTCHA testen</string>
     <string name="signin_picker_title">Ein Konto auswählen</string>
     <string name="signin_subtext_policy_privacy">Datenschutzerklärung</string>
     <string name="signin_confirm_title">Anmeldung bei <xliff:g example="F-Droid">%1$s</xliff:g> zulassen</string>
@@ -232,15 +166,8 @@ Dies kann etwas dauern."</string>
     <string name="prefcat_accounts_settings_title">Einstellungen</string>
     <string name="prefcat_accounts_current_accounts_title">Konten</string>
     <string name="feedback_disabled">Rückmeldung derzeit nicht möglich</string>
-    <string name="pref_vending_licensing_category">Google-Play-Lizenzierung</string>
-    <string name="pref_vending_billing_category">Google-Play-Abrechnung</string>
-    <string name="pref_vending_billing_note_experimental">Diese Funktion ist experimentell und kann zu finanziellem Schaden führen. Du wurdest gewarnt.</string>
-    <string name="pref_vending_billing_note_licensing">Bei einigen Apps musst du möglicherweise auch die Lizenzverifizierung aktivieren, um deine Einkäufe zu verifizieren.</string>
-    <string name="pref_vending_billing_enable_summary">Sobald aktiviert, können einige Apps Käufe oder Abonnements über den Google-Play-Abrechnungsdienst abschließen.</string>
     <string name="backup_disabled">Datensicherung derzeit nicht möglich</string>
     <string name="pref_device_registration_android_id">Android-ID</string>
-    <string name="pref_recaptcha_enterprise_test_title">ReCAPTCHA Enterprise testen</string>
-    <string name="pref_safetynet_recent_recaptcha_enterprise_summary">ReCaptcha Enterprise: %s</string>
     <string name="pref_auth_strip_device_name_title">Gerätename zur Authentifizierung entfernen</string>
     <string name="pref_auth_strip_device_name_summary">Wenn aktiviert, enthalten die Authentifizierungsanfragen nicht den Gerätenamen, wodurch sich nicht autorisierte Geräte anmelden können, was jedoch unvorhergesehene Folgen haben kann.</string>
     <string name="credentials_assisted_signin_consent_header">Anmelden als %1$s</string>
@@ -248,7 +175,6 @@ Dies kann etwas dauern."</string>
     <string name="credentials_assisted_choose_account_subtitle">weiter zu %1$s</string>
     <string name="auth_package_override_request_message"><b><xliff:g example="F-Droid">%1$s</xliff:g></b> möchte auf Ihr Konto zugreifen, als wäre es <b><xliff:g example="F-Droid">%2$s</xliff:g> von <xliff:g example="F-Droid Inc.">%3$s</xliff:g></b>. Dadurch erhält es möglicherweise privilegierten Zugriff auf Ihr Konto.</string>
     <string name="auth_package_override_request_title"><b><xliff:g example="F-Droid">%1$s</xliff:g></b> privilegierten Zugriff auf <xliff:g example="account@example.com">%2$s</xliff:g> erlauben?</string>
-    <string name="pref_vending_billing_enable_switch">Rechnungsanfragen abwickeln</string>
     <string name="limited_services_app_name">Limitierte microG-Dienste</string>
     <string name="auth_action_step_enable_lockscreen_description">Dein Google-Konto wird von deinem Arbeitsplatz oder deiner Bildungseinrichtung verwaltet. Dein Administrator hat entschieden, dass Geräte eine sichere Bildschirmsperre benötigen, bevor sie auf Kontodaten zugreifen können.\n\nBitte richte eine Passwort-, PIN- oder Muster-Bildschirmsperre ein.</string>
     <string name="auth_action_notification_channel_name">Google-Konto-Warnungen</string>
@@ -269,40 +195,6 @@ Dies kann etwas dauern."</string>
     <string name="auth_action_activity_finish">Fertigstellen</string>
     <string name="limited_services_dialog_information">Du verwendest die begrenzten microG-Dienste. Im Gegensatz zu den normalen microG-Diensten funktioniert diese Variante nur mit Apps, die microG-Bibliotheken verwenden, nicht mit denen von Google Play. Das bedeutet, dass die meisten Anwendungen diese Dienste ignorieren werden.</string>
     <string name="limited_services_dialog_information_ack">Ich habe es verstanden</string>
-    <string name="pref_vending_asset_device_sync_switch">Synchronisierung von Geräteinformationen aktivieren</string>
-    <string name="pref_vending_asset_device_sync_summary">Anwendungen, die die Play-Asset-Bereitstellung verwenden, laden zusätzliche Assets auf der Grundlage der Informationen des aktuell verwendeten Geräts herunter.</string>
-    <string name="games_achievement_list_title">Errungenschaften</string>
-    <string name="games_achievements_empty_text">Keine Errungenschaften für dieses Spiel</string>
-    <string name="games_achievement_locked_content_description">gesperrt</string>
-    <string name="games_api_access_denied">Kein Konto auf diesem Gerät kann auf die Spiele-APIs zugreifen</string>
-    <string name="games_achievement_unlocked_content_description">entsperrt</string>
-    <string name="games_achievement_extra_text">%1$s XP</string>
-    <string name="games_leaderboard_empty_text">Keine Bestenlisten für dieses Spiel</string>
-    <string name="games_leaderboard_score_empty_text">Unglaublich! Es gibt keine öffentlichen Highscores für dieses Spiel.</string>
-    <string name="games_leaderboard_list_title">Ranglisten</string>
-    <string name="games_leaderboards_score_label">Punktestand: %1$s</string>
-    <string name="games_snapshot_empty_text">Es wurden noch keine Spielstände gespeichert</string>
-    <string name="games_snapshot_choose_btn_text">auswählen</string>
-    <string name="games_snapshot_delete_btn_text">löschen</string>
-    <string name="games_delete_snapshot_dialog_title">Gespeicherten Spielstand löschen</string>
-    <string name="games_delete_snapshot_dialog_cancel">Abbrechen</string>
-    <string name="games_delete_snapshot_error">Löschung fehlgeschlagen, bitte versuche es später noch einmal</string>
-    <string name="games_delete_snapshot_dialog_ok">OK</string>
-    <string name="games_delete_snapshot_dialog_message">Bist du sicher, dass du diesen Spielstand löschen möchtest?</string>
-    <string name="pref_vending_asset_delivery_category">Bereitstellung von Google Play Assets</string>
-    <string name="pref_vending_asset_delivery_switch">Asset-Bereitstellung auf Abruf aktivieren</string>
-    <string name="pref_vending_asset_delivery_summary">Herunterladen zusätzlicher Assets, wenn diese von Apps, die die Play-Asset-Bereitstellung verwenden, angefordert werden</string>
-    <string name="camera_permission_dialog_title">Kameraberechtigung erforderlich</string>
-    <string name="pref_workprofile_create_account">Einrichtung eines Arbeitskontos zulassen</string>
-    <string name="camera_permission_dialog_button">OK</string>
-    <string name="service_name_work_profile">Arbeitsprofil</string>
-    <string name="camera_permission_dialog_message">microG-Dienste müssen auf die Kamera deines Geräts zugreifen, um einen Code für %1$s zu scannen.\n\nBitte erteile den microG-Diensten in den Einstellungen die Kameraberechtigung, um dies zu ermöglichen.</string>
-    <string name="pref_vending_licensing_split_install_summary">Apps erlauben, zusätzliche Komponenten herunterzuladen und zu installieren</string>
-    <string name="pref_vending_split_install_switch">Komponenteninstallation auf Abruf</string>
-    <string name="pref_workprofile_intro">Wenn du ein Arbeitsprofil für deinen Arbeitsplatz oder deine Bildungseinrichtung einrichtest, könnte die Einrichtung versuchen, eine Verbindung zu Google herzustellen, um das Herunterladen von Apps auf dieses Profil zu ermöglichen.</string>
-    <string name="pref_workprofile_disclaimer">Es liegt in deiner Verantwortung sicherzustellen, dass deine Nutzung von microG mit den Unternehmensrichtlinien übereinstimmt. microG wird nach bestem Wissen und Gewissen bereitgestellt und kann nicht garantieren, dass es sich genau wie erwartet verhält.</string>
-    <string name="barcode_scanner_brand">Gescannt von microG im Auftrag von %1$s</string>
-    <string name="pref_vending_feature_delivery">Google Play Feature Delivery</string>
     <string name="credentials_assisted_choose_account_error_tips">Kontoanomalie</string>
     <string name="credentials_assisted_signin_add_account">Konto hinzufügen</string>
     <string name="auth_action_reauth_notification_title">Kontoaktion erforderlich</string>
@@ -317,44 +209,6 @@ Dies kann etwas dauern."</string>
     <string name="pref_change_default_game_player_summary">Das Standardkonto für Spiele ändern und das Konto für jedes Spiel einzeln ändern.</string>
     <string name="pref_delete_game_account_data">Play-Games-Daten löschen</string>
     <string name="pref_delete_game_account_data_summary">Play-Games-Konto und alle Daten sowie individuelle Spieldaten löschen.</string>
-    <string name="games_state_description_signed_out">Abgemeldet</string>
-    <string name="games_state_description_delete">Löschen</string>
-    <string name="games_change_button_text">Ändern</string>
-    <string name="games_change_default_account_section_title">Standardkonto für Spiele ändern</string>
-    <string name="games_change_default_account_description">Standardkonto: %1$s</string>
-    <string name="games_change_default_account_explanation">Dieses Konto wird verwendet, um dich automatisch bei Spielen anzumelden, deinen Spielfortschritt und deine Einstellungen zu speichern. Wenn du das Standardkonto änderst oder dich abmeldest, werden möglicherweise dein Fortschritt und deine Einstellungen für die von dir gespielten Spiele zurückgesetzt.</string>
-    <string name="games_change_per_game_title">Konto für jedes Spiel einzeln ändern</string>
-    <string name="games_change_per_game_description">Das Ändern des Kontos für ein ausgewähltes Spiel oder das Abmelden davon könnte deinen Fortschritt und deine Einstellungen für das Spiel zurücksetzen.</string>
-    <string name="games_change_default_account_for_all_games_dialog_title">Wähle eine Option für das neue Standardkonto aus</string>
-    <string name="games_change_default_account_for_all_games_dialog_description">Aktuelles Standardkonto: %1$s</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_title">Standardkonto nur für neue Spiele ändern</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_description">Du verlierst nicht den Zugriff auf deinen Spielfortschritt und deine Einstellungen für gespielte Spiele. Allerdings wird dein Spielfortschritt auf mehrere Konten aufgeteilt.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_title">Standardkonto für alle Spiele ändern</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_description">Du könntest den Zugriff auf deinen Fortschritt und deine Einstellungen für gespielte Spiele verlieren. Wir starten das Spiel neu, um deine Änderungen zu übernehmen.</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_title">Von allen Spielen abmelden</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_description">Du könntest den Zugriff auf deinen Fortschritt und deine Einstellungen für gespielte Spiele verlieren. Wir starten das Spiel neu, um deine Änderungen zu übernehmen.</string>
-    <string name="games_change_per_game_dialog_title">Wähle eine Option für dieses Spiel aus</string>
-    <string name="games_change_per_game_dialog_description">Das Ändern des Kontos oder das Abmelden kann deinen Fortschritt und deine Einstellungen für das Spiel zurücksetzen</string>
-    <string name="games_change_per_game_dialog_option_use_player">%1$s verwenden</string>
-    <string name="games_change_per_game_dialog_option_use_player_snackbar_success_message">Du wirst mit %1$s bei diesem Spiel angemeldet</string>
-    <string name="games_change_per_game_dialog_option_sign_out">Abmelden</string>
-    <string name="games_change_per_game_dialog_option_sign_out_snackbar_success_message">Du bist jetzt von diesem Spiel abgemeldet</string>
-    <string name="games_change_sign_out_of_all_games_snackbar_success_message">Du bist jetzt von allen Spielen abgemeldet</string>
-    <string name="games_change_default_account_for_all_games_snackbar_success_message">Du wirst bei allen Spielen mit %1$s angemeldet</string>
-    <string name="games_change_default_account_for_new_games_snackbar_success_message">Du wirst bei neuen Spielen mit %1$s angemeldet</string>
-    <string name="games_account_display_content">Aktuelles Konto: %1$s</string>
-    <string name="games_delete_profile_header">Play-Games-Konto und alle Daten löschen</string>
-    <string name="games_delete_profile_explanation">Dein Google-Play-Games-Konto, XP und alle Profildaten werden endgültig gelöscht. Bei dieser Aktion werden möglicherweise auch deine Spielstände, Fortschritte (gespeicherte Spiele) und Einstellungen in Spielen, die du gespielt hast, gelöscht.</string>
-    <string name="games_delete_profile_button">Endgültig löschen</string>
-    <string name="games_delete_game_data_header">Individuelle Spieldaten löschen</string>
-    <string name="games_delete_game_data_explanation">Du kannst einzelne Daten für Spiele, die du mit Google Play Games gespielt hast, endgültig löschen. Diese Aktion löscht deine Spielstände, Fortschritte (gespeicherte Spiele) und Einstellungen für das von dir ausgewählte Spiel.</string>
-    <string name="games_delete_profile_dialog_title">Bist du sicher, dass du dieses Konto löschen willst?</string>
-    <string name="games_delete_profile_dialog_message">Diese Aktion kann nicht rückgängig gemacht werden.</string>
-    <string name="games_delete_profile_fail">Dein Profil konnte nicht gelöscht werden. Versuche es später noch einmal.</string>
-    <string name="games_delete_game_data_confirm_dialog_title">Daten für %1$s löschen</string>
-    <string name="games_delete_game_data_confirm_dialog_message">Das endgültige Löschen deiner Daten für %1$s entfernt deine Spielstände, Fortschritte (gespeicherte Spiele) und Spieleinstellungen in Google Play Games.</string>
-    <string name="games_popup_signin_welcome">Hallo, %1$s</string>
-    <string name="games_delete_profile_explanation_with_gamer_name">Dein Google-Play-Games-Konto für den Spielernamen <b>%1$s</b> (<b>%2$s</b>), XP und alle Profildaten werden endgültig gelöscht. Bei dieser Aktion werden unter Umständen auch deine Spielstände, dein Fortschritt (gespeicherte Spiele) und deine Einstellungen in den Spielen, die du gespielt hast, gelöscht.</string>
     <string name="family_management_title">Familie</string>
     <string name="family_management_retry">Erneut versuchen</string>
     <string name="family_management_load_error">Laden des Inhalts fehlgeschlagen</string>
@@ -383,31 +237,10 @@ Dies kann etwas dauern."</string>
     <string name="family_management_invite_sent_date_format">Einladung gesendet am %s</string>
     <string name="family_management_invite_send">Einladung gesendet</string>
     <string name="family_management_pwd_error">Falsches Passwort, bitte erneut eingeben</string>
-    <string name="pref_app_install_settings_title">Einstellungen des App-Installationsprogramms</string>
     <string name="pref_app_install_switch_title">App-Installation zulassen</string>
     <string name="pref_app_install_other_apps_note">Die Autorisierung ermöglicht die Installation von Apps aus anderen Quellen.</string>
     <string name="pref_app_install_permission_instruction">Um sicherzustellen, dass deine installierten Apps ordnungsgemäß funktionieren, autorisiere bitte microG Companion, Apps zu installieren, die aus anderen Quellen heruntergeladen wurden.</string>
-    <string name="location_sharing_turn_off_cancel">Eingeschaltet lassen</string>
-    <string name="location_sharing_turn_off_confirm">Ausschalten</string>
     <string name="prefcat_app_install_list_title">Apps, die das App-Installationsprogramm verwenden</string>
-    <string name="service_name_google_location_sharing">Google-Standortfreigabe</string>
-    <string name="location_sharing_description">Verwalte die Echtzeit-Standortfreigabe für Google-Apps und -Dienste von diesem Gerät aus</string>
-    <string name="location_sharing_learn_more">Mehr über die Standortfreigabe erfahren</string>
-    <string name="location_sharing_switch_text">Standortfreigabe verwenden</string>
-    <string name="location_sharing_turn_off_notify_hint">Wenn du die Standortfreigabe für dieses Gerät deaktivierst, werden die Personen, mit denen du deinen Standort teilst, nicht benachrichtigt.</string>
-    <string name="location_sharing_off_previous_hint">Nur dein zuletzt geteilter Standort ist verfügbar, bis du die Funktion wieder aktivierst.</string>
-    <string name="location_sharing_disabled">Keine aktiven Standortfreigaben für dieses Konto</string>
-    <string name="location_sharing_turn_on_hint">Sobald du beginnst, deinen Standort über eine Google-App oder einen Google-Dienst zu teilen, kannst du die Standortfreigabe von hier aus verwalten.\n\nUm mit der Standortfreigabe zu beginnen, rufe Google Maps oder Family Link auf.</string>
-    <string name="location_sharing_turn_off_title">Standortfreigabe ausschalten</string>
-    <string name="location_sharing_turn_off_hint">Du könntest deinen Standort immer noch von anderen Geräten aus teilen, die mit demselben Google-Konto angemeldet sind, oder von Nicht-Google-Apps. Überprüfe deine Einstellungen für die Standortfreigabe überall dort, wo dies zutreffen könnte.\n\nPersonen, mit denen du deinen Standort teilst, sehen weiterhin deinen zuletzt geteilten Standort.</string>
-    <string name="location_sharing_confirm_dialog_title">Standortfreigabe aktivieren</string>
-    <string name="location_sharing_confirm_dialog_text">Personen, denen du deinen Standort mitteilst, können jederzeit Folgendes sehen:\n·Deinen Namen und dein Foto\n·Den aktuellen Standort deines Geräts, auch wenn du keinen Google-Dienst nutzt\n·Den Akkustand deines Geräts und ob es gerade aufgeladen wird\n·Deine Ankunfts- und Abfahrtszeit, wenn sie eine Standortfreigabe-Benachrichtigung hinzufügen</string>
-    <string name="service_name_device_attestation">Geräteattestierung</string>
-    <string name="prefcat_device_attestation_apps_title">Apps, die Geräteattestierung verwenden</string>
-    <string name="pref_device_attestation_app_allow_requests_title">Anfragen zulassen</string>
-    <string name="pref_device_attestation_app_allow_requests_summary">Zulassen, dass die App eine Geräteattestierung anfordert</string>
-    <string name="pref_auth_allow_find_devices_title">Reaktion auf Google Device Finder zulassen</string>
-    <string name="pref_auth_allow_find_devices_summary">Wenn aktiviert, kann das Gerät auf Mein-Gerät-finden-Benachrichtigungen von Google reagieren (Cloud Messaging ist erforderlich).</string>
     <string name="credentials_service_sign_in_with_google_label">Über Google anmelden</string>
     <string name="credentials_service_remote_custom_subtitle">Sicherheitsschlüssel, Smartphone oder Tablet</string>
     <string name="pref_passkey_manager_credential_id_format_internal">Kennung: %1$s</string>

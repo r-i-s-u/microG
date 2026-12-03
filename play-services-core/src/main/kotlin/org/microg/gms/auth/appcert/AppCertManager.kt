@@ -15,7 +15,6 @@ import com.android.volley.Response
 import com.android.volley.VolleyError
 import com.android.volley.toolbox.Volley
 import com.google.android.gms.BuildConfig
-import com.google.android.gms.droidguard.DroidGuardClient
 import com.google.android.gms.tasks.await
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.sync.Mutex
@@ -69,17 +68,6 @@ class AppCertManager(private val context: Context) {
                 val lastCheckinInfo = LastCheckinInfo.read(context)
                 val androidId = lastCheckinInfo.androidId
                 val sessionId = Random.nextLong()
-                val data = hashMapOf(
-                        "dg_androidId" to androidId.toString(16),
-                        "dg_session" to sessionId.toString(16),
-                        "dg_gmsCoreVersion" to BuildConfig.VERSION_CODE.toString(),
-                        "dg_sdkVersion" to Build.VERSION.SDK_INT.toString()
-                )
-                val droidGuardResult = try {
-                    DroidGuardClient.getResults(context, "devicekey", data).await()
-                } catch (e: Exception) {
-                    null
-                }
                 val token = completeRegisterRequest(context, GcmDatabase(context), RegisterRequest().build(context)
                         .checkin(lastCheckinInfo)
                         .app("com.google.android.gms", Constants.GMS_PACKAGE_SIGNATURE_SHA1, BuildConfig.VERSION_CODE)
@@ -91,7 +79,7 @@ class AppCertManager(private val context: Context) {
                         .extraParam("scope", REGISTER_SCOPE))
                         .getString(GcmConstants.EXTRA_REGISTRATION_ID)
                 val request = DeviceKeyRequest(
-                        droidGuardResult = droidGuardResult,
+                        droidGuardResult = null,
                         androidId = lastCheckinInfo.androidId,
                         sessionId = sessionId,
                         versionInfo = DeviceKeyRequest.VersionInfo(Build.VERSION.SDK_INT, BuildConfig.VERSION_CODE),

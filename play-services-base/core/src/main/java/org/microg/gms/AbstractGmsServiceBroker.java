@@ -23,6 +23,7 @@ import android.os.Parcel;
 import android.os.RemoteException;
 import android.util.Log;
 
+import com.google.android.gms.common.ConnectionResult;
 import com.google.android.gms.common.api.Scope;
 import com.google.android.gms.common.internal.*;
 
@@ -53,7 +54,7 @@ public abstract class AbstractGmsServiceBroker extends IGmsServiceBroker.Stub {
     @Override
     public void getPanoramaService(IGmsCallbacks callback, int versionCode, String packageName,
                                    Bundle params) throws RemoteException {
-        callGetService(GmsService.PANORAMA, callback, versionCode, packageName, params);
+        callback.onPostInitComplete(ConnectionResult.API_DISABLED, null, null);
     }
 
     @Deprecated
@@ -126,16 +127,9 @@ public abstract class AbstractGmsServiceBroker extends IGmsServiceBroker.Stub {
 
     @Deprecated
     @Override
-    public void getAdMobService(IGmsCallbacks callback, int versionCode, String packageName,
-                                Bundle params) throws RemoteException {
-        callGetService(GmsService.ADMOB, callback, versionCode, packageName, params);
-    }
-
-    @Deprecated
-    @Override
     public void getDroidGuardService(IGmsCallbacks callback, int versionCode, String packageName,
                                      Bundle params) throws RemoteException {
-        callGetService(GmsService.DROID_GUARD, callback, versionCode, packageName, params);
+        callback.onPostInitComplete(ConnectionResult.API_DISABLED, null, null);
     }
 
     @Deprecated
@@ -184,7 +178,7 @@ public abstract class AbstractGmsServiceBroker extends IGmsServiceBroker.Stub {
     @Override
     public void getDriveService(IGmsCallbacks callback, int versionCode, String packageName,
                                 String[] scopes, String accountName, Bundle params) throws RemoteException {
-        callGetService(GmsService.DRIVE, callback, versionCode, packageName, params, accountName, scopes);
+        callback.onPostInitComplete(ConnectionResult.API_DISABLED, null, null);
     }
 
     @Deprecated

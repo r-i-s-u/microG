@@ -92,34 +92,11 @@
     <string name="perm_car_vendor_extension_description">"Մուտք գործեք ձեր մեքենայի արտադրողի ալիք՝ մեքենային հատկանիշների տեղեկատվություն փոխանակելու համար"</string>
     <string name="service_name_checkin">Սարքի գրանցում</string>
     <string name="service_name_mcs">Ամպային հաղորդագրություններ</string>
-    <string name="service_name_device_attestation">Սարքի վավերացում</string>
-    <string name="service_name_vending">Play Store-ի ծառայություններ</string>
-    <string name="service_name_work_profile">Աշխատանքային պրոֆիլ</string>
-    <string name="games_title">Google Play Games</string>
-    <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g>-ը ցանկանում է օգտագործել Play Games-ը</string>
-    <string name="games_info_content">Play Games-ն օգտագործելու համար անհրաժեշտ է տեղադրել Google Play Games հավելվածը: Հավելվածը կարող է շարունակել աշխատել առանց Play Games-ի, սակայն հնարավոր է, որ այն իրեն անսպասելիորեն դրսևորի:</string>
-    <string name="pick_place_title">Ընտրեք վայրը</string>
-    <string name="place_picker_select_title">Ընտրել այս տեղադրությունը</string>
-    <string name="place_picker_nearby_places">Մոտակա վայրերը</string>
     <string name="network_type_mobile">Բջջային ցանց</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Ռոումինգ</string>
     <string name="network_type_other">Այլ ցանցեր</string>
     <!-- Self check -->
-    <string name="self_check_cat_fake_sig">Ստորագրության կեղծման աջակցություն</string>
-    <string name="self_check_cat_gms_packages">Տեղադրված փաթեթներ</string>
-    <string name="self_check_cat_system">Համակարգ</string>
-    <string name="self_check_name_system_spoofs">Համակարգի ստորագրության կեղծում՝ </string>
-    <string name="self_check_resolution_system_spoofs">Խնդրում ենք ստուգել փաստաթղթերը, թե ինչ քայլեր կարող են լինել անհրաժեշտ:</string>
-    <string name="self_check_pkg_gms">microG ծառայություններ</string>
-    <string name="self_check_pkg_vending">microG Companion / Play Store</string>
-    <string name="self_check_pkg_gsf">microG Services Framework</string>
-    <string name="self_check_name_app_installed"><xliff:g example="F-Droid">%1$s</xliff:g> տեղադրված է: </string>
-    <string name="self_check_resolution_app_installed">Տեղադրեք <xliff:g example="F-Droid">%1$s</xliff:g> հավելվածը կամ համատեղելի այլ հավելված: Խնդրում ենք ստուգել փաստաթղթերը, թե որ հավելվածներն են համատեղելի:</string>
-    <string name="self_check_name_correct_sig"><xliff:g example="F-Droid">%1$s</xliff:g>-ն ունի ճիշտ ստորագրություն: </string>
-    <string name="self_check_resolution_correct_sig">Կամ տեղադրված <xliff:g example="F-Droid">%1$s</xliff:g>-ը համատեղելի չէ, կամ ստորագրության կեղծումը ակտիվ չէ դրա համար: Խնդրում ենք ստուգել փաստաթղթերը, թե որ հավելվածներն են և ROM-երը համատեղելի:</string>
-    <string name="self_check_name_battery_optimizations">Մարտկոցի օպտիմիզացիաները անտեսվել են:</string>
-    <string name="self_check_resolution_battery_optimizations">Հպեք այստեղ՝ մարտկոցի օպտիմիզացիանն անջատելու համար: Դրա չանելը կարող է հանգեցնել հավելվածների սխալ աշխատանքի:</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Մասին</string>
     <string name="prefcat_details">Մանրամասներ</string>
@@ -140,8 +117,6 @@
     <string name="pref_auth_strip_device_name_summary">Երբ միացված է, հավաստիացման հարցումները չեն ներառի սարքի անվանումը, ինչը կարող է թույլ տալ չարտոնված սարքերին մուտք գործել, սակայն կարող է ունենալ անկանխատեսելի հետևանքներ:</string>
     <string name="pref_auth_two_step_verification_title">Ստանալ երկփուլային հավաստիացման հարցումներ</string>
     <string name="pref_auth_two_step_verification_summary">Երբ միացված է, սարքը կարող է ստանալ երկփուլային հավաստիացման հարցումներ Google-ից (պահանջվում է Cloud Messaging):</string>
-    <string name="pref_auth_allow_find_devices_title">Թույլ տալ արձագանքել Google Device Finder-ին</string>
-    <string name="pref_auth_allow_find_devices_summary">Երբ միացված է, սարքը կարող է արձագանքել Google-ի Find My Device ծանուցումներին (պահանջվում է Cloud Messaging):</string>
     <string name="pref_checkin_enable_summary">Գրանցում է ձեր սարքը Google-ի ծառայություններում և ստեղծում սարքի եզակի նույնացուցիչ: microG-ն գրանցման տվյալներից հեռացնում է նույնացնող բիթերը, բացի ձեր Google հաշվի անվանումից:</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Չգրանցված է</string>
@@ -178,8 +153,6 @@
     <string name="prefcat_authentication">Ավտորիզացիա</string>
     <string name="pref_add_account_summary">Ավելացնել Google հաշիվ</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging-ը push ծանուցումների մատակարար է, որն օգտագործվում է բազմ sayıda երրորդ կողմի հավելվածների կողմից: Այն օգտագործելու համար դուք պետք է միացնեք սարքի գրանցումը:</string>
-    <string name="pref_gcm_confirm_new_apps_title">Հաստատել նոր հավելվածները</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Հարցնել նախքան push ծանուցումներ ստանալու համար նոր հավելված գրանցելը</string>
     <string name="pref_about_title">microG-ի մասին</string>
     <string name="pref_hide_launcher_icon">Թաքցնել սիկոնը գործարկիչում</string>
     <string name="hide_launcher_icon_dialog_message">Եթե ակտիվացվի, MicroG-ն կթաքցվի ձեր հավելվածների ցանկում: MicroG-ն կարելի է բացել սարքի համակարգային հավելվածների ցանկում գտնվող հավելվածի տեղեկությունների բաժնից:</string>
@@ -234,7 +207,6 @@
     <string name="prefcat_push_apps_title">Հավելվածներ, որոնք օգտագործում են push ծանուցումներ</string>
     <string name="prefcat_push_apps_registered_title">Գրանցված հավելվածներ</string>
     <string name="prefcat_push_apps_unregistered_title">Չգրանցված հավելվածներ</string>
-    <string name="prefcat_gcm_registers">Գրանցումներ</string>
     <string name="prefcat_advanced">Ընդլայնված</string>
     <string name="pref_gcm_remove_registers">Հեռացնել բոլոր գրանցված հավելվածները</string>
     <string name="pref_gcm_remove_registers_summary">Օգտագործեք այս տարբերակը միայն եթե խնդիրներ ունեք հավելվածի գրանցման կամ ծանուցումներ ստանալու հետ կապված</string>
@@ -246,22 +218,11 @@
 Որոշ հավելվածներ գուցե չկարողանան կրկին գրանցվել այս գործողությունից հետո: Հնարավոր է՝ անհրաժեշտ լինի մաքրել այդ հավելվածների տվյալները, նախքան դրանք կրկին գրանցման հարցում կուղարկեն"</string>
     <string name="gcm_remove_registers_toast_message">Բոլոր հավելվածները հեռացվեցին push ծանուցումներից</string>
     <string name="prefcat_push_networks_title">Push ծանուցումների համար օգտագործվող ցանցերը</string>
-    <string name="safetynet_intro">Google SafetyNet-ը սարքերի սերտիֆիկացման համակարգ է, որն ապահովում է, որ սարքը պատշաճ կերպով պաշտպանված է և համատեղելի Android CTS-ի հետ: Որոշ հավելվածներ օգտագործում են SafetyNet-ը անվտանգության նկատառումներով կամ որպես նախապայման միջամտություններից պաշտպանության համար։\n\nmicroG GmsCore-ը պարունակում է SafetyNet-ի անվճար իրականացում, սակայն պաշտոնական սերվերը պահանջում է, որ SafetyNet հարցումները ստորագրվեն սեփականատիրական DroidGuard համակարգի միջոցով:</string>
-    <string name="safetynet_enable_switch">Թույլատրել սարքի վավերացումը</string>
-    <string name="pref_safetynet_test_title">Ստուգել SafetyNet-ի վավերացումը</string>
-    <string name="pref_recaptcha_test_title">Ստուգել ReCAPTCHA-ն</string>
-    <string name="pref_recaptcha_enterprise_test_title">Ստուգել ReCAPTCHA Enterprise-ը</string>
     <string name="pref_test_summary_passed">Բոլոր թեստերը անցան</string>
     <string name="pref_test_summary_failed">Ձախողվեց. %s</string>
     <string name="pref_test_summary_warn">Զգուշացում. %s</string>
     <string name="pref_test_summary_running">Կատարվում է…</string>
-    <string name="pref_droidguard_unsupported_summary">DroidGuard-ի գործարկումն այս սարքի վրա աջակցվող չէ: SafetyNet ծառայությունները կարող են սխալ աշխատել:</string>
-    <string name="prefcat_safetynet_apps_title">SafetyNet օգտագործող հավելվածները</string>
-    <string name="prefcat_device_attestation_apps_title">Սարքի վավերացում օգտագործող հավելվածները</string>
-    <string name="pref_device_attestation_app_allow_requests_title">Թույլատրել հարցումները</string>
-    <string name="pref_device_attestation_app_allow_requests_summary">Թույլատրել հավելվածին հարցում ուղարկել սարքի վավերացման համար</string>
     <string name="menu_clear_recent_requests">Մաքրել վերջին հարցումները</string>
-    <string name="safetynet_last_run_at">Վերջին օգտագործումը՝ <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="profile_name_native">Բնիկ</string>
     <string name="profile_name_real">Իրական</string>
     <string name="profile_name_user">Պատ춤ային: %s</string>
@@ -272,58 +233,13 @@
     <string name="pref_device_registration_import_custom_profile_summary">Ներմուծել սարքի պրոֆիլը ֆայլից</string>
     <string name="pref_device_registration_select_profile_title">Ընտրել պրոֆիլը</string>
     <string name="pref_device_registration_device_profile_category">Սարքի պրոֆիլ</string>
-    <string name="pref_safetynet_recent_uses">Վերջին օգտագործումները</string>
-    <string name="pref_safetynet_recent_attestation_summary">Վավերացում՝ %s</string>
-    <string name="pref_safetynet_recent_recaptcha_summary">ReCaptcha՝ %s</string>
-    <string name="pref_safetynet_recent_recaptcha_enterprise_summary">ReCaptcha Enterprise. %s</string>
-    <string name="pref_safetynet_recent_copy_json">Պատճենել JSON JWS տվյալները</string>
-    <string name="pref_safetynet_recent_advice">Խորհուրդ</string>
-    <string name="pref_safetynet_recent_eval_type">Գնահատման տիպը</string>
-    <string name="pref_safetynet_recent_response_status">Պատասխանի կարգավիճակը</string>
-    <string name="pref_safetynet_recent_cat_response">Պատասխանի տվյալները</string>
-    <string name="pref_safetynet_recent_cat_request">Հարցման տվյալները</string>
-    <string name="pref_safetynet_recent_nonce">Nonce (Hex)</string>
-    <string name="pref_safetynet_recent_request_time">Հարցման ժամանակը</string>
-    <string name="pref_safetynet_recent_request_type">Հարցման տիպը</string>
-    <string name="pref_safetynet_recent_cat_basic">Հիմնական տվյալներ</string>
-    <string name="pref_safetynet_recent_token">Թոքեն</string>
-    <string name="pref_safetynet_recent_copied">Պատճենված է հիշողությամբ:</string>
-    <string name="pref_safetynet_test_integrity_cts_passed">Integrity-ն և CTS-ը անցել են</string>
-    <string name="pref_safetynet_test_cts_failed">CTS-ը ձախացել է</string>
-    <string name="pref_safetynet_test_integrity_failed">Integrity-ն ձախողվել է</string>
-    <string name="pref_safetynet_test_not_completed">Դեռ չի ավարտվել</string>
-    <string name="pref_safetynet_test_no_result">Արդյունք չկա</string>
-    <string name="pref_safetynet_test_invalid_json">Անվալիդ JSON</string>
     <string name="push_notifications_summary_off">Անջատված</string>
     <string name="push_notifications_summary_automatic">Միացված / Ավտոմատ. %s</string>
     <string name="push_notifications_summary_manual">Միացված / Ձեռքով. %s</string>
     <string name="push_notifications_summary_values_seconds">%s վայրկյան</string>
     <string name="push_notifications_summary_values_minutes">%s րոպե</string>
-    <string name="pref_vending_licensing_category">Google Play-ի լիցենզավորում</string>
-    <string name="pref_vending_licensing_enable_switch">Պատասխանել լիցենզիայի ստուգման հարցումներին</string>
-    <string name="pref_vending_license_enable_summary">Որոշ հավելվածներ պահանջում են հաստատում, որ դուք դրանք գնել եք Google Play-ից: Երբ հավելվածը հարցնում է, microG-ն կարող է ներբեռնել գնման ապացույցը Google-ից: Եթե անջատված է կամ Google հաշիվ չի ավելացվել, լիցենզիայի հաստատման հարցումները անտեսվում են:</string>
-    <string name="pref_vending_licensing_purchase_free_apps_switch">Ավտոմատ կերպով ավելացնել անվճար հավելվածները գրադարան</string>
-    <string name="pref_vending_licensing_purchase_free_apps_summary">Անվճար հավելվածները կարող են ստուգել՝ արդյոք դրանք ներբեռնվել են Google Play-ից: Ավտոմատ կերպով ավելացրեք անվճար հավելվածները ձեր հաշվի գրադարան, որպեսզի միշտ անցնեք ստուգումը ձեզ համար ներկայումս հասանելի բոլոր անվճար հավելվածների համար:</string>
-    <string name="pref_vending_feature_delivery">Google Play Feature Delivery</string>
-    <string name="pref_vending_split_install_switch">Բաղադրիչների տեղադրում ըստ պահանջի</string>
-    <string name="pref_vending_licensing_split_install_summary">Թույլ տալ հավելվածներին ներբեռնել և տեղադրել լրացուցիչ բաղադրիչներ</string>
     <string name="feedback_disabled">Հետադարձ կապը ներկայումս հնարավոր չէ</string>
     <string name="backup_disabled">Պահուստային պատճենումը ներկայումս հնարավոր չէ</string>
-    <string name="pref_vending_billing_category">Google Play Billing</string>
-    <string name="pref_vending_billing_enable_switch">Կառավարել վճարման հարցումները</string>
-    <string name="pref_vending_billing_enable_summary">Միացնելուց հետո որոշ հավելվածները կկարողանան կատարել գնումներ կամ ստեղծել բաժանորդագրություններ Google-ի Play Billing ծառայության միջոցով:</string>
-    <string name="pref_vending_billing_note_experimental">Այս ֆունկցիան փորձարարական է և կարող է հանգեցնել գումարի կորստի: Դուք զգուշացված եք:</string>
-    <string name="pref_vending_billing_note_licensing">Որոշ հավելվածներ կարող են պահանջել նաև միացնել լիցենզիայի ստուգումը՝ ձեր գնումները հաստատելու համար:</string>
-    <string name="pref_vending_asset_delivery_category">Google Play Asset Delivery</string>
-    <string name="pref_vending_asset_delivery_switch">Միացնել ռեսուրսների պահանջարկով տրամադրումը</string>
-    <string name="pref_vending_asset_delivery_summary">Ներբեռնել լրացուցիչ ռեսուրսներ, երբ դրա մասին հարցում են ուղարկում Play Asset Delivery-ն օգտագործող հավելվածները</string>
-    <string name="pref_vending_asset_device_sync_summary">Play Asset Delivery օգտագործող հավելվածները կներբեռնեն լրացուցիչ ռեսուրսներ՝ հիմնվելով տվյալ պահին օգտագործվող սարքի տվյալների վրա:</string>
-    <string name="pref_vending_asset_device_sync_switch">Միացնել սարքի տվյալների սինխրոնացումը</string>
-    <string name="pref_workprofile_create_account">Թույլատրել աշխատանքային հաշվի կարգավորումը</string>
-    <string name="pref_workprofile_intro">Ձեր աշխատավայրի կամ կրթական հաստատության համար աշխատանքային պրոֆիլի կարգավորման ժամանակ,
-        կարգավորումները կարող են փորձել միանալ Google-ին՝ այդ պրոֆիլում հավելվածների ներբեռնումը հնարավոր դարձնելու համար:</string>
-    <string name="pref_workprofile_disclaimer">Ձեր պատասխանատվությունն է ապահովել, որ microG-ի ձեր օգտագործումը համապատասխանի կորպորատիվ քաղաքականություններին:
-        microG-ն տրամադրվում է առավելագույն ջանքերի սկզբունքով և չի կարող երաշխավորել, որ այն կգործի ճիշտ այնպես, ինչպես ակնկալվում է:</string>
     <string name="pref_auto_create_player">Թույլ տվեք Play Games հաշվի գրանցումը</string>
     <string name="pref_auto_create_player_intro">Խաղալիս անհրաժեշտ է օգտագործել Play Games հաշիվ՝ մուտք գործելու և խաղին վերաբերող գործառույթները գրանցելու համար, ինչպիսիք են ձեռքբերումները, առաջատարների ցուցակները, արխիվները և այլն: Անջատելուց հետո այն Google հաշիվները, որոնք կապված չեն Play Games հաշվի հետ, ավտոմատ կերպով չեն գրանցվի, և խաղը չի կարողանա մուտք գործել ու խաղալ:</string>
     <string name="pref_allow_upload_game_played">Թույլ տվեք խաղացած խաղերի վերբեռնումը</string>
@@ -349,61 +265,6 @@
     <string name="credentials_service_remote_custom_subtitle">Անվտանգության բանալի, սմարթֆոն կամ պլանշետ</string>
     <string name="limited_services_dialog_information">Դուք օգտվում եք microG-ի սահմանափակ ծառայություններից: Ի տարբերություն սովորական microG ծառայությունների, այս տարբերակը աշխատում է միայն microG գրադարաններն օգտագործող հավելվածների հետ, այլ ոչ թե Google Play-ի հավելվածների: Սա նշանակում է, որ հավելվածների մեծ մասը կանտեսի այս ծառայությունները:</string>
     <string name="limited_services_dialog_information_ack">Հասկացա</string>
-    <string name="games_achievement_list_title">Ձեռքբերումներ</string>
-    <string name="games_achievements_empty_text">Այս խաղի համար ձեռքբերումներ չկան</string>
-    <string name="games_api_access_denied">Այս սարքի ոչ մի հաշիվ չի կարող մուտք գործել Games API-ներ</string>
-    <string name="games_achievement_locked_content_description">փակ է</string>
-    <string name="games_achievement_unlocked_content_description">բացված է</string>
-    <string name="games_achievement_extra_text">%1$s XP</string>
-    <string name="games_leaderboard_empty_text">Այս խաղի համար առաջատարների աղյուսակներ չկան</string>
-    <string name="games_leaderboard_list_title">Վարկանիշներ</string>
-    <string name="games_leaderboards_score_label">Միավորներ՝ %1$s</string>
-    <string name="games_snapshot_empty_text">Խաղի պահպանումներ դեռևս չկան</string>
-    <string name="games_snapshot_choose_btn_text">ընտրել</string>
-    <string name="games_snapshot_delete_btn_text">ջնջել</string>
-    <string name="games_delete_snapshot_dialog_title">Ջնջել պահպանված խաղը</string>
-    <string name="games_delete_snapshot_dialog_message">Վստա՞հ եք, որ ցանկանում եք ջնջել այս պահպանված խաղը:</string>
-    <string name="games_delete_snapshot_dialog_cancel">Չեղարկել</string>
-    <string name="games_delete_snapshot_dialog_ok">Լավ</string>
-    <string name="games_delete_snapshot_error">Ջնջումը ձախողվեց, խնդրում ենք փորձել ավելի ուշ</string>
-    <string name="games_state_description_signed_out">Ելք է կատարվել</string>
-    <string name="games_state_description_delete">Ջնջել</string>
-    <string name="games_change_button_text">Փոխել</string>
-    <string name="games_change_default_account_section_title">Փոխեք խաղերի համար սահմանված լռելյայն հաշիվը</string>
-    <string name="games_change_default_account_description">Լռելյայն հաշիվ՝ %1$s</string>
-    <string name="games_change_default_account_explanation">Այս հաշիվն օգտագործվում է խաղերի մեջ ավտոմատ մուտք գործելու, խաղի առաջընթացը և կարգավորումները պահպանելու համար: Լռելյայն հաշվի փոփոխությունը կամ դուրս գալը կարող է վերակնեռել ձեր առաջընթացը և կարգավորումները այն խաղերի համար, որոնք դուք խաղացել եք:</string>
-    <string name="games_change_per_game_title">Փոխել հաշիվը ըստ խաղի</string>
-    <string name="games_change_per_game_description">Ընտրված խաղի համար հաշվի փոփոխությունը կամ դրանից դուրս գալը կարող է վերակնտուրել խաղի ձեր առաջընթացը և կարգավորումները:</string>
-    <string name="games_change_default_account_for_all_games_dialog_title">Ընտրեք տարբերակ նոր լռելյայն հաշվի համար</string>
-    <string name="games_change_default_account_for_all_games_dialog_description">Ընթացիկ լռելյայն հաշիվը՝ %1$s</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_title">Փոխել լռելյայն հաշիվը միայն նոր խաղերի համար </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_only_for_new_games_description">Դուք չեք կորցնի հասանելիությունը ձեր խաղած խաղերի առաջընթացին և կարգավորումներին: Սակայն ձեր առաջընթացը կբաժանվի հաշիվների միջև:</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_title"> Փոխել լռելյայն հաշիվը բոլոր խաղերի համար </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_for_all_games_description">Դուք կարող եք կորցնել հասանելիությունը ձեր խաղած խաղերի առաջընթացին և կարգավորումներին: Մենք կվերագործարկենք խաղը՝ փոփոխությունները կիրառելու համար:</string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_title"> Ելքել բոլոր խաղերից </string>
-    <string name="games_change_default_account_for_all_games_dialog_option_sign_out_of_all_games_description">Դուք կարող եք կորցնել հասանելիությունը ձեր խաղացած խաղերի առաջընթացին և կարգավորումներին: Մենք կվերագործարկենք խաղը՝ փոփոխությունները կիրառելու համար:</string>
-    <string name="games_change_per_game_dialog_title">Ընտրեք տարբերակ այս խաղի համար</string>
-    <string name="games_change_per_game_dialog_description">Հաշվի փոփոխությունը կամ դուրս գալը կարող է վերակնեռել խաղի առաջընթացը և կարգավորումները</string>
-    <string name="games_change_per_game_dialog_option_use_player">Օգտագործել %1$s-ը</string>
-    <string name="games_change_per_game_dialog_option_use_player_snackbar_success_message">Դուք կմուտք գործեք այս խաղ և %1$s հաշվով</string>
-    <string name="games_change_per_game_dialog_option_sign_out">Ելք</string>
-    <string name="games_change_per_game_dialog_option_sign_out_snackbar_success_message">Դուք այլևս չեք մուտք գործած այս խաղում</string>
-    <string name="games_change_sign_out_of_all_games_snackbar_success_message">Դուք այլևս չեք մուտք գործած բոլոր խաղերում</string>
-    <string name="games_change_default_account_for_all_games_snackbar_success_message">Դուք կմուտք գործեք բոլոր խաղեր %1$s հաշվով</string>
-    <string name="games_change_default_account_for_new_games_snackbar_success_message">Դուք կմուտք գործեք նոր խաղեր %1$s հաշվով</string>
-    <string name="games_account_display_content">Ընթացիկ հաշիվը՝ %1$s</string>
-    <string name="games_delete_profile_header">Ջնջել Play Games հաշիվը &amp; ամբողջ տվյալները</string>
-    <string name="games_delete_profile_explanation">Միշտ համարով ջնջեք ձեր Google Play Games հաշիվը, XP-ն և պրոֆիլի բոլոր տվյալները: Այս գործողությունը կարող է նաև ջնջել ձեր միավորները, առաջընթացը (պահպանված խաղերը) և կարգավորումները ձեր խաղած խաղերում:</string>
-    <string name="games_delete_profile_button">Ջնջել միշտ համարով</string>
-    <string name="games_delete_game_data_header">Ջնջել առանձին խաղի տվյալները</string>
-    <string name="games_delete_game_data_explanation">Դուք կարող եք միշտ համարով ջնջել Google Play Games-ի միջոցով խաղած ձեր խաղերի առանձին տվյալները: Այս գործողությունը ջնջում է ձեր միավորները, առաջընթացը (պահպանված խաղերը) և կարգավորումները ընտրված խաղի համար:</string>
-    <string name="games_delete_profile_dialog_title">Վստա՞հ եք, որ ցանկանում եք ջնջել այս հաշիվը:</string>
-    <string name="games_delete_profile_explanation_with_gamer_name">Միշտ հեռացրեք Google Play Games հաշիվը &lt;b&gt;%1$s&lt;/b&gt; (&lt;b&gt;%2$s&lt;/b&gt;) խաղացողի անվան, XP-ի և պրոֆիլի բոլոր տվյալների համար: Այս գործողությունը կարող է նաև հեռացնել ձեր միավորները, առաջընթացը (պահպանված խաղերը) և կարգավորումները ձեր խաղած խաղերում:</string>
-    <string name="games_delete_profile_dialog_message">Այս գործողությունը հնարավոր չէ չեղարկել:</string>
-    <string name="games_delete_profile_fail">Չհաջողվեց հեռացնել ձեր պրոֆիլը: Փորձեք ավելի ուշ:</string>
-    <string name="games_delete_game_data_confirm_dialog_title">Հեռացնել տվյալները %1$s-ի համար</string>
-    <string name="games_delete_game_data_confirm_dialog_message">%1$s-ի տվյալների մշտական հեռացումը կջնջի ձեր միավորները, առաջընթացը (պահպանված խաղերը) և խաղի կարգավորումները Google Play Games-ում:</string>
-    <string name="games_popup_signin_welcome">Ողջույն, %1$s</string>
     <string name="family_management_title">Ընտանիք</string>
     <string name="family_management_retry">Կրկնել</string>
     <string name="family_management_load_error">Բովանդակության բեռնումը ձախողվեց</string>
@@ -432,33 +293,10 @@
     <string name="family_management_invite_sent_date_format">Հրավերը ուղարկվել է %s-ին</string>
     <string name="family_management_invite_send">Հրավերը ուղարկված է</string>
     <string name="family_management_pwd_error">Սխալ գաղտնաբառ, խնդրում ենք մուտքագրել նորից</string>
-    <string name="barcode_scanner_brand">Սկանավորված է microG-ի կողմից %1$s-ի անունից</string>
-    <string name="camera_permission_dialog_button">Լավ</string>
-    <string name="camera_permission_dialog_message">microG ծառայություններին անհրաժեշտ է հասանելիություն ձեր սարքի տեսախցիկին՝ %1$s-ի համար կոդը սկանավորելու նպատակով։\n\nՄիացնելու համար, խնդրում ենք տրամադրել տեսախցիկի թույլտվությունը microG ծառայություններին Կարգավորումներում։</string>
-    <string name="camera_permission_dialog_title">Տեսախցիկի թույլտվությունը պարտադիր է</string>
-    <string name="pref_app_install_settings_title">Հավելվածների տեղադրման կարգավորումներ</string>
     <string name="pref_app_install_switch_title">Թույլ տալ հավելվածների տեղադրումը</string>
     <string name="pref_app_install_other_apps_note">Լիազորումը թույլ է տալիս տեղադրել այլ աղբյուրներից տրամադրված հավելվածներ։</string>
     <string name="pref_app_install_permission_instruction">Համոզվելու համար, որ ձեր տեղադրված հավելվածները ճիշտ են աշխատում, խնդրում ենք լիազորել microG Companion-ին տեղադրել այլ աղբյուրներից ներբեռնված հավելվածները։</string>
     <string name="prefcat_app_install_list_title">Հավելվածներ, որոնք օգտագործում են Հավելվածի տեղադրիչը</string>
-    <string name="service_name_google_location_sharing">Google-ի տեղադրության փոխանակում</string>
-    <string name="location_sharing_description">Կառավարեք ձեր տեղադրության իրական ժամանակում փոխանակումը Google-ի հավելվածների և ծառայությունների միջև այս սարքից</string>
-    <string name="location_sharing_learn_more">Իմացեք ավելին &quot;Տեղադրության փոխանակման&quot; մասին</string>
-    <string name="location_sharing_switch_text">Օգտագործել տեղադրության փոխանակումը</string>
-    <string name="location_sharing_turn_off_notify_hint">Եթե այս սարքի համար անջատեք Տեղադրության փոխանակումը, այն մարդիկ, ում հետ փոխանակում եք, չեն ծանուցվի:</string>
-    <string name="location_sharing_off_previous_hint">Միայն ձեր վերջին փոխանակված տեղադրությունը կլինի հասանելի, մինչև դուք այն նորից միացնեք:</string>
-    <string name="location_sharing_disabled">Այս հաշվի համար ակտիվ տեղադրության փոխանակումներ չկան</string>
-    <string name="location_sharing_turn_on_hint">Երբ սկսեք փոխանակել ձեր տեղադրությունը Google-ի հավելվածից կամ ծառայությունից, կարող եք կառավարել Տեղադրության փոխանակումը այստեղ។\n\nՏեղադրության փոխանակումը սկսելու համար անցեք Google Maps կամ Family Link:</string>
-    <string name="location_sharing_turn_off_title">Անջատել տեղադրության փոխանակումը</string>
-    <string name="location_sharing_turn_off_hint">Դուք դեռ կարող եք կիսվել ձեր տեղադրությամբ նույն Google հաշվով մուտք գործած այլ սարքերից կամ ոչ Google հավելվածներից: Համոզվեք ստուգել տեղադրության կիսման կարգավորումները բոլոր համապատասխան տեղերում:\n\nԱյն մարդիկ, ում հետ կիսվում եք, կշարունակեն տեսնել ձեր վերջին կիսված տեղադրությունը:</string>
-    <string name="location_sharing_turn_off_cancel">Թողնել</string>
-    <string name="location_sharing_turn_off_confirm">Անջատել</string>
-    <string name="location_sharing_confirm_dialog_title">Միացնել տեղադրության կիսումը</string>
-    <string name="location_sharing_confirm_dialog_text">Այն մարդիկ, ում հետ կիսվում եք ձեր տեղադրությամբ, միշտ կարող են տեսնել
-·Ձեր անունը և լուսանկարը
-·Ձեր սարքի վերջին տեղադրությունը, նույնիսկ երբ դուք չեք օգտվում Google-ի ծառայությունից
-·Ձեր սարքի մարտկոցի մակարդակը և արդյոք այն լիցքավորվում է
-·Ձեր ժամանման և մեկնման ժամանակը, եթե նրանք ավելացնեն Տեղադրության կիսման ծանուցում</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Կառավարել անցնաբանալիքները</string>
     <string name="pref_passkey_manager_empty_title">Պահպանված անցնաբանալիքներ չկան</string>
@@ -473,17 +311,7 @@
     <string name="pref_passkey_manager_transport_bluetooth">Bluetooth</string>
     <string name="pref_passkey_manager_transport_hybrid">Հիբրիդ</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID՝ %1$s</string>
-    <string name="self_check_cat_patched_apps">Փոփոխված հավելվածներ</string>
-    <string name="self_check_source_morphe">Morphe փոփոխություններ</string>
-    <string name="self_check_source_alternative">այլընտրանքային փոփոխություններ</string>
-    <string name="self_check_resolution_patched_app_installed">%1$s օգտագործող հավելվածները չեն գտնվել: Խնդրում ենք փոփոխել և տեղադրել մոդիֆիկացված հավելվածը</string>
-    <string name="self_check_name_notifications">Ծանուցումները թույլատրված են</string>
-    <string name="self_check_resolution_notifications">Հպեք այստեղ՝ ծանուցումների կարգավորումները բացելու համար: Ծանուցումները օգտագործվում են GcmService-ը ֆոնային ռեժիմում պահպանելու համար, երբ միացված է մարտկոցի օպտիմալացումը կամ այլ պայմաններում</string>
-    <string name="self_check_name_oem_restriction">Ֆոնային գործընթացների սահմանափակումներ</string>
-    <string name="self_check_resolution_oem_restriction">Ձեր համակարգը կարող է սահմանափակել ֆոնային գործընթացները: Հպեք այստեղ՝ Don\'t Kill My App! կայքը բացելու և իմանալու, թե ինչպես անջատել այդ սահմանափակումները</string>
     <string name="morphe_sign_in_with_google_microg_label">Մուտք գործեք Google հաշվով microG-ի միջոցով</string>
-    <string name="self_check_patched_app_installed">Աշխատում է %1$s-ով</string>
-    <string name="self_check_action_download_morphe">Ներբեռնել Morphe</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">Տեղադրված է սխալ ճարտարապետական տարբերակ</string>
     <string name="abi_mismatch_message">"Այս MicroG-RE կառուցումը պարունակում է միայն 64-բիթանոց (arm64) գրադարաններ, սակայն այս սարքը աշխատում է 32-բիթանոց userspace-ի վրա:
