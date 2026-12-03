@@ -83,28 +83,9 @@
             android:targetClass="org.microg.gms.ui.SelfCheckFragment$AsActivity"
             android:targetPackage="@string/package_id" />
     </Preference>
-    <Preference
-        android:icon="@drawable/ic_github"
-        android:key="pref_github"
-        android:layout="@layout/preference_material_middle"
-        android:summary="@string/pref_github_summary"
-        android:title="@string/pref_github" />
-    <ListPreference
-        android:defaultValue=""
-        android:icon="@drawable/ic_language"
-        android:key="pref_language"
-        android:layout="@layout/preference_material_middle"
-        android:summary="@string/pref_language_system_default"
-        android:title="@string/pref_language_title" />
     <PreferenceCategory
         android:key="prefcat_footer"
         android:layout="@layout/preference_material_category_none" />
-    <Preference
-        android:icon="@drawable/ic_download"
-        android:key="pref_update"
-        android:layout="@layout/preference_material_middle"
-        android:summary="@string/pref_update_summary"
-        android:title="@string/pref_update_title" />
     <Preference
         android:icon="@drawable/ic_information"
         android:key="pref_about"
