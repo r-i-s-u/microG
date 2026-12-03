@@ -6,8 +6,10 @@
 package org.microg.gms.ui
 
 import android.annotation.SuppressLint
+import android.content.Intent
 import android.os.Bundle
 import android.os.Handler
+import android.os.SystemClock
 import android.text.format.DateUtils
 import android.view.Menu
 import android.view.MenuInflater
@@ -24,14 +26,12 @@ import com.google.android.material.color.MaterialColors
 import com.google.android.material.transition.MaterialSharedAxis
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.microg.gms.checkin.CheckinPreferences
 import org.microg.gms.common.Constants
 import org.microg.gms.gcm.GcmDatabase
-import org.microg.gms.gcm.GcmPrefs
+import org.microg.gms.gcm.TriggerReceiver
 import org.microg.gms.gcm.getGcmServiceInfo
 
 class PushNotificationFragment : PreferenceFragmentCompat() {
-    private lateinit var switchBarPreference: SwitchBarPreference
     private lateinit var pushStatusCategory: PreferenceCategory
     private lateinit var pushStatus: Preference
     private lateinit var pushApps: PreferenceCategory
@@ -61,7 +61,6 @@ class PushNotificationFragment : PreferenceFragmentCompat() {
 
     @SuppressLint("RestrictedApi")
     override fun onBindPreferences() {
-        switchBarPreference = preferenceScreen.findPreference("pref_push_enabled") ?: switchBarPreference
         pushStatusCategory = preferenceScreen.findPreference("prefcat_push_status") ?: pushStatusCategory
         pushStatus = preferenceScreen.findPreference("pref_push_status") ?: pushStatus
         pushApps = preferenceScreen.findPreference("prefcat_push_apps") ?: pushApps
@@ -71,18 +70,10 @@ class PushNotificationFragment : PreferenceFragmentCompat() {
             findNavController().navigate(requireContext(), R.id.openAllGcmApps)
             true
         }
-        switchBarPreference.setOnPreferenceChangeListener { _, newValue ->
-            val newStatus = newValue as Boolean
-            GcmPrefs.setEnabled(requireContext(), newStatus)
-            true
-        }
     }
 
     override fun onResume() {
         super.onResume()
-
-        switchBarPreference.isEnabled = CheckinPreferences.isEnabled(requireContext())
-        switchBarPreference.isChecked = GcmPrefs.get(requireContext()).isEnabled
 
         updateStatus()
         updateContent()
@@ -99,8 +90,14 @@ class PushNotificationFragment : PreferenceFragmentCompat() {
         val appContext = requireContext().applicationContext
         lifecycleScope.launchWhenStarted {
             val statusInfo = getGcmServiceInfo(appContext)
-            switchBarPreference.isChecked = statusInfo.configuration.enabled
             pushStatusCategory.isVisible = statusInfo != null && statusInfo.configuration.enabled
+            if (statusInfo.configuration.enabled && !statusInfo.connected) {
+                val now = SystemClock.elapsedRealtime()
+                if (lastReconnectRequest == 0L || now - lastReconnectRequest >= RECONNECT_REQUEST_INTERVAL) {
+                    lastReconnectRequest = now
+                    appContext.sendBroadcast(Intent(TriggerReceiver.FORCE_TRY_RECONNECT, null, appContext, TriggerReceiver::class.java))
+                }
+            }
             pushStatus.summary = if (statusInfo != null && statusInfo.connected) {
                 appContext.getString(R.string.gcm_network_state_connected, DateUtils.getRelativeTimeSpanString(statusInfo.startTimestamp, System.currentTimeMillis(), 0))
             } else {
@@ -200,5 +197,8 @@ class PushNotificationFragment : PreferenceFragmentCompat() {
 
     companion object {
         private const val UPDATE_INTERVAL = 1000L
+        private const val RECONNECT_REQUEST_INTERVAL = 30_000L
     }
+
+    private var lastReconnectRequest = 0L
 }
