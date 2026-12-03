@@ -433,8 +433,6 @@ microG GmsCore obsahuje bezplatnú implementáciu SafetyNet, ale oficiálny serv
     <string name="family_management_invite_sent_date_format">Pozvanie odoslané %s</string>
     <string name="family_management_invite_send">Pozvanie odoslané</string>
     <string name="family_management_pwd_error">Nesprávne heslo, zadajte ho znova</string>
-
-Ak to chcete povoliť, udeľte v Nastaveniach povolenie na fotoaparát pre služby microG.</string>
     <string name="pref_app_install_settings_title">Nastavenia inštalátora aplikácií</string>
     <string name="pref_app_install_switch_title">Povoliť inštaláciu aplikácií</string>
     <string name="pref_app_install_other_apps_note">Autorizácia umožňuje inštaláciu aplikácií z iných zdrojov.</string>

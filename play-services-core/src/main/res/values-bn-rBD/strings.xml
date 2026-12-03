@@ -431,8 +431,6 @@
     <string name="family_management_invite_sent_date_format">%s তারিখে আমন্ত্রণ পাঠানো হয়েছে</string>
     <string name="family_management_invite_send">আমন্ত্রণ পাঠানো হয়েছে</string>
     <string name="family_management_pwd_error">ভুল পাসওয়ার্ড, অনুগ্রহ করে আবার লিখুন</string>
-
-সক্ষম করতে, অনুগ্রহ করে Settings-এ microG পরিষেবাকে ক্যামেরা অনুমতি দিন।</string>
     <string name="pref_app_install_settings_title">অ্যাপ ইনস্টলার সেটিংস</string>
     <string name="pref_app_install_switch_title">অ্যাপ ইনস্টলেশন অনুমতি দিন</string>
     <string name="pref_app_install_other_apps_note">অনুমোদন অন্যান্য উৎস থেকে প্রদত্ত অ্যাপ ইনস্টল করার অনুমতি দেয়।</string>

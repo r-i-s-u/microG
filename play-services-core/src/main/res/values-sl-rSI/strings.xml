@@ -430,8 +430,6 @@ Nekatere aplikacije se morda ne bodo mogle ponovno registrirati po tej akciji. P
     <string name="family_management_invite_sent_date_format">Povabilo poslano %s</string>
     <string name="family_management_invite_send">Povabilo poslano</string>
     <string name="family_management_pwd_error">Napačno geslo, prosimo, vnesite znova</string>
-
-Če želite omogočiti, prosimo, dovolite storitvam microG dostop do kamere v nastavitvah.</string>
     <string name="pref_app_install_settings_title">Nastavitve namestitvenika aplikacij</string>
     <string name="pref_app_install_switch_title">Dovoli namestitev aplikacij</string>
     <string name="pref_app_install_other_apps_note">Pooblastilo omogoča namestitev aplikacij, ki prihajajo iz drugih virov.</string>

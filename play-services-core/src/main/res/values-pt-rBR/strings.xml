@@ -431,8 +431,6 @@ Alguns aplicativos podem não ser capazes de se registrar novamente após esta a
     <string name="family_management_invite_sent_date_format">Convite enviado em %s</string>
     <string name="family_management_invite_send">Convite enviado</string>
     <string name="family_management_pwd_error">Senha incorreta, digite novamente</string>
-
-Para ativar, conceda permissão de câmera aos serviços do microG nas Configurações.</string>
     <string name="pref_app_install_settings_title">Configurações do instalador de aplicativos</string>
     <string name="pref_app_install_switch_title">Permitir instalação de aplicativos</string>
     <string name="pref_app_install_other_apps_note">A autorização permite a instalação de aplicativos de outras fontes.</string>
