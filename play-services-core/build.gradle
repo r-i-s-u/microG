@@ -228,6 +228,20 @@ android {
             resValue "string", "var_pref_auth_action_preferences_settings", "org.microg.gms.accountsettings.ACCOUNT_PREFERENCES_SETTINGS"
             resValue "string", "var_pref_start_gms_package", "org.microg.gms"
         }
+        if (project.hasProperty("embeddedRuntime")) {
+            "embedded" {
+                dimension 'target'
+                versionNameSuffix "-embedded"
+            }
+        }
+    }
+
+    // The embedded runtime is loaded as a secondary resource package inside the patched host.
+    // Give it a distinct package ID so its resource IDs cannot override YouTube's own resources.
+    if (project.hasProperty("embeddedRuntime")) {
+        androidResources {
+            additionalParameters += ['--package-id', '0x80']
+        }
     }
 
     compileOptions {

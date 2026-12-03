@@ -14,11 +14,13 @@ object PackageSpoofUtils {
     private const val TAG = "SpoofUtils"
     private val CANDIDATE_SPOOF_PACKAGE_NAME_KEYS = listOf(
         "${BuildConfig.BASE_PACKAGE_NAME}.android.gms.SPOOFED_PACKAGE_NAME",
+        "app.rixhu.android.gms.SPOOFED_PACKAGE_NAME",
         "app.morphe.android.gms.SPOOFED_PACKAGE_NAME",
         "app.revanced.android.gms.SPOOFED_PACKAGE_NAME"
     )
     private val CANDIDATE_SPOOF_PACKAGE_SIGNATURE_KEYS = listOf(
         "${BuildConfig.BASE_PACKAGE_NAME}.android.gms.SPOOFED_PACKAGE_SIGNATURE",
+        "app.rixhu.android.gms.SPOOFED_PACKAGE_SIGNATURE",
         "app.morphe.android.gms.SPOOFED_PACKAGE_SIGNATURE",
         "app.revanced.android.gms.SPOOFED_PACKAGE_SIGNATURE"
     )
