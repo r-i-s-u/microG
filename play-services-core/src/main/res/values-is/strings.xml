@@ -150,8 +150,6 @@
     <string name="pref_gcm_heartbeat_summary">Millibilið í sekúndum milli þess að athugað sé með Google-netþjóna. Aukning á þessari tölu mun minnka eyðslu af rafhlöðu, en gæti valdið töfum á ýti-tilkynningum push messages.\nÚrelt, verður skipt út í framtíðinni.</string>
     <string name="checkin_last_registration">Síðasta skráning: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_gcm_apps_summary">Listi yfir þau forrit sem skráð eru til að nota Cloud Messaging.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Staðfesta ný forrit</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Spyrja áður en ný forrit séu skráð til að taka við ýti-tilkynningum</string>
     <string name="gcm_app_not_installed_anymore">Engin lengur uppsett</string>
     <string name="gcm_no_message_yet">Engin skilaboð móttekin til þessa</string>
     <string name="gcm_unregister_confirm_message">Sum forrit endurskrá sig ekki sjálfkrafa og/eða bjóða ekki upp á möguleika til að gera það handvirkt. Þau forrit gætu virkað ekki rétt eftir afskráningu.\nHalda áfram?</string>

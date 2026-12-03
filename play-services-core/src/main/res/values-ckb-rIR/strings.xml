@@ -170,8 +170,6 @@
     <string name="prefcat_authentication">ڕەسەنایەتی</string>
     <string name="pref_add_account_summary">زیادکردنی هەژماری گووگڵ</string>
     <string name="pref_gcm_enable_mcs_summary">نامە ناردنی هەور دابینکەرێکی ئاگادارکردنەوەی پاڵنەرە کە لەلایەن زۆرێک لە ئەپەکانی لایەنی سێیەمەوە بەکاردێت. بۆ بەکارهێنانی دەبێت تۆمارکردنی ئامێرەکان چالاک بکەیت.</string>
-    <string name="pref_gcm_confirm_new_apps_title">ئەپی نوێ پشتڕاست بکەرەوە</string>
-    <string name="pref_gcm_confirm_new_apps_summary">پێش تۆمارکردنی ئەپێکی نوێ پرسیار بکە بۆ وەرگرتنی ئاگادارییەکانی پاڵنەر</string>
     <string name="pref_about_title">دەربارەی microG</string>
     <string name="pref_hide_launcher_icon">شاردنەوەی ئایکۆن لە ڕووکار</string>
     <string name="hide_launcher_icon_dialog_message">ئەگەر چالاک بکرێت، MicroG لە لیستەی ئەپەکانیتدا ون دەبێت. دەتوانیت MicroG لە زانیارییەکانی ئەپ لە لیستی ئەپەکانی سیستەمی ئامێرەکەتدا بکەیتەوە.</string>
@@ -226,7 +224,6 @@
     <string name="prefcat_push_apps_title">ئەپەکان بە بەکارهێنانی ئاگادارکردنەوەی پاڵنەر</string>
     <string name="prefcat_push_apps_registered_title">ئەپە تۆمارکراوەکان</string>
     <string name="prefcat_push_apps_unregistered_title">ئەپە تۆمارنەکراوەکان</string>
-    <string name="prefcat_gcm_registers">تۆمارکردنەکان</string>
     <string name="prefcat_advanced">پێشکەوتوو</string>
     <string name="pref_gcm_remove_registers">سڕینەوەی هەموو ئەپە تۆمارکراوەکان</string>
     <string name="pref_gcm_remove_registers_summary">تەنها ئەگەر کێشەت هەبێت لە تۆمارکردنی ئەپێک یان وەرگرتنی ئاگادارکردنەوە ئەم هەڵبژاردنە بەکاربهێنە</string>

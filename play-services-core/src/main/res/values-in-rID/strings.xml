@@ -171,8 +171,6 @@ Silakan atur kata sandi, PIN, atau pola kunci layar."</string>
     <string name="prefcat_authentication">Otentikasi</string>
     <string name="pref_add_account_summary">Tambahkan akun Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging adalah penyedia notifikasi push yang digunakan oleh banyak aplikasi pihak ketiga. Untuk menggunakannya, Anda harus mengaktifkan pendaftaran perangkat.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Konfirmasi aplikasi baru</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Tanya sebelum mendaftarkan aplikasi baru untuk menerima notifikasi dorong</string>
     <string name="pref_about_title">Tentang microG</string>
     <string name="pref_hide_launcher_icon">Sembunyikan ikon di peluncur</string>
     <string name="hide_launcher_icon_dialog_message">Jika diaktifkan, MicroG akan disembunyikan di peluncur aplikasi Anda. MicroG dapat dibuka dari info aplikasi yang ada di daftar aplikasi sistem perangkat Anda.</string>
@@ -227,7 +225,6 @@ Silakan atur kata sandi, PIN, atau pola kunci layar."</string>
     <string name="prefcat_push_apps_title">Aplikasi menggunakan notifikasi dorong</string>
     <string name="prefcat_push_apps_registered_title">Aplikasi terdaftar</string>
     <string name="prefcat_push_apps_unregistered_title">Aplikasi tidak terdaftar</string>
-    <string name="prefcat_gcm_registers">Pendaftaran</string>
     <string name="prefcat_advanced">Lanjutan</string>
     <string name="pref_gcm_remove_registers">Hapus semua aplikasi terdaftar</string>
     <string name="pref_gcm_remove_registers_summary">Hanya gunakan pilihan ini jika Anda memiliki masalah dalam mendaftarkan aplikasi atau menerima notifikasi</string>

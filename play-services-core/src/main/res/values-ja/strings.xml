@@ -100,8 +100,6 @@
     <string name="pref_gcm_heartbeat_summary">システムがGoogleサーバーと同期する秒単位の間隔。 この数値を増やすとバッテリーの消費量は減りますが、メッセージの遅延が発生する可能性があります。\n非推奨: 将来のリリースで置き換えられる予定。</string>
     <string name="pref_gcm_apps_title">Cloud Messagingを使用するアプリ</string>
     <string name="pref_gcm_apps_summary">このリストは Cloud Messagingを使用するために登録されたアプリの一覧です。</string>
-    <string name="pref_gcm_confirm_new_apps_title">新しいアプリの確認</string>
-    <string name="pref_gcm_confirm_new_apps_summary">プッシュ通知を受信する新しいアプリが登録される前に確認する</string>
     <string name="pref_gcm_ping_interval">Ping間隔: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_about_title">microGについて</string>
     <string name="pref_about_summary">バージョン情報と使用したライブラリ</string>

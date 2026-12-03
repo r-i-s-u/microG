@@ -171,8 +171,6 @@ Hesabın qurulması tamamlandıqdan sonra Google cihaz qeydiyyatını qapada bil
     <string name="prefcat_authentication">Təsdiqlənmə</string>
     <string name="pref_add_account_summary">Google hesabı əlavə et</string>
     <string name="pref_gcm_enable_mcs_summary">Bulud Mesajlaşması çoxlu üçüncü tərəf tətbiqləri tərəfindən istifadə olunan təkan bildirişi təminatçısıdır. İstifadə etmək üçün cihaz qeydiyyatını aktiv etməlisiniz.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Yeni tətbiqləri təsdiqlə</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Təkan bildirişləri almaq üçün yeni tətbiqi qeydə almazdan əvvəl soruş</string>
     <string name="pref_about_title">microG Haqqında</string>
     <string name="pref_hide_launcher_icon">Başlanğıcda simvolu gizlət</string>
     <string name="hide_launcher_icon_dialog_message">Aktiv edildikdə, MicroG tətbiq menyunuzda gizlədiləcək. MicroG cihaz sisteminizin tətbiq siyahısındakı tətbiq məlumatlarından açıla bilər.</string>
@@ -227,7 +225,6 @@ Hesabın qurulması tamamlandıqdan sonra Google cihaz qeydiyyatını qapada bil
     <string name="prefcat_push_apps_title">Təkan bildirişlərin istifadə edən tətbiqlər</string>
     <string name="prefcat_push_apps_registered_title">Qeydə alınan tətbiqlər</string>
     <string name="prefcat_push_apps_unregistered_title">Qeydiyyatdan silinən tətbiqlər</string>
-    <string name="prefcat_gcm_registers">Qeydə alınır</string>
     <string name="prefcat_advanced">Qabaqcıl</string>
     <string name="pref_gcm_remove_registers">Bütün qeydə alınan tətbiqləri silin</string>
     <string name="pref_gcm_remove_registers_summary">Bu seçimi ancaq tətbiqi qeydə almaqda və ya bildirişlər alarkən probleminiz varsa istifadə edin</string>

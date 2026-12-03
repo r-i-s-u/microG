@@ -4,7 +4,6 @@
  */
 package org.microg.gms.gcm
 
-import android.app.Activity
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
@@ -22,7 +21,6 @@ import org.microg.gms.checkin.LastCheckinInfo
 import org.microg.gms.common.ForegroundServiceContext
 import org.microg.gms.common.PackageUtils
 import org.microg.gms.gcm.GcmConstants.*
-import org.microg.gms.ui.AskPushPermission
 import java.util.concurrent.atomic.AtomicBoolean
 import kotlin.coroutines.resume
 import kotlin.coroutines.suspendCoroutine
@@ -55,52 +53,8 @@ private suspend fun ensureCheckinIsUpToDate(context: Context) {
 suspend fun ensureAppRegistrationAllowed(context: Context, database: GcmDatabase, packageName: String) {
     if (!GcmPrefs.get(context).isEnabled) throw RuntimeException("GCM disabled")
     val app = database.getApp(packageName)
-    val needsConfirmation = app == null || app.requiresConfirmation || app.allowRegister == false
-    if (needsConfirmation && GcmPrefs.get(context).confirmNewApps) {
-        val accepted: Boolean = suspendCoroutine { continuation ->
-            val completed = AtomicBoolean(false)
-            val shown = AtomicBoolean(false)
-            val resultReceiver = object : ResultReceiver(null) {
-                override fun onReceiveResult(resultCode: Int, resultData: Bundle?) {
-                    if (completed.compareAndSet(false, true)) {
-                        continuation.resume(resultCode == Activity.RESULT_OK)
-                    }
-                }
-            }
-            val shownReceiver = object : ResultReceiver(null) {
-                override fun onReceiveResult(resultCode: Int, resultData: Bundle?) {
-                    shown.set(true)
-                }
-            }
-            val i = Intent(context, AskPushPermission::class.java)
-            i.putExtra(AskPushPermission.EXTRA_REQUESTED_PACKAGE, packageName)
-            i.putExtra(AskPushPermission.EXTRA_RESULT_RECEIVER, resultReceiver)
-            i.putExtra(AskPushPermission.EXTRA_SHOWN_RECEIVER, shownReceiver)
-            i.putExtra(AskPushPermission.EXTRA_FORCE_ASK, true)
-            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-            i.addFlags(Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS)
-            i.addFlags(Intent.FLAG_ACTIVITY_BROUGHT_TO_FRONT)
-            try {
-                context.startActivity(i)
-            } catch (e: RuntimeException) {
-                Log.w(TAG, "Could not launch push permission dialog directly", e)
-                if (completed.compareAndSet(false, true)) continuation.resume(false)
-            }
-            Handler(Looper.getMainLooper()).postDelayed({
-                if (!shown.get() && completed.compareAndSet(false, true)) {
-                    continuation.resume(false)
-                }
-            }, 750L)
-            Handler(Looper.getMainLooper()).postDelayed({
-                if (completed.compareAndSet(false, true)) {
-                    continuation.resume(false)
-                }
-            }, 2 * 60 * 1000L)
-        }
-        if (!accepted) {
-            throw RuntimeException("Push permission not granted to $packageName")
-        }
-    } else if (app?.requiresConfirmation == true) {
+    if (app?.allowRegister == false) throw RuntimeException("Push registration disabled for $packageName")
+    if (app?.requiresConfirmation == true) {
         database.noteAppKnown(packageName, true)
     }
 }

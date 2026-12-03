@@ -171,8 +171,6 @@ Vennligst sett opp et passord, en PIN-kode eller et mønsterlås."</string>
     <string name="prefcat_authentication">Autentisering</string>
     <string name="pref_add_account_summary">Legg til Google-konto</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging er en push-varsel-leverandør som brukes av mange tredjepartsapplikasjoner. For å bruke det må du aktivere enhetsregistrering.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Bekreft nye apper</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Spør før en ny app registreres for å motta push-varsler</string>
     <string name="pref_about_title">Om microG</string>
     <string name="pref_hide_launcher_icon">Skjul ikonet i programvelgeren</string>
     <string name="hide_launcher_icon_dialog_message">Hvis det er aktivert, vil MicroG skjules i appstarteren din. MicroG kan åpnes fra appinformasjonen i systemapplisten på enheten.</string>
@@ -227,7 +225,6 @@ Vennligst sett opp et passord, en PIN-kode eller et mønsterlås."</string>
     <string name="prefcat_push_apps_title">Apper som bruker push-varsler</string>
     <string name="prefcat_push_apps_registered_title">Registrerte apper</string>
     <string name="prefcat_push_apps_unregistered_title">Avregistrerte apper</string>
-    <string name="prefcat_gcm_registers">Registreringer</string>
     <string name="prefcat_advanced">Avansert</string>
     <string name="pref_gcm_remove_registers">Fjern alle registrerte apper</string>
     <string name="pref_gcm_remove_registers_summary">Bruk bare dette alternativet hvis du har problemer med å registrere en app eller motta varsler</string>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="pref_gcm_confirm_new_apps_title">Bekräfta nya appar</string>
     <string name="gcm_app_error_unregistering">Fel vid avregistrering</string>
     <string name="pref_gcm_heartbeat_summary">Intervallet i sekunder, för att systemet ska pinga Googles servrar. Längre intervall kommer att minska batteriförbrukningen, men kan orsaka förseningar på push-meddelanden.
 \nInaktuell, kommer att ersättas i framtida versioner.</string>
@@ -51,7 +50,6 @@
     <string name="self_check_pkg_vending">microG Companion / Play Store</string>
     <string name="self_check_resolution_battery_optimizations">Tryck här för att inaktivera batterioptimering. Att inte göra detta kan leda till att appar inte fungerar.</string>
     <string name="sorry">Tyvärr…</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Fråga innan en ny app registreras för att få push-meddelanden</string>
     <string name="pref_push_app_wake_for_delivery_title">Starta app på push-meddelande</string>
     <string name="cond_gcm_bat_action">Inaktivera optimering</string>
     <string name="pref_about_summary">Versionsinformation och använda bibliotek</string>

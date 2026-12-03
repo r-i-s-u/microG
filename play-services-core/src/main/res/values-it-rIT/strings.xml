@@ -171,8 +171,6 @@ Imposta una password, un PIN o un blocco schermo con schema."</string>
     <string name="prefcat_authentication">Autenticazione</string>
     <string name="pref_add_account_summary">Aggiungi account Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging è un fornitore di notifiche push utilizzato da molte applicazioni di terze parti. Per utilizzarlo, devi abilitare la registrazione del dispositivo.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Conferma le nuove app</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Chiedi prima di registrare una nuova app per ricevere le notifiche push</string>
     <string name="pref_about_title">Informazioni su microG</string>
     <string name="pref_hide_launcher_icon">Nascondi icona nel launcher</string>
     <string name="hide_launcher_icon_dialog_message">Se abilitato, MicroG sarà nascosto nel launcher delle app. MicroG può essere aperto dalle informazioni dell\'app presenti nell\'elenco delle app di sistema del dispositivo.</string>
@@ -227,7 +225,6 @@ Imposta una password, un PIN o un blocco schermo con schema."</string>
     <string name="prefcat_push_apps_title">Consenti alle app di utilizzare le notifiche push</string>
     <string name="prefcat_push_apps_registered_title">App registrate</string>
     <string name="prefcat_push_apps_unregistered_title">App non registrate</string>
-    <string name="prefcat_gcm_registers">Registrazioni</string>
     <string name="prefcat_advanced">Avanzato</string>
     <string name="pref_gcm_remove_registers">Rimuovi tutte le app registrate</string>
     <string name="pref_gcm_remove_registers_summary">Utilizza questa opzione solo se riscontri problemi nel registrare un\'app o nel ricevere le notifiche</string>

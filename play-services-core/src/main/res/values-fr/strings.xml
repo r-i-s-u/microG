@@ -94,8 +94,6 @@ Ceci peut prendre plusieurs minutes."</string>
 \nDéprécié, sera remplacé dans une prochaine version.</string>
     <string name="pref_gcm_apps_title">Applications utilisant Cloud Messaging</string>
     <string name="pref_gcm_apps_summary">Liste des applications actuellement enregistrées auprès de Cloud Messaging.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Confirmation pour les nouvelles applications</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Demander avant d’enregistrer une nouvelle application auprès de Cloud Messaging</string>
     <string name="pref_gcm_ping_interval">Intervalle de ping : <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_about_title">À propos des services microG</string>
     <string name="pref_about_summary">Informations de version et librairies utilisées</string>

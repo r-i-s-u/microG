@@ -172,8 +172,6 @@ other:Buyiselwe ama-akhawunti %1$d</string>
     <string name="prefcat_authentication">Ukuqinisekisa ubunjalo</string>
     <string name="pref_add_account_summary">Yenge i-akhawunti ye-Google</string>
     <string name="pref_gcm_enable_mcs_summary">I-Cloud Messaging ngumhlinzeki wezaziso zokuphusha osetshenziswa izinhlelo eziningi zangaphandle. Ukuze ukusebenzise, kumele uvule ukubhalisa kwedivayisi.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Qinisekisa izinhlelo ezintsha</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Buza ngaphambi kokubhalisa uhlelo olusha ukuze luthole izaziso ze-push</string>
     <string name="pref_about_title">Mayelana ne-microG</string>
     <string name="pref_hide_launcher_icon">Fihla i-icon ku-launcher</string>
     <string name="hide_launcher_icon_dialog_message">Uma ikhishwe, i-MicroG izofihla ku-app launcher yakho. I-MicroG ingavulwa ku-app info etholakala ohlwini lwe-system app lwedivayisi yakho.</string>
@@ -228,7 +226,6 @@ other:Buyiselwe ama-akhawunti %1$d</string>
     <string name="prefcat_push_apps_title">Izinhlelo ezisebenzisa izaziso ze-push</string>
     <string name="prefcat_push_apps_registered_title">Izinhlelo ezibhaliswe</string>
     <string name="prefcat_push_apps_unregistered_title">Izinhlelo ezingabhaliswanga</string>
-    <string name="prefcat_gcm_registers">Izibhaliso</string>
     <string name="prefcat_advanced">Okuthuthukile</string>
     <string name="pref_gcm_remove_registers">Susa zonke izinhlelo ezibhalisiwe</string>
     <string name="pref_gcm_remove_registers_summary">Sebenzisa le nketho kuphela uma uhlangabezana nezinkinga ekubhaliseni uhlelo noma ekutholeni izaziso</string>

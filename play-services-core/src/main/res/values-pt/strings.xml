@@ -139,8 +139,6 @@
     <string name="pref_gcm_heartbeat_summary">O intervalo em segundos para verificar a conexão aos servidores do Google. Aumentar este número reduz o consumo da pilha, mas pode causar atrasos nas mensagens push.\nDepreciado, será substituído numa versão futura.</string>
     <string name="pref_gcm_apps_title">Apps utilizando o Cloud Messaging</string>
     <string name="pref_gcm_apps_summary">Lista de apps atualmente registadas no Cloud Messaging.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Confirmar novas apps</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Perguntar antes que uma nova app se registe para notificações push</string>
     <string name="pref_gcm_ping_interval">Intervalo de verificação: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_about_title">Sobre os Serviços microG</string>
     <string name="pref_about_summary">Informações de versão e bibliotecas usadas</string>

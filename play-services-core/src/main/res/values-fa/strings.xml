@@ -76,7 +76,6 @@
     <string name="checkin_not_registered">ثبت‌نشده</string>
     <string name="pref_info_status">وضعیت</string>
     <string name="pref_gcm_apps_summary">فهرست برنامه‌هایی که هم‌اکنون برای پیام‌رسانی ابری ثبت شده‌اند.</string>
-    <string name="pref_gcm_confirm_new_apps_title">پذیرش برنامه‌های جدید</string>
     <string name="pref_gcm_ping_interval">بازه پینگ: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="gcm_no_message_yet">هنوز پیامی دریافت نشده است</string>
     <string name="gcm_messages_counter">پیام‌ها: <xliff:g example="123">%1$d</xliff:g> (<xliff:g example="12345">%2$d</xliff:g> بایت)</string>
@@ -188,7 +187,6 @@
     <string name="pref_gcm_heartbeat_title">بازه زمانی ضربان پیام‌رسانی ابری</string>
     <string name="pref_gcm_heartbeat_summary">بازه زمانی به ثانیه برای ضربان سامانه به سرورهای گوگل. افزایش این عدد مصرف باتری را کاهش می‌دهد، اما ممکن است باعث تأخیر در پیام‌های فشاری شود.\nمنسوخ شده، در نگارش آینده جایگزین خواهد شد.</string>
     <string name="pref_gcm_apps_title">برنامه‌های استفاده‌کننده از پیام‌رسانی ابری</string>
-    <string name="pref_gcm_confirm_new_apps_summary">پیش از ثبت برنامه جدید برای دریافت آگاه‌سازهای فشاری پرس‌وجو کنید</string>
     <string name="pref_about_title">درباره خدمات میکروجی</string>
     <string name="pref_about_summary">داده‌های نگارش و کتابخانه‌های استفاده‌شده</string>
     <string name="gcm_app_error_unregistering">خطا در رد کردن ثبت</string>

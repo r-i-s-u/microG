@@ -97,8 +97,6 @@
     <string name="pref_gcm_heartbeat_summary">Інтервал в секундах для опитування серверів Google. Збільшення даного значення скоротить споживання батареї, але може призвести до затримок push-повідомлень.\nЗастаріло, буде змінено в наступних випусках.</string>
     <string name="pref_gcm_apps_title">Додатки, які використовують Cloud Messaging</string>
     <string name="pref_gcm_apps_summary">Перелік додатків, які прив\'язані до Cloud Messaging.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Підтверджувати нові додатки</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Запитувати перед реєстрацією нового додатку для отримання push-повідомлень</string>
     <string name="pref_gcm_ping_interval">Інтервал опитування: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_about_title">Про microG</string>
     <string name="pref_about_summary">Версія та використані бібліотеки</string>

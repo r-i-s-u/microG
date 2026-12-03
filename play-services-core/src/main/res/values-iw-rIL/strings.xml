@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">אימות</string>
     <string name="pref_add_account_summary">הוסף חשבון Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging הוא ספק הודעות push שבו משתמשות יישומים many. כדי להשתמש בו, עליך להפעיל רישום מכשיר.</string>
-    <string name="pref_gcm_confirm_new_apps_title">אישור אפליקציות חדשות</string>
-    <string name="pref_gcm_confirm_new_apps_summary">שאלה לפני רישום אפליקציה חדשה להודעות דחיפה</string>
     <string name="pref_about_title">אודות microG</string>
     <string name="pref_hide_launcher_icon">הסתר סמל במשגר</string>
     <string name="hide_launcher_icon_dialog_message">אם מופעל, MicroG יוסתר במפעיל האפליקציות. ניתן לפתוח את MicroG ממידע האפליקציה שנמצא ברשימת אפליקציות המערכת של המכשיר.</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">אפליקציות המשתמשות בהודעות דחיפה</string>
     <string name="prefcat_push_apps_registered_title">אפליקציות רשומות</string>
     <string name="prefcat_push_apps_unregistered_title">אפליקציות לא רשומות</string>
-    <string name="prefcat_gcm_registers">רישומים</string>
     <string name="prefcat_advanced">מתקדם</string>
     <string name="pref_gcm_remove_registers">הסר את כל הרישומים</string>
     <string name="pref_gcm_remove_registers_summary">רק בשימוש כאשר יש בעיות ברישום או קבלת הודעות</string>

@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">驗證</string>
     <string name="pref_add_account_summary">新增 Google 帳戶</string>
     <string name="pref_gcm_enable_mcs_summary">雲端訊息是許多第三方應用程式使用的推播通知供應商。要使用它，您必須啟用裝置註冊。</string>
-    <string name="pref_gcm_confirm_new_apps_title">確認新的應用程式</string>
-    <string name="pref_gcm_confirm_new_apps_summary">在重新註冊應用程式以接收推播通知前詢問。</string>
     <string name="pref_about_title">關於 microG</string>
     <string name="pref_hide_launcher_icon">隱藏啟動器圖示</string>
     <string name="hide_launcher_icon_dialog_message">若啟用，MicroG 將在應用程式啟動器中隱藏。可從裝置系統應用程式清單中的應用程式資訊開啟 MicroG。</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">使用推播通知的應用程式</string>
     <string name="prefcat_push_apps_registered_title">已註冊的應用程式</string>
     <string name="prefcat_push_apps_unregistered_title">未註冊的應用程式</string>
-    <string name="prefcat_gcm_registers">註冊</string>
     <string name="prefcat_advanced">進階</string>
     <string name="pref_gcm_remove_registers">移除所有已註冊的應用程式</string>
     <string name="pref_gcm_remove_registers_summary">僅在註冊應用程式或接收推播通知出現問題時使用此選項。</string>

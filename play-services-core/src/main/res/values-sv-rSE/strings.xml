@@ -171,8 +171,6 @@ Please set up a password, PIN, or pattern lock screen."</string>
     <string name="prefcat_authentication">Autentisering</string>
     <string name="pref_add_account_summary">Add Google account</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging is a push notification provider used by many third-party applications. To use it you must enable device registration.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Bekräfta nya appar</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Fråga innan en ny app registreras för att ta emot pushmeddelanden</string>
     <string name="pref_about_title">Om microG</string>
     <string name="pref_hide_launcher_icon">Dölj ikonen i startprogrammet</string>
     <string name="hide_launcher_icon_dialog_message">Om det är aktiverat kommer MicroG att döljas i applanseraren. MicroG kan öppnas från appinformationen i enhetens lista över systemappar.</string>
@@ -227,7 +225,6 @@ Please set up a password, PIN, or pattern lock screen."</string>
     <string name="prefcat_push_apps_title">Appar som använder pushmeddelanden</string>
     <string name="prefcat_push_apps_registered_title">Registrerade appar</string>
     <string name="prefcat_push_apps_unregistered_title">Oregistrerade appar</string>
-    <string name="prefcat_gcm_registers">Registreringar</string>
     <string name="prefcat_advanced">Avancerat</string>
     <string name="pref_gcm_remove_registers">Ta bort alla registrerade appar</string>
     <string name="pref_gcm_remove_registers_summary">Använd endast detta alternativ om du har problem med att registrera en app eller få aviseringar</string>

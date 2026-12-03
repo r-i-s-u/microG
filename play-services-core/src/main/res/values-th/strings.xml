@@ -120,8 +120,6 @@
     <string name="pref_add_account_summary">เพิ่มบัญชี Google</string>
     <string name="pref_gcm_apps_title">แอปที่ใช้ระบบ Cloud Messaging</string>
     <string name="pref_gcm_apps_summary">รายการแอปที่ลงทะเบียนสำหรับ Cloud Messaging ในปัจจุบัน</string>
-    <string name="pref_gcm_confirm_new_apps_title">ยืนยันแอปใหม่</string>
-    <string name="pref_gcm_confirm_new_apps_summary">ถามก่อนลงทะเบียนแอพใหม่เพื่อรับการแจ้งเตือนแบบพุช</string>
     <string name="auth_action_activity_explanation">ดำเนินการตามขั้นตอนต่อไปนี้เพื่อจะใช้งานบัญชี Google %s ของคุณบนอุปกรณ์นี้ได้</string>
     <string name="auth_action_step_enable_checkin_description">อุปกรณ์ของคุณจำเป็นต้องลงทะเบียนกับ Google อย่างน้อยหนึ่งครั้ง\n\nคุณสามารถปิดใช้งานการลงทะเบียนอุปกรณ์ Google ได้หลังจากตั้งค่าบัญชีเสร็จสิ้น</string>
     <string name="auth_action_step_allow_microg_gcm_description">ตามการตั้งค่าของคุณ microG จะต้องได้รับอนุญาตจากคุณก่อนจึงจะสามารถลงทะเบียนสำหรับ Cloud Messaging ได้</string>

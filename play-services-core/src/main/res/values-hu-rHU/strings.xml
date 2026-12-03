@@ -171,8 +171,6 @@ A Google-eszközregisztrációt a fiókbeállítás befejezése után letilthatj
     <string name="prefcat_authentication">Hitelesítés</string>
     <string name="pref_add_account_summary">Google-fiók hozzáadása</string>
     <string name="pref_gcm_enable_mcs_summary">A Cloud Messaging egy leküldéses értesítési szolgáltató, amelyet sok harmadik féltől származó alkalmazás használ. Használatához engedélyeznie kell az eszközregisztrációt.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Új alkalmazások megerősítése</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Kérdezzen rá, mielőtt új alkalmazást regisztrálna a push értesítések fogadásához</string>
     <string name="pref_about_title">A microG-ről</string>
     <string name="pref_hide_launcher_icon">Ikon elrejtése az indítóban</string>
     <string name="hide_launcher_icon_dialog_message">Ha engedélyezve van, a MicroG elrejtőzik az alkalmazásindítóban. A MicroG az eszköz rendszeralkalmazás-listájában található alkalmazásinformációkból nyitható meg.</string>
@@ -229,7 +227,6 @@ A Google-eszközregisztrációt a fiókbeállítás befejezése után letilthatj
     <string name="prefcat_push_apps_title">Push értesítéseket használó alkalmazások</string>
     <string name="prefcat_push_apps_registered_title">Regisztrált alkalmazások</string>
     <string name="prefcat_push_apps_unregistered_title">Nem regisztrált alkalmazások</string>
-    <string name="prefcat_gcm_registers">Regisztrációk</string>
     <string name="prefcat_advanced">Haladó</string>
     <string name="pref_gcm_remove_registers">Minden regisztrált alkalmazás eltávolítása</string>
     <string name="pref_gcm_remove_registers_summary">Csak akkor használja ezt a lehetőséget, ha problémákat tapasztal egy alkalmazás regisztrálásával vagy az értesítések fogadásával.</string>

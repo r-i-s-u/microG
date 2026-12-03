@@ -171,8 +171,6 @@ Stel asseblief 'n wagkord, PIN of patroonslot op."</string>
     <string name="prefcat_authentication">Verifikasie</string>
     <string name="pref_add_account_summary">Voeg Google-rekening by</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging is a push-literaar per by deur totale dees party toepassings. Om dit te gebruik, moet jy toestetime. aktif</string>
-    <string name="pref_gcm_confirm_new_apps_title">Bevestig nuwe toepassings</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Vra voor die registrasie van \'n nuwe app om stootkennisgewings te ontvang</string>
     <string name="pref_about_title">Oor microG</string>
     <string name="pref_hide_launcher_icon">Verberg ikoon in launcher</string>
     <string name="hide_launcher_icon_dialog_message">Indien geaktiveer, sal MicroG in jou toepassingslaaier versteek word. MicroG kan geopen word vanaf die toep-inligting in jou toestel se stelseltoep-lys.</string>
@@ -227,7 +225,6 @@ Stel asseblief 'n wagkord, PIN of patroonslot op."</string>
     <string name="prefcat_push_apps_title">Toepassings wat stootkennisgewings gebruik</string>
     <string name="prefcat_push_apps_registered_title">Geregistreerde toepassings</string>
     <string name="prefcat_push_apps_unregistered_title">Nieregistreerde toepassings</string>
-    <string name="prefcat_gcm_registers">Registrasies</string>
     <string name="prefcat_advanced">Gevorderd</string>
     <string name="pref_gcm_remove_registers">Verwyder alle geregistreerde toepassings</string>
     <string name="pref_gcm_remove_registers_summary">Gebruik hierdie opsie slegs as u probleme ondervind om \'n app te registreer of om kennisgewings te ontvang</string>

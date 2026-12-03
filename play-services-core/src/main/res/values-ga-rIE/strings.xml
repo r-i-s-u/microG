@@ -173,8 +173,6 @@ Socraigh pasfhocal, PIN, nó patrún glas scáileáin le do thoil."</string>
     <string name="prefcat_authentication">Fíordheimhniú</string>
     <string name="pref_add_account_summary">Cuir cuntas Google leis</string>
     <string name="pref_gcm_enable_mcs_summary">Is soláthraí fógraí brú é Cloud Messaging a úsáideann go leor feidhmchlár tríú páirtí. Chun é a úsáid ní mór duit clárú gléis a chumasú.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Deimhnigh aipeanna nua</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Iarr fógraí brú a fháil sula gcláraíonn tú aip nua</string>
     <string name="pref_about_title">Maidir le microG</string>
     <string name="pref_hide_launcher_icon">Folaigh deilbhín sa lainseálaí</string>
     <string name="hide_launcher_icon_dialog_message">Má tá sé cumasaithe, beidh MicroG i bhfolach i do lainseálaí aipeanna. Is féidir MicroG a oscailt ón bhfaisnéis aipeanna atá le fáil i liosta aipeanna chórais do ghléis.</string>
@@ -229,7 +227,6 @@ Socraigh pasfhocal, PIN, nó patrún glas scáileáin le do thoil."</string>
     <string name="prefcat_push_apps_title">Aipeanna a úsáideann fógraí brú</string>
     <string name="prefcat_push_apps_registered_title">Aipeanna cláraithe</string>
     <string name="prefcat_push_apps_unregistered_title">Aipeanna neamhchláraithe</string>
-    <string name="prefcat_gcm_registers">Cláir</string>
     <string name="prefcat_advanced">Ardleibhéil</string>
     <string name="pref_gcm_remove_registers">Bain gach aip chláraithe</string>
     <string name="pref_gcm_remove_registers_summary">Ná húsáid an rogha seo ach amháin má bhíonn fadhbanna agat le haip a chlárú nó fógraí a fháil</string>

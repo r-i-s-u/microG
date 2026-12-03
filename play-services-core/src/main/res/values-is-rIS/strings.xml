@@ -171,8 +171,6 @@ Vinsamlegast stilltu lykilorð, PIN eða mynsturlás á skjánum."</string>
     <string name="prefcat_authentication">Staðfesting</string>
     <string name="pref_add_account_summary">Bæta við Google-reikningi</string>
     <string name="pref_gcm_enable_mcs_summary">Skýjaskilaboð eru veitandi ýtitilkynninga sem notuð er af mörgum þriðja aðila forritum. Til að nota það verður þú að virkja skráningu tækis.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Staðfesta ný forrit</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Spurja áður en forrit er skráð til að taka á móti ýta tilkynningum</string>
     <string name="pref_about_title">Um microG</string>
     <string name="pref_hide_launcher_icon">Fela táknið í ræsiforriti</string>
     <string name="hide_launcher_icon_dialog_message">Ef virkt er, verður MicroG falið í forritavalmyndinni þinni. Hægt er að opna MicroG úr forritaupplýsingum í kerfisforritalistanum á tækinu þínu.</string>
@@ -227,7 +225,6 @@ Vinsamlegast stilltu lykilorð, PIN eða mynsturlás á skjánum."</string>
     <string name="prefcat_push_apps_title">Forrit sem nota ýta tilkynningar</string>
     <string name="prefcat_push_apps_registered_title">Skráð forrit</string>
     <string name="prefcat_push_apps_unregistered_title">Óskráð forrit</string>
-    <string name="prefcat_gcm_registers">Skráningar</string>
     <string name="prefcat_advanced">Þú hefur neitað forriti að skrá sig fyrir ýta tilkynningar sem er þegar skráð.
 Villtu afskrá það núna svo það fái ekki ýta tilkynningar í framtíðinni?</string>
     <string name="pref_gcm_remove_registers">Fjarlægja öll skráð forrit</string>

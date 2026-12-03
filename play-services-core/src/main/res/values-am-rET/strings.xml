@@ -170,8 +170,6 @@
     <string name="prefcat_authentication">ማረጋገጫ</string>
     <string name="pref_add_account_summary">የጉግል አካውንት አክል</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging በብዙ የሶስተኛ ወገን አፕሊኬሽኖች ጥቅም ላይ የሚውል የpush notification አቅራቢ ነው። እሱን ለመጠቀም የመሣሪያ ምዝገባን ማብራት አለብዎት።</string>
-    <string name="pref_gcm_confirm_new_apps_title">አዳዲስ መተግበሪያዎችን ያረጋግጡ</string>
-    <string name="pref_gcm_confirm_new_apps_summary">ፑሽ ማሳወቂያዎችን ለመቀበል አዲስ መተግበሪያ ከመመዝገቡ በፊት ይጠይቁ</string>
     <string name="pref_about_title">ስለ microG</string>
     <string name="pref_hide_launcher_icon">አዶውን በላውንቸር ውስጥ ደብቅ</string>
     <string name="hide_launcher_icon_dialog_message">ካበሩት MicroG በመተግበሪያ ማስጀመሪያው ውስጥ አይታይም። MicroGን በየመሣሪያዎ ሲስተም መተግበሪያ ዝርዝር ውስጥ በሚገኘው የመተግበሪያ መረጃ ውስጥ መክፈት ይችላሉ።</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">ፑሽ ማሳወቂያዎችን የሚጠቀሙ መተግበሪያዎች</string>
     <string name="prefcat_push_apps_registered_title">የተመዘገቡ መተግበሪያዎች</string>
     <string name="prefcat_push_apps_unregistered_title">ያልተመዘገቡ መተግበሪያዎች</string>
-    <string name="prefcat_gcm_registers">መዝገቦች</string>
     <string name="prefcat_advanced">የላቁ</string>
     <string name="pref_gcm_remove_registers">ሁሉንም የተመዘገቡ መተግበሪያዎች ያስወግዱ</string>
     <string name="pref_gcm_remove_registers_summary">መተግበሪያን በመመዝገብ ወይም ማሳወቂያዎችን በመቀበል ረገድ ችግር ካጋጠመዎት ብቻ ይህንን አማራጭ ይጠቀሙ</string>

@@ -277,8 +277,6 @@
     <string name="pref_gcm_heartbeat_title">클라우드 메시징 하트비트 간격</string>
     <string name="pref_gcm_heartbeat_summary">시스템이 Google 서버에 하트비트를 보내는 간격(초)입니다. 이 값을 높이면 배터리 소모는 줄어들지만 푸시 메시지 수신이 지연될 수 있습니다.\n이 기능은 더 이상 사용되지 않으며 향후 릴리스에서 대체될 예정입니다.</string>
     <string name="pref_gcm_apps_summary">현재 클라우드 메시징에 등록된 앱 목록입니다.</string>
-    <string name="pref_gcm_confirm_new_apps_title">새 앱 확인</string>
-    <string name="pref_gcm_confirm_new_apps_summary">푸시 알림 수신을 위해 새 앱을 등록하기 전에 확인하세요</string>
     <string name="pref_gcm_ping_interval">핑간격: <xliff:g example="10분">%1$s</xliff:g></string>
     <string name="pref_about_summary">버전 정보 및 사용된 라이브러리</string>
     <string name="gcm_no_message_yet">아직 메시지가 수신되지 않았습니다</string>

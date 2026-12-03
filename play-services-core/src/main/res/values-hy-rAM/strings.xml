@@ -170,8 +170,6 @@
     <string name="prefcat_authentication">Ավտորիզացիա</string>
     <string name="pref_add_account_summary">Ավելացնել Google հաշիվ</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging-ը push ծանուցումների մատակարար է, որն օգտագործվում է բազմ sayıda երրորդ կողմի հավելվածների կողմից: Այն օգտագործելու համար դուք պետք է միացնեք սարքի գրանցումը:</string>
-    <string name="pref_gcm_confirm_new_apps_title">Հաստատել նոր հավելվածները</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Հարցնել նախքան push ծանուցումներ ստանալու համար նոր հավելված գրանցելը</string>
     <string name="pref_about_title">microG-ի մասին</string>
     <string name="pref_hide_launcher_icon">Թաքցնել սիկոնը գործարկիչում</string>
     <string name="hide_launcher_icon_dialog_message">Եթե ակտիվացվի, MicroG-ն կթաքցվի ձեր հավելվածների ցանկում: MicroG-ն կարելի է բացել սարքի համակարգային հավելվածների ցանկում գտնվող հավելվածի տեղեկությունների բաժնից:</string>
@@ -226,7 +224,6 @@
     <string name="prefcat_push_apps_title">Հավելվածներ, որոնք օգտագործում են push ծանուցումներ</string>
     <string name="prefcat_push_apps_registered_title">Գրանցված հավելվածներ</string>
     <string name="prefcat_push_apps_unregistered_title">Չգրանցված հավելվածներ</string>
-    <string name="prefcat_gcm_registers">Գրանցումներ</string>
     <string name="prefcat_advanced">Ընդլայնված</string>
     <string name="pref_gcm_remove_registers">Հեռացնել բոլոր գրանցված հավելվածները</string>
     <string name="pref_gcm_remove_registers_summary">Օգտագործեք այս տարբերակը միայն եթե խնդիրներ ունեք հավելվածի գրանցման կամ ծանուցումներ ստանալու հետ կապված</string>

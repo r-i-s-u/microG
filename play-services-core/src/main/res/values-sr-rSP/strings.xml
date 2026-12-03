@@ -171,8 +171,6 @@ Vaši podaci neće biti izgubljeni"</string>
     <string name="prefcat_authentication">Аутентификација</string>
     <string name="pref_add_account_summary">Додај Google налог</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging је провајдер пусх обавештења који користе многе апликације трећих страна. Да бисте га користили, морате омогућити регистрацију уређаја.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Потврдити нове апети</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Питајте пре прихватања новег апета за примање порука</string>
     <string name="pref_about_title">О микроG RE</string>
     <string name="pref_hide_launcher_icon">Сакриј икону у покретачу</string>
     <string name="hide_launcher_icon_dialog_message">Ako omogućite, MicroG će biti skriven u vašem pokretaču aplikacija. MicroG se može otvoriti iz informacija o aplikaciji u sistemskoj listi aplikacija vašeg uređaja.</string>
@@ -227,7 +225,6 @@ Vaši podaci neće biti izgubljeni"</string>
     <string name="prefcat_push_apps_title">Апети који користе поруке</string>
     <string name="prefcat_push_apps_registered_title">Регистровани апети</string>
     <string name="prefcat_push_apps_unregistered_title">Нерегистровани апети</string>
-    <string name="prefcat_gcm_registers">Регистрације</string>
     <string name="prefcat_advanced">Адванцед</string>
     <string name="pref_gcm_remove_registers">Уклонити све регистрације</string>
     <string name="pref_gcm_remove_registers_summary">Само користите ову опцију ако имате проблеме при регистрацији апета или примању порука</string>

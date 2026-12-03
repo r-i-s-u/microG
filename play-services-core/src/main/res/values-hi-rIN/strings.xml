@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">सत्यापन</string>
     <string name="pref_add_account_summary">Google खाता जोड़ें</string>
     <string name="pref_gcm_enable_mcs_summary">क्लाउड मैसेजिंग एक पुश सूचना प्रदाता है जिसका उपयोग कई तृतीय-पक्ष एप्लिकेशन करते हैं। इसका उपयोग करने के लिए आपको डिवाइस पंजीकरण सक्षम करना होगा।</string>
-    <string name="pref_gcm_confirm_new_apps_title">नए ऐप के लिए सत्यापन मांगें</string>
-    <string name="pref_gcm_confirm_new_apps_summary">एक नए ऐप को पुश नोटिफिकेशन के लिए रजिस्टर करने की अनुमति मांगें</string>
     <string name="pref_about_title">माइक्रोजी RE के बारे में</string>
     <string name="pref_hide_launcher_icon">लॉन्चर में आइकन छुपाएं</string>
     <string name="hide_launcher_icon_dialog_message">यद सकषम किया जाता है, तो MicroG आपके ऐप लॉन्चर में छिपा दिया जाएगा। MicroG को आपके डिवाइस सिस्टम ऐप सूची में मौजूद ऐप जानकारी से खोला जा सकता है।</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">पुश नोटिफिकेशन के लिए उपयोग किए जाने वाले ऐप</string>
     <string name="prefcat_push_apps_registered_title">रजिस्टर किए गए ऐप</string>
     <string name="prefcat_push_apps_unregistered_title">रजिस्टर नहीं किए गए ऐप</string>
-    <string name="prefcat_gcm_registers">रजिस्टर</string>
     <string name="prefcat_advanced">विस्तृत</string>
     <string name="pref_gcm_remove_registers">सभी रजिस्टर किए गए ऐप हटाएं</string>
     <string name="pref_gcm_remove_registers_summary">निजता</string>

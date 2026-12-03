@@ -103,8 +103,6 @@ Questa operazione può richiedere alcuni secondi."</string>
     <string name="pref_gcm_heartbeat_summary">L\'intervallo temporale, espresso in secondi, utilizzato dal sistema per contattare i server di Google. Aumentare questo intervallo ridurrà il consumo di batteria, tuttavia potrebbe causare ritardi nella ricezione delle notifiche push.\nDeprecato, verrà rimpiazzato in versioni future.</string>
     <string name="pref_gcm_apps_title">Applicazioni che utilizzano il servizio di messaggistica cloud</string>
     <string name="pref_gcm_apps_summary">Elenco delle app attualmente registrate al servizio di messaggistica cloud.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Conferma le nuove applicazioni</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Chiedi conferma all\'utente prima di registrare una nuova applicazione per le notifiche push</string>
     <string name="pref_gcm_ping_interval">Intervallo di ping: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_about_title">A proposito di microG</string>
     <string name="pref_about_summary">Informazioni sulla versione e sulle librerie utilizzate</string>

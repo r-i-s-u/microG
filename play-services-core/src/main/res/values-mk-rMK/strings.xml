@@ -170,8 +170,6 @@
     <string name="prefcat_authentication">Автентикација</string>
     <string name="pref_add_account_summary">Додај Google сметка</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging е давател на push известувања што се користи од многу апликации од трети страни. За да го користите, мора да овозможите регистрација на уредот.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Потврди ги новите апликации</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Прашајте пред да регистрирате нова апликација за да примате push известувања</string>
     <string name="pref_about_title">За “microG„</string>
     <string name="pref_hide_launcher_icon">Сокриј ја иконата во launcher-от</string>
     <string name="hide_launcher_icon_dialog_message">Ако е овозможено, MicroG ќе биде skjалан во вашиот ланчер за апликации. MicroG може да се отвори од информациите за апликацијата што се наоѓаат во листата на системски апликации на вашиот уред.</string>
@@ -226,7 +224,6 @@
     <string name="prefcat_push_apps_title">Апликации кои користат push известувања</string>
     <string name="prefcat_push_apps_registered_title">Регистрирани апликации</string>
     <string name="prefcat_push_apps_unregistered_title">Нерегистрирани апликации</string>
-    <string name="prefcat_gcm_registers">Registers</string>
     <string name="prefcat_advanced">Напредно</string>
     <string name="pref_gcm_remove_registers">Отстрани ги сите регистрирани апликации</string>
     <string name="pref_gcm_remove_registers_summary">Користете ја оваа опција само ако имате проблеми со регистрирање апликација или примање известувања</string>

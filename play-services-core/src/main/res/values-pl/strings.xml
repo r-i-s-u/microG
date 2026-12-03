@@ -93,8 +93,6 @@ Spróbuj ponownie później."</string>
     <string name="pref_gcm_heartbeat_summary">Częstotliwość (w sekundach) do sprawdzania serwerów Google. Zwiększenie tej wartości zmniejszy zużycie baterii, ale może spowodować opóźnienia w dostarczaniu powiadomień ‘push’.\nPrzestarzałe, zostanie to usunięte w nowszej wersji.</string>
     <string name="pref_gcm_apps_title">Aplikacje korzystające z Cloud Messaging</string>
     <string name="pref_gcm_apps_summary">Lista aplikacji obecnie zarejestrowanych w usłudze Cloud Messaging.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Potwierdź nowe aplikacje</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Zapytaj przed zarejestrowaniem nowej aplikacji w usłudze powiadomień ‘push’</string>
     <string name="pref_gcm_ping_interval">Częstotliwość sprawdzania: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_about_title">O usłudze microG</string>
     <string name="pref_about_summary">Informacje o wersji, użyte licencje i biblioteki</string>

@@ -31,7 +31,6 @@
     <string name="prefs_account_security">Síniú isteach &amp; slándáil</string>
     <string name="pref_auth_strip_device_name_title">Ainm an ghléis stiallacha le haghaidh fíordheimhnithe</string>
     <string name="checkin_last_registration">Clárúchán is déanaí: <xliff:g example="Inné, 02:20 PM">%1$s</xliff:g></string>
-    <string name="pref_gcm_confirm_new_apps_summary">Fiafraigh sula gcláraíonn tú feidhmchlár nua chun fógraí brú a fháil</string>
     <string name="pref_about_title">Maidir le Seirbhísí microG</string>
     <string name="pref_about_summary">Eolas leagain agus leabharlanna úsáidte</string>
     <string name="gcm_app_error_unregistering">Earráid agus tú ag díchlárú</string>
@@ -155,7 +154,6 @@
     <string name="pref_add_account_summary">Cuir cuntas Google leis</string>
     <string name="pref_gcm_enable_mcs_summary">Is soláthraí fógra brú é Cloud Messaging a úsáideann go leor feidhmchlár tríú páirtí. Chun é a úsáid, ní mór duit clárú gléis a chumasú.</string>
     <string name="pref_gcm_heartbeat_title">Eatramh buille croí Cloud Messaging</string>
-    <string name="pref_gcm_confirm_new_apps_title">Deimhnigh feidhmchláir nua</string>
     <string name="gcm_not_registered">Gan a bheith cláraithe</string>
     <string name="gcm_no_message_yet">Ní bhfuarthas aon teachtaireachtaí go dtí seo</string>
     <string name="gcm_registered">Cláraithe</string>

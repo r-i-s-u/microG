@@ -139,8 +139,6 @@
     <string name="pref_gcm_heartbeat_summary">Interval dalam detik untuk sistem melakukan heartbeat ke server Google. Meningkatkan angka ini akan mengurangi konsumsi baterai, tetapi mungkin menyebabkan penundaan pada pesan push.\nSudah tidak digunakan lagi, akan diganti pada rilis mendatang.</string>
     <string name="pref_gcm_apps_title">Aplikasi yang menggunakan Layanan Cloud Messaging</string>
     <string name="pref_gcm_apps_summary">Daftar aplikasi yang saat ini terdaftar untuk Cloud Messaging.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Konfirmasi aplikasi baru</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Mohon konfirmasi terlebih dahulu sebelum mendaftarkan aplikasi baru untuk menerima notifikasi push</string>
     <string name="pref_gcm_ping_interval">Interval ping: <xliff:g example="10 menit">%1$s</xliff:g></string>
     <string name="pref_about_title">Tentang Layanan microG</string>
     <string name="pref_about_summary">Informasi versi dan perpustakaan yang digunakan</string>

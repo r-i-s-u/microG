@@ -171,8 +171,6 @@ Nastavte prosím heslo, PIN nebo obrazce na zámku."</string>
     <string name="prefcat_authentication">Ověřování</string>
     <string name="pref_add_account_summary">Přidat účet Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging poskytuje push od notifikace, particularly používané múltiple aplikacemi. K použíe toho by povolit registraci zařízenia.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Potvrdit nové aplikace</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Zeptejte před registrací nové aplikace pro přijímání oznámení</string>
     <string name="pref_about_title">O microG</string>
     <string name="pref_hide_launcher_icon">Skrýt ikonu ve spouštěči</string>
     <string name="hide_launcher_icon_dialog_message">Pokud povolíte, MicroG bude skryt v seznamu aplikací. MicroG lze otevřít z informací o aplikaci, které naleznete v seznamu systémových aplikací v zařízení.</string>
@@ -227,7 +225,6 @@ Nastavte prosím heslo, PIN nebo obrazce na zámku."</string>
     <string name="prefcat_push_apps_title">Aplikace používající oznámení</string>
     <string name="prefcat_push_apps_registered_title">Registrované aplikace</string>
     <string name="prefcat_push_apps_unregistered_title">Neregistrované aplikace</string>
-    <string name="prefcat_gcm_registers">Registrace</string>
     <string name="prefcat_advanced">Pokročilé</string>
     <string name="pref_gcm_remove_registers">Odstranit všechny registrované aplikace</string>
     <string name="pref_gcm_remove_registers_summary">Použijte tuto možnost pouze, když máte problémy s registrací aplikace nebo přijímáním oznámení</string>

@@ -84,8 +84,6 @@
 \nTato možnost je zastaralá a bude v budoucnu nahrazena.</string>
     <string name="pref_gcm_apps_title">Aplikace používající cloudové zprávy</string>
     <string name="pref_gcm_apps_summary">Seznam aplikací aktuálně registrovaných pro cloudové zprávy.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Potvrzovat nové aplikace</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Ptát se před registrací nové aplikace k získávání oznámení</string>
     <string name="pref_about_summary">Informace o verzi a použitých knihovnách</string>
     <string name="gcm_unregister_confirm_title">Zrušit registraci aplikace <xliff:g example="F-Droid">%1$s</xliff:g>\?</string>
     <string name="gcm_unregister_confirm_message">Některé aplikace se automaticky opětovně neregistrují a/nebo neposkytují možnost tak učinit ručně. Tyto aplikace nemusí po zrušení registrace správně fungovat.

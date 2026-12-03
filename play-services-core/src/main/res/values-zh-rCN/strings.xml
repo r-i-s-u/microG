@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">身份验证</string>
     <string name="pref_add_account_summary">添加 Google 帐户</string>
     <string name="pref_gcm_enable_mcs_summary">云消息传递是许多第三方应用使用的推送通知提供商。要使用它，您必须启用设备注册。</string>
-    <string name="pref_gcm_confirm_new_apps_title">确认新应用</string>
-    <string name="pref_gcm_confirm_new_apps_summary">在注册新应用以接收推送通知之前，请求确认</string>
     <string name="pref_about_title">关于 microG</string>
     <string name="pref_hide_launcher_icon">隐藏在启动器中的图标</string>
     <string name="hide_launcher_icon_dialog_message">如果启用，MicroG 将从您的应用程序启动器中隐藏。您可以在设备系统应用列表中的应用信息中找到并打开 MicroG。</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">启用应用注册</string>
     <string name="prefcat_push_apps_registered_title">已注册的应用</string>
     <string name="prefcat_push_apps_unregistered_title">未注册的应用</string>
-    <string name="prefcat_gcm_registers">注册</string>
     <string name="prefcat_advanced">高级</string>
     <string name="pref_gcm_remove_registers">移除所有注册的应用</string>
     <string name="pref_gcm_remove_registers_summary">仅在出现注册应用或接收通知问题时使用此选项</string>

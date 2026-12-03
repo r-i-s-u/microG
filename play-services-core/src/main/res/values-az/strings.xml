@@ -93,8 +93,6 @@
     <string name="pref_add_account_summary">Google hesabı əlavə et</string>
     <string name="pref_gcm_heartbeat_title">Simsiz Məlumatlandırma sıx işləmə intervalı</string>
     <string name="pref_gcm_apps_title">Simsiz Məlumatlandırma istifadə edən tətbiqlər</string>
-    <string name="pref_gcm_confirm_new_apps_title">Yeni tətbiqləri təsdiqlə</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Təkan bildirişləri almaq üçün yeni tətbiq qeydiyyatdan keçirməzdən əvvəl soruş</string>
     <string name="pref_gcm_ping_interval">Siqnal intervalı:<xliff:g example="10 dəqiqə"> %1$s</xliff:g></string>
     <string name="pref_about_title">MicroG Xidmətləri Haqqında</string>
     <string name="pref_about_summary">Versiya məlumatı və istifadə olunan kitabxanalar</string>

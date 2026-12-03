@@ -170,8 +170,6 @@ Kontuaren konfigurazioa amaitu ondoren, Google-en gailu-erregistroa desaktibaezu
     <string name="prefcat_authentication">Autentifikazioa</string>
     <string name="pref_add_account_summary">Google kontua gehitu</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging aplikazio hirugarren parteko askok erabiltzen duten push jakinarazpen proveedor bat da. Hura erabiltzeko, gailu erregistroa aktibatu behar duzu.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Berrestatu aplikazio berriak</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Galdetu push jakinarazpenak jasotzeko aplikazio berri bat erregistratu aurretik</string>
     <string name="pref_about_title">microG לגanez</string>
     <string name="pref_hide_launcher_icon">Ezkutatu ikona abiarazlean</string>
     <string name="hide_launcher_icon_dialog_message">Aktibatuta badago, MicroG ezkutuko da zure aplikazioen abiatzailean. MicroG zure gailuko sistema-aplikazioen zerrendan dagoen aplikazio-informazioatik ireki daiteke.</string>
@@ -226,7 +224,6 @@ Kontuaren konfigurazioa amaitu ondoren, Google-en gailu-erregistroa desaktibaezu
     <string name="prefcat_push_apps_title">Push jakinarazpenak erabiltzen dituzten aplikazioak</string>
     <string name="prefcat_push_apps_registered_title">Erregistratutako aplikazioak</string>
     <string name="prefcat_push_apps_unregistered_title">Erregistratu gabeko aplikazioak</string>
-    <string name="prefcat_gcm_registers">Erregistroak</string>
     <string name="prefcat_advanced">Aurreratuen</string>
     <string name="pref_gcm_remove_registers">Kendu erregistratutako aplikazio guztiak</string>
     <string name="pref_gcm_remove_registers_summary">Erabili aukera honek aplikazio bat erregistratzean edo jakinarazupenak jasotzean arazoak badituzu soilik</string>

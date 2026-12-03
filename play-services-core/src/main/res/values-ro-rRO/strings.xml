@@ -171,8 +171,6 @@ Vă rugăm să configurați o parolă, un PIN sau un model de blocare."</string>
     <string name="prefcat_authentication">Autentificare</string>
     <string name="pref_add_account_summary">Adăugați cont Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging este un furnizor de notificări push utilizat de multe aplicații terțe. Pentru a-l utiliza, trebuie să activați înregistrarea dispozitivului.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Confirmă aplicații noi</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Pergăteți înainte de a înregistra o aplicație nouă pentru a primi notificări push</string>
     <string name="pref_about_title">Despre microG</string>
     <string name="pref_hide_launcher_icon">Ascunde pictograma din lansator</string>
     <string name="hide_launcher_icon_dialog_message">Dacă este activată, MicroG va fi ascuns din lansatorul de aplicații. MicroG poate fi deschis din informațiile aplicației găsite în lista de aplicații de sistem a dispozitivului.</string>
@@ -227,7 +225,6 @@ Vă rugăm să configurați o parolă, un PIN sau un model de blocare."</string>
     <string name="prefcat_push_apps_title">Permiteți aplicațiilor să se înregistreze pentru notificări push</string>
     <string name="prefcat_push_apps_registered_title">Aplicații înregistrate</string>
     <string name="prefcat_push_apps_unregistered_title">Aplicații neînscripte</string>
-    <string name="prefcat_gcm_registers">Înregistrări</string>
     <string name="prefcat_advanced">Avansat</string>
     <string name="pref_gcm_remove_registers">Eliminați toate înregistrările</string>
     <string name="pref_gcm_remove_registers_summary">Folosați această opțiune doar dacă aveți probleme în înregistrarea unei aplicații sau în primirea de notificări</string>

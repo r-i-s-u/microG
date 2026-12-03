@@ -202,7 +202,6 @@ class SettingsProvider : ContentProvider() {
         when (key) {
             Gcm.ENABLE_GCM -> getSettingsBoolean(key, true)
             Gcm.FULL_LOG -> getSettingsBoolean(key, true)
-            Gcm.CONFIRM_NEW_APPS -> getSettingsBoolean(key, false)
 
             Gcm.LAST_PERSISTENT_ID -> preferences.getString(key, "") ?: ""
 
@@ -226,7 +225,6 @@ class SettingsProvider : ContentProvider() {
             when (key) {
                 Gcm.ENABLE_GCM -> editor.putBoolean(key, value as Boolean)
                 Gcm.FULL_LOG -> editor.putBoolean(key, value as Boolean)
-                Gcm.CONFIRM_NEW_APPS -> editor.putBoolean(key, value as Boolean)
 
                 Gcm.LAST_PERSISTENT_ID -> editor.putString(key, value as String?)
 

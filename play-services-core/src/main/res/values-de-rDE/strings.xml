@@ -172,8 +172,6 @@ Bitte richten Sie eine Bildschirmsperre mit Passwort, PIN oder Muster ein."</str
     <string name="pref_add_account_summary">Google-Konto hinzufügen</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud-Messaging ist ein Dienst für Push-Benachrichtigungen, der für modifizierte Apps verwendet wird. Um diesen zu nutzen, muss die Geräteregistrierung aktiviert sein.
 </string>
-    <string name="pref_gcm_confirm_new_apps_title">Bestätige neue Apps</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Neue Apps müssen vor der Registrierung für Push-Benachrichtigungen bestätigt werden</string>
     <string name="pref_about_title">Über MicroG</string>
     <string name="pref_hide_launcher_icon">Icon im Launcher ausblenden</string>
     <string name="hide_launcher_icon_dialog_message">Wenn aktiviert, wird MicroG in deinem App-Launcher ausgeblendet. MicroG kann über die App-Info geöffnet werden, die du in der System-App-Liste deines Geräts findest.</string>
@@ -228,7 +226,6 @@ Bitte richten Sie eine Bildschirmsperre mit Passwort, PIN oder Muster ein."</str
     <string name="prefcat_push_apps_title">Apps, die Push-Benachrichtigungen verwenden</string>
     <string name="prefcat_push_apps_registered_title">Registrierte Apps</string>
     <string name="prefcat_push_apps_unregistered_title">Unregistrierte Apps</string>
-    <string name="prefcat_gcm_registers">Registrierungen</string>
     <string name="prefcat_advanced">Erweitert</string>
     <string name="pref_gcm_remove_registers">Entferne alle registrierten Apps</string>
     <string name="pref_gcm_remove_registers_summary">Verwenden Sie diese Option nur, wenn Sie Probleme bei der Registrierung einer App oder beim Empfangen von Benachrichtigungen haben</string>

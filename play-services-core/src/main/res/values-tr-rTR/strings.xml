@@ -171,8 +171,6 @@ Lütfen bir parola, PIN veya desen ekran kilidi ayarlayın."</string>
     <string name="prefcat_authentication">Kimlik doğrulama</string>
     <string name="pref_add_account_summary">Google hesabı ekle</string>
     <string name="pref_gcm_enable_mcs_summary">Bulut Mesajlaşma, birçok üçüncü taraf uygulama tarafından kullanılan bir push bildirim sağlayıcısıdır. Kullanmak için cihaz kaydını etkinleştirmelisiniz.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Yeni uygulamaları onayla</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Anlık bildirimler almak için yeni bir uygulama kaydederken izin isteyin</string>
     <string name="pref_about_title">microG hakkında</string>
     <string name="pref_hide_launcher_icon"> Launcher\'da simgeyi gizle</string>
     <string name="hide_launcher_icon_dialog_message">Etkinleştirilirse MicroG, uygulama başlatıcınızda gizlenir. MicroG, cihazınızın sistem uygulama listesindeki uygulama bilgilerinden açılabılir.</string>
@@ -227,7 +225,6 @@ Lütfen bir parola, PIN veya desen ekran kilidi ayarlayın."</string>
     <string name="prefcat_push_apps_title">Anlık bildirimleri kullanan uygulamalar</string>
     <string name="prefcat_push_apps_registered_title">Kayıtlı uygulamalar</string>
     <string name="prefcat_push_apps_unregistered_title">Kayıtlı olmayan uygulamalar</string>
-    <string name="prefcat_gcm_registers">Kayıtlar</string>
     <string name="prefcat_advanced">Gelişmiş</string>
     <string name="pref_gcm_remove_registers">Tüm kayıtlı uygulamaları sil</string>
     <string name="pref_gcm_remove_registers_summary">Bu seçeneği yalnızca uygulama kaydı veya bildirim alma konusunda sorun yaşıyorsanız kullanın</string>

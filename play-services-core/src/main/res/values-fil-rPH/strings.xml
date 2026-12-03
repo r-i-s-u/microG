@@ -171,8 +171,6 @@ Mangyaring mag-set up ng password, PIN, o pattern lock screen."</string>
     <string name="prefcat_authentication">Pagpapatunay</string>
     <string name="pref_add_account_summary">Magdagdag ng Google account</string>
     <string name="pref_gcm_enable_mcs_summary">Ang Cloud Messaging ay isang provider ng push notification na ginagamit ng maraming third-party na application. Upang magamit ito, dapat mong paganahin ang pagrerehistro ng device.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Kumpirmahin ang mga bagong aplikasyon</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Tanungin bago magrehistro ng bagong aplikasyon upang makatanggap ng mga abiso</string>
     <string name="pref_about_title">Tungkol sa microG</string>
     <string name="pref_hide_launcher_icon">Itago ang icon sa launcher</string>
     <string name="hide_launcher_icon_dialog_message">Kung pinagana, itatago ang MicroG sa iyong app launcher. Maaaring buksan ang MicroG mula sa app info na matatagpuan sa listahan ng system app ng iyong device.</string>
@@ -227,7 +225,6 @@ Mangyaring mag-set up ng password, PIN, o pattern lock screen."</string>
     <string name="prefcat_push_apps_title">Mga aplikasyon na gumagamit ng abiso</string>
     <string name="prefcat_push_apps_registered_title">Mga nakarehistrong aplikasyon</string>
     <string name="prefcat_push_apps_unregistered_title">Mga hindi rehistradong aplikasyon</string>
-    <string name="prefcat_gcm_registers">Mga rehistro</string>
     <string name="prefcat_advanced">Pagsulong</string>
     <string name="pref_gcm_remove_registers">Alisin ang lahat ng mga nakarehistro na aplikasyon</string>
     <string name="pref_gcm_remove_registers_summary">Gamitin lamang ang opsyon na ito kung nagkakaroon ka ng problema sa pagpaparehistro ng aplikasyon o pagtatanggap ng mga abiso</string>

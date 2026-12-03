@@ -66,7 +66,6 @@
     <string name="pref_add_account_title">Tài khoản</string>
     <string name="pref_add_account_summary">Thêm tài khoản Google</string>
     <string name="pref_gcm_apps_summary">Danh sách các ứng dụng hiện đang được đăng ký sử dụng Cloud Messaging.</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Hỏi trước khi đăng ký một ứng dụng mới để nhận thông báo đẩy</string>
     <string name="pref_about_title">Giới thiệu về Dịch vụ microG</string>
     <string name="pref_about_summary">Thông tin phiên bản và thư viện đã sử dụng</string>
     <string name="gcm_app_error_unregistering">Lỗi khi hủy đăng ký</string>
@@ -138,7 +137,6 @@
     <string name="pref_gcm_heartbeat_title">Khoảng thời gian kiểm tra kết nối của Cloud Messaging</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging là nhà cung cấp dịch vụ thông báo đẩy được nhiều ứng dụng của bên thứ ba sử dụng. Để sử dụng, bạn phải bật đăng ký thiết bị.</string>
     <string name="pref_gcm_apps_title">Các ứng dụng sử dụng Cloud Messaging</string>
-    <string name="pref_gcm_confirm_new_apps_title">Xác nhận ứng dụng mới</string>
     <string name="gcm_app_not_installed_anymore">Không còn được cài đặt</string>
     <string name="gcm_registered">Đã đăng ký</string>
     <string name="gcm_no_message_yet">Chưa nhận được thông báo nào cho đến nay</string>

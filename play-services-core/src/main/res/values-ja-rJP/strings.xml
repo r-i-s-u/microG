@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">認証</string>
     <string name="pref_add_account_summary">Google アカウントを追加</string>
     <string name="pref_gcm_enable_mcs_summary">クラウド メッセージングは​​、多くのサードパーティ製アプリで使用されているプッシュ通知プロバイダーです。利用するには、デバイス登録を有効にする必要があります。</string>
-    <string name="pref_gcm_confirm_new_apps_title">新しいアプリの確認</string>
-    <string name="pref_gcm_confirm_new_apps_summary">新しいアプリをプッシュ通知登録する前に確認します</string>
     <string name="pref_about_title">microG について</string>
     <string name="pref_hide_launcher_icon">ランチャーにアイコンを表示しない</string>
     <string name="hide_launcher_icon_dialog_message">この機能を有効にすると、MicroG はアプリ ランチャーから非表示になります。MicroG は、デバイスのシステムアプリ一覧にあるアプリ情報から開くことができます。</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">プッシュ通知を使用中のアプリ</string>
     <string name="prefcat_push_apps_registered_title">登録済みアプリ</string>
     <string name="prefcat_push_apps_unregistered_title">未登録のアプリ</string>
-    <string name="prefcat_gcm_registers">登録</string>
     <string name="prefcat_advanced">詳細設定</string>
     <string name="pref_gcm_remove_registers">すべての登録済みアプリを解除</string>
     <string name="pref_gcm_remove_registers_summary">アプリの登録または通知の受信に問題がある場合にのみ使用してください</string>

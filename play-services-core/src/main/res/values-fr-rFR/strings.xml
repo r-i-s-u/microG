@@ -173,8 +173,6 @@ Veuillez configurer un écran de verrouillage avec un mot de passe, un code PIN 
     <string name="prefcat_authentication">Authentification</string>
     <string name="pref_add_account_summary">Ajouter un compte Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging est un fournisseur de notifications push utilisé par de nombreuses applications tierces. Pour l\'utiliser, vous devez activer l\'enregistrement de l\'appareil.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Confirmer les nouvelles applications</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Demander avant d\'enregistrer une nouvelle application pour recevoir des notifications push</string>
     <string name="pref_about_title">À propos de microG</string>
     <string name="pref_hide_launcher_icon">Masquer l\'icône dans le lanceur</string>
     <string name="hide_launcher_icon_dialog_message">Si activée, MicroG sera masqué dans le lanceur d\'applications. MicroG peut être ouvert depuis les informations de l\'application situées dans la liste des applications de votre appareil.</string>
@@ -230,7 +228,6 @@ Voulez-vous la désenregistrer maintenant pour qu\'elle ne reçoive plus de mess
     <string name="prefcat_push_apps_title">Applications utilisant les notifications push</string>
     <string name="prefcat_push_apps_registered_title">Applications enregistrées</string>
     <string name="prefcat_push_apps_unregistered_title">Applications non enregistrées</string>
-    <string name="prefcat_gcm_registers">Enregistrements</string>
     <string name="prefcat_advanced">Avancé</string>
     <string name="pref_gcm_remove_registers">Supprimer toutes les applications enregistrées</string>
     <string name="pref_gcm_remove_registers_summary">Utilisez cette option uniquement si vous rencontrez des problèmes pour enregistrer une application ou recevoir des notifications</string>

@@ -171,8 +171,6 @@ Configure una contraseña, un PIN o una pantalla de bloqueo de patrones."</strin
     <string name="prefcat_authentication">Autenticación</string>
     <string name="pref_add_account_summary">Agregar cuenta de Google</string>
     <string name="pref_gcm_enable_mcs_summary">Mensajería en la Nube es un proveedor de notificaciones push utilizado por muchas aplicaciones de terceros. Para usarlo debes habilitar el registro del dispositivo.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Confirmar nuevas apps</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Preguntar antes de registrar una nueva app para recibir notificaciones</string>
     <string name="pref_about_title">Acerca de microG</string>
     <string name="pref_hide_launcher_icon">Ocultar icono en el lanzador</string>
     <string name="hide_launcher_icon_dialog_message">Si está activado, MicroG se ocultará en tu lanzador de aplicaciones. MicroG se puede abrir desde la información de la aplicación que se encuentra en la lista de aplicaciones del sistema de tu dispositivo.</string>
@@ -227,7 +225,6 @@ Configure una contraseña, un PIN o una pantalla de bloqueo de patrones."</strin
     <string name="prefcat_push_apps_title">Aplicaciones que utilizan notificaciones push</string>
     <string name="prefcat_push_apps_registered_title">Aplicaciones registradas</string>
     <string name="prefcat_push_apps_unregistered_title">Aplicaciones no registradas</string>
-    <string name="prefcat_gcm_registers">Registros</string>
     <string name="prefcat_advanced">Avanzado</string>
     <string name="pref_gcm_remove_registers">Eliminar todas las aplicaciones registradas</string>
     <string name="pref_gcm_remove_registers_summary">Solo utilice esta opción si está teniendo problemas para registrar una aplicación o recibir notificaciones</string>

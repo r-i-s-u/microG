@@ -100,8 +100,6 @@
     <string name="pref_gcm_heartbeat_summary">"Інтэрвал у секундах, для выкарыстання сервераў Google. Павелічэнне гэтага ліку скароціць спажыванне батарэі, але можа прывесці да затрымак push-паведамленняў.\nСастарэла, будзе зменена ў наступным рэлізе."</string>
     <string name="pref_gcm_apps_title">Прыкладанні, якія выкарыстоўваюць воблачны абмен паведамленнямі</string>
     <string name="pref_gcm_apps_summary">Спіс прыкладанняў, якія прывязаныя да воблачнага абмену паведамленнямі.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Пацверджваць новыя прыкладанні</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Пытаць дазвол перад прывязкай новых прыкладанняў для атрымання push-паведамленняў</string>
     <string name="pref_gcm_ping_interval">Інтэрвал праверкі: <xliff:g example="10 минут">%1$s</xliff:g></string>
     <string name="pref_about_title">Аб сэрвісах microG</string>
     <string name="pref_about_summary">Інфармацыя аб версіі і выкарыстоўваныя бібліятэкі</string>

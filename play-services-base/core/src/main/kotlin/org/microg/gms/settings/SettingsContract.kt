@@ -129,7 +129,6 @@ object SettingsContract {
 
         const val FULL_LOG = "gcm_full_log"
         const val LAST_PERSISTENT_ID = "gcm_last_persistent_id"
-        const val CONFIRM_NEW_APPS = "gcm_confirm_new_apps"
         const val ENABLE_GCM = "gcm_enable_mcs_service"
 
         const val NETWORK_MOBILE = "gcm_network_mobile"
@@ -144,7 +143,6 @@ object SettingsContract {
         val PROJECTION = arrayOf(
             FULL_LOG,
             LAST_PERSISTENT_ID,
-            CONFIRM_NEW_APPS,
             ENABLE_GCM,
             NETWORK_MOBILE,
             NETWORK_WIFI,

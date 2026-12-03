@@ -134,9 +134,7 @@
     <string name="pref_add_account_summary">Google hesabı ekle</string>
     <string name="pref_gcm_apps_title">Cloud Messaging kullanan uygulamalar</string>
     <string name="pref_gcm_apps_summary">Cloud Messaging servisine kayıtlı uygulamaların listesi.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Yeni uygulamalar için sor</string>
     <string name="pref_gcm_heartbeat_summary">Sistemin Google sunucularını kontrol etmesi için saniye cinsinden aralık. Bu sayının artırılması pil tüketimini azaltır, ancak anlık bildirimlerde gecikmelere neden olabilir.\nBu özellik gelecek sürümlerde değiştirileceğinden kullanımdan kaldırıldı.</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Anlık bildirimleri almak üzere yeni bir uygulamayı kaydetmeden önce sorun</string>
     <string name="pref_gcm_ping_interval">Ping aralığı: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_about_title">microG Servisleri hakkında</string>
     <string name="pref_about_summary">Sürüm bilgisi ve kullanılan kütüphaneler</string>

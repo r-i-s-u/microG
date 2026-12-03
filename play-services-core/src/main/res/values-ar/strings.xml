@@ -118,8 +118,6 @@
     <string name="pref_add_account_summary">إضافة حساب جوجل</string>
     <string name="pref_gcm_enable_mcs_summary">الرسائل السحابية هي مزوّدٌ لإشعارات الدفع الذي تستخدمه العديد من التطبيقات الخارجية. لاستخدامه، يجب عليك تفعيل تسجيل الجهاز.</string>
     <string name="pref_gcm_heartbeat_title">فترة التحقق الدوري للرسائل السحابية</string>
-    <string name="pref_gcm_confirm_new_apps_summary">طلب التأكيد قبل تسجيل تطبيق جديد لاستقبال إشعارات الدفع</string>
-    <string name="pref_gcm_confirm_new_apps_title">تأكيد التطبيقات الجديدة</string>
     <string name="pref_gcm_ping_interval">فترة التحقق: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_about_title">نبذه عن خدمات مايكرو-جي</string>
     <string name="pref_about_summary">معلومات اﻹصدار والمكتبات الرمجية المستخدمة</string>

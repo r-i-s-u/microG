@@ -103,8 +103,6 @@ Dies kann etwas dauern."</string>
     <string name="pref_gcm_heartbeat_summary">Das Intervall in Sekunden, in dem das System die Google-Server kontaktiert. Ein höheres Intervall wird die Akkunutzung reduzieren, kann jedoch Push-Nachrichten verzögern.\nVeraltet, wird in zukünftiger Version ersetzt.</string>
     <string name="pref_gcm_apps_title">Apps die Cloud Messaging benutzen</string>
     <string name="pref_gcm_apps_summary">Liste der für Cloud Messaging registierten Apps.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Neue Apps bestätigen</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Frage nach, bevor neue Apps sich für Push-Nachrichten registrieren</string>
     <string name="pref_gcm_ping_interval">Abfrage-Intervall: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_about_title">Über microG</string>
     <string name="pref_about_summary">Versionsinformation und genutzte Bibliotheken</string>

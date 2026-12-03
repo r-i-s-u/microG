@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">Аўтэнтыфікацыя</string>
     <string name="pref_add_account_summary">Дадаць уліковы запіс Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging — гэта пастаўшчык push-апавешчанняў, які выкарыстоўваецца многімі староннімі праграмамі. Каб карыстацца ім, вы павінны ўключаць рэгістрацыю прылады.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Падтверджаць новыя прыкладанні</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Запытваць паданне перад рэгістрацыяй новага прыкладання для атрымання push-апавешчэнняў</string>
     <string name="pref_about_title">Пра microG</string>
     <string name="pref_hide_launcher_icon">Схаваць значок у ланчары</string>
     <string name="hide_launcher_icon_dialog_message">Калі гэтую функцыю ўключаць, MicroG будзе схаваны ў запусціль праграм. MicroG можна адкрыць праз інфармацыю пра праграму ў спісе сістэмных праграм вашай прылады.</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">Прыкладанні, якія выкарыстоўваюць push-апавешчэнні</string>
     <string name="prefcat_push_apps_registered_title">Зарэгістраваныя праграмы</string>
     <string name="prefcat_push_apps_unregistered_title">Нязарэгістраваныя праграмы</string>
-    <string name="prefcat_gcm_registers">Рэгістры</string>
     <string name="prefcat_advanced">Падробнасці</string>
     <string name="pref_gcm_remove_registers">Выдаліць усе зарэгістраваныя праграмы</string>
     <string name="pref_gcm_remove_registers_summary">Выкарыстоўвайце гэты варыянт толькі ў выпадку, калі ў вас узніклі праблемы з рэгістрацыяй праграмы або атрыманнем апавяшчэнняў</string>

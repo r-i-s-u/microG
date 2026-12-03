@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">Авторизація</string>
     <string name="pref_add_account_summary">Добавя на Google акаунт</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging е доставчик на push неюз, использования от много приложение. За да го използвате, трябва да активирате регистрацията на устройството.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Підтвердити нові програми</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Спросити перед реєстрацією нової програми для отримання push-повідомлень</string>
     <string name="pref_about_title">Относно microG</string>
     <string name="pref_hide_launcher_icon">Скриване на иконата в стартера</string>
     <string name="hide_launcher_icon_dialog_message">Ако е активирано, MicroG ще бъде скрит в менюто с приложения. MicroG може да се отвори от информацията за приложението, която се намира в списъка със системни приложения на устройството.</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">Програми, що використовують push-повідомлення</string>
     <string name="prefcat_push_apps_registered_title">Зареєстровані програми</string>
     <string name="prefcat_push_apps_unregistered_title">Незареєстровані програми</string>
-    <string name="prefcat_gcm_registers">Реєстрації</string>
     <string name="prefcat_advanced">Разширени</string>
     <string name="pref_gcm_remove_registers">Видалити всі зареєстровані програми</string>
     <string name="pref_gcm_remove_registers_summary">Використовуйте цей параметр лише тоді, коли у вас є проблеми з реєстрацією програми або отриманням повідомлень</string>

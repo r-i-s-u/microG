@@ -170,8 +170,6 @@ Si us plau, configureu una contrasenya, un PIN o un patró de bloqueig de pantal
     <string name="prefcat_authentication">Autenticació</string>
     <string name="pref_add_account_summary">Afegeix un compte de Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging és un proveïdor de notificacions push utilitzat per moltes aplicacions de tercers. Per utilitzar-lo, heu d\'activar el registre del dispositiu.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Confirma les noves apps</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Pregunta abans de registrar una nova app per rebre notificacions push</string>
     <string name="pref_about_title">Sobre microG</string>
     <string name="pref_hide_launcher_icon">Ocultar la icona al llançador</string>
     <string name="hide_launcher_icon_dialog_message">Si s\'activa, MicroG estarà ocult al llançador d\'aplicacions. MicroG es pot obrir des de la informació de l\'aplicació que es troba a la llista d\'aplicacions del sistema del dispositiu.</string>
@@ -226,7 +224,6 @@ Si us plau, configureu una contrasenya, un PIN o un patró de bloqueig de pantal
     <string name="prefcat_push_apps_title">Aplicacions que utilitzen notificacions push</string>
     <string name="prefcat_push_apps_registered_title">Aplicacions registrades</string>
     <string name="prefcat_push_apps_unregistered_title">Aplicacions no registrades</string>
-    <string name="prefcat_gcm_registers">Registres</string>
     <string name="prefcat_advanced">Avançats</string>
     <string name="pref_gcm_remove_registers">Elimina totes les apps registrades</string>
     <string name="pref_gcm_remove_registers_summary">Utilitza aquesta opció només si tens problemes per registrar una app o per rebre notificacions</string>

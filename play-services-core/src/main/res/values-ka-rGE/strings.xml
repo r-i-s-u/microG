@@ -171,8 +171,6 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="prefcat_authentication">აუთენტიფიკაცია</string>
     <string name="pref_add_account_summary">Google ანგარიშის დამატება</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging არის push შეტყობინებების პროვაიდერი, რომელსაც მრავალი მესამე მხარის აპლიკაცია იყენებს. მის გამოსაყენებლად თქვენ უნდა ჩართოთ მოწყობილობის რეგისტრაცია.</string>
-    <string name="pref_gcm_confirm_new_apps_title">ახალი აპლიკაციების დადასტურება</string>
-    <string name="pref_gcm_confirm_new_apps_summary">მოგიკითხოთ ახალი აპლიკაციის რეგისტრაციამდე push შეტყობინებების მისაღებად</string>
     <string name="pref_about_title">microG-ს შესახებ</string>
     <string name="pref_hide_launcher_icon">ხატულის დამალვა ლაუნჩერში</string>
     <string name="hide_launcher_icon_dialog_message">აქტიურების შემთხვევაში, MicroG დამალული იქნება თქვენს აპლიკაციების გამშვებში. MicroG-ის გახსნა შესაძლებელია მოწყობილობის სისტემური აპლიკაციების სიიდან, აპლიკაციის ინფორმაციის განყოფილებიდან.</string>
@@ -227,7 +225,6 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="prefcat_push_apps_title">აპლიკაციები, რომლებიც იყენებენ push შეტყობინებებს</string>
     <string name="prefcat_push_apps_registered_title">რეგისტრირებული აპლიკაციები</string>
     <string name="prefcat_push_apps_unregistered_title">ურეგისტრირო აპლიკაციები</string>
-    <string name="prefcat_gcm_registers">რეგისტრაციები</string>
     <string name="prefcat_advanced">გაფართოებული</string>
     <string name="pref_gcm_remove_registers">ყველა რეგისტრირებული აპლიკაციის წაშლა</string>
     <string name="pref_gcm_remove_registers_summary">გამოიყენეთ ეს ოფცია მხოლოდ იმ შემთხვევაში, თუ გაქვთ პრობლემები აპლიკაციის რეგისტრაციასთან ან შეტყობინებების მიღებასთან</string>

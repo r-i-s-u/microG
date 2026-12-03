@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">المصادقة</string>
     <string name="pref_add_account_summary">إضافة حساب Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging هو مزود إشعارات فورية تستخدمه العديد من تطبيقات الطرف الثالث. لاستخدامه، يجب عليك تمكين تسجيل الجهاز.</string>
-    <string name="pref_gcm_confirm_new_apps_title">تأكيد التطبيقات الجديدة</string>
-    <string name="pref_gcm_confirm_new_apps_summary">اسأل قبل تسجيل تطبيق جديد لتلقي الإشعارات الفورية</string>
     <string name="pref_about_title">حول microG</string>
     <string name="pref_hide_launcher_icon">إخفاء الأيقونة من الشاشة الرئيسية</string>
     <string name="hide_launcher_icon_dialog_message">عند التمكين، سيتم إخفاء MicroG من مشغل التطبيقات. يمكنك فتح MicroG من صفحة معلومات التطبيق الموجودة في قائمة تطبيقات النظام بجهازك.</string>
@@ -228,7 +226,6 @@
     <string name="prefcat_push_apps_title">التطبيقات التي تستخدم الإشعارات الفورية</string>
     <string name="prefcat_push_apps_registered_title">التطبيقات المسجلة</string>
     <string name="prefcat_push_apps_unregistered_title">التطبيقات الغير مسجلة</string>
-    <string name="prefcat_gcm_registers">التسجيلات</string>
     <string name="prefcat_advanced">الإعدادات المتقدمة</string>
     <string name="pref_gcm_remove_registers">إزالة جميع التطبيقات المسجلة</string>
     <string name="pref_gcm_remove_registers_summary">استخدم هذا الخيار فقط إذا كنت تواجه مشكلات في تسجيل تطبيق أو تلقي الإشعارات</string>

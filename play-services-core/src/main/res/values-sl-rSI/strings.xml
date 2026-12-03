@@ -171,8 +171,6 @@ Nastavite geslo, PIN ali vzorec za zaklepanje zaslona."</string>
     <string name="prefcat_authentication">Avtentikacija</string>
     <string name="pref_add_account_summary">Dodaj Google račun</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging je ponudnik potisnih obvestil, ki ga uporabljajo številne tretje aplikacije. Za njegovo uporabo morate omogočiti registracijo naprave.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Potrdite nove aplikacije</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Vprašaj pred registracijo nove aplikacije za prejem potisnih obvestil</string>
     <string name="pref_about_title">O programu microG</string>
     <string name="pref_hide_launcher_icon">Skrij ikono v lanserju</string>
     <string name="hide_launcher_icon_dialog_message">Če je omogočeno, bo MicroG skrit v zaganjalniku aplikacij. MicroG lahko odprete iz podatkov o aplikaciji, ki jih najdete na seznamu sistemskih aplikacij v vaši napravi.</string>
@@ -227,7 +225,6 @@ Nastavite geslo, PIN ali vzorec za zaklepanje zaslona."</string>
     <string name="prefcat_push_apps_title">Aplikacije, ki uporabljajo potisna obvestila</string>
     <string name="prefcat_push_apps_registered_title">Registrirane aplikacije</string>
     <string name="prefcat_push_apps_unregistered_title">Neregistrirane aplikacije</string>
-    <string name="prefcat_gcm_registers">Registracije</string>
     <string name="prefcat_advanced">Napredno</string>
     <string name="pref_gcm_remove_registers">Odstranite vse registrirane aplikacije</string>
     <string name="pref_gcm_remove_registers_summary">To možnost uporabite samo, če imate težave z registracijo aplikacije ali prejemanjem obvestil</string>

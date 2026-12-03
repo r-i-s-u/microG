@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">การยืนยันตัวตน</string>
     <string name="pref_add_account_summary">เพิ่มบัญชี Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging เป็นผู้ให้บริการการแจ้งเตือนแบบพุชที่แอปพลิเคชันของบุคคลที่สามจำนวนมากใช้งาน เพื่อที่จะใช้งาน คุณต้องเปิดใช้งานการลงทะเบียนอุปกรณ์ก่อน</string>
-    <string name="pref_gcm_confirm_new_apps_title">ยืนยันแอปใหม่</string>
-    <string name="pref_gcm_confirm_new_apps_summary">สอบถามก่อนลงทะเบียนแอปใหม่เพื่อให้รับการแจ้งเตือนแบบพุช</string>
     <string name="pref_about_title">เกี่ยวกับ microG</string>
     <string name="pref_hide_launcher_icon">ซ่อนไอคอนในตัวเรียกใช้งาน</string>
     <string name="hide_launcher_icon_dialog_message">หากเปิดใช้งาน MicroG จะถูกซ่อนในตัวเรียกใช้แอปของคุณ คุณสามารถเปิด MicroG ได้จากข้อมูลแอปพลิเคชันในรายการแอปพลิเคชันระบบของอุปกรณ์</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">แอปพลิเคชันที่ใช้การแจ้งเตือนแบบอัตโนมัติ</string>
     <string name="prefcat_push_apps_registered_title">บัญชีที่ลงทะเบียนแล้ว</string>
     <string name="prefcat_push_apps_unregistered_title">บัญชีที่ยังไม่ได้ลงทะเบียน</string>
-    <string name="prefcat_gcm_registers">ลงทะเบียน</string>
     <string name="prefcat_advanced">ขั้นสูง</string>
     <string name="pref_gcm_remove_registers">ลบแอปพลิเคชันที่ลงทะเบียนทั้งหมด</string>
     <string name="pref_gcm_remove_registers_summary">ใช้ตัวเลือกนี้เมื่อมีปัญหาในการลงทะเบียนแอปหรือรับการแจ้งเตือน</string>

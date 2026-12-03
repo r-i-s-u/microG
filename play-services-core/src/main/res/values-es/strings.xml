@@ -104,8 +104,6 @@ Inténtalo otra vez mas tarde."</string>
     <string name="pref_gcm_heartbeat_summary">El intervalo en segundos para que el sistema realice un heartbeat a los servidores de Google. Aumentar este número reducirá el consumo de batería, pero puede causar retrasos en los mensajes push.\nObsoleto, será reemplazado en futuras versiones.</string>
     <string name="pref_gcm_apps_title">Aplicaciones que usan Cloud Messaging</string>
     <string name="pref_gcm_apps_summary">Lista de aplicaciones registradas actualmente para Cloud Messagging.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Confirmar nuevas aplicaciones</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Preguntar antes de registrar una nueva aplicación para recibir notificaciones push</string>
     <string name="pref_gcm_ping_interval">Intervalo de ping: <xliff:g example="10 minutos">%1$s</xliff:g></string>
     <string name="pref_about_title">Acerca de los Servicios de microG</string>
     <string name="pref_about_summary">Información de la versión y librerías usadas</string>

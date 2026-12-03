@@ -165,8 +165,6 @@ Stel een wachtwoord, PIN of patroonvergrendelscherm in."</string>
     <string name="prefcat_authentication">Authenticatie</string>
     <string name="pref_add_account_summary">Account toevoegen</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging is een push notificatie provider die door veel third-party applicaties wordt gebruikt. Om dit te gebruiken, moet u apparaatregistratie inschakelen.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Bevestig nieuwe apps</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Vraag vooraf of je pushmeldingen wilt ontvangen voordat je een nieuwe app registreert</string>
     <string name="pref_about_title">Over microG</string>
     <string name="pref_hide_launcher_icon">Verberg pictogram in launcher</string>
     <string name="hide_launcher_icon_dialog_message">Als dit is ingeschakeld, wordt MicroG verborgen in je app-launcher. MicroG kan worden geopend via de app-info die je in de lijst met systeemapps van je apparaat vindt.</string>
@@ -222,7 +220,6 @@ Doorgaan?</string>
     <string name="prefcat_push_apps_title">Apps die pushmeldingen gebruiken</string>
     <string name="prefcat_push_apps_registered_title">Geregistreerde apps</string>
     <string name="prefcat_push_apps_unregistered_title">Serienummer</string>
-    <string name="prefcat_gcm_registers">Registers</string>
     <string name="prefcat_advanced">Geavanceerd</string>
     <string name="pref_gcm_remove_registers">Verwijder alle geregistreerde apps</string>
     <string name="pref_gcm_remove_registers_summary">Verwijder alle geregistreerde apps</string>

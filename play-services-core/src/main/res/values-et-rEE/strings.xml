@@ -171,8 +171,6 @@ Seadista parooliga, PIN-koodiga või mustriga ekraanilukk."</string>
     <string name="prefcat_authentication">Autentimine</string>
     <string name="pref_add_account_summary">Lisa Google\'i konto</string>
     <string name="pref_gcm_enable_mcs_summary">Pilvsõnumside on tõukemärguannete teenusepakkuja, mida kasutavad paljud kolmandate osapoolte rakendused. Selle kasutamiseks pead lubama seadme registreerimise.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Kinnita uued rakendused</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Küsi enne uue rakenduse registreerimist tõukemärguannete vastuvõtmiseks</string>
     <string name="pref_about_title">microG kohta</string>
     <string name="pref_hide_launcher_icon">Peida ikoon käivitajast</string>
     <string name="hide_launcher_icon_dialog_message">Kui see on lubatud, peidetakse microG sinu rakenduste käivitajas. microG-d saab avada sinu seadme süsteemirakenduste loendis olevast rakenduse teabest.</string>
@@ -227,7 +225,6 @@ Seadista parooliga, PIN-koodiga või mustriga ekraanilukk."</string>
     <string name="prefcat_push_apps_title">Rakendused, mis kasutavad push-teavitusi</string>
     <string name="prefcat_push_apps_registered_title">Registreeritud rakendused</string>
     <string name="prefcat_push_apps_unregistered_title">Registreerimata rakendused</string>
-    <string name="prefcat_gcm_registers">Registrerid</string>
     <string name="prefcat_advanced">Täpsemad seaded</string>
     <string name="pref_gcm_remove_registers">Eemalda kõik registreeritud rakendused</string>
     <string name="pref_gcm_remove_registers_summary">Kasutage seda valikut ainult siis, kui teil on probleeme rakenduse registreerimise või teavituste vastuvõtmisega</string>

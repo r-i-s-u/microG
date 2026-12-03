@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">Авторизація</string>
     <string name="pref_add_account_summary">Додати обліковий запис Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging — це постачальник push-сповіщень, який використовують багато сторонніх застосунків. Щоб його використовувати, потрібно ввімкнути реєстрацію пристрою.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Підтвердити нові застосунки</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Запитувати перед реєстрацією нового застосунку для отримання push-сповіщень</string>
     <string name="pref_about_title">Про microG</string>
     <string name="pref_hide_launcher_icon">Приховати іконку в лаунчері</string>
     <string name="hide_launcher_icon_dialog_message">Якщо увімкнено, MicroG буде приховано в лаунчері. MicroG можна відкрити через інформацію про застосунок у системному списку застосунків пристрою.</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">Застосунки, які використовують push-сповіщення</string>
     <string name="prefcat_push_apps_registered_title">Зареєстровані застосунки</string>
     <string name="prefcat_push_apps_unregistered_title">Незареєстровані застосунки</string>
-    <string name="prefcat_gcm_registers">Реєстрації</string>
     <string name="prefcat_advanced">Розширені</string>
     <string name="pref_gcm_remove_registers">Видалити всі зареєстровані застосунки</string>
     <string name="pref_gcm_remove_registers_summary">Використовуйте цей параметр лише якщо у вас є проблеми з реєстрацією застосунку або отриманням сповіщень</string>

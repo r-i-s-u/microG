@@ -159,8 +159,6 @@ Vui lòng thiết lập mật khẩu, mã PIN hoặc khóa màn hình bằng m�
     <string name="prefcat_authentication">Xác thực</string>
     <string name="pref_add_account_summary">Thêm tài khoản Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging là nhà cung cấp thông báo đẩy được sử dụng bởi nhiều ứng dụng bên thứ ba. Để sử dụng, bạn phải bật đăng ký thiết bị.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Xác nhận ứng dụng mới</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Hỏi trước khi cho phép ứng dụng nhận thông báo đẩy</string>
     <string name="pref_about_title">Giới thiệu về microG</string>
     <string name="pref_hide_launcher_icon">Ẩn ứng dụng</string>
     <string name="hide_launcher_icon_dialog_message">Nếu bật, MicroG sẽ bị ẩn trong trình khởi chạy ứng dụng của bạn. MicroG có thể được mở từ thông tin ứng dụng trong danh sách ứng dụng hệ thống trên thiết bị của bạn.</string>
@@ -215,7 +213,6 @@ Vui lòng thiết lập mật khẩu, mã PIN hoặc khóa màn hình bằng m�
     <string name="prefcat_push_apps_title">Ứng dụng dùng dịch vụ thông báo đẩy</string>
     <string name="prefcat_push_apps_registered_title">Ứng dụng đã đăng ký</string>
     <string name="prefcat_push_apps_unregistered_title">Ứng dụng đã huỷ đăng ký</string>
-    <string name="prefcat_gcm_registers">Đăng ký</string>
     <string name="prefcat_advanced">Nâng cao</string>
     <string name="pref_gcm_remove_registers">Xóa toàn bộ ứng dụng đã đăng ký</string>
     <string name="pref_gcm_remove_registers_summary">Chỉ dùng tùy chọn này khi bạn gặp sự cố đăng ký ứng dụng hoặc nhận thông báo</string>

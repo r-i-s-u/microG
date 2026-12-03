@@ -192,8 +192,6 @@
     <string name="pref_gcm_heartbeat_title">Pagitan ng heartbeat ng Cloud na Pagmemensahe</string>
     <string name="pref_gcm_apps_title">Mga app na ginagamit ang Cloud na Pagmemensahe</string>
     <string name="pref_gcm_apps_summary">Listahan ng mga app na kasalukuyang nakarehistro sa Cloud na Pagmemensahe.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Kumpirmahin ang mga bagong app</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Magtanong bago i-rehistro ang isang app upang magkaroon ng mga push notification</string>
     <string name="pref_gcm_ping_interval">Pagitan ng ping: <xliff:g example="10 minutes">%1$s</xliff:g></string>
     <string name="pref_device_registration_import_custom_profile_summary">Mag-import ng device profile galing sa file</string>
     <string name="pref_device_registration_select_profile_title">Pumili ng profile</string>

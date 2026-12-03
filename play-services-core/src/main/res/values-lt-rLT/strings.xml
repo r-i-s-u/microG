@@ -171,8 +171,6 @@ Nustatykite ekrano užraktą naudodami slaptažodį, PIN kodą arba šabloną."<
     <string name="prefcat_authentication">Autentifikavimas</string>
     <string name="pref_add_account_summary">Pridėti Google paskyrą</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging yra stumiamųjų pranešimų teikėjas, kurį naudoja daug trečiųjų šalių programų. Norėdami naudotis šia paslauga, turite įjungti įrenginio registraciją.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Patvirtinti naujas programėles</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Klausti prieš registruojant naują programėlę stumimo pranešimų gavimui</string>
     <string name="pref_about_title">Apie microG</string>
     <string name="pref_hide_launcher_icon">Slėpti piktogramą programų sąraše</string>
     <string name="hide_launcher_icon_dialog_message">Jei įjungta, MicroG bus paslėptas programų sąraše. MicroG galima atidaryti iš programos informacijos, esančios įrenginio sistemos programų sąraše.</string>
@@ -227,7 +225,6 @@ Nustatykite ekrano užraktą naudodami slaptažodį, PIN kodą arba šabloną."<
     <string name="prefcat_push_apps_title">Programėlės, naudojančios stumimo pranešimus</string>
     <string name="prefcat_push_apps_registered_title">Užregistruotos programėlės</string>
     <string name="prefcat_push_apps_unregistered_title">Neužregistruotos programėlės</string>
-    <string name="prefcat_gcm_registers">Registracijos</string>
     <string name="prefcat_advanced">Išplėstiniai</string>
     <string name="pref_gcm_remove_registers">Pašalinti visas užregistruotas programėles</string>
     <string name="pref_gcm_remove_registers_summary">Naudokite šią parinktį tik tuo atveju, jei kyla problemų registruojant programėlę arba gaudant pranešimus</string>

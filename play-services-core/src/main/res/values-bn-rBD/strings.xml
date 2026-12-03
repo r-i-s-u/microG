@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">authentication</string>
     <string name="pref_add_account_summary">Google অ্যাকাউন্ট যোগ করুন</string>
     <string name="pref_gcm_enable_mcs_summary">ক্লাউড মেসেজিং একটি পুশ বিজ্ঞপ্তি প্রদানকারী যা অনেক তৃতীয়-পক্ষ অ্যাপ্লিকেশন ব্যবহার করে। এটি ব্যবহার করতে আপনাকে ডিভাইস নিবন্ধন সক্রিয় করতে হবে।</string>
-    <string name="pref_gcm_confirm_new_apps_title">নতুন অ্যাপগুলির জন্য অনুমতি চান</string>
-    <string name="pref_gcm_confirm_new_apps_summary">এক নতুন অ্যাপকে পুষ নোটিফিকেশনগুলির জন্য রেজিস্ট্রেশন করার জন্য অনুমতি চান, অনুমতি দেওয়া হবে না</string>
     <string name="pref_about_title">মাইক্রোজি রি সম্পর্কে</string>
     <string name="pref_hide_launcher_icon">লঞ্চারে আইকন লুকান</string>
     <string name="hide_launcher_icon_dialog_message">সক্ষম করা থাকলে, MicroG আপনার অ্যাপ লঞ্চারে লুকানো থাকবে। MicroG আপনার ডিভাইসের সিস্টেম অ্যাপ তালিকায় থাকা অ্যাপ তথ্য থেকে খোলা যাবে।</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">ডিভাইস রেজিস্ট্রেশন চালু করুন</string>
     <string name="prefcat_push_apps_registered_title">রেজিস্টার্ড অ্যাপস</string>
     <string name="prefcat_push_apps_unregistered_title">অরেজিস্টার্ড অ্যাপস</string>
-    <string name="prefcat_gcm_registers">রেজিস্ট্রেশনগুলি</string>
     <string name="prefcat_advanced"> অ্যাডভান্সড</string>
     <string name="pref_gcm_remove_registers">সব রেজিস্ট্রার্ড অ্যাপগুলি সরান করুন</string>
     <string name="pref_gcm_remove_registers_summary">এই অপশনটি ব্যবহার করলে, অ্যাপগুলি রেজিস্ট্রেশন করতে পারে না এবং/অথবা রেজিস্ট্রেশন করার একটি ম্যানুয়াল বিকল্প নেই। এই অপশনটি ব্যবহার করলে, কিছু অ্যাপ সম্ভবত সঠিত কাজ করতে পারে না</string>

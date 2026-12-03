@@ -141,8 +141,6 @@
     <string name="pref_gcm_heartbeat_summary">A másodpercben mért gyakoriság, milyen időközönként kommunikáljon a Google szerverrel a rendszer. A szám növelésével csökkentheti az akkumulátor használatot, de okozhat push értesítő késést.\nVisszautasítva, későbbi verzióban kicserélésre kerül.</string>
     <string name="pref_gcm_apps_title">Felhő alapú csevegést használó appok</string>
     <string name="pref_gcm_apps_summary">Applikációk listája, melyek felhő alapú csevegést használnak.</string>
-    <string name="pref_gcm_confirm_new_apps_title">Új appok jóváhagyása</string>
-    <string name="pref_gcm_confirm_new_apps_summary">Új appok esetén kérdezze meg a push értesítések regisztrációját</string>
     <string name="pref_gcm_ping_interval"><xliff:g example="10 minutes">%1$s</xliff:g> pingelés gyakoriság</string>
     <string name="pref_about_title">microG szolgáltatás névjegy</string>
     <string name="pref_about_summary">Verzió információ és használt források</string>

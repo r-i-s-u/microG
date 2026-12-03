@@ -171,8 +171,6 @@
     <string name="prefcat_authentication">احراز هویت</string>
     <string name="pref_add_account_summary">افزودن حساب Google</string>
     <string name="pref_gcm_enable_mcs_summary">پیام‌رسانی ابری یک ارائه‌دهندهٔ اعلان فشاری است که بسیاری از برنامه‌های شخص ثالث از آن استفاده می‌کنند. برای استفاده از آن باید ثبت دستگاه را فعال کنید.</string>
-    <string name="pref_gcm_confirm_new_apps_title">تأیید برنامه‌های جدید</string>
-    <string name="pref_gcm_confirm_new_apps_summary">پیش از ثبت برنامهٔ جدید برای دریافت اعلان‌های فشاری سؤال شود</string>
     <string name="pref_about_title">دربارهٔ microG</string>
     <string name="pref_hide_launcher_icon">پنهان‌کردن آیکون در لانچر</string>
     <string name="hide_launcher_icon_dialog_message">اگر فعال باشد، MicroG در لانچر برنامه‌های شما پنهان می‌شود. می‌توانید MicroG را از اطلاعات برنامه در فهرست برنامه‌های سیستمی دستگاه باز کنید.</string>
@@ -227,7 +225,6 @@
     <string name="prefcat_push_apps_title">برنامه‌های استفاده‌کننده از اعلان‌های فشاری</string>
     <string name="prefcat_push_apps_registered_title">برنامه‌های ثبت‌شده</string>
     <string name="prefcat_push_apps_unregistered_title">برنامه‌های لغو ثبت‌شده</string>
-    <string name="prefcat_gcm_registers">ثبت‌ها</string>
     <string name="prefcat_advanced">پیشرفته</string>
     <string name="pref_gcm_remove_registers">حذف ثبت همهٔ برنامه‌ها</string>
     <string name="pref_gcm_remove_registers_summary">فقط اگر در ثبت برنامه یا دریافت اعلان‌ها مشکل دارید از این گزینه استفاده کنید</string>
