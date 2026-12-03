@@ -114,9 +114,7 @@ public class AskPushPermission extends AppCompatActivity {
     @Override
     protected void onResume() {
         super.onResume();
-        if (shownReceiver != null) {
-            shownReceiver.send(Activity.RESULT_OK, Bundle.EMPTY);
-        }
+        if (shownReceiver != null) shownReceiver.send(Activity.RESULT_OK, Bundle.EMPTY);
     }
 
     private void sendResult(int resultCode, boolean explicit) {
