@@ -21,7 +21,7 @@ import static android.os.Build.VERSION.SDK_INT;
 public class GcmDatabase extends SQLiteOpenHelper {
     private static final String TAG = GcmDatabase.class.getSimpleName();
     public static final String DB_NAME = "gcmstatus";
-    private static int DB_VERSION = 1;
+    private static int DB_VERSION = 2;
     private static final String CREATE_TABLE_APPS = "CREATE TABLE apps (" +
             "package_name TEXT," +
             "last_error TEXT DEFAULT ''," +
@@ -75,6 +75,7 @@ public class GcmDatabase extends SQLiteOpenHelper {
         public final long totalMessageCount;
         public final long totalMessageBytes;
         public final boolean allowRegister;
+        public final boolean requiresConfirmation;
         public final boolean wakeForDelivery;
 
         private App(Cursor cursor) {
@@ -83,7 +84,9 @@ public class GcmDatabase extends SQLiteOpenHelper {
             lastMessageTimestamp = cursor.getLong(cursor.getColumnIndexOrThrow(FIELD_LAST_MESSAGE_TIMESTAMP));
             totalMessageCount = cursor.getLong(cursor.getColumnIndexOrThrow(FIELD_TOTAL_MESSAGE_COUNT));
             totalMessageBytes = cursor.getLong(cursor.getColumnIndexOrThrow(FIELD_TOTAL_MESSAGE_BYTES));
-            allowRegister = cursor.getLong(cursor.getColumnIndexOrThrow(FIELD_ALLOW_REGISTER)) == 1;
+            long registrationState = cursor.getLong(cursor.getColumnIndexOrThrow(FIELD_ALLOW_REGISTER));
+            allowRegister = registrationState != 0;
+            requiresConfirmation = registrationState == -1;
             wakeForDelivery = cursor.getLong(cursor.getColumnIndexOrThrow(FIELD_WAKE_FOR_DELIVERY)) == 1;
         }
 
@@ -114,6 +117,17 @@ public class GcmDatabase extends SQLiteOpenHelper {
         db.execSQL(CREATE_TABLE_PACKAGE_ALIASES);
         // RE changes end
         importLegacyData(db);
+    }
+
+    @Override
+    public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
+        if (oldVersion < 2) {
+            // Failed first-time registrations from earlier builds were stored as approved apps.
+            // Mark those unregistered apps pending so Confirm new apps can show its prompt.
+            db.execSQL("UPDATE " + TABLE_APPS + " SET " + FIELD_ALLOW_REGISTER + " = -1 WHERE " +
+                    FIELD_ALLOW_REGISTER + " != 0 AND " + FIELD_LAST_ERROR + " IS NOT NULL AND " + FIELD_LAST_ERROR + " != '' AND " +
+                    FIELD_PACKAGE_NAME + " NOT IN (SELECT " + FIELD_PACKAGE_NAME + " FROM " + TABLE_REGISTRATIONS + ")");
+        }
     }
 
     // RE changes start
@@ -207,7 +221,7 @@ public class GcmDatabase extends SQLiteOpenHelper {
         int updated = db.update(TABLE_APPS, cv, FIELD_PACKAGE_NAME + " LIKE ?", new String[]{packageName});
         if (updated == 0) {
             cv.put(FIELD_PACKAGE_NAME, packageName);
-            cv.put(FIELD_ALLOW_REGISTER, 1);
+            cv.put(FIELD_ALLOW_REGISTER, -1);
             db.insertWithOnConflict(TABLE_APPS, null, cv, SQLiteDatabase.CONFLICT_IGNORE);
             db.update(TABLE_APPS, cv, FIELD_PACKAGE_NAME + " LIKE ?", new String[]{packageName});
         }
@@ -220,6 +234,7 @@ public class GcmDatabase extends SQLiteOpenHelper {
         App app = getApp(db, packageName);
         ContentValues cv = new ContentValues();
         cv.put(FIELD_ALLOW_REGISTER, allowRegister);
+        cv.put(FIELD_LAST_ERROR, "");
         if (app == null) {
             cv.put(FIELD_PACKAGE_NAME, packageName);
             db.insert(TABLE_APPS, null, cv);
@@ -343,11 +358,6 @@ public class GcmDatabase extends SQLiteOpenHelper {
 
         db.setTransactionSuccessful();
         db.endTransaction();
-    }
-
-    @Override
-    public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
-        throw new IllegalStateException("Upgrades not supported");
     }
 
     // RE changes start
