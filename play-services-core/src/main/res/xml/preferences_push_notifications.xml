@@ -3,11 +3,6 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <org.microg.gms.ui.SwitchBarPreference
-        android:key="pref_push_enabled"
-        android:persistent="false"
-        android:title="@string/gcm_enable_switch" />
-
     <PreferenceCategory
         android:key="prefcat_push_apps"
         android:layout="@layout/preference_material_category"

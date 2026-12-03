@@ -41,7 +41,7 @@ data class GcmPrefs(
 
         @JvmStatic
         fun get(context: Context): GcmPrefs {
-            return SettingsContract.getSettings(context, Gcm.getContentUri(context), Gcm.PROJECTION) { c ->
+            val prefs = SettingsContract.getSettings(context, Gcm.getContentUri(context), Gcm.PROJECTION) { c ->
                 GcmPrefs(
                     isGcmLogEnabled = c.getInt(0) != 0,
                     lastPersistedId = c.getString(1),
@@ -55,21 +55,30 @@ data class GcmPrefs(
                     learntOtherInterval = c.getInt(9),
                 )
             }
+            if (!prefs.gcmEnabled) {
+                setSettings(context, Gcm.getContentUri(context)) {
+                    put(Gcm.ENABLE_GCM, true)
+                }
+                prefs.setEnabled(context, true)
+                return prefs.copy(gcmEnabled = true)
+            }
+            return prefs
         }
 
         fun write(context: Context, config: ServiceConfiguration) {
             val gcmPrefs = get(context)
             setSettings(context, Gcm.getContentUri(context)) {
-                put(Gcm.ENABLE_GCM, config.enabled)
+                put(Gcm.ENABLE_GCM, true)
                 put(Gcm.NETWORK_MOBILE, config.mobile)
                 put(Gcm.NETWORK_WIFI, config.wifi)
                 put(Gcm.NETWORK_ROAMING, config.roaming)
                 put(Gcm.NETWORK_OTHER, config.other)
             }
-            gcmPrefs.setEnabled(context, config.enabled)
+            gcmPrefs.setEnabled(context, true)
         }
 
         fun setEnabled(context: Context, enabled: Boolean) {
+            if (!enabled) return
             val prefs = get(context)
             setSettings(context, Gcm.getContentUri(context)) {
                 put(Gcm.ENABLE_GCM, enabled)
