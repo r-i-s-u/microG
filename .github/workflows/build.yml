@@ -72,6 +72,14 @@ jobs:
         if: matrix.target == 'Release'
         run: "./gradlew :play-services-core:assembleEmbeddedRelease -PembeddedRuntime"
 
+      - name: "Upload embedded runtime APK"
+        if: matrix.target == 'Release'
+        uses: actions/upload-artifact@v7
+        with:
+          name: microg-embedded-runtime
+          path: play-services-core/build/outputs/apk/embedded/release/*.apk
+          if-no-files-found: error
+
 #      - name: "Upload APK artifacts"
 #        uses: actions/upload-artifact@v7
 #        with:
