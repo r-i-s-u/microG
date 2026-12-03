@@ -22,10 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> এ তলত দিয়াটো ব্যৱহাৰ কৰিব বিচাৰে:</string>
     <string name="account_manager_title">গুগল একাউণ্ট মেনেজাৰ</string>
     <string name="sorry">দুঃখিত…</string>
-    <string name="auth_before_connect">microG ৰ সৈতে Google একাউণ্ট সংযোগ কৰক।
 
-আহক এটা Google একাউণ্টৰ সৈতে সংযোগ কৰোঁ, <b>Sign in</b> বুটামটো ব্যৱহাৰ কৰক অথবা যদি আপোনাৰ হাতত এই প্রস্তুতকাৰকৰ ডিভাইচ আছে তেন্তে <b>Huawei</b> বুটামটো ব্যৱহাৰ কৰক। বুটামবোৰৰ যিকোনো এটাত প্ৰেছ কৰিলে আপোনাক আপোনাৰ একাউণ্টত লগ-ইন কৰিবলৈ পেজটোত নিয়া হ\'ব।</string>
-    <string name="auth_sign_in">চাইন ইন কৰক</string>
     <string name="auth_connecting">"আপোনাক চাইন-ইন কৰিবলৈ আপোনাৰ ডিভাইচটোৱে গুগলৰ চাৰ্ভাৰৰ সৈতে সংযোগ স্থাপন কৰিছে।
 
 ইয়াত কেইছেকেণ্ড সময় লাগিব পাৰে।"</string>

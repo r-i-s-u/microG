@@ -22,10 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g>-ը ցանկանում է օգտագործել:</string>
     <string name="account_manager_title">Google հաշվի կառավարիչ</string>
     <string name="sorry">Ցավոք...</string>
-    <string name="auth_before_connect">Միացրեք Google-ի հաշիվը microG-ին։
 
-Եկեք միացնենք Google-ի հաշվին, օգտագործեք <b>Մուտք</b> կոճակը կամ <b>Huawei</b> կոճակը, եթե ունեք այս արտադրատեսակի սարք։ Սեղմելով կոճակներից մեկը՝ դուք կուղղորդվեք ձեր հաշիվ մուտք գործելու էջին։</string>
-    <string name="auth_sign_in">Մուտք</string>
     <string name="auth_connecting">"Ձեր սարքը կապ է հաստատում Google-ի սերվերների հետ Ձեզ մուտք գործեցնելու համար:
 
 Սա կարող է տևել մի քանի վայրկյան:"</string>

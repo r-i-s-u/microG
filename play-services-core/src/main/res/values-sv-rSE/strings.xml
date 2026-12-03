@@ -22,8 +22,7 @@ Dina data försvinner inte"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> would like to use:</string>
     <string name="account_manager_title">Google Account Manager</string>
     <string name="sorry">Tyvärr …</string>
-    <string name="auth_before_connect">Koppla ett Google-konto med microG.\n\nVi ansluter till ett Google-konto. Använd knappen <b>Logga in</b> eller använd knappen <b>Huawei</b> om du har en enhet från den tillverkaren. Om du trycker på någon av knapparna kommer du att omdirigeras till sidan för att logga in på ditt konto.</string>
-    <string name="auth_sign_in">Logga in</string>
+
     <string name="auth_connecting">"Din enhet upprättar en anslutning till Googles servrar för att logga in dig.
 
 Det här kan ta några sekunder."</string>

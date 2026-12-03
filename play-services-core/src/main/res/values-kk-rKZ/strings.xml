@@ -12,8 +12,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> келесіні пайдаланғысы келеді:</string>
     <string name="account_manager_title">Google аккаунт менеджері</string>
     <string name="sorry">Кешіріңіз...</string>
-    <string name="auth_before_connect">Google аккаунтын microG-мен байланыстырыңыз.\n\nGoogle аккаунтына қосылу үшін <b>Кіру</b> батырмасын немесе егер құрылғыңыз осы өндірушінікі болса, <b>Huawei</b> батырмасын қолданыңыз. Батырмалардың бірін басу арқылы сіз аккаунтыңызға кіру бетіне бағытталасыз.</string>
-    <string name="auth_connecting">"Сізді жүйеге кіргізу үшін құрылғыңыз Google серверлерімен байланыс орнатуда.
+<string name="auth_connecting">"Сізді жүйеге кіргізу үшін құрылғыңыз Google серверлерімен байланыс орнатуда.
 
 Бұл бірнеше секунд алуы мүмкін."</string>
     <string name="no_network_error_desc">"Сіздің желілік қосылысыңыз жоқ.

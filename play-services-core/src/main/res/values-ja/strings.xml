@@ -21,8 +21,7 @@
     <string name="ask_permission_tos">続行すると、このアプリと Google がそれぞれの利用規約とプライバシーポリシーに従ってあなたの情報を使用することを許可したことになります。</string>
     <string name="account_manager_title">Google アカウント管理</string>
     <string name="sorry">申し訳ありません…</string>
-    <string name="auth_before_connect">端末上のアプリが Google アカウントにログインしようとしています。\n\n<b>ログイン</b> ボタンを使用すると Google のログインページに接続します。ログインしたくない場合は、 <b>キャンセル</b> でダイアログ表示元のアプリに戻ります。</string>
-    <string name="auth_sign_in">ログイン</string>
+
     <string name="auth_connecting">Google のサーバーに接続しています。
 \n
 \nしばらくお待ちください。</string>

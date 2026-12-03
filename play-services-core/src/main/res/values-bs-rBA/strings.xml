@@ -22,8 +22,7 @@ Vaši podaci neće biti izgubljeni"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> želi koristiti:</string>
     <string name="account_manager_title">Menadžer Google računa</string>
     <string name="sorry">Žao nam je…</string>
-    <string name="auth_before_connect">Povežite Google račun sa microG-om.\n\nPovežimo se sa Google računom, koristite dugme <b>Prijava</b> ili dugme <b>Huawei</b> ako imate uređaj ovog proizvođača. Pritiskom na jedno od dugmadi bit ćete preusmjereni na stranicu za prijavu na svoj račun.</string>
-    <string name="auth_sign_in">Prijavite se</string>
+
     <string name="auth_connecting">"Vaš uređaj uspostavlja vezu sa Google serverima kako biste se prijavili.
 
 Ovo može potrajati nekoliko sekundi."</string>

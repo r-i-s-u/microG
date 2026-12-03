@@ -12,8 +12,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> angependa kutumia:</string>
     <string name="account_manager_title">Meneja wa Akaunti ya Google</string>
     <string name="sorry">Samahani…</string>
-    <string name="auth_before_connect">Unganisha akaunti ya Google na microG.\n\nHebu tuunganishe na akaunti ya Google, tumia kitufe cha <b>Ingia</b> au tumia kitufe cha <b>Huawei</b> ikiwa una kifaa cha mtengenezaji huyu. Kwa kubonyeza kimoja ya vitufe utapelekwa kwenye ukurasa wa kuingia kwenye akaunti yako.</string>
-    <string name="auth_connecting">"Kifaa chako kinaanzisha muunganisho na seva za Google ili kukuingiza.
+<string name="auth_connecting">"Kifaa chako kinaanzisha muunganisho na seva za Google ili kukuingiza.
 
 Hii inaweza kuchukua sekunde chache."</string>
     <string name="no_network_error_desc">"Huna muunganisho wa mtandao.

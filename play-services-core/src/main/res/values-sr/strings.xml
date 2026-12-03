@@ -117,8 +117,7 @@
 \n
 \nmicroG GmsCore садржи бесплатну имплементацију SafetyNet-а, али званични сервер захтева да SafetyNet захтеви буду потписани коришћењем власничког система DroidGuard.</string>
     <string name="perm_gsf_read_gservices_label">читање подешавања Google услуге</string>
-    <string name="auth_sign_in">Пријави се</string>
-    <string name="pref_device_registration_import_custom_profile_summary">Увезите профил уређаја из фајла</string>
+<string name="pref_device_registration_import_custom_profile_summary">Увезите профил уређаја из фајла</string>
     <string name="pref_safetynet_recent_copy_json">Копирај JSON JWS податке</string>
     <string name="pref_test_summary_failed">Неуспешно: %s</string>
     <string name="pref_auth_visible_summary">Када је омогућено, све апликације на овом уређају ће моћи да виде имејл адресу ваших Google налога без претходног овлашћења.</string>
@@ -185,8 +184,7 @@
     <string name="pref_safetynet_recent_copied">Копирано у привремену меморију!</string>
     <string name="prefcat_push_apps_title">Апликације које користе push-обавештења</string>
     <string name="profile_name_user">Прилагођено: %s</string>
-    <string name="auth_before_connect">Апликација на вашем уређају покушава да се пријави на Google налог. \n\nАко је ово било намерно, користите дугме <b>Пријави се</b> да бисте се повезали са Google страницом за пријављивање, ако није, притисните <b>Откажи</b> да бисте се вратили на апликацију која је изазвала да се овај дијалог прикаже.</string>
-    <string name="pref_recaptcha_test_title">Тестирај ReCAPTCHA</string>
+<string name="pref_recaptcha_test_title">Тестирај ReCAPTCHA</string>
     <string name="signin_subtext_sharing">Да бисте наставили, microG ће делити име, имејл адресу и слику профила вашег Google налога са <xliff:g example="F-Droid"> %1$s</xliff:g> .</string>
     <string name="pref_auth_include_android_id_title">Аутентификуј регистрацијом уређаја</string>
     <string name="pref_push_app_allow_register_title">Дозволи регистрацију</string>

@@ -120,8 +120,7 @@ Ceci peut prendre plusieurs minutes."</string>
     <string name="pref_safetynet_test_title">Tester la certification SafetyNet</string>
     <string name="pref_droidguard_operation_mode">Mode d’opération</string>
     <string name="gms_settings_summary">Paramétrer les services microG.</string>
-    <string name="auth_sign_in">Se connecter</string>
-    <string name="perm_car_speed_label">Vitesse du véhicule</string>
+<string name="perm_car_speed_label">Vitesse du véhicule</string>
     <string name="perm_car_speed_description">accéder à la vitesse de votre véhicule</string>
     <string name="perm_car_fuel_description">accéder aux informations relatives au niveau de carburant de votre véhicule</string>
     <string name="perm_car_mileage_label">Kilométrage du véhicule</string>
@@ -192,8 +191,7 @@ Ceci peut prendre plusieurs minutes."</string>
     <string name="pref_safetynet_recent_response_status">Statut de la réponse</string>
     <string name="pref_safetynet_test_cts_failed">Échec CTS</string>
     <string name="push_notifications_summary_values_minutes">%s minutes</string>
-    <string name="auth_before_connect">Une application sur votre appareil tente de se connecter à un compte Google.\n\nSi cela est intentionnel, utilisez le bouton <b>Connexion</b> pour vous connecter à la page de connexion de Google. Sinon, appuyez sur <b>Annuler</b> pour revenir à l\'application à l\'origine de cette boîte de dialogue.</string>
-    <string name="safetynet_last_run_at">Dernière utilisation : <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
+<string name="safetynet_last_run_at">Dernière utilisation : <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="service_name_vending">Services Play Store</string>
     <string name="pref_auth_include_android_id_summary">Si désactivé, les requêtes d\'authentification ne seront pas liées à l\'enregistrement du terminal, ce qui peut permettre à des appareils non autorisés à se connecter, mais peut aussi avoir des conséquences imprévisibles.</string>
     <string name="gcm_allow_app_popup">Autoriser <xliff:g example="F-Droid">%1$s</xliff:g> à s\'enregistrer pour recevoir des notifications poussées ?</string>

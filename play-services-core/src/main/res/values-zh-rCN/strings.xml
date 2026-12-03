@@ -22,8 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> 想要使用：</string>
     <string name="account_manager_title">Google 帐户管理器</string>
     <string name="sorry">抱歉…</string>
-    <string name="auth_before_connect">将 Google 帐户与 microG 关联。\n\n让我们关联一个 Google 帐户，使用<b>登录</b>按钮，如果您有此制造商的设备，也可以使用<b>华为</b>按钮。按其中一个按钮后，您将被重定向到登录页面以登录您的帐户。</string>
-    <string name="auth_sign_in">登录</string>
+
     <string name="auth_connecting">"您的设备正在与 Google 服务器建立连接以完成登录。
 
 这可能需要几秒钟。"</string>

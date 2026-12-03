@@ -22,8 +22,7 @@ Data Anda tidak akan hilang"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> ingin menggunakan:</string>
     <string name="account_manager_title">Pengelola Akun Google</string>
     <string name="sorry">Maaf…</string>
-    <string name="auth_before_connect">Sambungkan akun Google dengan microG.\n\nMari kita sambungkan ke akun Google, gunakan tombol <b>Masuk</b> atau tombol <b>Huawei</b> jika Anda memiliki perangkat dengan merek ini. Dengan menekan salah satu tombol, Anda akan dialihkan ke halaman untuk masuk ke akun Anda.</string>
-    <string name="auth_sign_in">Masuk</string>
+
     <string name="auth_connecting">"Perangkat Anda sedang terhubung ke server Google untuk masuk.
 
 Ini memerlukan waktu beberapa saat."</string>

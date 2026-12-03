@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="account_manager_title">Google-accountbeheerder</string>
-    <string name="auth_sign_in">Aanmelden</string>
-    <string name="self_check_name_fake_sig_perm">Het systeem ondersteunt het vervalsen van handtekeningen:</string>
+<string name="self_check_name_fake_sig_perm">Het systeem ondersteunt het vervalsen van handtekeningen:</string>
     <string name="self_check_name_perm_granted">Systeem verleent rechten voor vervalsen van hand­tekeningen:</string>
     <string name="pref_add_account_summary">Google account toevoegen</string>
     <string name="pref_push_app_wake_for_delivery_summary">Start the app while in background to receive the incoming push messages.</string>
@@ -14,8 +13,7 @@
     <string name="ask_permission_tos">Als u doorgaat, geeft u deze app en Google toestemming uw gegevens te gebruiken in overeenstemming met hun respectieve servicevoorwaarden en privacybeleid.</string>
     <string name="google_account_label">Locatie</string>
     <string name="sorry">Sorry…</string>
-    <string name="auth_before_connect">Een app op uw apparaat probeert in te loggen op een Google-account.\n\nAls dit de bedoeling was, gebruik dan de knop <b>Inloggen</b> om naar de inlog­pagina van Google te gaan. Zo niet, druk dan op <b>Annuleren</b> om terug te keren naar de app die dit dialoog­venster heeft geopend.</string>
-    <string name="auth_connecting">Je apparaat maakt verbinding met de servers van Google om je aan te melden.\n\nDit kan enkele seconden duren.</string>
+<string name="auth_connecting">Je apparaat maakt verbinding met de servers van Google om je aan te melden.\n\nDit kan enkele seconden duren.</string>
     <string name="no_network_error_desc">Je hebt geen netwerkverbinding. \n \nDit kan een tijdelijk probleem zijn of je Android-toestel is mogelijk niet ingesteld op dataservices. Probeer het opnieuw als je verbinding hebt met een mobiel netwerk of maak verbinding met een Wi-Fi-netwerk.</string>
     <string name="auth_general_error_desc">Er is een probleem opgetreden bij de communicatie met de Google-servers. \n \nProbeer het later opnieuw.</string>
     <string name="auth_finalize">Je apparaat contacteert Google om informatie te besparen op je rekening.\n\nDit kan een paar minuten duren.</string>

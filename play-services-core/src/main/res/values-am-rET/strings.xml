@@ -22,8 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> የሚከተለውን መጠቀም ይፈልጋል፦</string>
     <string name="account_manager_title">የጉግል አካውንት ስራ አስኪያጅ</string>
     <string name="sorry">ይቅርታ…</string>
-    <string name="auth_before_connect">የGoogle አካውንትን ከmicroG ጋር ያገናኙ።\n\nወደ Google አካውንት እንገናኝ፣ <b>Sign in</b> የሚለውን ቁልፍ ይጠቀሙ ወይም የዚህ አምራች መሣሪያ ካለዎት <b>Huawei</b> የሚለውን ቁልፍ ይጠቀሙ። አንዱን ቁልፍ በመጫን ወደ አካውንትዎ መግቢያ ገጽ ይወስዱዎታል።</string>
-    <string name="auth_sign_in">ግባ በሉ</string>
+
     <string name="auth_connecting">"መሣሪያዎ እንዲያስገባዎት ከጉግል ሰርቨሮች ጋር ግንኙነት እየፈጠረ ነው።
 
 ይህ ጥቂት ሰከንዶች ሊወስድ ይችላል።"</string>

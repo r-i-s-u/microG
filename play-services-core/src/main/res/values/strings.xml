@@ -26,8 +26,7 @@ Your data will not be lost"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> would like to use:</string>
     <string name="account_manager_title">Google Account Manager</string>
     <string name="sorry">Sorry…</string>
-    <string name="auth_before_connect">Connect Google account with microG.\n\nPress <b>Sign in</b> to continue. The appropriate sign-in method is selected automatically for your device.</string>
-    <string name="auth_sign_in">Sign in</string>
+
     <string name="auth_connecting">"Your device is establishing a connection to Google’s servers to sign you in.
 
 This can take a few seconds."</string>

@@ -11,8 +11,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> a következőt szeretné használni:</string>
     <string name="account_manager_title">Google Fiók Kezelő</string>
     <string name="sorry">Elnézést…</string>
-    <string name="auth_before_connect">Az eszközén levő app be akar jelentkezni egy Google fiókba.\n\nHa ez szándékos kérelem volt, használja a <b>Bejelentkezés</b> a Google bejelentkező felületén. Ha ez nem az Ön kérelme volt, nyomja meg a <b>Mégse</b> gombot, és lépjen vissza a kérelmező alkalmazásba.</string>
-    <string name="auth_sign_in">Bejelentkezés</string>
+
     <string name="auth_connecting">Eszköze felveszi a Google szerverekkel a kapcsolatot a beléptetéshez.\n\nEz eltarthat pár másodpercig is.</string>
     <string name="no_network_error_desc">Nincs internet kapcsolata.\n\nEz lehet egy ideiglenes probléma, de lehet készüléke nem rendelkezik adatkapcsolattal. Próbálja újra miután biztosan csatlakozott a Wi-Fi vagy mobil adatforgalmi hálózathoz.</string>
     <string name="auth_general_error_desc">Hiba lépett fel a Google szerverével való kommunikáció során.\n\nPróbálja meg később.</string>

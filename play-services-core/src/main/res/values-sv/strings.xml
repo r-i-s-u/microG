@@ -15,8 +15,7 @@
     <string name="self_check_resolution_correct_sig">Antingen är den installerade <xliff:g example="F-Droid">%1$s</xliff:g> inte kompatibel eller så är signaturspoofing inte aktiv för den. Kontrollera dokumentationen om vilka applikationer och ROM-filer som är kompatibla.</string>
     <string name="self_check_cat_fake_sig">Stöd för signaturspoofing</string>
     <string name="perm_gsf_read_gservices_label">läs konfiguration av Google-tjänster</string>
-    <string name="auth_sign_in">Logga in</string>
-    <string name="no_network_error_desc">Du har ingen nätverksanslutning.
+<string name="no_network_error_desc">Du har ingen nätverksanslutning.
 \n
 \nDetta kan vara ett tillfälligt problem eller så kanske din Android-enhet inte tillhandahåller datatjänster. Försök igen när du är ansluten till ett mobilt nätverk eller anslut till ett Wi-Fi-nätverk.</string>
     <string name="network_type_roaming">Roaming</string>
@@ -108,8 +107,7 @@
     <string name="lacking_permission_toast">microG-tjänster: Saknar behörighet att <xliff:g example="have full network acccess">%1$s</xliff:g></string>
     <string name="auth_notification_content"><xliff:g example="F-Droid">%1$s</xliff:g> kräver din autentisering för att komma åt ditt Google-konto.</string>
     <string name="self_check_name_perm_granted">Systemet ger signaturspoofingtillstånd:</string>
-    <string name="auth_before_connect">En app på din enhet försöker logga in på ett Google-konto.\n\nOm detta var avsiktligt, använd knappen <b>Logga in</b> för att ansluta till Googles inloggningssida, om inte, tryck på <b>Avbryt</b> för att gå tillbaka till programmet som gjorde att den här dialogrutan dök upp.</string>
-    <string name="self_check_name_battery_optimizations">Batterioptimering ignorerad:</string>
+<string name="self_check_name_battery_optimizations">Batterioptimering ignorerad:</string>
     <string name="signin_subtext_sharing">För att fortsätta kommer microG att dela namn, e-postadress och profilbild för ditt Google-konto med <xliff:g example="F-Droid">%1$s</xliff:g>.</string>
     <string name="auth_notification_title">Autentisering krävs</string>
     <string name="pref_auth_include_android_id_title">Autentisera med enhetsregistrering</string>

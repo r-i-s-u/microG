@@ -6,8 +6,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> يريد أن يستخدم:</string>
     <string name="account_manager_title">مدير حساب جوجل</string>
     <string name="sorry">آسف…</string>
-    <string name="auth_sign_in">تسجيل الدخول</string>
-    <string name="auth_connecting">جهازك يقوم بإقامة اتصال بخوادم Google لتسجيل دخولك.
+<string name="auth_connecting">جهازك يقوم بإقامة اتصال بخوادم Google لتسجيل دخولك.
 \n
 \nقد يستغرق ذلك بضع ثوانٍ.</string>
     <string name="no_network_error_desc">لست متصلَا بالشبكة.
@@ -67,8 +66,7 @@
     <string name="gms_settings_summary">إعداد خدمات مايكرو-جي.</string>
     <string name="just_a_sec">اصبر قليلًا…</string>
     <string name="google_account_label">جوجل</string>
-    <string name="auth_before_connect">يحاول تطبيق على جهازك تسجيل الدخول إلى حساب جوجل.\n\nإن كان هذا مقصودًا، استخدم زر <b>تسجيل الدخول</b> للاتصال بصفحة تسجيل الدخول الخاصة بجوجل. إن لم يكن الأمر كذلك، اضغط على <b>إلغاء</b> للعودة إلى التطبيق الذي تسبب في ظهور هذه الرسالة.</string>
-    <string name="auth_notification_content">يحتاج <xliff:g example="F-Droid">%1$s</xliff:g> إذنك للوصول إلى حسابك على جوجل.</string>
+<string name="auth_notification_content">يحتاج <xliff:g example="F-Droid">%1$s</xliff:g> إذنك للوصول إلى حسابك على جوجل.</string>
     <string name="auth_package_override_request_message">يريد <b><xliff:g example="F-Droid">%1$s</xliff:g></b> الوصول إلى حسابك وكأنه <b><xliff:g example="F-Droid">%2$s</xliff:g> من <xliff:g example="F-Droid Inc.">%3$s</xliff:g></b>. هذه قد يمنحه وصولًا مميزًا إلى حسابك.</string>
     <string name="perm_c2dm_receive_label">استمع إلى رسائل C2DM</string>
     <string name="perm_c2dm_send_label">ارسل رسائل C2DM إلى تطبيقات أخرى</string>

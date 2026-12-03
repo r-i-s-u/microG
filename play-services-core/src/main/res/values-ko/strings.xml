@@ -10,8 +10,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g>이/가 다음을 사용하려 합니다:</string>
     <string name="account_manager_title">Google 계정 관리자</string>
     <string name="sorry">죄송합니다…</string>
-    <string name="auth_before_connect">이 기기의 앱이 Google 계정에 로그인하려고 합니다.\n\n의도한 경우라면, <b>로그인</b> 버튼으로 Google 로그인 페이지에 연결하고, 그렇지 않은 경우 <b>취소</b>를 눌러 이 팝업을 표시한 애플리케이션으로 돌아갑니다.</string>
-    <string name="auth_sign_in">로그인</string>
+
     <string name="auth_connecting">기기가 로그인할 수 있도록 Google 서버에 연결하고 있습니다.\n\n몇 초 정도 걸릴 수 있어요.</string>
     <string name="no_network_error_desc">네트워크에 연결되어 있지 않습니다.\n\n이것은 일시적인 문제일 수도 있고 이 Android 기기가 데이터 서비스용으로 제공되지 않았을 수도 있습니다. 모바일 네트워크에 연결되면 다시 시도하거나 Wi-Fi 네트워크에 연결하세요.</string>
     <string name="auth_general_error_desc">Google 서버와 통신하는 데 문제가 발생했습니다.\n\n나중에 다시 시도해 주세요.</string>

@@ -22,8 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> სურს გამოიყენოს:</string>
     <string name="account_manager_title">Google Account Manager</string>
     <string name="sorry">ბოდიში…</string>
-    <string name="auth_before_connect">დააკავშირეთ Google-ის ანგარიში microG-სთან.\n\nმოდით დავაკავშიროთ Google-ის ანგარიში, გამოიყენეთ ღილაკი <b style="font-weight: bold;">შესვლა</b> ან ღილაკი <b style="font-weight: bold;">Huawei</b>, თუ გაქვთ ამ მწარმოებლის მოწყობილობა. ერთ-ერთი ღილაკის დაჭერით თქვენ გადამისამართდებით თქვენს ანგარიშზე შესვლის გვერდზე.</string>
-    <string name="auth_sign_in">შესვლა</string>
+
     <string name="auth_connecting">"თქვენი მოწყობილობა ამყარებს კავშირს Google-ის სერვერებთან თქვენი ავტორიზაციისთვის.
 
 ამისთვის შეიძლება რამდენიმე წამი დასჭირდეს."</string>

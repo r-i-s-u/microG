@@ -22,9 +22,7 @@ Az adatai nem vesznek el"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> a következőket szeretné használni:</string>
     <string name="account_manager_title">Google-fiókkezelő</string>
     <string name="sorry">Sajnálom…</string>
-    <string name="auth_before_connect">Google fiók csatlakoztatása microG-vel.\n\nCsatlakozzon egy Google-fiókhoz, használja a <b>Bejelentkezés</b> gombot vagy a <b>Huawei</b> gombot, ha ilyen márkájú készüléke van.
-Az egyik gomb megnyomásával átirányítjuk Önt a fiókjába való bejelentkezés oldalára.</string>
-    <string name="auth_sign_in">Bejelentkezés</string>
+
     <string name="auth_connecting">"A készülék kapcsolatot létesít a Google szervereivel, hogy bejelentkezzen.
 
 Ez eltarthat néhány másodpercig."</string>

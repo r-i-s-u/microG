@@ -14,8 +14,7 @@
     <string name="sorry">Qurilmangiz sizni tizimga kiritish uchun Google serverlariga ulanishni o\'rnatmoqda.
 
 Bu bir necha soniya davom etishi mumkin.</string>
-    <string name="auth_before_connect">Google hisobini microG bilan ulang.\n\nKeling, Google hisobiga ulanamiz, <b>Sign in</b> tugmasidan foydalaning yoki agar sizda shu ishlab chiqaruvchi qurilmasi bo\'lsa, <b>Huawei</b> tugmasidan foydalaning. Tugmalardan birini bosish orqali hisobingizga kirish sahifasiga yo\'naltirilasiz.</string>
-    <string name="auth_connecting">"Sizda tarmoq aloqasi yo'q.
+<string name="auth_connecting">"Sizda tarmoq aloqasi yo'q.
 
 Bu vaqtinchalik muammo bo'lishi mumkin yoki Android qurilmangiz ma'lumot xizmatlari uchun sozlanmagan bo'lishi mumkin. Mobil tarmoqqa ulanganda qayta urinib ko'ring yoki Wi-Fi tarmog'iga ulaning."</string>
     <string name="no_network_error_desc">"Google serverlari bilan aloqa qilishda muammo yuz berdi.

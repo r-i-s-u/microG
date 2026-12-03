@@ -7,8 +7,7 @@
     <string name="ask_service_permission_title">Aplikace <xliff:g example="F-Droid">%1$s</xliff:g> požaduje používat:</string>
     <string name="account_manager_title">Správce účtu Google</string>
     <string name="sorry">Omlouváme se…</string>
-    <string name="auth_sign_in">Přihlásit se</string>
-    <string name="auth_connecting">Vaše zařízení navazuje spojení se servery společnosti Google, abychom vás mohli přihlásit.
+<string name="auth_connecting">Vaše zařízení navazuje spojení se servery společnosti Google, abychom vás mohli přihlásit.
 \n
 \nMůže to zabrat několik sekund.</string>
     <string name="auth_general_error_desc">Při komunikaci se servery společnosti Google došlo k chybě.
@@ -163,8 +162,7 @@
     <string name="credentials_assisted_signin_button_text_long">Přihlášení přes Google</string>
     <string name="just_a_sec">Vteřinku…</string>
     <string name="ask_permission_tos">Pokračováním umožníte této aplikaci a společnosti Google používat vaše informace v souladu s jejich příslušnými smluvními podmínkami a zásadami ochrany osobních údajů.</string>
-    <string name="auth_before_connect">Aplikace ve vašem zařízení se pokouší přihlásit k účtu Google.\n\nPokud to byl záměr, použijte tlačítko <b>Přihlásit se</b> pro připojení se na přihlašovací stránku společnosti Google. Pokud ne, klepněte na tlačítko <b>Zrušit</b> pro návrat zpět do aplikace, která vyvolala tento dialog.</string>
-    <string name="no_network_error_desc">Nemáte přístup k síti.
+<string name="no_network_error_desc">Nemáte přístup k síti.
 \n
 \nMůže se jednat o dočasný problém nebo vaše zařízení Android nemá přístup k mobilním datům. Zkuste to znovu, až budete připojeni k mobilní síti, nebo se připojte k síti Wi-Fi.</string>
     <string name="signin_subtext_sharing">Pro pokračování bude microG sdílet jméno, e-mailovou adresu a profilový obrázek vašeho účtu Google s aplikací <xliff:g example="F-Droid">%1$s</xliff:g>.</string>

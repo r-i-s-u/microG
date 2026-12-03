@@ -22,8 +22,7 @@ Verileriniz kaybolmayacaktır"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> şunları kullanmak istiyor:</string>
     <string name="account_manager_title">Google Hesap Yöneticisi</string>
     <string name="sorry">Üzgünüz…</string>
-    <string name="auth_before_connect">Google hesabınızı microG\'ye bağlayın.\n\nGoogle hesabına bağlanmak için <b>Oturum açın</b> düğmesini kullanın veya bu üreticiye ait bir cihazınız varsa <b>Huawei</b> düğmesini kullanın. Düğmelerden birine bastığınızda hesabınıza giriş yapabileceğiniz sayfaya yönlendirileceksiniz.</string>
-    <string name="auth_sign_in">Oturum açın</string>
+
     <string name="auth_connecting">"Cihazınız, oturum açmanız için Google sunucularıyla bağlantı kuruyor.
 
 Bu, birkaç saniye sürebilir."</string>

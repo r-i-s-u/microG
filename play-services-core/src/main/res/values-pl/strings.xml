@@ -121,8 +121,7 @@ Spróbuj ponownie później."</string>
     <string name="signin_subtext_policy_privacy">politykę prywatności</string>
     <string name="pref_safetynet_test_no_result">Brak wyniku</string>
     <string name="perm_gsf_read_gservices_label">odczytuj ustawienia usług Google</string>
-    <string name="auth_sign_in">Zaloguj</string>
-    <string name="pref_device_registration_import_custom_profile_summary">Importuj profil urządzenia z pliku</string>
+<string name="pref_device_registration_import_custom_profile_summary">Importuj profil urządzenia z pliku</string>
     <string name="pref_safetynet_recent_copy_json">Kopiuj dane JSON JWS</string>
     <string name="pref_test_summary_failed">Niepowodzenie: %s</string>
     <string name="pref_auth_visible_summary">Gdy włączone, wszystkie aplikacje na tym urządzeniu będą w stanie wyświetlić adres e-mail Twoich kont Google bez jakiejkolwiek autoryzacji.</string>
@@ -182,8 +181,7 @@ Spróbuj ponownie później."</string>
     <string name="pref_safetynet_recent_copied">Skopiowano do schowka!</string>
     <string name="prefcat_push_apps_title">Aplikacje korzystające z powiadomień ‘push‘</string>
     <string name="profile_name_user">Własny: %s</string>
-    <string name="auth_before_connect">Aplikacja na twoim urządzeniu próbuje zalogować się na konto Google.\n\nJeśli było to zamierzone, użyj przycisku <b>Zaloguj</b>, aby połączyć się ze stroną logowania Google, w przeciwnym wypadku, użyj przycisku <b>Anuluj</b>, aby wrócić z powrotem do aplikacji, która spowodowała wyświetlenie tego okna dialogowego.</string>
-    <string name="pref_recaptcha_test_title">Sprawdź usługę ReCAPTCHA</string>
+<string name="pref_recaptcha_test_title">Sprawdź usługę ReCAPTCHA</string>
     <string name="signin_subtext_sharing">Aby kontynuować, microG udostępni aplikacji <xliff:g example="F-Droid">%1$s</xliff:g> nazwę, adres e-mail i zdjęcie profilowe twojego konta Google.</string>
     <string name="pref_auth_include_android_id_title">Uwierzytelniaj za pomocą rejestracji urządzenia</string>
     <string name="pref_push_app_allow_register_title">Zezwalaj na rejestrację</string>

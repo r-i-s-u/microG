@@ -22,8 +22,7 @@ Idatha yakho ngeke ilahleke"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> ifisa ukusebenzisa:</string>
     <string name="account_manager_title">UMenja we-Account ye-Google</string>
     <string name="sorry">Uxolo…</string>
-    <string name="auth_before_connect">Xhumana i-Google account ne-microG.\n\nAsixhumane ne-Google account, sebenzisa inkinobho ethi <b>Sign in</b> noma usebenzise inkinobho ethi <b>Huawei</b> uma unomshini walona lolu hlobo. Ngokuphonsa eyodwa yalezi zinobho uzodluliselwa ekhasini loku-logina ku-account yakho.</string>
-    <string name="auth_sign_in">Ngena</string>
+
     <string name="auth_connecting">"Idivayisi yakho yenza uxhumano nama-server e-Google ukuze ukungene.
 
 Lokhu kungathatha imizuzwana embalwa."</string>

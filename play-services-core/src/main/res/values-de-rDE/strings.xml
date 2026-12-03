@@ -22,8 +22,7 @@ Ihre Daten gehen nicht verloren "</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> möchte Folgendes verwenden:</string>
     <string name="account_manager_title">Google-Kontomanager</string>
     <string name="sorry">Entschuldigung…</string>
-    <string name="auth_before_connect">Verbinden Sie Ihr Google-Konto mit microG.\n\nLassen Sie uns eine Verbindung zu einem Google-Konto herstellen, verwenden Sie die Schaltfläche <b>Anmelden</b> oder verwenden Sie die Schaltfläche <b>Huawei</b>, wenn Sie ein Gerät von diesem Hersteller haben. Wenn Sie eine der Schaltflächen drücken, werden Sie auf die Seite weitergeleitet, um sich bei Ihrem Konto anzumelden. </string>
-    <string name="auth_sign_in">Anmelden</string>
+
     <string name="auth_connecting">"Ihr Gerät stellt eine Verbindung zu den Google-Servern her, um Sie anzumelden.
 
 Dies kann einige Sekunden dauern "</string>

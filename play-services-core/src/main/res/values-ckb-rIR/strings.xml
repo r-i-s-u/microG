@@ -22,8 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> حەزی لێیە بەکارهێنانی:</string>
     <string name="account_manager_title">بەڕێوەبەری هەژماری گووگڵ</string>
     <string name="sorry">ببوورە…</string>
-    <string name="auth_before_connect">ئەکاونتی گووگڵ بە microG پەیوەند بکە.\n\nبا پەیوەندی بە ئەکاونتی گووگڵەوە بکەین، دوگمەی <b>چوونە ژوورەوە</b> بەکاربهێنە یان دوگمەی <b>هەواوی</b> بەکاربهێنە ئەگەر ئامێرێکت لەگەڵ ئەم بەرهەمهێنەرەدا هەیە. بە فشاردان لەسەر یەکێک لە دوگمەکان ئاڕاستە دەکرێیتەوە بۆ لاپەڕەکە بۆ چوونە ژوورەوە بۆ ئەکاونتەکەت.</string>
-    <string name="auth_sign_in">چوونەژورەوە</string>
+
     <string name="auth_connecting">"ئامێرەکەت پەیوەندییەک بە سێرڤەرەکانی گووگڵەوە دادەمەزرێنێت بۆ ئەوەی بچیتە ژوورەوە.
 
  ئەمەش دەتوانێت چەند چرکەیەک بخایەنێت."</string>

@@ -22,8 +22,7 @@ Gögnin þín verða ekki glötuð"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> vildi gjarna nota:</string>
     <string name="account_manager_title">Google reikningsstjóri</string>
     <string name="sorry">Því miður…</string>
-    <string name="auth_before_connect">Tengdu Google-reikning við microG.\n\nVið skulum tengjast Google-reikningi, notaðu <b>Skráðu þig inn</b> hnappinn eða notaðu <b>Huawei</b> hnappinn ef þú ert með tæki frá þessum framleiðanda. Með því að ýta á einn hnappanna verður þú sendur á síðu til að skrá þig inn á reikninginn þinn.</string>
-    <string name="auth_sign_in">Skrá inn</string>
+
     <string name="auth_connecting">"Your device is establishing a connection to Google’s servers to sign you in.
 
 This can take a few seconds."</string>

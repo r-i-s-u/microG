@@ -228,8 +228,7 @@
     <string name="ask_permission_tos">داۋاملاشتۇرۇلسا، بۇ ئەپ ۋە Google نىڭ ھەر قايسىسىنىڭ مۇلازىمەت شەرتلىرى ۋە شەخسىيەت تۈزۈمى بويىچە ئۇچۇرلىرىڭىزنى ئىشلىتىشىگە يول قويغان بولىسىز.</string>
     <string name="account_manager_title">Google ھېسابات باشقۇرغۇچ</string>
     <string name="sorry">كەچۈرۈڭ…</string>
-    <string name="auth_before_connect">ئۈسكۈنىڭىزدىكى ئەپ Google ھېساباتقا كىرىشنى سىناۋاتىدۇ.\n\nئەگەر بۇ مەقسەتلىك بولسا، <b>تىزىمغا كىر</b>ىڭ توپچىنى ئىشلىتىپ Google نىڭ تىزىمغا كىرىش بېتىگە باغلىنىدۇ، ئەگەر ئۇنداق بولمىسا <b>ۋاز كەچ</b> نى چېكىپ بۇ كۆزنەكنى كۆرسەتكەن ئەپكە قايتىڭ.</string>
-    <string name="auth_sign_in">تىزىمغا كىر</string>
+
     <string name="auth_connecting">ئۈسكۈنىڭىز سىزنى تىزىمغا كىرگۈزۈش ئۈچۈن Google مۇلازىمېتىرى بىلەن باغلىنىش قۇرۇۋاتىدۇ.\n\nبۇنىڭغا بىر نەچچە سېكۇنت كېتىدۇ.</string>
     <string name="no_network_error_desc">ئىنتېرنېت باغلىنىشىڭىز يوق.\n\nبۇ بىر ۋاقىتلىق مەسىلە ياكى Android ئۈسكۈنىڭىز سانلىق مەلۇمات مۇلازىمىتىنى ئىشلىتەلمەيدۇ. كۆچمە تور ياكى Wi-Fi تورىغا باغلانغاندا قايتا سىناڭ.</string>
     <string name="ask_scope_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> قىلىدىغىنى:</string>

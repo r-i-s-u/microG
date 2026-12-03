@@ -22,8 +22,7 @@ Sinu andmed ei lähe kaotsi"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> soovib kasutada:</string>
     <string name="account_manager_title">Google konto haldaja</string>
     <string name="sorry">Vabandust...</string>
-    <string name="auth_before_connect">Ühenda Google\'i konto teenusega microG.\n\nÜhendame Google\'i konto – kasuta nuppu <b>Logi sisse</b> või nuppu <b>Huawei</b>, kui sul on selle tootja seade,. Nupule vajutamisel suunatakse sind konto sisselogimislehele.</string>
-    <string name="auth_sign_in">Logi sisse</string>
+
     <string name="auth_connecting">"Seade loob sisse logimiseks ühendust Google'i serveritega.
 
 See võib veidi aega võtta."</string>

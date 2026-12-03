@@ -18,8 +18,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> zou graag:</string>
     <string name="account_manager_title">Google Account Manager</string>
     <string name="sorry">Sorry…</string>
-    <string name="auth_before_connect">Maak verbinding met een Google-account via microG.\n\nOm verbinding te maken met een Google-account, gebruikt u de knop <b>Inloggen</b> of de knop <b>Huawei</b> als u een apparaat van deze fabrikant hebt. Door op een van de knoppen te drukken, wordt u doorgestuurd naar de pagina om in te loggen op uw account.</string>
-    <string name="auth_sign_in">Aanmelden</string>
+
     <string name="auth_connecting">"Uw apparaat maakt verbinding met de servers van Google om u aan te melden.
 
 Dit kan een paar seconden duren."</string>

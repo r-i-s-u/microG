@@ -45,7 +45,9 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.StringRes;
+import androidx.core.view.WindowInsetsControllerCompat;
 import androidx.webkit.WebSettingsCompat;
+import androidx.webkit.WebViewCompat;
 import androidx.webkit.WebViewClientCompat;
 import androidx.webkit.WebViewFeature;
 
@@ -69,6 +71,7 @@ import org.microg.gms.profile.ProfileManager;
 
 import java.io.IOException;
 import java.security.MessageDigest;
+import java.util.Collections;
 import java.util.Locale;
 
 import static android.accounts.AccountManager.PACKAGE_NAME_KEY_LEGACY_NOT_VISIBLE;
@@ -104,6 +107,7 @@ public class LoginActivity extends AssistantActivity {
     private static final String PROGRAMMATIC_AUTH_URL = "https://accounts.google.com/o/oauth2/programmatic_auth";
     private static final String GOOGLE_SUITE_URL = "https://accounts.google.com/signin/continue";
     private static final String GOOGLE_SIGNUP_URL = "https://accounts.google.com/signup";
+    private static final String REMOVE_LOGIN_BANNER_SCRIPT = "(function(){var selector='svg[viewBox=\"0 0 1440 810\"]';var remove=function(node){if(node.nodeType!==1)return;if(node.matches&&node.matches(selector)&&node.parentNode)node.parentNode.removeChild(node);if(node.querySelectorAll){var matches=node.querySelectorAll(selector);for(var i=matches.length-1;i>=0;i--){if(matches[i].parentNode)matches[i].parentNode.removeChild(matches[i]);}}};var observer=new MutationObserver(function(records){for(var i=0;i<records.length;i++){for(var j=0;j<records[i].addedNodes.length;j++)remove(records[i].addedNodes[j]);}});observer.observe(document,{childList:true,subtree:true});if(document.documentElement)remove(document.documentElement);})();";
     private static final String MAGIC_USER_AGENT = " MinuteMaid";
     private static final String COOKIE_OAUTH_TOKEN = "oauth_token";
     private static final String ACTION_UPDATE_ACCOUNT = BuildConfig.BASE_PACKAGE_NAME + ".android.gms.auth.GOOGLE_ACCOUNT_CHANGE";
@@ -119,6 +123,9 @@ public class LoginActivity extends AssistantActivity {
     private AccountAuthenticatorResponse response;
     private InputMethodManager inputMethodManager;
     private ViewGroup authContent;
+    private int authBackgroundColor;
+    private boolean loginBannerRemovalReady;
+    private boolean webViewVisibilityRequested;
     private int state = 0;
     private boolean isReAuth = false;
     private Account reAuthAccount;
@@ -127,11 +134,27 @@ public class LoginActivity extends AssistantActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        boolean darkTheme = isSystemDarkTheme(this);
+        authBackgroundColor = darkTheme ? Color.BLACK : Color.WHITE;
+        findViewById(R.id.auth_root).setBackgroundColor(authBackgroundColor);
+        getWindow().setStatusBarColor(authBackgroundColor);
+        getWindow().setNavigationBarColor(authBackgroundColor);
+        WindowInsetsControllerCompat bars = new WindowInsetsControllerCompat(getWindow(), getWindow().getDecorView());
+        bars.setAppearanceLightStatusBars(!darkTheme);
+        bars.setAppearanceLightNavigationBars(!darkTheme);
+        if (SDK_INT >= 29) {
+            getWindow().setStatusBarContrastEnforced(false);
+            getWindow().setNavigationBarContrastEnforced(false);
+        }
         accountType = AuthConstants.DEFAULT_ACCOUNT_TYPE;
         accountManager = AccountManager.get(LoginActivity.this);
         inputMethodManager = (InputMethodManager) getSystemService(INPUT_METHOD_SERVICE);
         webView = createWebView(this);
         webView.addJavascriptInterface(new JsBridge(), "mm");
+        loginBannerRemovalReady = WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT);
+        if (loginBannerRemovalReady) {
+            WebViewCompat.addDocumentStartJavaScript(webView, REMOVE_LOGIN_BANNER_SCRIPT, Collections.singleton("https://accounts.google.com"));
+        }
         authContent = (ViewGroup) findViewById(R.id.auth_content);
         ((ViewGroup) findViewById(R.id.auth_root)).addView(webView);
         webView.setWebViewClient(new WebViewClientCompat() {
@@ -155,11 +178,20 @@ public class LoginActivity extends AssistantActivity {
             public void onPageFinished(WebView view, String url) {
                 Log.d(TAG, "pageFinished: " + view.getUrl());
                 Uri uri = Uri.parse(view.getUrl());
+                boolean isIdentifierPage = "identifier".equals(uri.getFragment()) || (uri.getPath() != null && uri.getPath().endsWith("/identifier"));
+
+                if (!loginBannerRemovalReady) {
+                    view.evaluateJavascript(REMOVE_LOGIN_BANNER_SCRIPT, value -> {
+                        loginBannerRemovalReady = true;
+                        if (webViewVisibilityRequested || isIdentifierPage) setWebViewVisible(true);
+                    });
+                } else if (isIdentifierPage) {
+                    setWebViewVisible(true);
+                }
 
                 // Begin login.
                 // Only required if client code does not invoke showView() via JSBridge
-                if ("identifier".equals(uri.getFragment()) || uri.getPath().endsWith("/identifier"))
-                    runOnUiThread(() -> setWebViewVisible(true));
+                // The page can also request visibility through the JS bridge.
 
                 // Normal login.
                 if ("close".equals(uri.getFragment()))
@@ -196,12 +228,8 @@ public class LoginActivity extends AssistantActivity {
             } else {
                 retrieveRtToken(getIntent().getStringExtra(EXTRA_TOKEN));
             }
-        } else if (android.os.Build.VERSION.SDK_INT < 21 || isReAuth) {
-            init();
         } else {
-            setMessage(R.string.auth_before_connect);
-            setCancelButtonText(android.R.string.cancel);
-            setNextButtonText(R.string.auth_sign_in);
+            beginLogin();
         }
     }
 
@@ -221,21 +249,14 @@ public class LoginActivity extends AssistantActivity {
         }
     }
 
-    @Override
-    protected void onNextButtonClicked() {
-        super.onNextButtonClicked();
-        state++;
-        if (state == 1) {
-            //noinspection DataFlowIssue
-            boolean shouldSpoof = isHuaweiDevice();
-            if (isSpoofingEnabled(this) != shouldSpoof) {
-                LastCheckinInfo.clear(this);
-                setSpoofingEnabled(this, shouldSpoof);
-            }
-            init();
-        } else if (state == -1) {
-            loginCanceled();
+    private void beginLogin() {
+        //noinspection DataFlowIssue
+        boolean shouldSpoof = isHuaweiDevice();
+        if (isSpoofingEnabled(this) != shouldSpoof) {
+            LastCheckinInfo.clear(this);
+            setSpoofingEnabled(this, shouldSpoof);
         }
+        init();
     }
 
     @Override
@@ -300,7 +321,7 @@ public class LoginActivity extends AssistantActivity {
         }
         webView.setLayoutParams(new RelativeLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-        webView.setBackgroundColor(Color.TRANSPARENT);
+        webView.setBackgroundColor(isSystemDarkTheme(context) ? Color.BLACK : Color.WHITE);
         updateWebViewTheme(context, webView);
         prepareWebViewSettings(context, webView.getSettings());
         return webView;
@@ -362,6 +383,11 @@ public class LoginActivity extends AssistantActivity {
     }
 
     private void setWebViewVisible(boolean visible) {
+        if (visible && !loginBannerRemovalReady) {
+            webViewVisibilityRequested = true;
+            return;
+        }
+        webViewVisibilityRequested = false;
         webView.setVisibility(visible ? VISIBLE : INVISIBLE);
         View scrollView = findViewById(R.id.auth_scroll_view);
         if (scrollView != null) {

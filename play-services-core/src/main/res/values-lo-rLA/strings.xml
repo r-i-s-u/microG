@@ -12,8 +12,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> ຕ້ອງການໃຊ້:</string>
     <string name="account_manager_title">ຕົວຈັດການບັນຊີ Google</string>
     <string name="sorry">ຂໍອະໄພ...</string>
-    <string name="auth_before_connect">ເຊື່ອມຕໍ່ບັນຊີ Google ກັບ microG.\n\nມາກວດສອບການເຊື່ອມຕໍ່ກັບບັນຊີ Google, ໃຊ້ປຸ່ມ <b>ເຂົ້າສູ່ລະບົບ</b> ຫຼື ໃຊ້ປຸ່ມ <b>Huawei</b> ຖ້າທ່ານມີອຸປະກອນຂອງຜູ້ຜະລິດລາຍນີ້. ເມື່ອທ່ານກົດປຸ່ມໃດໜຶ່ງ, ທ່ານຈະຖືກນຳທາງໄປຍັງໜ້າເຂົ້າສູ່ລະບົບບັນຊີຂອງທ່ານ.</string>
-    <string name="auth_connecting">"ອຸປະກອນຂອງທ່ານກໍາລັງສ້າງການເຊື່ອມຕໍ່ກັບເຊີບເວີຂອງ Google ເພື່ອລົງຊື່ເຂົ້າໃຊ້.
+<string name="auth_connecting">"ອຸປະກອນຂອງທ່ານກໍາລັງສ້າງການເຊື່ອມຕໍ່ກັບເຊີບເວີຂອງ Google ເພື່ອລົງຊື່ເຂົ້າໃຊ້.
 
 ຂະບວນການນີ້ອາດໃຊ້ເວລາສອງສາມວິນາທີ."</string>
     <string name="no_network_error_desc">"ທ່ານບໍ່ມີການເຊື່ອມຕໍ່ເຄືອຂ່າຍ.

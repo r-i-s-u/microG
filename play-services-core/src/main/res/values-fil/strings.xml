@@ -2,8 +2,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ask_permission_tos">Sa pamamagitan ng pagpatuloy, pinapayagan mo ang app na ito at ang Google na gamitin ang iyong impormasyon alinsunod sa kani-kanilang mga tuntunin ng serbisyo at patakaran sa privacy.</string>
     <string name="ask_scope_permission_title">Gusto ng <xliff:g example="F-Droid">%1$s</xliff:g> na:</string>
-    <string name="auth_sign_in">Mag-sign in</string>
-    <string name="auth_connecting">Ang iyong device ay gumagawa ng koneksyon sa server ng Google para i-sign in ka. \n \nMaaari ito tumagal ng ilang segundo.</string>
+<string name="auth_connecting">Ang iyong device ay gumagawa ng koneksyon sa server ng Google para i-sign in ka. \n \nMaaari ito tumagal ng ilang segundo.</string>
     <string name="auth_general_error_desc">Nagkaroon ng problema sa pakikipag-ugnayan sa mga server ng Google.
 \n
 \nSubukan muli sa ibang pagkakataon.</string>
@@ -176,8 +175,7 @@
     <string name="sorry">Paumanhin…</string>
     <string name="no_network_error_desc">Wala kang koneksyon sa network. \n \nMaaari ito isang pansamantalang problema o ang iyong Android device ay maaring hindi naka-provision para sa mga serbisyo ng data. Subukan muli kapag nakakonekta sa mobile network, o kumonekta sa Wi-Fi network.</string>
     <string name="signin_picker_add_account_label">Magdagdag ng isa pang account</string>
-    <string name="auth_before_connect">Ang isang app sa device mo ay sinusubukang mag-sign in sa isang Google Account.\n\nKung sinasadya ito, gamitin ang <b>Mag-sign in</b> na button para kumonekta sa sign-in page ng Google, kung hindi, pindutin ang <b>Kanselahin</b> para bumalik sa application na naging sanhi ng pagpakita ng dialog na ito.</string>
-    <string name="perm_status_broadcast_label">makinig sa mga internal status broadcast</string>
+<string name="perm_status_broadcast_label">makinig sa mga internal status broadcast</string>
     <string name="perm_gsf_read_gservices_label">basahin ang configuration ng serbisyo ng Google</string>
     <string name="lacking_permission_toast">Mga serbisyo ng microG: Kulang ng pahintulot na <xliff:g example="have full network acccess">%1$s</xliff:g></string>
     <string name="self_check_resolution_perm_granted">Ito ang pinakamalakas na indikasyon na ang ROM ay sumusuporta ng paggaya ng signature, pero nangangailangan ng higit pang aksyon para paganahin. Mangyaring suriin ang dokumentasyon kung anong mga step ang maaring kinakilangan.</string>

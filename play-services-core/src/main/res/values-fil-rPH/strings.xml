@@ -22,8 +22,7 @@ Hindi mawawala ang iyong data"</string>
     <string name="ask_service_permission_title">Gustong gamitin ng <xliff:g example="F-Droid">%1$s</xliff:g> ang:</string>
     <string name="account_manager_title">Google Account Manager</string>
     <string name="sorry">Pasensya na…</string>
-    <string name="auth_before_connect">Ikonekta ang iyong Google account gamit ang microG.\n\nKumonekta tayo sa isang Google account, gamitin ang pindutan na <b>Mag-sign in</b> o gamitin ang pindutan na <b>Huawei</b> kung mayroon kang device sa manufacturer na ito. Sa pamamagitan ng pagpindot sa isa sa mga pindutan, mare-redirect ka sa pahina upang mag-login sa iyong account.</string>
-    <string name="auth_sign_in">Mag-sign in</string>
+
     <string name="auth_connecting">"Gumagawa ang iyong device ng koneksyon sa mga server ng Google para i-sign in ka.
 
 Maaari itong magtagal ng ilang segundo."</string>

@@ -22,8 +22,7 @@ Tus datos no se perderán"</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> me gustaría usar: </string>
     <string name="account_manager_title">Administrador de cuentas de Google</string>
     <string name="sorry">Lo siento…</string>
-    <string name="auth_before_connect">Conectar cuenta de Google con microG.\n\nVamos a conectarnos a una cuenta de Google, utiliza el botón <b>Iniciar sesión</b> o utiliza el botón <b>Huawei</b> si tienes un dispositivo de este fabricante. Al presionar uno de los botones serás redirigido a la página para iniciar sesión en tu cuenta.</string>
-    <string name="auth_sign_in">Iniciar sesión</string>
+
     <string name="auth_connecting">"Su dispositivo está estableciendo una conexión con los servidores de Google para iniciar sesión.
 
 Esto puede tardar unos segundos."</string>

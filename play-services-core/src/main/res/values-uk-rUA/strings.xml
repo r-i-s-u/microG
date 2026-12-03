@@ -22,8 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> хоче використовувати:</string>
     <string name="account_manager_title">Диспетчер облікових записів Google</string>
     <string name="sorry">Вибачте...</string>
-    <string name="auth_before_connect">Підключіть обліковий запис Google до microG.\n\nДавайте підключимося до облікового запису Google, скористайтеся кнопкою <b>Увійти</b> або кнопкою <b>Huawei</b>, якщо у вас є пристрій цього виробника. Натискаючи одну з кнопок, ви будете перенаправлені на сторінку для входу до свого облікового запису.</string>
-    <string name="auth_sign_in">Увійти</string>
+
     <string name="auth_connecting">"Ваш пристрій встановлює з’єднання із серверами Google для входу.
 
 Це може тривати кілька секунд."</string>

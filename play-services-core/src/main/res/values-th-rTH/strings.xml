@@ -22,8 +22,7 @@
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> ต้องการใช้:</string>
     <string name="account_manager_title">ตัวจัดการบัญชี Google</string>
     <string name="sorry">ขออภัย…</string>
-    <string name="auth_before_connect">เชื่อมต่อบัญชี Google กับ microG.\n\nมาลงชื่อเชื่อมต่อกับบัญชี Google กันเถอะ ใช้ปุ่ม <b>ลงชื่อเข้า</b> หรือใช้ปุ่ม <b>Huawei</b> หากคุณมีอุปกรณ์จากผู้ผลิตนี้ การกดปุ่มใดปุ่มหนึ่งจะนำคุณไปที่หน้าเพื่อเข้าสู่ระบบบัญชีของคุณ</string>
-    <string name="auth_sign_in">ลงชื่อเข้าใช้</string>
+
     <string name="auth_connecting">"อุปกรณ์ของคุณกำลังเชื่อมต่อกับเซิร์ฟเวอร์ของ Google เพื่อลงชื่อเข้าสู่ระบบ
 
 อาจใช้เวลาสองสามวินาที"</string>
