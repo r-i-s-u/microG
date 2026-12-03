@@ -17,6 +17,7 @@
 package com.google.android.gms.iid;
 
 import android.content.Context;
+import android.content.Intent;
 import android.os.Bundle;
 import android.os.Looper;
 import android.text.TextUtils;
