@@ -25,11 +25,13 @@ public class AskPushPermission extends AppCompatActivity {
     public static final String EXTRA_RESULT_RECEIVER = "receiver";
     public static final String EXTRA_FORCE_ASK = "force";
     public static final String EXTRA_EXPLICIT = "explicit";
+    public static final String EXTRA_SHOWN_RECEIVER = "shown_receiver";
 
     private GcmDatabase database;
 
     private String packageName;
     private ResultReceiver resultReceiver;
+    private ResultReceiver shownReceiver;
     private boolean answered;
 
     @Override
@@ -40,6 +42,7 @@ public class AskPushPermission extends AppCompatActivity {
 
         packageName = getIntent().getStringExtra(EXTRA_REQUESTED_PACKAGE);
         resultReceiver = getIntent().getParcelableExtra(EXTRA_RESULT_RECEIVER);
+        shownReceiver = getIntent().getParcelableExtra(EXTRA_SHOWN_RECEIVER);
         boolean forceAsk = getIntent().getBooleanExtra(EXTRA_FORCE_ASK, false);
         if (packageName == null || (resultReceiver == null && !forceAsk)) {
             answered = true;
@@ -105,6 +108,14 @@ public class AskPushPermission extends AppCompatActivity {
             dialog.show();
         } catch (PackageManager.NameNotFoundException e) {
             finish();
+        }
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (shownReceiver != null) {
+            shownReceiver.send(Activity.RESULT_OK, Bundle.EMPTY);
         }
     }
 
