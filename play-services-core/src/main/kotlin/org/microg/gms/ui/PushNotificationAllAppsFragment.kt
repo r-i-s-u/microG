@@ -17,6 +17,7 @@ import androidx.preference.PreferenceFragmentCompat
 import com.google.android.gms.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import org.microg.gms.common.Constants
 import org.microg.gms.gcm.GcmDatabase
 
 class PushNotificationAllAppsFragment : PreferenceFragmentCompat() {
@@ -55,7 +56,10 @@ class PushNotificationAllAppsFragment : PreferenceFragmentCompat() {
         val context = requireContext()
         lifecycleScope.launchWhenResumed {
             val apps = withContext(Dispatchers.IO) {
-                val res = database.appList.map { app ->
+                val res = database.appList.filterNot {
+                    it.packageName == Constants.GMS_PACKAGE_NAME ||
+                        it.packageName == Constants.GOOGLE_GMS_PACKAGE_NAME
+                }.map { app ->
                     val pref = AppIconPreference(context)
                     pref.packageName = app.packageName
                     pref.summary = when {

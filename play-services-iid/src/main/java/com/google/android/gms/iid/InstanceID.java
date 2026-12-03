@@ -34,7 +34,9 @@ import java.security.KeyPairGenerator;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.Map;
+import java.util.Set;
 
 import static org.microg.gms.gcm.GcmConstants.EXTRA_DELETE;
 import static org.microg.gms.gcm.GcmConstants.EXTRA_SCOPE;
@@ -93,7 +95,9 @@ public class InstanceID {
 
     private static InstanceIdStore storeInstance;
     private static InstanceIdRpc rpc;
+    private static String appPackageName;
     private static Map<String, InstanceID> instances = new HashMap<String, InstanceID>();
+    private static final Set<String> revalidatedTokens = new HashSet<>();
 
     private final String subtype;
     private KeyPair keyPair;
@@ -181,6 +185,7 @@ public class InstanceID {
         if (storeInstance == null) {
             storeInstance = new InstanceIdStore(context.getApplicationContext());
             rpc = new InstanceIdRpc(context.getApplicationContext());
+            appPackageName = context.getPackageName();
         }
         InstanceID instance = instances.get(subtype);
         if (instance == null) {
@@ -214,7 +219,26 @@ public class InstanceID {
         long tokenTimestamp = storeInstance.getTokenTimestamp(subtype, authorizedEntity, scope);
         if (tokenTimestamp > System.currentTimeMillis() - 7 * 24 * 60 * 60 * 1000L) {
             String token = storeInstance.getToken(subtype, authorizedEntity, scope);
-            if (token != null) return token;
+            if (token != null) {
+                String validationKey = appPackageName + "|" + subtype + "|" + authorizedEntity + "|" + scope;
+                boolean shouldRevalidate;
+                synchronized (revalidatedTokens) {
+                    shouldRevalidate = revalidatedTokens.add(validationKey);
+                }
+                if (shouldRevalidate) {
+                    try {
+                        String refreshedToken = requestToken(authorizedEntity, scope, extras);
+                        storeInstance.putToken(subtype, authorizedEntity, scope, refreshedToken);
+                        return refreshedToken;
+                    } catch (IOException e) {
+                        synchronized (revalidatedTokens) {
+                            revalidatedTokens.remove(validationKey);
+                        }
+                        Log.w(TAG, "Unable to revalidate cached push token; returning cached token", e);
+                    }
+                }
+                return token;
+            }
         }
         String token = requestToken(authorizedEntity, scope, extras);
         storeInstance.putToken(subtype, authorizedEntity, scope, token);
@@ -246,8 +270,15 @@ public class InstanceID {
     }
 
     @PublicApi(exclude = true)
-    public String requestToken(String authorizedEntity, String scope, Bundle extras) {
-        throw new UnsupportedOperationException();
+    public String requestToken(String authorizedEntity, String scope, Bundle extras) throws IOException {
+        Bundle request = extras == null ? new Bundle() : new Bundle(extras);
+        request.putString(EXTRA_SENDER, authorizedEntity);
+        request.putString(EXTRA_SUBSCIPTION, authorizedEntity);
+        request.putString(EXTRA_SUBTYPE, TextUtils.isEmpty(subtype) ? authorizedEntity : subtype);
+        request.putString("X-" + EXTRA_SUBTYPE, TextUtils.isEmpty(subtype) ? authorizedEntity : subtype);
+        if (scope != null) request.putString(EXTRA_SCOPE, scope);
+        Intent response = rpc.sendRegisterMessageBlocking(request, getKeyPair());
+        return rpc.handleRegisterMessageResult(response);
     }
 
     private synchronized KeyPair getKeyPair() {

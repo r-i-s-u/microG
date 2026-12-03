@@ -25,6 +25,7 @@ import com.google.android.material.transition.MaterialSharedAxis
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.microg.gms.checkin.CheckinPreferences
+import org.microg.gms.common.Constants
 import org.microg.gms.gcm.GcmDatabase
 import org.microg.gms.gcm.GcmPrefs
 import org.microg.gms.gcm.getGcmServiceInfo
@@ -112,7 +113,12 @@ class PushNotificationFragment : PreferenceFragmentCompat() {
         lifecycleScope.launchWhenResumed {
             val context = requireContext()
             val (apps, showAll) = withContext(Dispatchers.IO) {
-                val apps = database.appList.sortedByDescending { it.lastMessageTimestamp }
+                val apps = database.appList
+                    .filterNot {
+                        it.packageName == Constants.GMS_PACKAGE_NAME ||
+                            it.packageName == Constants.GOOGLE_GMS_PACKAGE_NAME
+                    }
+                    .sortedByDescending { it.lastMessageTimestamp }
                 val res = apps.map { app ->
                     app to context.packageManager.getApplicationInfoIfExists(app.packageName)
                 }.mapNotNull { (app, info) ->
