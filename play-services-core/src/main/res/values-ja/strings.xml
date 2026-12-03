@@ -49,11 +49,6 @@
     <string name="games_title">Google Play ゲーム</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> が Play ゲームの使用を要求しています</string>
     <string name="games_info_content">Play ゲームを使用するには、Google Play ゲームアプリが必要です。 Google Play ゲームアプリなしでも続行できますが、予期せぬ動作をする可能性があります。</string>
-    <string name="pick_place_title">場所を選択</string>
-    <string name="pick_place_desc">場所の選択はまだ利用できません。</string>
-    <string name="place_picker_select_title">この位置を選択</string>
-    <string name="place_picker_nearby_places">近くの場所</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG: <xliff:g example="have full network acccess">%1$s</xliff:g>の許可がありません</string>
     <string name="network_type_mobile">モバイルネットワーク</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -83,7 +78,6 @@
     <string name="prefcat_components">コンポーネント</string>
     <string name="prefcat_configuration">設定</string>
     <string name="prefcat_google_services">Googleサービス</string>
-    <string name="prefcat_location_service">位置情報サービス</string>
     <string name="prefcat_services">サービス</string>
     <string name="prefcat_test">テスト</string>
     <string name="cond_gcm_bat_title">バッテリーの最適化が有効です</string>
@@ -386,27 +380,11 @@
     <string name="pref_app_install_other_apps_note">認証により、他のソースから提供されるアプリのインストールが可能になります。</string>
     <string name="pref_app_install_permission_instruction">インストールしたアプリが正常に動作するように、他のソースからダウンロードしたアプリのインストールを microG Companion に許可してください。</string>
     <string name="prefcat_app_install_list_title">アプリインストーラーを使用するアプリ</string>
-    <string name="service_name_google_location_sharing">Google 位置情報の共有</string>
-    <string name="location_sharing_description">このデバイスから Google アプリやサービス間でリアルタイムの位置情報を共有する管理</string>
-    <string name="location_sharing_learn_more">位置情報の共有について詳しく知る</string>
-    <string name="location_sharing_switch_text">位置情報の共有を使用する</string>
-    <string name="location_sharing_turn_off_notify_hint">このデバイスの位置情報の共有をオフにしても、共有相手には通知されません。</string>
-    <string name="location_sharing_off_previous_hint">再度有効にするまで、最後に共有した位置情報のみが利用可能です。</string>
-    <string name="location_sharing_disabled">このアカウントにはアクティブな位置情報の共有がありません</string>
-    <string name="location_sharing_turn_on_hint">Google アプリやサービスから位置情報の共有を開始すると、ここから位置情報の共有を管理できます。\n\n位置情報の共有を開始するには、Google マップ または ファミリー リンク にアクセスしてください。</string>
-    <string name="location_sharing_turn_off_title">位置情報の共有をオフにする</string>
-    <string name="location_sharing_turn_off_hint">同じ Google アカウントでサインインしている他のデバイスや、Google 以外のアプリから位置情報を共有している可能性があります。該当するすべての場所で位置情報共有の設定を確認してください。\n\n共有相手には、最後に共有した位置情報が引き続き表示されます。</string>
-    <string name="location_sharing_turn_off_cancel">続ける</string>
-    <string name="location_sharing_turn_off_confirm">オフにする</string>
-    <string name="location_sharing_confirm_dialog_title">位置情報の共有を有効にする</string>
-    <string name="location_sharing_confirm_dialog_text">位置情報を共有している相手には常に以下の情報が表示されます：\n・あなたの名前と写真\n・Googleサービスを利用していない場合でも、端末の直近の位置情報\n・端末のバッテリー残量と充電中かどうか\n・位置情報共有通知を追加した場合の到着時刻と出発時刻</string>
     <string name="games_change_per_game_dialog_title">このゲームのオプションを選択してください</string>
     <string name="service_name_device_attestation">デバイス認証</string>
     <string name="prefcat_device_attestation_apps_title">デバイス認証を使用するアプリ</string>
     <string name="pref_device_attestation_app_allow_requests_title">リクエストを許可</string>
     <string name="pref_device_attestation_app_allow_requests_summary">アプリにデバイス認証のリクエストを許可する</string>
-    <string name="pref_auth_allow_find_devices_title">Google Device Finderへの応答を許可する</string>
-    <string name="pref_auth_allow_find_devices_summary">有効にすると、デバイスがGoogleからのFind My Device通知に応答できるようになります（Cloud Messagingが必要）。</string>
     <string name="credentials_service_sign_in_with_google_label">Googleでサインイン</string>
     <string name="credentials_service_remote_custom_subtitle">セキュリティキー、スマートフォン、またはタブレット</string>
     <string name="pref_passkey_manager_title">パスキーを管理</string>

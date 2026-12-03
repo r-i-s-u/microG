@@ -96,9 +96,6 @@ Configure uma senha, PIN ou padrão de bloqueio de tela."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> gostaria de usar o Play Games</string>
     <string name="games_info_content">Para usar o Play Games, é necessário instalar o aplicativo Google Play Games. O aplicativo pode continuar sem o Play Games, mas é possível que ele se comporte de forma inesperada.</string>
-    <string name="pick_place_title">Escolha um local</string>
-    <string name="place_picker_select_title">Selecionar este local</string>
-    <string name="place_picker_nearby_places">Locais próximos</string>
     <string name="network_type_mobile">Redes móveis</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -138,8 +135,6 @@ Configure uma senha, PIN ou padrão de bloqueio de tela."</string>
     <string name="pref_auth_strip_device_name_summary">Quando ativado, os pedidos de autenticação não incluirão o nome do dispositivo, o que pode permitir login em dispositivos não autorizados, mas com consequências imprevistas.</string>
     <string name="pref_auth_two_step_verification_title">Receber solicitações de verificação em duas etapas</string>
     <string name="pref_auth_two_step_verification_summary">Quando ativado, o dispositivo pode receber solicitações de verificação em duas etapas do Google (Cloud Messaging é necessário).</string>
-    <string name="pref_auth_allow_find_devices_title">Permitir responder ao Localizador de Dispositivos do Google</string>
-    <string name="pref_auth_allow_find_devices_summary">Quando ativado, o dispositivo pode responder às notificações do Encontre Meu Dispositivo do Google (Cloud Messaging é necessário).</string>
     <string name="pref_checkin_enable_summary">Registra seu dispositivo nos serviços do Google e cria um identificador exclusivo de dispositivo. O microGmove informações de identificação além do nome da sua conta do Google dos dados de registro.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Não registrado</string>
@@ -436,28 +431,6 @@ Alguns aplicativos podem não ser capazes de se registrar novamente após esta a
     <string name="pref_app_install_other_apps_note">A autorização permite a instalação de aplicativos de outras fontes.</string>
     <string name="pref_app_install_permission_instruction">Para garantir que seus aplicativos instalados funcionem corretamente, autorize o microG Companion a instalar aplicativos baixados de outras fontes.</string>
     <string name="prefcat_app_install_list_title">Aplicativos que usam o instalador de aplicativos</string>
-    <string name="service_name_google_location_sharing">Compartilhamento de localização do Google</string>
-    <string name="location_sharing_description">Gerencie o compartilhamento de localização em tempo real entre aplicativos e serviços do Google a partir deste dispositivo</string>
-    <string name="location_sharing_learn_more">Saiba mais sobre &quot;Compartilhamento de localização&quot;</string>
-    <string name="location_sharing_switch_text">Usar o compartilhamento de localização</string>
-    <string name="location_sharing_turn_off_notify_hint">Se você desativar o compartilhamento de localização para este dispositivo, as pessoas com quem você compartilha não serão notificadas.</string>
-    <string name="location_sharing_off_previous_hint">Apenas sua última localização compartilhada estará disponível até que você o reative.</string>
-    <string name="location_sharing_disabled">Nenhum compartilhamento de localização ativo para esta conta</string>
-    <string name="location_sharing_turn_on_hint">Quando você começar a compartilhar sua localização por meio de um aplicativo ou serviço do Google, poderá gerenciar o compartilhamento de localização aqui.
-
-Para começar a compartilhar sua localização, vá para o Google Maps ou Family Link.</string>
-    <string name="location_sharing_turn_off_title">Desativar o compartilhamento de localização</string>
-    <string name="location_sharing_turn_off_hint">Você ainda pode estar compartilhando sua localização de outros dispositivos conectados à mesma conta do Google ou de aplicativos não Google. Verifique suas configurações de compartilhamento de localização em qualquer lugar em que isso possa se aplicar.
-
-As pessoas com quem você compartilha continuarão vendo sua última localização compartilhada.</string>
-    <string name="location_sharing_turn_off_cancel">Manter</string>
-    <string name="location_sharing_turn_off_confirm">Desativar</string>
-    <string name="location_sharing_confirm_dialog_title">Ativar o compartilhamento de localização</string>
-    <string name="location_sharing_confirm_dialog_text">As pessoas com quem você compartilha sua localização podem sempre ver:
-·Seu nome e foto
-·A localização recente do seu dispositivo, mesmo quando você não está usando um serviço do Google
-·A energia da bateria do seu dispositivo e se está carregando
-·Seu horário de chegada e partida, se adicionarem uma notificação de compartilhamento de localização</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Gerenciar chaves de acesso</string>
     <string name="pref_passkey_manager_empty_title">Nenhuma chave de acesso salva</string>

@@ -90,9 +90,6 @@ Stel een wachtwoord, PIN of patroonvergrendelscherm in."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> zou graag Play Games willen gebruiken</string>
     <string name="games_info_content">Om Play Games te gebruiken, is het nodig om de Google Play Games-app te installeren. De applicatie kan functioneren zonder Play Games, maar het kan onverwacht gedrag vertonen.</string>
-    <string name="pick_place_title">Kies een plek</string>
-    <string name="place_picker_select_title">Selecteer deze locatie</string>
-    <string name="place_picker_nearby_places">Nabijgelegen plekken</string>
     <string name="network_type_mobile">Mobiel netwerk</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -132,8 +129,6 @@ Stel een wachtwoord, PIN of patroonvergrendelscherm in."</string>
     <string name="pref_auth_strip_device_name_summary">Wanneer deze functie is ingeschakeld, bevatten authenticatieverzoeken niet de naam van het apparaat. Dit kan ertoe leiden dat onbevoegde apparaten zich aanmelden, maar kan onvoorziene gevolgen hebben.</string>
     <string name="pref_auth_two_step_verification_title">Twee-staps verificatie meldingen ontvangen</string>
     <string name="pref_auth_two_step_verification_summary">Wanneer ingeschakeld, kan het apparaat twee-staps verificatie meldingen van Google ontvangen (Cloud Messaging is vereist).</string>
-    <string name="pref_auth_allow_find_devices_title">Reacties toestaan op Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Wanneer ingeschakeld, kan het apparaat reageren op Find My Device meldingen van Google (Cloud Messaging is vereist).</string>
     <string name="pref_checkin_enable_summary">Registreert uw apparaat bij Google-services en maakt een unieke apparaat-ID aan. microG verwijdert identificerende bits, anders dan uw Google-accountnaam, uit registratiegegevens.</string>
     <string name="pref_device_registration_android_id">Android-ID</string>
     <string name="checkin_not_registered">Niet geregistreerd</string>
@@ -429,28 +424,6 @@ Sommige apps kunnen zich na deze actie mogelijk niet opnieuw registreren. Mogeli
     <string name="pref_app_install_other_apps_note">Autorisatie maakt installatie van apps uit andere bronnen mogelijk.</string>
     <string name="pref_app_install_permission_instruction">Om ervoor te zorgen dat uw geïnstalleerde apps correct werken, autoriseer microG Companion om apps te installeren die van andere bronnen zijn gedownload.</string>
     <string name="prefcat_app_install_list_title">Apps die App Installer gebruiken</string>
-    <string name="service_name_google_location_sharing">Google-locatiedeling</string>
-    <string name="location_sharing_description">Beheer uw realtime locatiedeling via Google-apps en -services vanaf dit apparaat</string>
-    <string name="location_sharing_learn_more">Meer informatie over &quot;Locatiedeling&quot;</string>
-    <string name="location_sharing_switch_text">Gebruik locatiedeling</string>
-    <string name="location_sharing_turn_off_notify_hint">Als u locatiedeling voor dit apparaat uitschakelt, worden mensen met wie u deelt niet op de hoogte gesteld.</string>
-    <string name="location_sharing_off_previous_hint">Alleen uw laatste gedeelde locatie is beschikbaar totdat u het weer inschakelt.</string>
-    <string name="location_sharing_disabled">Geen actieve locatiedelingen voor dit account</string>
-    <string name="location_sharing_turn_on_hint">Zodra u uw locatie deelt vanuit een Google-app of -service, kunt u Locatiedeling vanaf hier beheren.
-
-Ga naar Google Maps of Family Link om uw locatie te delen.</string>
-    <string name="location_sharing_turn_off_title">Locatiedeling uitschakelen</string>
-    <string name="location_sharing_turn_off_hint">U kunt nog steeds uw locatie delen via andere apparaten die zijn aangemeld bij hetzelfde Google-account of via niet-Google-apps. Controleer uw locatiedeling-instellingen overal waar dit van toepassing is.
-
-Mensen met wie u deelt, blijven uw laatste gedeelde locatie zien.</string>
-    <string name="location_sharing_turn_off_cancel">Blijf aan</string>
-    <string name="location_sharing_turn_off_confirm">Uitschakelen</string>
-    <string name="location_sharing_confirm_dialog_title">Locatiedeling inschakelen</string>
-    <string name="location_sharing_confirm_dialog_text">Mensen met wie u uw locatie deelt, kunnen altijd zien:
-·Uw naam en foto
-·De recente locatie van uw apparaat, zelfs wanneer u geen Google-service gebruikt
-·De batterijvermogen van uw apparaat, en of het oplaadt
-·Uw aankomst- en vertrektijd, als ze een melding voor locatiedeling toevoegen</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Beheer passkeys</string>
     <string name="pref_passkey_manager_empty_title">Geen opgeslagen passkeys</string>

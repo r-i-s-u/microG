@@ -96,9 +96,6 @@ Vă rugăm să configurați o parolă, un PIN sau un model de blocare."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> ar dori să utilizeze Play Games</string>
     <string name="games_info_content">Pentru a utiliza Play Games, este necesar să instalați aplicația Google Play Games. Aplicația poate continua fără Play Games, dar este posibil să se comporte neașteptat.</string>
-    <string name="pick_place_title">Alegeți un loc</string>
-    <string name="place_picker_select_title">Selectați această locație</string>
-    <string name="place_picker_nearby_places">Locuri din apropiere</string>
     <string name="network_type_mobile">Rețea mobilă</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -138,8 +135,6 @@ Vă rugăm să configurați o parolă, un PIN sau un model de blocare."</string>
     <string name="pref_auth_strip_device_name_summary">Când este activat, cererile de autentificare nu vor include numele dispozitivului, ceea ce poate permite dispozitivelor neautorizate să se autentifice, dar poate avea consecințe neprevăzute.</string>
     <string name="pref_auth_two_step_verification_title">Primiți solicitări de verificare în doi pași</string>
     <string name="pref_auth_two_step_verification_summary">Când este activat, dispozitivul poate primi solicitări de verificare în doi pași de la Google (este necesar Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Permiteți răspunsul la Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Când este activat, dispozitivul poate răspunde la notificările Find My Device de la Google (este necesar Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Înregistrează dispozitivul dvs. la serviciile Google și creează un identificator unic al dispozitivului. microG elimină informațiile de identificare, altele decât numele contului dvs. Google, din datele de înregistrare.</string>
     <string name="pref_device_registration_android_id">Înregistrarea dispozitivului la servicii Google și creează un identificator unic al dispozitivului. MicroG elimină biturile de identificare ale registrării, cu excepția numelui contului Google</string>
     <string name="checkin_not_registered">Nu este înregistrat</string>
@@ -436,20 +431,6 @@ Unele aplicații pot nu mai putea fi înregistrate din nou după această acțiu
     <string name="pref_app_install_other_apps_note">Autorizarea permite instalarea aplicațiilor furnizate din alte surse.</string>
     <string name="pref_app_install_permission_instruction">Pentru a vă asigura că aplicațiile instalate funcționează corect, autorizați microG Companion să instaleze aplicații descărcate din alte surse.</string>
     <string name="prefcat_app_install_list_title">Aplicații care utilizează instalatorul de aplicații</string>
-    <string name="service_name_google_location_sharing">Partajarea locației Google</string>
-    <string name="location_sharing_description">Gestionați partajarea locației în timp real în aplicațiile și serviciile Google de pe acest dispozitiv</string>
-    <string name="location_sharing_learn_more">Aflați mai multe despre &quot;Partajarea locației&quot;</string>
-    <string name="location_sharing_switch_text">Utilizați Partajarea locației</string>
-    <string name="location_sharing_turn_off_notify_hint">Dacă dezactivați Partajarea locației pentru acest dispozitiv, persoanele cu care partajați nu vor fi notificate.</string>
-    <string name="location_sharing_off_previous_hint">Doar ultima locație partajată va fi disponibilă până când o reactivați.</string>
-    <string name="location_sharing_disabled">Nicio partajare activă a locației pentru acest cont</string>
-    <string name="location_sharing_turn_on_hint">Odată ce începeți să partajați locația dintr-o aplicație sau serviciu Google, puteți gestiona Partajarea locației de aici.\n\nPentru a începe partajarea locației, accesați Google Maps sau Family Link.</string>
-    <string name="location_sharing_turn_off_title">Dezactivați Partajarea locației</string>
-    <string name="location_sharing_turn_off_hint">Ați putea încă partaja locația de pe alte dispozitive autentificate cu același cont Google sau din aplicații non-Google. Asigurați-vă că verificați setările de partajare a locației oriunde se aplică.\n\nPersoanele cu care partajați vor continua să vadă ultima locație partajată.</string>
-    <string name="location_sharing_turn_off_cancel">Păstrați activ</string>
-    <string name="location_sharing_turn_off_confirm">Dezactivați</string>
-    <string name="location_sharing_confirm_dialog_title">Activați Partajarea locației</string>
-    <string name="location_sharing_confirm_dialog_text">Persoanele cu care partajați locația pot vedea întotdeauna:\n·Numele și fotografia dvs.\n·Locația recentă a dispozitivului, chiar și atunci când nu utilizați un serviciu Google\n·Puterea bateriei dispozitivului și dacă se încarcă\n·Ora sosirii și plecării, dacă adaugă o notificare de Partajare a locației</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Gestionați cheile de acces</string>
     <string name="pref_passkey_manager_empty_title">Nicio cheie de acces salvată</string>

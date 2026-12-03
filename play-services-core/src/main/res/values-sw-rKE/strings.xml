@@ -73,9 +73,6 @@ Tafadhali sanidi nywila, PIN, au kufunga skrini kwa mchoro."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> angependa kutumia Play Games</string>
     <string name="games_info_content">Ili kutumia Play Games, inahitajika kusakinisha programu ya Google Play Games. Programu inaweza kuendelea bila Play Games, lakini inawezekana itafanye kazi isivyo kawaida.</string>
-    <string name="pick_place_title">Chagua mahali</string>
-    <string name="place_picker_select_title">Chagua eneo hili</string>
-    <string name="place_picker_nearby_places">Maeneo ya karibu</string>
     <!-- Self check -->
     <string name="self_check_name_system_spoofs">System spoofs signature: </string>
     <string name="self_check_resolution_system_spoofs">Tafadhali angalia nyaraka kuhusu hatua zinazoweza kuhitajika.</string>
@@ -99,8 +96,6 @@ Tafadhali sanidi nywila, PIN, au kufunga skrini kwa mchoro."</string>
     <string name="pref_auth_strip_device_name_summary">Inapowezeshwa, maombi ya uthibitishaji hayatajumuisha jina la kifaa, jambo ambalo linaweza kuruhusu vifaa visivyoidhinishwa kuingia, lakini linaweza kuwa na matokeo yasiyotabirika.</string>
     <string name="pref_auth_two_step_verification_title">Pokea prompts za uthibitishaji wa hatua mbili</string>
     <string name="pref_auth_two_step_verification_summary">Inapowezeshwa, kifaa kinaweza kupokea prompts za uthibitishaji wa hatua mbili kutoka Google (Cloud Messaging inahitajika).</string>
-    <string name="pref_auth_allow_find_devices_title">Ruhusu kujibu Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Inapowezeshwa, kifaa kinaweza kujibu arifa za Find My Device kutoka Google (Cloud Messaging inahitajika).</string>
     <string name="pref_checkin_enable_summary">Inasajili kifaa chako kwenye huduma za Google na kutengeneza kitambulisho cha kipekee cha kifaa. microG huondoa sehemu za utambulisho isipokuwa jina la akaunti yako ya Google kutoka kwenye data ya usajili.</string>
     <string name="checkin_last_registration">Usajili wa mwisho: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_accounts_title">Akaunti</string>
@@ -333,20 +328,6 @@ sanidi mayajaribu kuunganishwa na Google ili kuwezesha kupakua programu kwenye w
     <string name="pref_app_install_other_apps_note">Idhini inaruhusu usakinishaji wa programu zinazotolewa kutoka vyanzo vingine.</string>
     <string name="pref_app_install_permission_instruction">Ili kuhakikisha kuwa programu zako zilizosakinishwa zinafanya kazi ipasavyo, tafadhali idhinisha microG Companion kusakinisha programu zilizopakuliwa kutoka vyanzo vingine.</string>
     <string name="prefcat_app_install_list_title">Programu zinazotumia Kisakinishi cha Programu</string>
-    <string name="service_name_google_location_sharing">Ushiriki wa Mahali wa Google</string>
-    <string name="location_sharing_description">Dhibiti ushiriki wa Mahali wa wakati halisi kupitia programu na huduma za Google kutoka kwenye kifaa hiki</string>
-    <string name="location_sharing_learn_more">Jifunze zaidi kuhusu &quot;Ushiriki wa Mahali&quot;</string>
-    <string name="location_sharing_switch_text">Tumia Ushiriki wa Mahali</string>
-    <string name="location_sharing_turn_off_notify_hint">Ukizima Ushiriki wa Mahali kwa kifaa hiki, watu unaoshiriki nao hawatataarifiwa.</string>
-    <string name="location_sharing_off_previous_hint">Ni mahali pako la mwisho tuliloshiriki pekee patakayopatikana hadi utakapowasha tena.</string>
-    <string name="location_sharing_disabled">Hakuna ushiriki wa mahali ulio hai kwa akaunti hii</string>
-    <string name="location_sharing_turn_on_hint">Mara tu utakapozana kushiriki mahali pako kutoka kwenye programu au huduma ya Google, unaweza kudhibiti Ushiriki wa Mahali kutoka hapa.\n\nIli kuanza kushiriki mahali pako, nenda kwenye Google Maps au Family Link.</string>
-    <string name="location_sharing_turn_off_title">Zima Ushiriki wa Mahali</string>
-    <string name="location_sharing_turn_off_hint">Unaweza kuwa bado unashiriki mahali pako kutoka kwenye vifaa vingine vilivyosainiwa kwenye Akaunti ya Google hiyo hiyo au kutoka kwenye programu zisizo za Google. Hakikisha unakagua mipangilio yako ya ushiriki wa mahali popote inapoweza kutumika.\n\nWatu unaoshiriki nao wataendelea kuona mahali pako pa mwisho tuliloshiriki.</string>
-    <string name="location_sharing_turn_off_cancel">Wacha iwe wazi</string>
-    <string name="location_sharing_turn_off_confirm">Zima</string>
-    <string name="location_sharing_confirm_dialog_title">Wezesha Ushiriki wa Mahali</string>
-    <string name="location_sharing_confirm_dialog_text">Watu unaoshiriki nao mahali pako wanaweza kuona kila wakati:\n·Jina na picha yako\n·Mahali pako hivi karibuni, hata unapokuwa hautumii huduma ya Google\n·Nguvu ya betri ya kifaa chako, na ikiwa inachajiwa\n·Muda wako wa kuwasili na kuondoka, ikiwa wataongeza taarifa ya Ushiriki wa Mahali</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Dhibiti passkey</string>
     <string name="pref_passkey_manager_empty_title">Hakuna passkey zilizohifadhiwa</string>

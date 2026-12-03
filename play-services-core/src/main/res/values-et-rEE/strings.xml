@@ -96,9 +96,6 @@ Seadista parooliga, PIN-koodiga või mustriga ekraanilukk."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title">Rakendus <xliff:g example="F-Droid">%1$s</xliff:g> soovib kasutada teenust Play Games</string>
     <string name="games_info_content">Teenuse Play Games kasutamiseks on vaja installida rakendus Google Play Games. Rakendus võib jätkata tööd ilma teenuseta, kuid võib käituda ootamatult.</string>
-    <string name="pick_place_title">Vali koht</string>
-    <string name="place_picker_select_title">Vali see asukoht</string>
-    <string name="place_picker_nearby_places">Lähedalasuvad kohad</string>
     <string name="network_type_mobile">Mobiilvõrk</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Rändlus</string>
@@ -138,8 +135,6 @@ Seadista parooliga, PIN-koodiga või mustriga ekraanilukk."</string>
     <string name="pref_auth_strip_device_name_summary">Kui see on lubatud, ei sisalda autentimistaotlused seadme nime, mis võib lubada sisse logida volitamata seadmetel, kuid millel võivad olla ettenägematud tagajärjed.</string>
     <string name="pref_auth_two_step_verification_title">Võta vastu kaheastmelise kinnitamise viipasid</string>
     <string name="pref_auth_two_step_verification_summary">Kui see on lubatud, saab seade vastu võtta Google\'i kaheastmelise kinnitamise viipasid (nõuab pilvsõnumsidet).</string>
-    <string name="pref_auth_allow_find_devices_title">Luba reageerimine Google\'i seadmeotsingule</string>
-    <string name="pref_auth_allow_find_devices_summary">Kui see on lubatud, saab seade vastata Google\'i „Leia minu seade“ märguannetele (nõuab pilvsõnumsidet).</string>
     <string name="pref_checkin_enable_summary">Registreerib sinu seadme Google\'i teenustes ja loob unikaalse seadmetunnuse. microG eemaldab registreerimisandmetest muud tuvastavad tunnused peale sinu Google\'i konto nime.</string>
     <string name="pref_device_registration_android_id">Androidi ID</string>
     <string name="checkin_not_registered">Pole registreeritud</string>
@@ -435,20 +430,6 @@ Mõned rakendused ei saa pärast seda tegevust uuesti registreeruda. Enne uut re
     <string name="pref_app_install_other_apps_note">Autoriseerimine võimaldab installida rakendusi muudest allikatest.</string>
     <string name="pref_app_install_permission_instruction">Et tagada installitud rakenduste nõuside kohaselt toimimine, autoriseerige microG Companion rakenduste installimiseks, mis on alla laaditud muudest allikatest.</string>
     <string name="prefcat_app_install_list_title">Rakendused, mis kasutavad rakenduse installijat</string>
-    <string name="service_name_google_location_sharing">Google\'i asukoha jagamine</string>
-    <string name="location_sharing_description">Halda selle seadme abil oma asukoha jagamist reaalajas Google\'i rakendustes ja teenustes</string>
-    <string name="location_sharing_learn_more">Loe lähemalt jaotise &quot;Asukoha jagamine&quot; kohta</string>
-    <string name="location_sharing_switch_text">Kasuta asukoha jagimist</string>
-    <string name="location_sharing_turn_off_notify_hint">Kui lülitate selle seadme asukoha jagamise välja, ei teavitate teid sellest inimesi, kellega jagate.</string>
-    <string name="location_sharing_off_previous_hint">Kuni lülitate selle uuesti sisse, on saadaval ainult teie viimane jagatud asukoht.</string>
-    <string name="location_sharing_disabled">Selle kontoga ei ole aktiivseid asukoha jagamisi</string>
-    <string name="location_sharing_turn_on_hint">Kui hakkate oma asukoha jagama Google\'i rakenduse või teenuse kaudu, saate asukoha jagamist siit hallata.\n\nAsukoha jagamise alustamiseks minge Google Mapsi või Family Linki.</string>
-    <string name="location_sharing_turn_off_title">Lülita asukoha jagamine välja</string>
-    <string name="location_sharing_turn_off_hint">Võite asukohta jagada ikka veel teiste seadmete kaudu, mis on sisselogitud samasse Google\'i kontosse, või rakenduste kaudu, mis ei ole Google\'i rakendused. Kontrollige asukoha jagamise seadeid kõikides kohtades, kus see võib kehtida.\n\nInimesed, kellega jagate, näevad edaspidi teie viimast jagatud asukohta.</string>
-    <string name="location_sharing_turn_off_cancel">Jätka</string>
-    <string name="location_sharing_turn_off_confirm">Lülita välja</string>
-    <string name="location_sharing_confirm_dialog_title">Lülita asukoha jagamine sisse</string>
-    <string name="location_sharing_confirm_dialog_text">Inimesed, kellega jagate oma asukohta, näevad alati:\n·Teie nime ja fotot\n·Teie seadme viimast asukohta, isegi kui te ei kasuta Google\'i teenust\n·Teie seadme akulaadset ja seda, kas see laadib\n·Teie saabumis- ja lahkumisaega, kui nad lisavad asukoha jagamise teavituse</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Halli passvõtmeid</string>
     <string name="pref_passkey_manager_empty_title">Salvestatud passvõtmeid pole</string>

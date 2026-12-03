@@ -39,7 +39,6 @@
     <string name="perm_c2dm_receive_label">ascultă mesajele C2DM</string>
     <string name="perm_c2dm_send_label">trimite mesaje C2DM altor aplicaţii</string>
     <string name="prefcat_components">Componente</string>
-    <string name="prefcat_location_service">Servicii de localizare</string>
     <string name="prefcat_services">Servicii de fundal</string>
     <string name="pref_auth_trust_google_title">Ai încredere în Google pentru permisiunile aplicației</string>
     <string name="pref_auth_trust_google_summary">Când este dezactivată, utilizatorul este întrebat înainte ca cererea de autorizare a unei aplicații să fie trimisă la Google. Unele aplicații nu vor reuși să utilizeze contul Google, dacă această opțiune este dezactivată.</string>
@@ -66,7 +65,6 @@
     <string name="gcm_no_message_yet">Nu s-a primit niciun mesaj până acum</string>
     <string name="pref_about_title">Despre serviciile microG</string>
     <string name="signin_subtext_policy_privacy">politica de confidențialitate</string>
-    <string name="pick_place_title">Alege un loc</string>
     <string name="games_info_content">Pentru a utiliza Jocuri Play, este necesar să instalezi aplicația Jocuri Google Play. Aplicația poate continua fără Jocuri Play, dar este posibil să se comporte neașteptat.</string>
     <string name="pref_safetynet_test_no_result">Nici un rezultat</string>
     <string name="safetynet_intro">Google SafetyNet este un sistem de certificare a dispozitivului, care asigură că dispozitivul este securizat corespunzător și compatibil cu Android CTS. Unele aplicații folosesc SafetyNet din motive de securitate sau ca o condiție prealabilă pentru protecția împotriva manipulărilor.
@@ -88,7 +86,6 @@
     <string name="pref_safetynet_recent_advice">Sfat</string>
     <string name="push_notifications_summary_values_seconds">%s secunde</string>
     <string name="prefcat_configuration">Configurare</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="prefcat_google_services">Servicii Google</string>
     <string name="pref_safetynet_test_invalid_json">JSON nevalid</string>
     <string name="service_name_mcs">Mesaje în cloud</string>
@@ -104,7 +101,6 @@
     <string name="push_notifications_summary_automatic">PORNIT / Automat: %s</string>
     <string name="pref_device_registration_serial_title">Număr de serie</string>
     <string name="checkin_enable_switch">Înregistrare dispozitiv</string>
-    <string name="place_picker_nearby_places">Locuri din apropiere</string>
     <string name="pref_safetynet_test_cts_failed">CTS a eșuat</string>
     <string name="push_notifications_summary_manual">PORNIT / Manual: %s</string>
     <string name="profile_name_auto">Automat: %s</string>
@@ -112,7 +108,6 @@
     <string name="perm_provision_label">furnizarea de servicii microG</string>
     <string name="service_name_snet">Google SafetyNet</string>
     <string name="self_check_cat_system">Sistem</string>
-    <string name="pick_place_desc">Selectorul de locuri nu este încă disponibil.</string>
     <string name="prefcat_test">Testare</string>
     <string name="gcm_network_state_connected">Conectat <xliff:g example="2 hours ago">%1$s</xliff:g></string>
     <string name="gcm_registered">Înregistrat</string>
@@ -130,7 +125,6 @@
     <string name="pref_push_app_wake_for_delivery_title">Pornește aplicația la mesaj push</string>
     <string name="cond_gcm_bat_action">Ignoră optimizările</string>
     <string name="pref_about_summary">Informații despre versiune și biblioteci utilizate</string>
-    <string name="place_picker_select_title">Selectează această locație</string>
     <string name="perm_provision_description">Permite aplicației să configureze servicii microG fără interacțiunea utilizatorului</string>
     <string name="pref_safetynet_recent_recaptcha_summary">ReCaptcha: %s</string>
     <string name="gcm_enable_switch">Primește notificări push</string>
@@ -355,20 +349,6 @@
     <string name="games_delete_profile_fail">Nu s-a putut șterge profilul. Încearcă din nou mai târziu.</string>
     <string name="games_delete_game_data_confirm_dialog_title">Șterge datele pentru %1$s</string>
     <string name="games_delete_game_data_confirm_dialog_message">Ștergerea permanentă a datelor pentru %1$s va elimina scorurile, progresul (jocurile salvate) și setările de joc în jocurile Google Play.</string>
-    <string name="service_name_google_location_sharing">Partajarea locației Google</string>
-    <string name="location_sharing_description">Gestionează-ți partajarea locației în timp real în aplicațiile și serviciile Google de pe acest dispozitiv</string>
-    <string name="location_sharing_learn_more">Află mai multe despre partajarea locației</string>
-    <string name="location_sharing_switch_text">Utilizează partajarea locației</string>
-    <string name="location_sharing_turn_off_notify_hint">Dacă dezactivezi partajarea locației pentru acest dispozitiv, persoanele cărora le partajezi nu vor fi notificate.</string>
-    <string name="location_sharing_off_previous_hint">Doar ultima locație partajată va fi disponibilă până când o pornești.</string>
-    <string name="location_sharing_disabled">Fără partajări de locație activate pentru acest cont</string>
-    <string name="location_sharing_turn_on_hint">După ce începi să partajezi locația dintr -o aplicație sau un serviciu Google, poți gestiona partajarea locației de aici.\n\nPentru a începe să partajezi locația, accesează Google Maps sau Family Link.</string>
-    <string name="location_sharing_turn_off_title">Oprește partajarea locației</string>
-    <string name="location_sharing_turn_off_hint">Ai putea partaja în continuare locația de la alte dispozitive conectate în același cont Google sau din aplicații non-Google. Asigură-te că verifici setările de partajare a locației oriunde se pot aplica.\n\nPersoanele cărora le partajezi vor continua să vă vadă ultima locație partajată.</string>
-    <string name="location_sharing_turn_off_cancel">Păstrează pornit</string>
-    <string name="location_sharing_turn_off_confirm">Oprește</string>
-    <string name="location_sharing_confirm_dialog_title">Activează partajarea locației</string>
-    <string name="location_sharing_confirm_dialog_text">Persoanele cărora le partajezi locația pot vedea întotdeauna:\n· Numele și fotografia ta\n· Locația recentă a dispozitivului, chiar și atunci când nu utilizezi un serviciu Google\n· Nivelul bateriei dispozitivului și dacă se încarcă\n· Ora de sosire și plecare, dacă adaugă o notificare de partajare a locației</string>
     <string name="family_management_title">Familie</string>
     <string name="family_management_retry">Reîncearcă</string>
     <string name="family_management_load_error">Încărcarea conținutului a eșuat</string>
@@ -406,8 +386,6 @@
     <string name="prefcat_device_attestation_apps_title">Aplicații ce utilizează Atestarea dispozitivului</string>
     <string name="pref_device_attestation_app_allow_requests_title">Permite solicitările</string>
     <string name="pref_device_attestation_app_allow_requests_summary">Permite aplicației să solicite atestarea dispozitivului</string>
-    <string name="pref_auth_allow_find_devices_title">Permite răspunsul la Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Când este activat, dispozitivul poate răspunde la notificările Găsește-mi dispozitivul de la Google (este necesară mesageria în cloud).</string>
     <string name="credentials_service_sign_in_with_google_label">Conectează-te cu Google</string>
     <string name="credentials_service_remote_custom_subtitle">Cheie de securitate, smartphone sau tabletă</string>
     <string name="pref_passkey_manager_title">Gestionează cheile de acces</string>

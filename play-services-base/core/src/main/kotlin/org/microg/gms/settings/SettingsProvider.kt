@@ -14,7 +14,6 @@ import android.content.SharedPreferences
 import android.database.Cursor
 import android.database.MatrixCursor
 import android.net.Uri
-import android.os.Build.VERSION.SDK_INT
 import android.preference.PreferenceManager
 import org.microg.gms.common.PackageUtils.warnIfNotMainProcess
 import org.microg.gms.settings.SettingsContract.Auth
@@ -23,7 +22,6 @@ import org.microg.gms.settings.SettingsContract.DroidGuard
 import org.microg.gms.settings.SettingsContract.Exposure
 import org.microg.gms.settings.SettingsContract.GameProfile
 import org.microg.gms.settings.SettingsContract.Gcm
-import org.microg.gms.settings.SettingsContract.Location
 import org.microg.gms.settings.SettingsContract.Profile
 import org.microg.gms.settings.SettingsContract.SafetyNet
 import org.microg.gms.settings.SettingsContract.Vending
@@ -89,9 +87,6 @@ class SettingsProvider : ContentProvider() {
     private val checkInPrefs by lazy {
         context!!.getSharedPreferences(CheckIn.PREFERENCES_NAME, MODE_PRIVATE)
     }
-    private val unifiedNlpPreferences by lazy {
-        context!!.getSharedPreferences("unified_nlp", MODE_PRIVATE)
-    }
     private val packagedDefaultPreferences: List<SharedPreferences?> by lazy {
         gatherDefaultPreferences()
     }
@@ -117,7 +112,6 @@ class SettingsProvider : ContentProvider() {
         SafetyNet.ID -> querySafetyNet(projection ?: SafetyNet.PROJECTION)
         DroidGuard.ID -> queryDroidGuard(projection ?: DroidGuard.PROJECTION)
         Profile.ID -> queryProfile(projection ?: Profile.PROJECTION)
-        Location.ID -> queryLocation(projection ?: Location.PROJECTION)
         Vending.ID -> queryVending(projection ?: Vending.PROJECTION)
         WorkProfile.ID -> queryWorkProfile(projection ?: WorkProfile.PROJECTION)
         GameProfile.ID -> queryGameProfile(projection ?: GameProfile.PROJECTION)
@@ -140,7 +134,6 @@ class SettingsProvider : ContentProvider() {
             SafetyNet.ID -> updateSafetyNet(values)
             DroidGuard.ID -> updateDroidGuard(values)
             Profile.ID -> updateProfile(values)
-            Location.ID -> updateLocation(values)
             Vending.ID -> updateVending(values)
             WorkProfile.ID -> updateWorkProfile(values)
             GameProfile.ID -> updateGameProfile(values)
@@ -259,7 +252,6 @@ class SettingsProvider : ContentProvider() {
             Auth.INCLUDE_ANDROID_ID -> getSettingsBoolean(key, true)
             Auth.STRIP_DEVICE_NAME -> getSettingsBoolean(key, false)
             Auth.TWO_STEP_VERIFICATION -> getSettingsBoolean(key, false)
-            Auth.FIND_DEVICES -> getSettingsBoolean(key, false)
             else -> throw IllegalArgumentException("Unknown key: $key")
         }
     }
@@ -274,7 +266,6 @@ class SettingsProvider : ContentProvider() {
                 Auth.INCLUDE_ANDROID_ID -> editor.putBoolean(key, value as Boolean)
                 Auth.STRIP_DEVICE_NAME -> editor.putBoolean(key, value as Boolean)
                 Auth.TWO_STEP_VERIFICATION -> editor.putBoolean(key, value as Boolean)
-                Auth.FIND_DEVICES -> editor.putBoolean(key, value as Boolean)
                 else -> throw IllegalArgumentException("Unknown key: $key")
             }
         }
@@ -362,50 +353,6 @@ class SettingsProvider : ContentProvider() {
             when (key) {
                 Profile.PROFILE -> editor.putString(key, value as String?)
                 Profile.SERIAL -> editor.putString(key, value as String?)
-                else -> throw IllegalArgumentException("Unknown key: $key")
-            }
-        }
-        editor.apply()
-    }
-
-    private fun queryLocation(p: Array<out String>): Cursor = MatrixCursor(p).addRow(p) { key ->
-        when (key) {
-            Location.WIFI_ICHNAEA -> getSettingsBoolean(key, hasUnifiedNlpLocationBackend("org.microg.nlp.backend.ichnaea"))
-            Location.WIFI_MOVING -> getSettingsBoolean(key, hasUnifiedNlpLocationBackend("de.sorunome.unifiednlp.trains"))
-            Location.WIFI_LEARNING -> getSettingsBoolean(key, false)
-            Location.WIFI_CACHING -> getSettingsBoolean(key, getSettingsBoolean(Location.WIFI_LEARNING, false) == 1)
-            Location.CELL_ICHNAEA -> getSettingsBoolean(key, hasUnifiedNlpLocationBackend("org.microg.nlp.backend.ichnaea"))
-            Location.CELL_LEARNING -> getSettingsBoolean(key, true)
-            Location.CELL_CACHING -> getSettingsBoolean(key, getSettingsBoolean(Location.CELL_LEARNING, true) == 1)
-            Location.GEOCODER_NOMINATIM -> getSettingsBoolean(key, hasUnifiedNlpGeocoderBackend("org.microg.nlp.backend.nominatim") )
-            Location.ICHNAEA_ENDPOINT -> getSettingsString(key, null)
-            Location.ONLINE_SOURCE -> getSettingsString(key, null)
-            Location.ICHNAEA_CONTRIBUTE -> getSettingsBoolean(key, false)
-            Location.MAPS_TIMELINE -> getSettingsBoolean(key, false)
-            Location.MAPS_TIMELINE_UPLOAD -> getSettingsBoolean(key, false)
-            else -> throw IllegalArgumentException("Unknown key: $key")
-        }
-    }
-    private fun hasUnifiedNlpPrefixInStringSet(key: String, vararg prefixes: String) = getUnifiedNlpSettingsStringSetCompat(key, emptySet()).any { entry -> prefixes.any { prefix -> entry.startsWith(prefix)}}
-    private fun hasUnifiedNlpLocationBackend(vararg packageNames: String) = hasUnifiedNlpPrefixInStringSet("location_backends", *packageNames.map { "$it/" }.toTypedArray())
-    private fun hasUnifiedNlpGeocoderBackend(vararg packageNames: String) = hasUnifiedNlpPrefixInStringSet("geocoder_backends", *packageNames.map { "$it/" }.toTypedArray())
-
-    private fun updateLocation(values: ContentValues) {
-        if (values.size() == 0) return
-        val editor = preferences.edit()
-        values.valueSet().forEach { (key, value) ->
-            when (key) {
-                Location.WIFI_ICHNAEA -> editor.putBoolean(key, value as Boolean)
-                Location.WIFI_MOVING -> editor.putBoolean(key, value as Boolean)
-                Location.WIFI_LEARNING -> editor.putBoolean(key, value as Boolean)
-                Location.CELL_ICHNAEA -> editor.putBoolean(key, value as Boolean)
-                Location.CELL_LEARNING -> editor.putBoolean(key, value as Boolean)
-                Location.GEOCODER_NOMINATIM -> editor.putBoolean(key, value as Boolean)
-                Location.ICHNAEA_ENDPOINT -> (value as String).let { if (it.isBlank()) editor.remove(key) else editor.putString(key, it) }
-                Location.ONLINE_SOURCE -> (value as? String?).let { if (it.isNullOrBlank()) editor.remove(key) else editor.putString(key, it) }
-                Location.ICHNAEA_CONTRIBUTE -> editor.putBoolean(key, value as Boolean)
-                Location.MAPS_TIMELINE -> editor.putBoolean(key, value as Boolean)
-                Location.MAPS_TIMELINE_UPLOAD -> editor.putBoolean(key, value as Boolean)
                 else -> throw IllegalArgumentException("Unknown key: $key")
             }
         }
@@ -520,27 +467,6 @@ class SettingsProvider : ContentProvider() {
     private fun getSettingsString(key: String, def: String? = null): String? = (listOf(preferences) + packagedDefaultPreferences + metaDataPreferences).getString(key, def)
     private fun getSettingsInt(key: String, def: Int): Int = (listOf(preferences) + packagedDefaultPreferences + metaDataPreferences).getInt(key, def)
     private fun getSettingsLong(key: String, def: Long): Long = (listOf(preferences) + packagedDefaultPreferences + metaDataPreferences).getLong(key, def)
-    private fun getUnifiedNlpSettingsStringSetCompat(key: String, def: Set<String>): Set<String> = (listOf(unifiedNlpPreferences, preferences) + packagedDefaultPreferences).getStringSetCompat(key, def)
-
-    private fun SharedPreferences.getStringSetCompat(key: String, def: Set<String>): Set<String> {
-        if (SDK_INT >= 11) {
-            try {
-                val res = getStringSet(key, null)
-                if (res != null) return res.filter { it.isNotEmpty() }.toSet()
-            } catch (ignored: Exception) {
-                // Ignore
-            }
-        }
-        try {
-            val str = getString(key, null)
-            if (str != null) return str.split("\\|".toRegex()).filter { it.isNotEmpty() }.toSet()
-        } catch (ignored: Exception) {
-            // Ignore
-        }
-        return def
-    }
-
-    private fun List<SharedPreferences?>.getStringSetCompat(key: String, def: Set<String>): Set<String> = foldRight(def) { preferences, defValue -> preferences?.getStringSetCompat(key, defValue) ?: defValue }
     private fun List<SharedPreferences?>.getString(key: String, def: String?): String? = foldRight(def) { preferences, defValue -> preferences?.getString(key, defValue) ?: defValue }
     private fun List<SharedPreferences?>.getInt(key: String, def: Int): Int = foldRight(def) { preferences, defValue -> preferences?.getInt(key, defValue) ?: defValue }
     private fun List<SharedPreferences?>.getLong(key: String, def: Long): Long = foldRight(def) { preferences, defValue -> preferences?.getLong(key, defValue) ?: defValue }

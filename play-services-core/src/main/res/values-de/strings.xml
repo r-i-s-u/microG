@@ -48,11 +48,6 @@ Dies kann etwas dauern."</string>
     <string name="games_title">Google-Play-Spiele</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> möchte Play Games benutzen</string>
     <string name="games_info_content">Um Play Games zu nutzen, ist die Installation der Google-Play-Games-App erforderlich. Diese App funktioniert eventuell auch ohne Play Games, verhält sich dabei unter Umständen aber ungewöhnlich.</string>
-    <string name="pick_place_title">Ort auswählen</string>
-    <string name="pick_place_desc">Ortsauswahl ist noch nicht verfügbar.</string>
-    <string name="place_picker_select_title">Diesen Ort auswählen</string>
-    <string name="place_picker_nearby_places">Orte in der Nähe</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG: Berechtigung für "<xliff:g example="Auf alle Netzwerke zugreifen">%1$s</xliff:g>" fehlt</string>
     <string name="network_type_mobile">Mobiles Internet</string>
     <string name="network_type_wifi">WLAN</string>
@@ -82,7 +77,6 @@ Dies kann etwas dauern."</string>
     <string name="prefcat_components">Komponenten</string>
     <string name="prefcat_configuration">Konfiguration</string>
     <string name="prefcat_google_services">Google-Dienste</string>
-    <string name="prefcat_location_service">Standortdienst</string>
     <string name="prefcat_services">Dienste</string>
     <string name="prefcat_test">Test</string>
     <string name="cond_gcm_bat_title">Batterieoptimierung aktiv</string>
@@ -383,27 +377,11 @@ Dies kann etwas dauern."</string>
     <string name="pref_app_install_switch_title">App-Installation zulassen</string>
     <string name="pref_app_install_other_apps_note">Die Autorisierung ermöglicht die Installation von Apps aus anderen Quellen.</string>
     <string name="pref_app_install_permission_instruction">Um sicherzustellen, dass deine installierten Apps ordnungsgemäß funktionieren, autorisiere bitte microG Companion, Apps zu installieren, die aus anderen Quellen heruntergeladen wurden.</string>
-    <string name="location_sharing_turn_off_cancel">Eingeschaltet lassen</string>
-    <string name="location_sharing_turn_off_confirm">Ausschalten</string>
     <string name="prefcat_app_install_list_title">Apps, die das App-Installationsprogramm verwenden</string>
-    <string name="service_name_google_location_sharing">Google-Standortfreigabe</string>
-    <string name="location_sharing_description">Verwalte die Echtzeit-Standortfreigabe für Google-Apps und -Dienste von diesem Gerät aus</string>
-    <string name="location_sharing_learn_more">Mehr über die Standortfreigabe erfahren</string>
-    <string name="location_sharing_switch_text">Standortfreigabe verwenden</string>
-    <string name="location_sharing_turn_off_notify_hint">Wenn du die Standortfreigabe für dieses Gerät deaktivierst, werden die Personen, mit denen du deinen Standort teilst, nicht benachrichtigt.</string>
-    <string name="location_sharing_off_previous_hint">Nur dein zuletzt geteilter Standort ist verfügbar, bis du die Funktion wieder aktivierst.</string>
-    <string name="location_sharing_disabled">Keine aktiven Standortfreigaben für dieses Konto</string>
-    <string name="location_sharing_turn_on_hint">Sobald du beginnst, deinen Standort über eine Google-App oder einen Google-Dienst zu teilen, kannst du die Standortfreigabe von hier aus verwalten.\n\nUm mit der Standortfreigabe zu beginnen, rufe Google Maps oder Family Link auf.</string>
-    <string name="location_sharing_turn_off_title">Standortfreigabe ausschalten</string>
-    <string name="location_sharing_turn_off_hint">Du könntest deinen Standort immer noch von anderen Geräten aus teilen, die mit demselben Google-Konto angemeldet sind, oder von Nicht-Google-Apps. Überprüfe deine Einstellungen für die Standortfreigabe überall dort, wo dies zutreffen könnte.\n\nPersonen, mit denen du deinen Standort teilst, sehen weiterhin deinen zuletzt geteilten Standort.</string>
-    <string name="location_sharing_confirm_dialog_title">Standortfreigabe aktivieren</string>
-    <string name="location_sharing_confirm_dialog_text">Personen, denen du deinen Standort mitteilst, können jederzeit Folgendes sehen:\n·Deinen Namen und dein Foto\n·Den aktuellen Standort deines Geräts, auch wenn du keinen Google-Dienst nutzt\n·Den Akkustand deines Geräts und ob es gerade aufgeladen wird\n·Deine Ankunfts- und Abfahrtszeit, wenn sie eine Standortfreigabe-Benachrichtigung hinzufügen</string>
     <string name="service_name_device_attestation">Geräteattestierung</string>
     <string name="prefcat_device_attestation_apps_title">Apps, die Geräteattestierung verwenden</string>
     <string name="pref_device_attestation_app_allow_requests_title">Anfragen zulassen</string>
     <string name="pref_device_attestation_app_allow_requests_summary">Zulassen, dass die App eine Geräteattestierung anfordert</string>
-    <string name="pref_auth_allow_find_devices_title">Reaktion auf Google Device Finder zulassen</string>
-    <string name="pref_auth_allow_find_devices_summary">Wenn aktiviert, kann das Gerät auf Mein-Gerät-finden-Benachrichtigungen von Google reagieren (Cloud Messaging ist erforderlich).</string>
     <string name="credentials_service_sign_in_with_google_label">Über Google anmelden</string>
     <string name="credentials_service_remote_custom_subtitle">Sicherheitsschlüssel, Smartphone oder Tablet</string>
     <string name="pref_passkey_manager_credential_id_format_internal">Kennung: %1$s</string>

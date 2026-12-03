@@ -2,11 +2,8 @@
 <resources>
     <string name="permission_service_all_label">Všechny služby Google</string>
     <string name="permission_service_android_label">Služby Android</string>
-    <string name="permission_service_adwords_label">AdWords</string>
     <string name="permission_service_ah_label">Google App Engine</string>
     <string name="permission_service_ah_description">Povolí aplikaci přístup ke službe Google App Engine skrze jakýkoli připojený účet Google.</string>
-    <string name="permission_service_adsense_description">Povolí aplikaci přístup ke službě AdSense skrze jakýkoli připojený účet Google.</string>
-    <string name="permission_service_adwords_description">Povolí aplikaci přístup ke službě AdWords skrze jakýkoli připojený účet Google.</string>
     <string name="permission_service_cl_description">Povolí aplikaci přístup ke Kalendáři Google skrze jakýkoli připojený účet Google.</string>
     <string name="permission_service_cp_label">Kontakty</string>
     <string name="permission_service_cp_description">Povolí aplikaci přístup ke kontaktům skrze jakýkoli připojený účet Google.</string>
@@ -28,7 +25,6 @@
     <string name="permission_service_android_description">Povolí aplikaci přístup ke službám systému Android skrze jakýkoli připojený účet Google.</string>
     <string name="permission_service_blogger_label">Blogger</string>
     <string name="permission_service_blogger_description">Povolí aplikaci přístup ke službě Blogger skrze jakýkoli připojený účet Google.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
     <string name="permission_service_cl_label">Kalendář Google</string>
     <string name="permission_service_health_description">Povolí aplikaci přístup ke službě Google Health skrze jakýkoli připojený účet Google.</string>
     <string name="permission_service_ig_description">Povolí aplikaci přístup ke službě iGoogle skrze jakýkoli připojený účet Google.</string>
@@ -65,9 +61,6 @@
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">Správa nastavení vašeho účtu kupujícího na Ad Exchange</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">Zobrazení vašich dat na Ad Exchange</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Zobrazení a správa vašich dat na Ad Exchange</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Zobrazení a správa vašich hostitelských dat AdSense a připojených účtů</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Zobrazení vašich dat AdSense</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Zobrazení a správa vašich dat AdSense</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">Zobrazení a správa vašich dat Google Analytics</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Přístup ke službě Google Play Console</string>
     <string name="permission_scope_www.googleapis.com_auth_appengine.admin">Administrátorská oprávnění služby App Engine.</string>
@@ -122,9 +115,6 @@
     <string name="permission_scope_www.googleapis.com_auth_gmail.readonly">Číst všechny zdroje a jejich metadata – žádné operace zápisu.</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">Správa vaší polohy na úrovni města a historie polohy</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">Správa vaší polohy na úrovni města</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Správa a zobrazení vašich dat ve službě Google Maps Platform</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Zobrazení vašich dat ve službě Google Maps Platform</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Zobrazení a správa vašich Map Google pro mobilní zážitek</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">Správa vaší aktivity ve službě Orkut</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">Zobrazení vašich dat ve službě Orkut</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">Znát vaše jméno, základní informace a seznam lidí, se kterými jste se spojili na Google+</string>

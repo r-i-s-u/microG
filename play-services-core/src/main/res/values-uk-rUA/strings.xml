@@ -96,9 +96,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> хоче використовувати Play Games</string>
     <string name="games_info_content">Щоб використовувати Play Games, потрібно встановити застосунок Google Play Games. Застосунок може продовжити роботу без Play Games, але можлива його непередбачувана поведінка.</string>
-    <string name="pick_place_title">Виберіть місце</string>
-    <string name="place_picker_select_title">Вибрати це місце</string>
-    <string name="place_picker_nearby_places">Місця поблизу</string>
     <string name="network_type_mobile">Мобільна мережа</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Роумінг</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">Якщо цю функцію ввімкнено, запити на автентифікацію не міститимуть назву пристрою, що може дозволити неавторизованим пристроям входити в систему, але може мати непередбачені наслідки.</string>
     <string name="pref_auth_two_step_verification_title">Отримувати запити двоетапної перевірки</string>
     <string name="pref_auth_two_step_verification_summary">Якщо ввімкнено, пристрій може отримувати запити двоетапної перевірки від Google (потрібен Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Дозволити відповідати на запити Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Якщо ввімкнено, пристрій може реагувати на сповіщення \"Знайти мій пристрій\" від Google (потрібен Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Реєструє ваш пристрій у сервісах Google та створює унікальний ідентифікатор пристрою. microG видаляє з реєстраційних даних ідентифікаційні фрагменти, окрім імені вашого облікового запису Google.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Не зареєстровано</string>
@@ -436,20 +431,6 @@
     <string name="pref_app_install_other_apps_note">Авторизація дозволяє встановлення застосунків з інших джерел.</string>
     <string name="pref_app_install_permission_instruction">Щоб забезпечити правильну роботу встановлених застосунків, будь ласка, авторизуйте microG Companion для встановлення застосунків, завантажених з інших джерел.</string>
     <string name="prefcat_app_install_list_title">Застосунки, що використовують встановлювач застосунків</string>
-    <string name="service_name_google_location_sharing">Геолокація Google</string>
-    <string name="location_sharing_description">Керуйте спільним доступом до вашого місцезнаходження в реальному часі в застосунках і службах Google з цього пристрою</string>
-    <string name="location_sharing_learn_more">Дізнатися більше про «Спільний доступ до місцезнаходження»</string>
-    <string name="location_sharing_switch_text">Використовувати спільний доступ до місцезнаходження</string>
-    <string name="location_sharing_turn_off_notify_hint">Якщо ви вимкнете спільний доступ до місцезнаходження для цього пристрою, люди, з якими ви ним ділитеся, не отримають сповіщення.</string>
-    <string name="location_sharing_off_previous_hint">Доступним залишиться лише ваше останнє надане місцезнаходження, доки ви знову не ввімкнете цю функцію.</string>
-    <string name="location_sharing_disabled">Немає активного спільного доступу до місцезнаходження для цього облікового запису</string>
-    <string name="location_sharing_turn_on_hint">Щойно ви почнете ділитися своїм місцезнаходженням через застосунок або службу Google, ви зможете керувати спільним доступом до місцезнаходження звідси.\n\nЩоб почати ділитися своїм місцезнаходженням, перейдіть у Google Карти або Family Link.</string>
-    <string name="location_sharing_turn_off_title">Вимкнути спільний доступ до місцезнаходження</string>
-    <string name="location_sharing_turn_off_hint">Ви можете й далі ділитися своїм місцезнаходженням з інших пристроїв, підключених до того самого облікового запису Google, або через застосунки, не пов’язані з Google. Обов’язково перевірте налаштування спільного доступу до місцезнаходження всюди, де це може стосуватися.\n\nЛюди, з якими ви ділитеся, продовжуватимуть бачити ваше останнє надане місцезнаходження.</string>
-    <string name="location_sharing_turn_off_cancel">Залишити ввімкненим</string>
-    <string name="location_sharing_turn_off_confirm">Вимкнути</string>
-    <string name="location_sharing_confirm_dialog_title">Увімкнути спільний доступ до місцезнаходження</string>
-    <string name="location_sharing_confirm_dialog_text">Люди, з якими ви ділитеся своїм місцезнаходженням, завжди можуть бачити:\n·Ваше ім’я та фото\n·Останнє місцезнаходження вашого пристрою, навіть коли ви не використовуєте службу Google\n·Рівень заряду батареї вашого пристрою та чи він заряджається\n·Час вашого прибуття та відправлення, якщо вони додадуть сповіщення про спільний доступ до місцезнаходження</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Керування ключами доступу</string>
     <string name="pref_passkey_manager_empty_title">Немає збережених ключів доступу</string>

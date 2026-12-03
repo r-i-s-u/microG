@@ -46,11 +46,6 @@ Spróbuj ponownie później."</string>
     <string name="games_title">Gry Google Play</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> chce wykorzystać Gry Google Play</string>
     <string name="games_info_content">Aby korzystać z gier Google Play wymagana jest instalacja aplikacji Gry Google Play . Aplikacja może dalej działać bez Gry Google Play, ale możliwe, że nie będzie działać prawidłowo.</string>
-    <string name="pick_place_title">Wybierz miejsce</string>
-    <string name="pick_place_desc">Opcja wyboru miejsca nie jest jeszcze dostępna.</string>
-    <string name="place_picker_select_title">Wybierz tę lokalizację</string>
-    <string name="place_picker_nearby_places">Pobliskie miejsca</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">usługi microG: Brakuje pozwolenia na <xliff:g example="have full network acccess">%1$s</xliff:g></string>
     <string name="network_type_mobile">Sieć komórkowa</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -80,7 +75,6 @@ Spróbuj ponownie później."</string>
     <string name="prefcat_components">Komponenty</string>
     <string name="prefcat_configuration">Konfiguracja</string>
     <string name="prefcat_google_services">Usługi Google</string>
-    <string name="prefcat_location_service">Usługa lokalizacji</string>
     <string name="prefcat_services">Usługi w tle</string>
     <string name="prefcat_test">Test</string>
     <string name="cond_gcm_bat_title">Optymalizacja baterii włączona</string>
@@ -355,20 +349,6 @@ Spróbuj ponownie później."</string>
     <string name="games_popup_signin_welcome">Witaj, %1$s</string>
     <string name="pref_auth_two_step_verification_title">Otrzymuj monity weryfikacji dwuetapowej</string>
     <string name="pref_auth_two_step_verification_summary">Gdy włączone, urządzenie może odbierać monity weryfikacji dwuetapowej od Google (wymagana usługa Cloud Messaging).</string>
-    <string name="service_name_google_location_sharing">Udostępnianie lokalizacji w Google</string>
-    <string name="location_sharing_description">Zarządzaj udostępnianiem swojej lokalizacji w czasie rzeczywistym w aplikacjach i usługach Google z tego urządzenia</string>
-    <string name="location_sharing_learn_more">Dowiedz się więcej o udostępnianiu lokalizacji</string>
-    <string name="location_sharing_switch_text">Używaj funkcji udostępniania lokalizacji</string>
-    <string name="location_sharing_turn_off_notify_hint">Jeśli wyłączysz udostępnianie lokalizacji dla tego urządzenia, osoby, którym udostępniasz lokalizację, nie będą powiadamiane.</string>
-    <string name="location_sharing_off_previous_hint">Dopóki nie włączysz tej funkcji ponownie, dostępna będzie tylko ostatnia udostępniona lokalizacja.</string>
-    <string name="location_sharing_disabled">Brak aktywnych udostępnień lokalizacji dla tego konta</string>
-    <string name="location_sharing_turn_on_hint">Po rozpoczęciu udostępniania lokalizacji za pomocą aplikacji lub usługi Google możesz zarządzać udostępnianiem lokalizacji w tym miejscu.\n\nAby rozpocząć udostępnianie lokalizacji, przejdź do Map Google lub Family Link.</string>
-    <string name="location_sharing_turn_off_title">Wyłącz udostępnianie lokalizacji</string>
-    <string name="location_sharing_turn_off_hint">Możesz nadal udostępniać swoją lokalizację z innych urządzeń zalogowanych na to samo konto Google lub z aplikacji innych niż Google. Sprawdź ustawienia udostępniania lokalizacji wszędzie tam, gdzie może to mieć zastosowanie.\n\nOsoby, którym udostępniasz swoją lokalizację, będą nadal widzieć ostatnią udostępnioną lokalizację.</string>
-    <string name="location_sharing_turn_off_cancel">Pozostaw</string>
-    <string name="location_sharing_turn_off_confirm">Wyłącz</string>
-    <string name="location_sharing_confirm_dialog_title">Włącz udostępnianie lokalizacji</string>
-    <string name="location_sharing_confirm_dialog_text">Osoby, którym udostępniasz swoją lokalizację, zawsze mogą zobaczyć:\n·Twoje imię i nazwisko oraz zdjęcie\n·Ostatnią lokalizację twojego urządzenia, nawet jeśli nie korzystasz z usług Google\n·Poziom naładowania baterii twojego urządzenia oraz informację, czy jest ono ładowane\n·Godzinę przybycia i wyjazdu, jeśli dodadzą powiadomienie o udostępnianiu lokalizacji</string>
     <string name="family_management_title">Rodzina</string>
     <string name="family_management_retry">Ponów</string>
     <string name="family_management_load_error">Nie udało się załadować treści</string>
@@ -406,8 +386,6 @@ Spróbuj ponownie później."</string>
     <string name="prefcat_device_attestation_apps_title">Aplikacje korzystające z funkcji poświadczenie urządzenia</string>
     <string name="pref_device_attestation_app_allow_requests_title">Zezwól na żądania</string>
     <string name="pref_device_attestation_app_allow_requests_summary">Zezwól aplikacji na żądanie poświadczenia urządzenia</string>
-    <string name="pref_auth_allow_find_devices_title">Odpowiadaj usłudze Google Znajdź Urządzenie</string>
-    <string name="pref_auth_allow_find_devices_summary">Gdy włączone, urządzenie może odpowiadać powiadomieniom z usługi Google Znajdź Urządzenie (Wymagane Cloud Messaging).</string>
     <string name="credentials_service_sign_in_with_google_label">Zaloguj się z Google</string>
     <string name="credentials_service_remote_custom_subtitle">Klucz dostępu, smartfon lub tablet</string>
     <string name="pref_passkey_manager_title">Zarządzaj kluczami dostępu</string>

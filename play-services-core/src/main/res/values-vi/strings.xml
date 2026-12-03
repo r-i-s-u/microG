@@ -115,12 +115,7 @@
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> muốn sử dụng Play Games</string>
     <string name="service_name_vending">Dịch vụ của Cửa hàng Play</string>
     <string name="games_title">Google Play Games</string>
-    <string name="pick_place_title">Chọn địa điểm</string>
-    <string name="pick_place_desc">Trình chọn địa điểm hiện chưa có sẵn.</string>
-    <string name="place_picker_select_title">Chọn địa điểm này</string>
-    <string name="place_picker_nearby_places">Địa điểm gần đây</string>
     <string name="lacking_permission_toast">Dịch vụ microG: Chưa được cấp quyền để <xliff:g example="have full network acccess">%1$s</xliff:g></string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="network_type_roaming">Chuyển vùng quốc tế</string>
     <string name="network_type_other">Các mạng khác</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -182,7 +177,6 @@
     <string name="self_check_resolution_correct_sig">Hoặc là <xliff:g example="F-Droid">%1$s</xliff:g> đã cài đặt không tương thích hoặc tính năng giả mạo chữ ký không hoạt động đối với nó. Vui lòng kiểm tra tài liệu về các ứng dụng và ROM nào tương thích.</string>
     <string name="prefcat_configuration">Cấu hình</string>
     <string name="prefcat_google_services">Dịch vụ của Google</string>
-    <string name="prefcat_location_service">Dịch vụ định vị</string>
     <string name="prefcat_services">Dịch vụ</string>
     <string name="prefcat_push_networks_title">Mạng sử dụng cho thông báo đẩy</string>
     <string name="pref_droidguard_operation_mode">Chế độ hoạt động</string>
@@ -367,22 +361,6 @@
     <string name="pref_app_install_other_apps_note">Quyền cấp phép này cho phép cài đặt ứng dụng từ nguồn khác.</string>
     <string name="pref_app_install_permission_instruction">Để đảm bảo ứng dụng hoạt động đúng, hãy cấp quyền cho Trợ lý microG cài đặt ứng dụng từ các nguồn khác.</string>
     <string name="prefcat_app_install_list_title">Ứng dụng sử dụng Trình cài đặt ứng dụng</string>
-    <string name="service_name_google_location_sharing">Google Chia sẻ vị trí</string>
-    <string name="location_sharing_description">Quản lý việc chia sẻ vị trí theo thời gian thực trên các ứng dụng và dịch vụ Google từ thiết bị này</string>
-    <string name="location_sharing_learn_more">Tìm hiểu thêm về Chia sẻ vị trí</string>
-    <string name="location_sharing_switch_text">Dùng chia sẻ vị trí</string>
-    <string name="location_sharing_turn_off_notify_hint">Nếu bạn tắt Chia sẻ vị trí trên thiết bị này, những người bạn đang chia sẻ sẽ không được thông báo.</string>
-    <string name="location_sharing_off_previous_hint">Chỉ vị trí được chia sẻ gần nhất của bạn sẽ khả dụng cho đến khi bạn bật lại.</string>
-    <string name="location_sharing_disabled">Không có chia sẻ vị trí nào đang hoạt động cho tài khoản này</string>
-    <string name="location_sharing_turn_on_hint">Khi bạn bắt đầu chia sẻ vị trí từ một ứng dụng hoặc dịch vụ Google, bạn có thể quản lý Chia sẻ vị trí tại đây.\n\nĐể bắt đầu chia sẻ vị trí, hãy vào Google Maps hoặc Family Link.</string>
-    <string name="location_sharing_turn_off_title">Tắt chia sẻ vị trí</string>
-    <string name="location_sharing_turn_off_hint">Bạn vẫn có thể đang chia sẻ vị trí từ các thiết bị khác đăng nhập cùng Tài khoản Google hoặc từ các ứng dụng không thuộc Google. Hãy kiểm tra cài đặt chia sẻ vị trí ở bất kỳ nơi nào có thể áp dụng.\n\nNhững người bạn chia sẻ sẽ tiếp tục thấy vị trí được chia sẻ gần nhất của bạn.</string>
-    <string name="location_sharing_turn_off_cancel">Tiếp tục bật</string>
-    <string name="location_sharing_turn_off_confirm">Tắt</string>
-    <string name="location_sharing_confirm_dialog_title">Bật chia sẻ vị trí</string>
-    <string name="location_sharing_confirm_dialog_text">Những người bạn chia sẻ vị trí có thể luôn thấy:\n·Tên và ảnh của bạn\n·Vị trí gần đây của thiết bị, ngay cả khi bạn không dùng dịch vụ Google\n·Mức pin của thiết bị và trạng thái sạc\n·Thời gian bạn đến và rời đi, nếu họ bật thông báo Chia sẻ vị trí</string>
-    <string name="pref_auth_allow_find_devices_title">Cho phép phản hồi Tìm thiết bị của Google</string>
-    <string name="pref_auth_allow_find_devices_summary">Khi được bật, thiết bị có thể phản hồi các thông báo Tìm thiết bị từ Google (yêu cầu Cloud Messaging).</string>
     <string name="credentials_service_sign_in_with_google_label">Đăng nhập bằng Google</string>
     <string name="credentials_service_remote_custom_subtitle">Khóa bảo mật, điện thoại thông minh hoặc máy tính bảng</string>
 </resources>

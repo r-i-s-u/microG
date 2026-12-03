@@ -31,8 +31,7 @@ import org.microg.gms.common.PublicApi;
 
 /**
  * Utility class for verifying that the Google Play services APK is available and up-to-date on
- * this device. The same checks are performed if one uses {@link AdvertisingIdClient} or
- * {@link GoogleAuthUtil} to connect to the service.
+ * this device before an app can connect to the service.
  * <p/>
  * TODO: methods :)
  */

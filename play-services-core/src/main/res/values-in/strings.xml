@@ -75,11 +75,6 @@
     <string name="games_title">Google Play Game</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> ingin menggunakan Play Games</string>
     <string name="games_info_content">Untuk menggunakan Play Games, Anda perlu menginstal aplikasi Google Play Games. Aplikasi tersebut mungkin tetap dapat digunakan tanpa Play Games, tetapi ada kemungkinan aplikasi tersebut akan berperilaku tidak terduga.</string>
-    <string name="pick_place_title">Pilih tempat</string>
-    <string name="pick_place_desc">Pemilih lokasi belum tersedia.</string>
-    <string name="place_picker_select_title">Pilih lokasi ini</string>
-    <string name="place_picker_nearby_places">Tempat-tempat terdekat</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">Layanan microG: Tidak memiliki izin untuk <xliff:g example="memiliki akses jaringan penuh">%1$s</xliff:g></string>
     <string name="network_type_mobile">Jaringan seluler</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -107,7 +102,6 @@
     <string name="prefcat_components">Komponen</string>
     <string name="prefcat_configuration">Konfigurasi</string>
     <string name="prefcat_google_services">Layanan Google</string>
-    <string name="prefcat_location_service">Layanan lokasi</string>
     <string name="prefcat_services">Layanan</string>
     <string name="prefcat_test">Uji</string>
     <string name="cond_gcm_bat_title">Optimasi baterai diaktifkan</string>
@@ -330,20 +324,6 @@
     <string name="games_delete_game_data_confirm_dialog_title">Hapus data untuk %1$s</string>
     <string name="games_delete_game_data_confirm_dialog_message">Menghapus data Anda secara permanen untuk %1$s akan menghapus skor, progres (game yang disimpan), dan pengaturan game Anda di Google Play Games.</string>
     <string name="games_popup_signin_welcome">Halo, %1$s</string>
-    <string name="service_name_google_location_sharing">Berbagi Lokasi Google</string>
-    <string name="location_sharing_description">Kelola berbagi lokasi real-time Anda di seluruh aplikasi dan layanan Google dari perangkat ini</string>
-    <string name="location_sharing_learn_more">Pelajari lebih lanjut tentang Berbagi Lokasi</string>
-    <string name="location_sharing_switch_text">Gunakan Berbagi Lokasi</string>
-    <string name="location_sharing_turn_off_notify_hint">Jika Anda mematikan Bagikan Lokasi untuk perangkat ini, orang-orang yang Anda bagikan lokasinya tidak akan menerima pemberitahuan.</string>
-    <string name="location_sharing_off_previous_hint">Hanya lokasi terakhir yang Anda bagikan yang akan tersedia hingga Anda mengaktifkannya kembali.</string>
-    <string name="location_sharing_disabled">Tidak ada berbagi lokasi aktif untuk akun ini</string>
-    <string name="location_sharing_turn_on_hint">Setelah Anda mulai membagikan lokasi Anda dari aplikasi atau layanan Google, Anda dapat mengelola Pembagian Lokasi dari sini.\n\nUntuk mulai membagikan lokasi Anda, buka Google Maps atau Family Link.</string>
-    <string name="location_sharing_turn_off_title">Matikan Bagikan Lokasi</string>
-    <string name="location_sharing_turn_off_hint">Anda mungkin masih membagikan lokasi Anda dari perangkat lain yang masuk ke Akun Google yang sama atau dari aplikasi non-Google. Pastikan untuk memeriksa pengaturan berbagi lokasi Anda di mana pun pengaturan tersebut berlaku.\n\nOrang yang Anda bagikan lokasi dengan mereka akan terus melihat lokasi terakhir yang Anda bagikan.</string>
-    <string name="location_sharing_turn_off_cancel">Teruskan</string>
-    <string name="location_sharing_turn_off_confirm">Matikan</string>
-    <string name="location_sharing_confirm_dialog_title">Aktifkan Berbagi Lokasi</string>
-    <string name="location_sharing_confirm_dialog_text">Orang yang Anda bagikan lokasi Anda dengannya selalu dapat melihat:\n·Nama dan foto Anda\n·Lokasi terbaru perangkat Anda, bahkan saat Anda tidak menggunakan layanan Google\n·Daya baterai perangkat Anda, dan apakah sedang diisi daya\n·Waktu kedatangan dan keberangkatan Anda, jika mereka menambahkan pemberitahuan Berbagi Lokasi</string>
     <string name="family_management_title">Keluarga</string>
     <string name="family_management_retry">Coba lagi</string>
     <string name="family_management_load_error">Pemuatan konten gagal</string>
@@ -381,8 +361,6 @@
     <string name="prefcat_device_attestation_apps_title">Aplikasi yang menggunakan Pengesahan Perangkat</string>
     <string name="pref_device_attestation_app_allow_requests_title">Izinkan permintaan</string>
     <string name="pref_device_attestation_app_allow_requests_summary">Izinkan aplikasi untuk meminta pengesahan perangkat</string>
-    <string name="pref_auth_allow_find_devices_title">Izinkan respons terhadap Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Jika diaktifkan, perangkat ini dapat merespons pemberitahuan Temukan Perangkat Saya dari Google (diperlukan layanan Cloud Messaging).</string>
     <string name="credentials_service_sign_in_with_google_label">Masuk dengan Google</string>
     <string name="credentials_service_remote_custom_subtitle">Kunci keamanan, ponsel pintar, atau tablet</string>
 </resources>

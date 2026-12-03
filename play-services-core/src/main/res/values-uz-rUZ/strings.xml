@@ -67,9 +67,6 @@ Iltimos, parol, PIN-kod yoki grafik qulfni sozlang."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> Play Games\'dan foydalanishni xohlaydi</string>
     <string name="games_info_content">Play Games\'dan foydalanish uchun Google Play Games ilovasini o\'rnatish talab qilinadi. Ilova Play Games-siz ham ishlashi mumkin, ammo u kutilmaganda ishlay qolishi ehtimoli bor.</string>
-    <string name="pick_place_title">Joyni tanlang</string>
-    <string name="place_picker_select_title">Ushbu joyni tanlang</string>
-    <string name="place_picker_nearby_places">Yaqin atrofdagi joylar</string>
     <!-- Self check -->
     <string name="self_check_pkg_gms">microG xizmatlari</string>
     <string name="self_check_pkg_vending">microG Companion / Play Store</string>
@@ -90,8 +87,6 @@ Iltimos, parol, PIN-kod yoki grafik qulfni sozlang."</string>
     <string name="pref_auth_strip_device_name_summary">Yoqilgan bo\"lganda, autentifikatsiya so\"rovlari qurilma nomini o\"z ichiga olmaydi, bu ruxsat etilmagan qurilmalarga tizimga kirish imkonini berishi mumkin, ammo kutilmagan oqibatlarga olib kelishi mumkin.</string>
     <string name="pref_auth_two_step_verification_title">Ikki bosqichli tekshiruv so\"rovlarini qabul qilish</string>
     <string name="pref_auth_two_step_verification_summary">Yoqilgan bo\"lganda, qurilma Google\"dan ikki bosqichli tekshiruv so\"rovlarini qabul qilishi mumkin (Cloud Messaging talab qilinadi).</string>
-    <string name="pref_auth_allow_find_devices_title">Google Device Finder\"ga javob berishga ruxsat berish</string>
-    <string name="pref_auth_allow_find_devices_summary">Yoqilganda, qurilma Google\'dan kelgan \"Qurilmamni topish\" bildirishnomalariga javob berishi mumkin (Cloud Messaging talab qilinadi).</string>
     <string name="pref_checkin_enable_summary">Qurilmangizni Google xizmatlariga ro\"yxatdan o\"tkazadi va noyob qurilma identifikatorini yaratadi. microG ro\"yxatdan o\"tish ma\"lumotlaridan Google hisobingiz nomidan boshqa identifikatsiya qiluvchi bitlarni olib tashlaydi.</string>
     <string name="checkin_last_registration">Oxirgi ro\'yxatdan o\'tish: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_game_accounts_title">Google o\'yin hisoblari</string>
@@ -307,28 +302,6 @@ Iltimos, parol, PIN-kod yoki grafik qulfni sozlang."</string>
     <string name="pref_app_install_other_apps_note">Autorizatsiya boshqa manbalardan taqdim etilgan ilovalarni o\'rnatishga ruxsat beradi.</string>
     <string name="pref_app_install_permission_instruction">O\'rnatilgan ilovalaringiz to\'g\'ri ishlashini ta\'minlash uchun iltimos, boshqa manbalardan yuklab olingan ilovalarni o\'rnatish uchun microG Companion\'ga ruxsat bering.</string>
     <string name="prefcat_app_install_list_title">App Installer\'ni ishlatadigan ilovalar</string>
-    <string name="service_name_google_location_sharing">Google Joylashuv almashish</string>
-    <string name="location_sharing_description">Ushbu qurilmadan Google ilovalari va xizmatlari bo\'ylab real vaqt rejimidagi joylashuv almashishni boshqaring</string>
-    <string name="location_sharing_learn_more">&quot;Joylashuv almashish&quot; haqida ko\'proq ma\'lumot oling</string>
-    <string name="location_sharing_switch_text">Joylashuv almashishni ishlatish</string>
-    <string name="location_sharing_turn_off_notify_hint">Agar ushbu qurilma uchun Joylashuv almashishni oʻchirsangiz, siz bilan almashayotgan odamlar xabardor qilinmaydi.</string>
-    <string name="location_sharing_off_previous_hint">Uni qayta yoqsangizgacha faqat so\'nggi bo\'lishilgan joylashuvingiz mavjud bo\'ladi.</string>
-    <string name="location_sharing_disabled">Bu hisob uchun faol joylashuv almashishlar yo\'q</string>
-    <string name="location_sharing_turn_on_hint">Google ilovasi yoki xizmatidan joylashuvingizni almashishni boshlaganingizdan so\'ng, shu yerdan Joylashuv almashishni boshqarishingiz mumkin.
-
-Joylashuvingizni almashishni boshlash uchun Google Maps yoki Family Link\'ga o\'ting.</string>
-    <string name="location_sharing_turn_off_title">Joylashuv almashishni o\'chirish</string>
-    <string name="location_sharing_turn_off_hint">Siz hali ham boshqa qurilmalardan yoki Google hisobiga kirgan qurilmalardan yoki Google bo\'lmagan ilovalardan joylashuvingizni almashayotgan bo\'lishingiz mumkin. Iltimos, joylashuv almashish sozlamalarini qayerda bo\'lishidan qat\'iy nazar tekshiring.
-
-Siz bilan almashayotgan odamlar sizning oxirgi joylashuvingizni ko\'rishda davom etadilar.</string>
-    <string name="location_sharing_turn_off_cancel">Davom ettirish</string>
-    <string name="location_sharing_turn_off_confirm">O\'chirish</string>
-    <string name="location_sharing_confirm_dialog_title">Joylashuv almashishni yoqish</string>
-    <string name="location_sharing_confirm_dialog_text">Joylashuvingizni almashayotgan odamlar doimo quyidagilarni ko\'ra oladi:
-·Ismingiz va fotosuratingiz
-·Qurilmangizning so\'nggi joylashuvi, agar siz Google xizmatidan foydalanmasangiz ham
-·Qurilmangizning batareya quvvati va zaryadlanayotganligi
-·Kelish va ketish vaqtingiz, agar ular Joylashuv almashish bildirishnomasini qo\'shsa</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Parol kalitlarini boshqarish</string>
     <string name="pref_passkey_manager_empty_title">Saqlangan parol kalitlari yo\'q</string>

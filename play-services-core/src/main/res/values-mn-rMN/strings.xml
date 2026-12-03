@@ -73,9 +73,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> нь Play Games-ийг ашиглахыг хүсэж байна</string>
     <string name="games_info_content">Play Games-ийг ашиглахын тулд Google Play Games аппликейшныг суулгах шаардлагатай. Аппликейшн нь Play Games-гүйгээр үргэлжлүүлэн ажиллах боломжтой боловч гэнэтийн алдаа гарч болзошгүй.</string>
-    <string name="pick_place_title">Газар сонгох</string>
-    <string name="place_picker_select_title">Энэ байршлыг сонгох</string>
-    <string name="place_picker_nearby_places">Ойр орчмын газрууд</string>
     <!-- Self check -->
     <string name="self_check_name_system_spoofs">Системийн гарын үсгийн хуурамчлал: </string>
     <string name="self_check_resolution_system_spoofs">Ямар алхмууд шаардлагатай байж болох талаарх баримт бичгийг шалгана уу.</string>
@@ -99,8 +96,6 @@
     <string name="pref_auth_strip_device_name_summary">Идэвхжүүлсэн тохиолдолд, баталгаажуулах хүсэлтүүдэд төхөөрөмжийн нэрийг багтаахгүй бөгөөд энэ нь зөвшөөрөлгүй төхөөрөмжүүдэд нэвтрэх боломж олгож, гэнэтийн үр дагавартай байж болзошгүй.</string>
     <string name="pref_auth_two_step_verification_title">Хоёр шатлалт баталгаажуулалтын сануулга хүлээн авах</string>
     <string name="pref_auth_two_step_verification_summary">Идэвхжүүлсэн тохиолдолд төхөөрөмж Google-ээс хоёр шатлалт баталгаажуулалтын сануулга хүлээн авах боломжтой (Cloud Messaging шаардлагатай).</string>
-    <string name="pref_auth_allow_find_devices_title">Google-ийн Төхөөрөмж хайгчид хариу өгөх зөвшөөрөл</string>
-    <string name="pref_auth_allow_find_devices_summary">Идэвхжүүлсэн тохиолдолд төхөөрөмж нь Google-ийн \"Төхөөрөмжөө ол\" мэдэгдэлд хариу өгөх боломжтой (Cloud Messaging шаардлагатай).</string>
     <string name="pref_checkin_enable_summary">Таны төхөөрөмжийг Google-ийн үйлчилгээнүүдэд бүртгэж, төхөөрөмжийн дахин давтагдашгүй танилах дугаарыг үүсгэнэ. microG нь бүртгэлийн өгөгдлөөс Google хаягийн нэрээс бусад таних мэдээллүүдийг устгадаг.</string>
     <string name="checkin_last_registration">Сүүлийн бүртгэл: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_accounts_title">Бүртгэлүүд</string>
@@ -338,20 +333,6 @@
     <string name="pref_app_install_other_apps_note">Зөвшөөрөл нь бусад эх сурвалжаас ирсэн аппликейшн суулгах боломжийг олгоно.</string>
     <string name="pref_app_install_permission_instruction">Суулгасан апп-ууд тань зөв ажиллахын тулд microG Companion-д бусад эх сурвалжаас татаж авсан апп-уудыг суулгах зөвшөөрлийг олгоно уу.</string>
     <string name="prefcat_app_install_list_title">App Installer ашиглаж буй аппликейшнүүд</string>
-    <string name="service_name_google_location_sharing">Google Байршлын хуваалцах</string>
-    <string name="location_sharing_description">Энэ төхөөрөмжөөс Google апп болон үйлчилгээнүүдээр дамжуулан байршлаа бодит хугацаанд хуваалцах тохиргоогоо удирдах</string>
-    <string name="location_sharing_learn_more">&quot;Байршил хуваалцах&quot;-ийн талаар дэлгэрэнгүй мэдэх</string>
-    <string name="location_sharing_switch_text">Байршлын хуваалцахыг ашиглах</string>
-    <string name="location_sharing_turn_off_notify_hint">Хэрэв та энэ төхөөрөмжийн Байршлын хуваалцах функцийг унтраавал, таны хуваалцаж буй хүмүүст мэдэгдэл очихгүй.</string>
-    <string name="location_sharing_off_previous_hint">Та эргүүлэн асаа അതുлж, зөвхөн хамгийн сүүлд хуваалцсан байршил чинь харагдах болно.</string>
-    <string name="location_sharing_disabled">Энэ бүртгэлд идэвхтэй байршлын хуваалцаа байхгүй байна</string>
-    <string name="location_sharing_turn_on_hint">Та Google апп эсвэл үйлчилгээнээс байршлаа хуваалцаж эхэлсний дараа Байршлын хуваалцах тохиргоогоо эндээс удирдах боломжтой.\n\nБайршлаа хуваалцаж эхлэхийн тулд Google Maps эсвэл Family Link руу орно уу.</string>
-    <string name="location_sharing_turn_off_title">Байршлын хуваалцахыг унтраах</string>
-    <string name="location_sharing_turn_off_hint">Та нэг Google бүртгэлээр нэвтэрсэн бусад төхөөрөмжүүд эсвэл Google-ийн бус аппликейшнуудаас байршлаа хуваалцсаар байж болзошгүй. Байршил хуваалцах тохиргоог хаашаа ч хамаагүй шалгаарай.\n\nТаны хуваалцсан хүмүүс таны хамгийн сүүлийн хуваалцсан байршлыг үргэлжлүүлэн харах болно.</string>
-    <string name="location_sharing_turn_off_cancel">Үлдээх</string>
-    <string name="location_sharing_turn_off_confirm">Унтраах</string>
-    <string name="location_sharing_confirm_dialog_title">Байршил хуваалцахыг идэвхжүүлэх</string>
-    <string name="location_sharing_confirm_dialog_text">Та байршлаа хуваалцсан хүмүүс дараах зүйлсийг үргэлжлүүлэн харах боломжтой:\n·Таны нэр болон зураг\n·Та Google-ийн үйлчилгээг ашиглаагүй байх үед ч төхөөрөмжийн тань сүүлийн байршил\n·Төхөөрөмжийн тань цэнэглэлт болон цэнэглэгдэж байгаа эсэх\n·Хэрэв тэд Байршил хуваалцах мэдэгдлийг нэмбэл таны ирэх болон явах цаг</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Passkey-г удирдах</string>
     <string name="pref_passkey_manager_empty_title">Хадгалагдсан passkey байхгүй</string>

@@ -57,11 +57,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> zou graag Play Games gebruiken</string>
     <string name="games_info_content">To use Play Games it is required to install the Google Play Games app. The application might continue without Play Games, but it is possible that it will behave unexpectedly.</string>
-    <string name="pick_place_title">Pick a place</string>
-    <string name="pick_place_desc">Place picker is not yet available.</string>
-    <string name="place_picker_select_title">Deze locatie selecteren</string>
-    <string name="place_picker_nearby_places">Nearby places</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG: Geen toestemming voor <xliff:g example="volledige netwerktoegang">%1$s</xliff:g></string>
     <string name="network_type_mobile">Mobile network</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -87,7 +82,6 @@
     <string name="prefcat_components">Components</string>
     <string name="prefcat_configuration">Configuration</string>
     <string name="prefcat_google_services">Google Services</string>
-    <string name="prefcat_location_service">Locatiedienst</string>
     <string name="prefcat_services">Services</string>
     <string name="prefcat_test">Test</string>
     <string name="cond_gcm_bat_title">Batterijoptimalisaties ingeschakeld</string>
@@ -280,8 +274,6 @@
     <string name="family_management_delete_group_cancel">Annuleren</string>
     <string name="family_management_delete_group_confirm">Oké</string>
     <string name="pref_auth_two_step_verification_title">Ontvang meldingen voor tweestapsverificatie.</string>
-    <string name="pref_auth_allow_find_devices_title">Sta toe om te reageren op Google Apparaatzoeker</string>
-    <string name="pref_auth_allow_find_devices_summary">Indien ingeschakeld, kan het apparaat reageren op \'Vind mijn apparaat\'-meldingen van Google (Cloud Messaging is vereist).</string>
     <string name="pref_game_accounts_title">Google Game-accounts</string>
     <string name="prefcat_device_attestation_apps_title">Apps die gebruikmaken van apparaatverificatie</string>
     <string name="pref_device_attestation_app_allow_requests_title">Sta verzoeken toe</string>
@@ -303,17 +295,6 @@
     <string name="games_api_access_denied">Geen enkel account op dit apparaat heeft toegang tot de Games API\'s.</string>
     <string name="games_achievement_extra_text">%1$s XP</string>
     <string name="games_leaderboard_empty_text">Er zijn geen scoreborden voor dit spel.</string>
-    <string name="location_sharing_turn_off_cancel">Ingeschakeld houden</string>
-    <string name="location_sharing_turn_off_confirm">Uitschakelen</string>
-    <string name="service_name_google_location_sharing">Locatie delen via Google</string>
-    <string name="location_sharing_switch_text">Locatie delen</string>
-    <string name="location_sharing_confirm_dialog_title">Locatie delen inschakelen</string>
-    <string name="location_sharing_turn_off_title">Locatie delen uitschakelen</string>
-    <string name="location_sharing_learn_more">Meer informatie over het delen van uw locatie</string>
-    <string name="location_sharing_disabled">Er zijn geen actieve locaties gedeeld voor dit account</string>
-    <string name="location_sharing_description">Beheer het in realtime delen van je locatie via Google-apps en -diensten vanaf dit apparaat</string>
-    <string name="location_sharing_off_previous_hint">Enkel uw laatst gedeelde locatie blijft beschikbaar totdat u deze functie weer inschakelt.</string>
-    <string name="location_sharing_turn_off_notify_hint">Als u het delen van de locatie voor dit apparaat uitschakelt, krijgen de mensen met wie u de locatie deelt hier geen melding van.</string>
     <string name="games_leaderboards_score_label">Score: %1$s</string>
     <string name="games_state_description_signed_out">Uitgelogd</string>
     <string name="games_change_per_game_dialog_option_use_player">%1$s gebruiken</string>

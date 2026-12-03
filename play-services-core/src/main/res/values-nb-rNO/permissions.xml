@@ -2,12 +2,8 @@
 <resources>
     <string name="permission_service_all_label">Alle Google-tjenester</string>
     <string name="permission_service_android_label">Android-tjenester</string>
-    <string name="permission_service_adsense_label">AdSense</string>
     <string name="permission_service_all_description">Lar appen få tilgang til alle Google-tjenester gjennom enhver tilhørende Google-konto.</string>
     <string name="permission_service_android_description">Lar appen få tilgang til Android-tjenester gjennom enhver tilhørende Google-konto.</string>
-    <string name="permission_service_adsense_description">Lar appen få tilgang til AdSense gjennom enhver tilhørende Google-konto.</string>
-    <string name="permission_service_adwords_label">AdWords</string>
-    <string name="permission_service_adwords_description">Lar appen få tilgang til AdWords gjennom enhver tilhørende Google-konto.</string>
     <string name="permission_service_ah_label">Google App Engine</string>
     <string name="permission_service_ah_description">Lar appen få tilgang til Google App Engine gjennom enhver tilhørende Google-konto.</string>
     <string name="permission_service_blogger_label">Blogger</string>
@@ -78,9 +74,6 @@
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">Håndtere konfigurasjonen til Ad Exchange-kjøperkontoen din</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">Se Ad Exchange-dataene dine</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Se og håndtere Ad Exchange-dataene dine</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Se og håndtere Adsense-vertdataene dine og assosierte kontoer</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Se AdSense-dataene dine</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Se og håndtere AdSense-dataene dine</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Se Google Analytics-dataene dine</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">Se og håndtere Google Analytics-dataene dine</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Tilgang til Google Play Android Developer</string>
@@ -141,8 +134,6 @@
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">Håndtere din lokasjon og lokasjonshistorikk på bynivå</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.best">Håndtere din beste tilgjengelige lokasjon</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">Håndtere lokasjonen din på bynivå</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Se Google Maps Engine-dataene dine</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Se og håndtere Google Maps på mobil</string>
     <string name="permission_scope_www.googleapis.com_auth_prediction">Håndtere dataene dine i Google Prediction API-et</string>
     <string name="permission_scope_www.googleapis.com_auth_taskqueue">Håndtere oppgavene dine</string>
     <string name="permission_scope_www.googleapis.com_auth_tasks">Håndtere oppgavene dine</string>
@@ -154,7 +145,6 @@
     <string name="permission_scope_www.googleapis.com_auth_yt_analytics.readonly">Se YouTube Analytics-rapporter i forbindelse med YouTube-innholdet ditt</string>
     <string name="permission_scope_www.googleapis.com_auth_apps.order">For gjensalgsadministratorer og brukeres lese- og skrivetilgang når det testes i API-et sandkasse, eller lese- og skrivetilgang når en API-operasjon kalles direkte.</string>
     <string name="permission_scope_www.googleapis.com_auth_glass.timeline">Omfang for Glass-tidslinjen</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Se og håndtere dine Google Maps Engine-data</string>
     <string name="permission_scope_www.googleapis.com_auth_siteverification.verify_only">Håndtere dine nye nettsstedsverifiseringer gjennom Google</string>
     <string name="permission_scope_www.googleapis.com_auth_structuredcontent">Lese- og skrivetilgang til Shopping Content API-et.</string>
     <string name="permission_scope_www.googleapis.com_auth_taskqueue.consumer">Utføre oppgaver fra oppgavekøene dine</string>

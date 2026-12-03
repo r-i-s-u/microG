@@ -6,10 +6,7 @@
     <string name="permission_service_blogger_description">Permite que o app acesse o Blogger através de qualquer conta do Google associada.</string>
     <string name="permission_service_cl_label">Google Agenda</string>
     <string name="permission_service_android_description">Permite que o app acesse serviços Android através de qualquer conta do Google associada.</string>
-    <string name="permission_service_adsense_description">Permite que o app acesse o AdSense através de qualquer conta do Google associada.</string>
     <string name="permission_service_ah_label">Google App Engine</string>
-    <string name="permission_service_adwords_label">AdWords</string>
-    <string name="permission_service_adwords_description">Permite que o app acesse AdWords através de qualquer conta do Google associada.</string>
     <string name="permission_service_cl_description">Permite que o app acesse o Google Agenda através de qualquer conta do Google associada.</string>
     <string name="permission_service_cp_label">Contatos</string>
     <string name="permission_service_health_description">Permite que o app acesse Google Health através de qualquer conta do Google associada.</string>
@@ -45,9 +42,6 @@
     <string name="permission_service_youtube_description">Permite que o app acesse YouTube através de qualquer conta do Google associada.</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">Ver seus dados do Ad Exchange</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Ver e gerenciar seus dados do Ad Exchange</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Ver e gerenciar seus dados do AdSense host e contas associadas</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Ver seus dados do AdSense</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Ver e gerenciar seus dados do AdSense</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Ver seus dados do Google Analytics</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">Ver e gerenciar seus dados do Google Analytics</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Acesso ao Desenvolvedor Android do Google Play</string>
@@ -75,7 +69,6 @@
     <string name="permission_scope_www.googleapis.com_auth_siteverification.verify_only">Gerenciar suas novas verificações de site com o Google</string>
     <string name="permission_service_all_label">Todos os serviços Google</string>
     <string name="permission_service_all_description">Permite que o app acesse todos os serviços Google através de qualquer conta do Google associada.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
     <string name="permission_service_orkut_label">Orkut</string>
     <string name="permission_service_orkut_description">Permite que o app acesse Orkut através de qualquer conta do Google associada.</string>
     <string name="permission_service_print_label">Google Book Search</string>
@@ -128,9 +121,6 @@
     <string name="permission_scope_www.googleapis.com_auth_glass.timeline">Scope de linha de tempo Glass</string>
     <string name="permission_scope_www.googleapis.com_auth_gmail.compose">Criar, ler, atualizar e apagar rascunhos. Enviar mensagens e rascunhos.</string>
     <string name="permission_scope_www.googleapis.com_auth_gmail.modify">Todas as operações de ler/escrever, exceto o permanente e imediato apagamento de tópicos e mensagens, ignorando a Lixeira.</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Ver e gerenciar seus dados do Google Maps Engine</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Ver seus dados do Google Maps Engine</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Ver e gerenciar seu Google Maps para experiência mobile</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">Gerenciar sua atividade do Orkut</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">Ver seus dados do Orkut</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">Saber seu nome, informações básicas, e lista de pessoas que você está conectado no Google+</string>

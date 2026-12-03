@@ -4,10 +4,6 @@
     <string name="permission_service_all_description">Permet que l\'aplicació accedeixi als serveis de Google amb qualsevol compte de Google associat.</string>
     <string name="permission_service_android_label">Serveis d\'Android</string>
     <string name="permission_service_android_description">Permet que l\'aplicació accedeixi als serveis d\'Android amb qualsevol compte de Google associat.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
-    <string name="permission_service_adsense_description">Permet que l\'aplicació accedeixi a AdSense amb qualsevol compte de Google associat.</string>
-    <string name="permission_service_adwords_label">AdWords</string>
-    <string name="permission_service_adwords_description">Permet que l\'aplicació accedeixi a AdWords amb qualsevol compte de Google associat.</string>
     <string name="permission_service_ah_label">Motor d\'aplicacions de Google</string>
     <string name="permission_service_ah_description">Permet que l\'aplicació accedeixi al motor d\'aplicacions de Google amb qualsevol compte de Google associat.</string>
     <string name="permission_service_blogger_label">Blogger</string>

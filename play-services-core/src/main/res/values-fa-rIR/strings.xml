@@ -96,9 +96,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> می‌خواهد از Play Games استفاده کند</string>
     <string name="games_info_content">برای استفاده از Play Games باید برنامهٔ Google Play Games را نصب کنید. برنامه ممکن است بدون Play Games ادامه دهد، اما احتمال دارد رفتاری غیرمنتظره داشته باشد.</string>
-    <string name="pick_place_title">انتخاب مکان</string>
-    <string name="place_picker_select_title">انتخاب این مکان</string>
-    <string name="place_picker_nearby_places">مکان‌های نزدیک</string>
     <string name="network_type_mobile">شبکه موبایل</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">رومینگ</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">وقتی فعال باشد، درخواست‌های احراز هویت نام دستگاه را شامل نمی‌شوند؛ این کار ممکن است اجازه دهد دستگاه‌های غیرمجاز وارد شوند، اما ممکن است پیامدهای پیش‌بینی‌نشده‌ای داشته باشد.</string>
     <string name="pref_auth_two_step_verification_title">دریافت درخواست‌های تأیید دومرحله‌ای</string>
     <string name="pref_auth_two_step_verification_summary">وقتی فعال باشد، دستگاه می‌تواند درخواست‌های تأیید دومرحله‌ای را از Google دریافت کند (پیام‌رسانی ابری لازم است).</string>
-    <string name="pref_auth_allow_find_devices_title">اجازهٔ پاسخ‌دادن به «یافتن دستگاه من» Google</string>
-    <string name="pref_auth_allow_find_devices_summary">وقتی فعال باشد، دستگاه می‌تواند به اعلان‌های «یافتن دستگاه من» از Google پاسخ دهد (پیام‌رسانی ابری لازم است).</string>
     <string name="pref_checkin_enable_summary">دستگاه شما را در سرویس‌های Google ثبت و یک شناسهٔ یکتای دستگاه ایجاد می‌کند. microG بیت‌های شناسایی‌کننده، به‌جز نام حساب Google شما، را از داده‌های ثبت حذف می‌کند.</string>
     <string name="pref_device_registration_android_id">شناسهٔ Android</string>
     <string name="checkin_not_registered">ثبت نشده</string>
@@ -436,20 +431,6 @@
     <string name="pref_app_install_other_apps_note">این مجوز امکان نصب برنامه‌های ارائه‌شده از منابع دیگر را می‌دهد.</string>
     <string name="pref_app_install_permission_instruction">برای اطمینان از درست‌کارکردن برنامه‌های نصب‌شده، به همراه microG اجازه دهید برنامه‌های دانلودشده از منابع دیگر را نصب کند.</string>
     <string name="prefcat_app_install_list_title">برنامه‌های استفاده‌کننده از نصب‌کنندهٔ برنامه</string>
-    <string name="service_name_google_location_sharing">اشتراک‌گذاری مکان Google</string>
-    <string name="location_sharing_description">اشتراک‌گذاری مکان بی‌درنگ خود را در برنامه‌ها و سرویس‌های Google از این دستگاه مدیریت کنید</string>
-    <string name="location_sharing_learn_more">دربارهٔ «اشتراک‌گذاری مکان» بیشتر بدانید</string>
-    <string name="location_sharing_switch_text">استفاده از اشتراک‌گذاری مکان</string>
-    <string name="location_sharing_turn_off_notify_hint">اگر اشتراک‌گذاری مکان را برای این دستگاه خاموش کنید، افرادی که مکان را با آن‌ها به اشتراک می‌گذارید مطلع نمی‌شوند.</string>
-    <string name="location_sharing_off_previous_hint">تا وقتی دوباره آن را روشن کنید، فقط آخرین مکان اشتراک‌گذاری‌شده در دسترس خواهد بود.</string>
-    <string name="location_sharing_disabled">هیچ اشتراک‌گذاری مکان فعالی برای این حساب وجود ندارد</string>
-    <string name="location_sharing_turn_on_hint">پس از شروع اشتراک‌گذاری مکان از یک برنامه یا سرویس Google، می‌توانید اشتراک‌گذاری مکان را از اینجا مدیریت کنید.\n\nبرای شروع اشتراک‌گذاری مکان، به Google Maps یا Family Link بروید.</string>
-    <string name="location_sharing_turn_off_title">خاموش‌کردن اشتراک‌گذاری مکان</string>
-    <string name="location_sharing_turn_off_hint">ممکن است همچنان مکان خود را از دستگاه‌های دیگری که با همان حساب Google وارد شده‌اند یا از برنامه‌های غیر Google به اشتراک بگذارید. حتماً تنظیمات اشتراک‌گذاری مکان را در هر جایی که ممکن است اعمال شود بررسی کنید.\n\nافرادی که مکان را با آن‌ها به اشتراک می‌گذارید همچنان آخرین مکان شما را خواهند دید.</string>
-    <string name="location_sharing_turn_off_cancel">روشن بماند</string>
-    <string name="location_sharing_turn_off_confirm">خاموش‌کردن</string>
-    <string name="location_sharing_confirm_dialog_title">فعال‌کردن اشتراک‌گذاری مکان</string>
-    <string name="location_sharing_confirm_dialog_text">افرادی که مکان خود را با آن‌ها به اشتراک می‌گذارید همیشه می‌توانند این موارد را ببینند:\n·نام و تصویر شما\n·آخرین مکان دستگاه شما، حتی وقتی از سرویس Google استفاده نمی‌کنید\n·توان باتری دستگاه شما و اینکه در حال شارژ است یا نه\n·زمان رسیدن و رفتن شما، اگر اعلان اشتراک‌گذاری مکان را اضافه کنند</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">مدیریت کلیدهای عبور</string>
     <string name="pref_passkey_manager_empty_title">کلید عبوری ذخیره نشده است</string>

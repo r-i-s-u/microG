@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="permission_service_local_description">Mengizinkan aplikasi untuk mengakses Google Maps melalui akun Google yang terhubung.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
-    <string name="permission_service_adsense_description">Mengizinkan aplikasi untuk mengakses AdSense melalui akun Google yang terhubung.</string>
     <string name="permission_service_knol_description">Mengizinkan aplikasi untuk mengakses Knol melalui akun Google yang terhubung.</string>
     <string name="permission_service_all_label">Semua layanan Google</string>
     <string name="permission_service_all_description">Mengizinkan aplikasi untuk mengakses semua layanan Google melalui akun Google yang terhubung.</string>
     <string name="permission_service_android_label">Layanan Android</string>
     <string name="permission_service_android_description">Mengizinkan aplikasi untuk mengakses layanan Android melalui akun Google yang terhubung.</string>
-    <string name="permission_service_adwords_label">AdWords</string>
     <string name="permission_service_ah_description">Mengizinkan aplikasi untuk mengakses Google App Engine melalui akun Google yang terhubung.</string>
     <string name="permission_service_blogger_label">Blogger</string>
     <string name="permission_service_blogger_description">Mengizinkan aplikasi untuk mengakses Blogger melalui akun Google yang terhubung.</string>
@@ -36,7 +33,6 @@
     <string name="permission_service_news_label">Google Berita</string>
     <string name="permission_service_news_description">Mengizinkan aplikasi untuk mengakses Google Berita melalui akun Google yang terhubung.</string>
     <string name="permission_service_notebook_label">Google Notebook</string>
-    <string name="permission_service_adwords_description">Mengizinkan aplikasi untuk mengakses AdWords melalui akun Google yang terhubung.</string>
     <string name="permission_service_ah_label">Google App Engine</string>
     <string name="permission_service_gbase_description">Mengizinkan aplikasi untuk mengakses Google Base melalui akun Google yang terhubung.</string>
     <string name="permission_service_mail_label">Google Mail</string>
@@ -78,9 +74,6 @@
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">Kelola konfigurasi akun pembeli Ad Exchange Anda</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">Lihat data Ad Exchange Anda</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Lihat dan kelola data Ad Exchange Anda</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Lihat dan kelola data host AdSense Anda dan akun terkait</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Lihat data AdSense Anda</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Lihat dan kelola data AdSense Anda</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Lihat data Google Analytics Anda</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">Lihat dan kelola data Google Analytics Anda</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Akses ke Google Play untuk Pengembang Android</string>
@@ -132,9 +125,6 @@
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">Kelola lokasi tingkat kota dan riwayat lokasi Anda</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.best">Kelola lokasi terbaik yang tersedia</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">Kelola lokasi tingkat kota Anda</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Lihat dan kelola data Google Maps Engine Anda</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Lihat data Google Maps Engine Anda</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Lihat dan kelola pengalaman Google Maps Anda di perangkat seluler</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">Kelola aktivitas Orkut Anda</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">Lihat data Orkut Anda</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">Ketahui nama Anda, informasi dasar, dan daftar orang yang terhubung dengan Anda di Google+</string>

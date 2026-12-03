@@ -75,12 +75,7 @@
     <string name="service_name_vending">Play Store servisleri</string>
     <string name="games_info_content">Play Games\'i kullanmak için Google Play Games uygulamasını yüklemeniz gerekir. Uygulama Play Games olmadan çalışmaya devam edebilir, ancak beklenmedik şekilde davranabilir.</string>
     <string name="games_title">Google Play Oyunlar</string>
-    <string name="pick_place_title">Bir yer seç</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> uygulaması Play Games\'e erişmek istiyor</string>
-    <string name="pick_place_desc">Yer seçici henüz mevcut değil.</string>
-    <string name="place_picker_select_title">Bu konumu seç</string>
-    <string name="place_picker_nearby_places">Yakındaki yerler</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG Servisleri: Gerekli olan <xliff:g example="have full network acccess">%1$s</xliff:g> izni sağlanmadı</string>
     <string name="network_type_mobile">Mobil ağ</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -107,7 +102,6 @@
     <string name="prefcat_components">Bileşenler</string>
     <string name="prefcat_configuration">Seçenekler</string>
     <string name="prefcat_google_services">Google Servisleri</string>
-    <string name="prefcat_location_service">Konum servisi</string>
     <string name="prefcat_services">Hizmetler</string>
     <string name="prefcat_test">Test</string>
     <string name="cond_gcm_bat_title">Pil optimizasyonları açık</string>
@@ -355,17 +349,6 @@
     <string name="pref_app_install_other_apps_note">Diğer kaynaklardan sağlanan uygulamaların yüklenilmesine izin verir.</string>
     <string name="pref_app_install_permission_instruction">Yüklenen uygulamaların düzgün çalıştığından emin olmak için, microG Eşlikçisi\'ne, diğer kaynaklardan indirilen uygulamaların kurulmasına izin verin.</string>
     <string name="prefcat_app_install_list_title">Uygulama Kurucuyu kullanan uygulamalar</string>
-    <string name="service_name_google_location_sharing">Google Konum Paylaşımı</string>
-    <string name="location_sharing_description">Bu cihazdan Google uygulamaları ve hizmetleri arasında gerçek zamanlı konum paylaşımınızı yönetin</string>
-    <string name="location_sharing_learn_more">Konum Paylaşımı hakkında daha fazla bilgi alın</string>
-    <string name="location_sharing_switch_text">Konum Paylaşımını Kullan</string>
-    <string name="location_sharing_turn_off_notify_hint">Bu cihaz için Konum Paylaşımını devre dışı bırakırsanız, konum paylaştığınız kişiler bilgilendirilmeyecektir.</string>
-    <string name="location_sharing_off_previous_hint">Tekrar açana kadar yalnızca son paylaştığınız konum görülebilir olacaktır.</string>
-    <string name="location_sharing_disabled">Bu hesap için aktif konum paylaşımı yok</string>
-    <string name="location_sharing_turn_off_cancel">Açık tut</string>
-    <string name="location_sharing_turn_off_confirm">Kapalı hale getir</string>
-    <string name="location_sharing_confirm_dialog_title">Konum Paylaşımını Etkinleştir</string>
-    <string name="location_sharing_confirm_dialog_text">Konumunu paylaştığınız kişiler, size ait olan bu bilgileri her zaman görebilir:\n·Adınızı ve fotoğrafınızı\n·Google hizmeti kullanmıyor olsanız bile cihazınızdan alınan son konumu\n·Cihazınızın şarj seviyesini ve şarja takılı olup olmadığını\n·Eğer Konum Paylaşma bildirimine eklenmiş ise kalkış ve iniş sürelerinizi</string>
     <string name="pref_change_default_game_player_summary">Oyunlar için varsayılan hesabı değiştirin ve oyun başına hesabı değiştirin.</string>
     <string name="pref_delete_game_account_data_summary">Play Games hesabını ve tüm verileri silin ve tek tek oyun verilerini silin.</string>
     <string name="games_change_default_account_explanation">Bu hesap, oyunlara otomatik olarak giriş yapmanızı, oyun ilerlemenizi kaydetmenizi ve ayarlarınızı kaydetmenizi sağlamak için kullanılır. Varsayılan hesabı değiştirmek veya çıkış yapmak, oynadığınız oyunlardaki ilerlemenizi ve ayarlarınızı sıfırlayabilir.</string>
@@ -382,15 +365,10 @@
     <string name="games_delete_profile_explanation_with_gamer_name">Oyuncu adı <b>%1$s</b> (<b>%2$s</b>) olan Google Play Games hesabınızı, XP puanınızı ve tüm profil verilerinizi kalıcı olarak silin. Bu işlem, oynadığınız oyunlardaki puanlarınızı, ilerlemenizi (kaydedilmiş oyunlar) ve ayarlarınızı da silebilir.</string>
     <string name="games_delete_game_data_confirm_dialog_message">%1$s için verilerinizi kalıcı olarak silmek, Google Play Oyunlar\'daki puanlarınızı, ilerlemenizi (kaydedilmiş oyunlar) ve oyun ayarlarınızı silecektir.</string>
     <string name="family_management_delete_group_failure">Ev grubu silinmedi</string>
-    <string name="location_sharing_turn_on_hint">Google uygulaması veya hizmetinden konumunuzu paylaşmaya başladığınızda, konum paylaşımını buradan yönetebilirsiniz.\n\nKonumunuzu paylaşmaya başlamak için Google Haritalar veya Family Link\'e gidin.</string>
-    <string name="location_sharing_turn_off_title">Konum Paylaşımını Kapat</string>
-    <string name="location_sharing_turn_off_hint">Aynı Google Hesabı\'na giriş yapmış diğer cihazlardan veya Google dışı uygulamalardan konumunuzu paylaşıyor olabilirsiniz. Konum paylaşım ayarlarınızı, geçerli olabilecek her yerde kontrol ettiğinizden emin olun.\n\nKonumunuzu paylaştığınız kişiler, en son paylaştığınız konumu görmeye devam edecek.</string>
     <string name="service_name_device_attestation">Cihaz Sertifikasyonu</string>
     <string name="prefcat_device_attestation_apps_title">Cihaz sertifikasyonu kullanan uygulamalar</string>
     <string name="pref_device_attestation_app_allow_requests_title">İsteklere izin ver</string>
     <string name="pref_device_attestation_app_allow_requests_summary">Bu uygulamanın cihaz sertifikasyonu isteği göndermesine izin verin</string>
-    <string name="pref_auth_allow_find_devices_title">Google Aygıtımı Bul için yanıt verilmesine izin ver</string>
-    <string name="pref_auth_allow_find_devices_summary">Etkinleştirildiğinde, aygıt Google\'dan gelen \"Aygıtımı Bul\" bildirimlerine yanıt verebilir (Cloud Messaging gereklidir).</string>
     <string name="credentials_service_sign_in_with_google_label">Google ile oturum aç</string>
     <string name="credentials_service_remote_custom_subtitle">Güvenlik anahtarı, akıllı telefon veya tablet</string>
     <string name="pref_passkey_manager_title">Geçiş anahtarlarını yönet</string>

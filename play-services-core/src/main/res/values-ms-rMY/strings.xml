@@ -96,9 +96,6 @@ Sila tetapkan kata laluan, PIN, atau kunci corak skrin."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> ingin menggunakan Play Games</string>
     <string name="games_info_content">Untuk menggunakan Play Games, pemasangan apl Google Play Games diperlukan. Aplikasi mungkin boleh diteruskan tanpa Play Games, tetapi ada kemungkinan ia akan berkelakuan tidak dijangka.</string>
-    <string name="pick_place_title">Pilih tempat</string>
-    <string name="place_picker_select_title">Pilih lokasi ini</string>
-    <string name="place_picker_nearby_places">Tempat berhampiran</string>
     <string name="network_type_mobile">Rangkaian mudah alih</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -133,8 +130,6 @@ Sila tetapkan kata laluan, PIN, atau kunci corak skrin."</string>
     <string name="pref_auth_strip_device_name_summary">Apabila diaktifkan, permintaan pengesahan tidak akan menyertakan nama peranti, yang mungkin membenarkan peranti yang tidak dibenarkan untuk log masuk, tetapi mungkin mempunyai kesan yang tidak dijangka.</string>
     <string name="pref_auth_two_step_verification_title">Terima permintaan pengesahan dua langkah</string>
     <string name="pref_auth_two_step_verification_summary">Apabila diaktifkan, peranti boleh menerima permintaan pengesahan dua langkah daripada Google (Cloud Messaging diperlukan).</string>
-    <string name="pref_auth_allow_find_devices_title">Benarkan tindak balas kepada Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Apabila diaktifkan, peranti boleh bertindak balas kepada pemberitahuan Find My Device daripada Google (Cloud Messaging diperlukan).</string>
     <string name="pref_checkin_enable_summary">Mendaftarkan peranti anda ke perkhidmatan Google dan mencipta pengenal pasti peranti yang unik. microG membuang bit pengecam selain daripada nama akaun Google anda daripada data pendaftaran.</string>
     <string name="checkin_last_registration">Pendaftaran terakhir: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_accounts_title">Akaun</string>
@@ -376,20 +371,6 @@ Sila tetapkan kata laluan, PIN, atau kunci corak skrin."</string>
     <string name="pref_app_install_other_apps_note">Kebenaran membenarkan pemasangan aplikasi yang disediakan daripada sumber lain.</string>
     <string name="pref_app_install_permission_instruction">Untuk memastikan aplikasi yang dipasang berfungsi dengan betul, sila beri kebenaran kepada microG Companion untuk memasang aplikasi yang dimuat turun daripada sumber lain.</string>
     <string name="prefcat_app_install_list_title">Aplikasi yang menggunakan Pemasang Aplikasi</string>
-    <string name="service_name_google_location_sharing">Perkongsian Lokasi Google</string>
-    <string name="location_sharing_description">Urus perkongsian Lokasi masa nyata anda merentasi aplikasi dan perkhidmatan Google daripada peranti ini</string>
-    <string name="location_sharing_learn_more">Ketahui lebih lanjut tentang &quot;Perkongsian Lokasi&quot;</string>
-    <string name="location_sharing_switch_text">Gunakan Perkongsian Lokasi</string>
-    <string name="location_sharing_turn_off_notify_hint">Jika anda mematikan Perkongsian Lokasi untuk peranti ini, orang yang anda kongsi dengannya tidak akan dimaklumkan.</string>
-    <string name="location_sharing_off_previous_hint">Hanya lokasi terakhir yang dikongsi akan tersedia sehingga anda menghidupkannya semula.</string>
-    <string name="location_sharing_disabled">Tiada perkongsian lokasi aktif untuk akaun ini</string>
-    <string name="location_sharing_turn_on_hint">Sebaik sahaja anda mula berkongsi lokasi anda daripada apl atau perkhidmatan Google, anda boleh mengurus Perkongsian Lokasi dari sini.\n\nUntuk mula berkongsi lokasi anda, pergi ke Google Maps atau Family Link.</string>
-    <string name="location_sharing_turn_off_title">Matkan Perkongsian Lokasi</string>
-    <string name="location_sharing_turn_off_hint">Anda mungkin masih berkongsi lokasi anda daripada peranti lain yang log masuk ke Akaun Google yang sama atau daripada apl bukan Google. Pastikan anda menyemak tetapan perkongsian lokasi anda di mana-mana sahaja yang berkaitan.\n\nOrang yang anda berkongsi dengannya akan terus melihat lokasi terakhir yang dikongsi.</string>
-    <string name="location_sharing_turn_off_cancel">Kekalkan</string>
-    <string name="location_sharing_turn_off_confirm">Matkan</string>
-    <string name="location_sharing_confirm_dialog_title">Dayakan Perkongsian Lokasi</string>
-    <string name="location_sharing_confirm_dialog_text">Orang yang anda berkongsi lokasi boleh sentiasa melihat:\n·Nama dan foto anda\n·Lokasi terbaru peranti anda, walaupun anda tidak menggunakan perkhidmatan Google\n·Kuasa bateri peranti anda, dan jika ia sedang dicas\n·Masa ketibaan dan keberangkatan anda, jika mereka menambah pemberitahuan Perkongsian Lokasi</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Urus kunci laluan</string>
     <string name="pref_passkey_manager_empty_title">Tiada kunci laluan disimpan</string>

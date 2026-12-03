@@ -73,9 +73,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> ຕ້ອງການໃຊ້ Play Games</string>
     <string name="games_info_content">ເພື່ອໃຊ້ Play Games ແມ່ນຈຳເປັນຕ້ອງຕິດຕັ້ງແອັບ Google Play Games. ແອັບພລິເຄຊັນອາດຈະດຳເນີນການຕໍ່ໄດ້ໂດຍບໍ່ມີ Play Games, ແຕ່ມັນເປັນໄປໄດ້ວ່າຈະເຮັດວຽກຜິດປົກກະຕິ.</string>
-    <string name="pick_place_title">ເລືອກສະຖານທີ່</string>
-    <string name="place_picker_select_title">ເລືອກຕຳແໜ່ງນີ້</string>
-    <string name="place_picker_nearby_places">ສະຖານທີ່ໃກ້ຄຽງ</string>
     <!-- Self check -->
     <string name="self_check_name_system_spoofs">ລະບົບປອມແປງລາຍເຊັນ: </string>
     <string name="self_check_resolution_system_spoofs">ກະລຸນາກວດສອບເອກະສານກ່ຽວກັບຂັ້ນຕອນທີ່ອາດຈະຈຳເປັນ.</string>
@@ -99,8 +96,6 @@
     <string name="pref_auth_strip_device_name_summary">ເມື່ອເປີດໃຊ້ງານ, ຄຳຮ້ອງຂໍການຢືນຢັນຕົວຕົນຈະບໍ່ລວມເອົາຊື່ຂອງອຸປະກອນ, ເຊິ່ງອາດເຮັດໃຫ້ອຸປະກອນທີ່ບໍ່ໄດ້ຮັບອະນຸຍາດສາມາດລົງຊື່ເຂົ້າໃຊ້ໄດ້, ແຕ່ອາດມີຜົນກະທົບທີ່ບໍ່ຄາດຄິດ.</string>
     <string name="pref_auth_two_step_verification_title">ຮັບການແຈ້ງເຕືອນການຢືນຢັນຕົວຕົນສອງຂັ້ນຕອນ</string>
     <string name="pref_auth_two_step_verification_summary">ເມື່ອເປີດໃຊ້ງານ, ອຸປະກອນສາມາດຮັບການແຈ້ງເຕືອນການຢືນຢັນຕົວຕົນສອງຂັ້ນຕອນຈາກ Google (ຈຳເປັນຕ້ອງມີ Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">ອະນຸຍາດໃຫ້ຕອບສະໜອງຕໍ່ Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">ເມື່ອເປີດໃຊ້ງານ, ອຸປະກອນສາມາດຕອບສະໜອງຕໍ່ການແຈ້ງເຕືອນ Find My Device ຈາກ Google (ຕ້ອງໃຊ້ Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">ລົງທະບຽນອຸປະກອນຂອງທ່ານກັບບໍລິການຂອງ Google ແລະ ສ້າງລະຫັດລະບຸຕົວຕົນຂອງອຸປະກອນທີ່ບໍ່ຊ້ຳກັນ. microG ຈະຕັດບິດທີ່ລະບຸຕົວຕົນອື່ນໆ ອອກຈາກຂໍ້ມູນການລົງທະບຽນ ຍົກເວັ້ນຊື່ບັນຊີ Google ຂອງທ່ານ.</string>
     <string name="checkin_last_registration">ການລົງທະບຽນຄັ້ງຫຼ້າສຸດ: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_accounts_title">ບັນຊີ</string>
@@ -340,20 +335,6 @@
     <string name="pref_app_install_other_apps_note">ການອະນຸຍາດຈະຊ່ວຍໃຫ້ສາມາດຕິດຕັ້ງແອັບທີ່ມາຈາກແຫຼ່ງອື່ນໄດ້.</string>
     <string name="pref_app_install_permission_instruction">ເພື່ອໃຫ້ແນ່ໃຈວ່າແອັບທີ່ທ່ານຕິດຕັ້ງເຮັດວຽກໄດ້ຢ່າງຖືກຕ້ອງ, ກະລຸນາອະນຸຍາດໃຫ້ microG Companion ຕິດຕັ້ງແອັບທີ່ດາວໂຫຼດມາຈາກແຫຼ່ງອື່ນ.</string>
     <string name="prefcat_app_install_list_title">ແອັບທີ່ໃຊ້ຕົວຕິດຕັ້ງແອັບ</string>
-    <string name="service_name_google_location_sharing">ການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງຂອງ Google</string>
-    <string name="location_sharing_description">ຈັດການການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງແບບສົດໆ ຜ່ານແອັບ ແລະ ບໍລິການຂອງ Google ຈາກອຸປະກອນນີ້</string>
-    <string name="location_sharing_learn_more">ຮຽນຮູ້ເພີ່ມເຕີມກ່ຽວກັບ &quot;ການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງ&quot;</string>
-    <string name="location_sharing_switch_text">ໃຊ້ການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງ</string>
-    <string name="location_sharing_turn_off_notify_hint">ຖ້າທ່ານປິດການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງສຳລັບອຸປະກອນນີ້, ຄົນທີ່ທ່ານແບ່ງປັນນຳຈະບໍ່ໄດ້ຮັບການແຈ້ງເຕືອນ.</string>
-    <string name="location_sharing_off_previous_hint">ມີພຽງຕຳແໜ່ງທີ່ຕັ້ງທີ່ແບ່ງປັນຫຼ້າສຸດຂອງທ່ານເທົ່ານັ້ນທີ່ຈະສາມາດເບິ່ງໄດ້ ຈົນກວ່າທ່ານຈະເປີດມັນຄືນໃໝ່.</string>
-    <string name="location_sharing_disabled">ບໍ່ມີການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງທີ່ເປີດໃຊ້ງານຢູ່ສຳລັບບັນຊີນີ້</string>
-    <string name="location_sharing_turn_on_hint">ເມື່ອທ່ານເລີ່ມແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງຈາກແອັບ ຫຼື ບໍລິການຂອງ Google, ທ່ານສາມາດຈັດການການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງໄດ້ຈາກບ່ອນນີ້.\n\nເພື່ອເລີ່ມແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງຂອງທ່ານ, ໃຫ້ໄປທີ່ Google Maps ຫຼື Family Link.</string>
-    <string name="location_sharing_turn_off_title">ປິດການແບ່ງປັນຕຳແໜ່ງທີ່ຕັ້ງ</string>
-    <string name="location_sharing_turn_off_hint">ທ່ານອາດຈະຍັງແບ່ງປັນຕຳແໜ່ງຂອງທ່ານຈາກອຸປະກອນອື່ນໆທີ່ລົງຊື່ເຂົ້າໃຊ້ໃນບັນຊີ Google ດຽວກັນ ຫຼື ຈາກແອັບທີ່ບໍ່ແມ່ນຂອງ Google. ໃຫ້ກວດສອບການຕັ້ງຄ່າການແບ່ງປັນຕຳແໜ່ງຂອງທ່ານໃນທຸກບ່ອນທີ່ອາດຈະກ່ຽວຂ້ອງ.\n\nບຸກຄົນທີ່ທ່ານແບ່ງປັນນຳຈະຍັງຄົງເຫັນຕຳແໜ່ງທີ່ແບ່ງປັນຫຼ້າສຸດຂອງທ່ານ.</string>
-    <string name="location_sharing_turn_off_cancel">ເປີດໄວ້</string>
-    <string name="location_sharing_turn_off_confirm">ປິດ</string>
-    <string name="location_sharing_confirm_dialog_title">ເປີດໃຊ້ການແບ່ງປັນຕຳແໜ່ງ</string>
-    <string name="location_sharing_confirm_dialog_text">ບຸກຄົນທີ່ທ່ານແບ່ງປັນຕຳແໜ່ງນຳສາມາດເຫັນສິ່ງເຫຼົ່ານີ້ໄດ້ສະເໝີ:\n·ຊື່ ແລະ ຮູບພາບຂອງທ່ານ\n·ຕຳແໜ່ງຫຼ້າສຸດຂອງອຸປະກອນຂອງທ່ານ, ເຖິງແມ່ນວ່າທ່ານຈະບໍ່ໄດ້ໃຊ້ບໍລິການຂອງ Google ກໍຕາມ\n·ລະດັບແບັດເຕີຣີຂອງອຸປະກອນຂອງທ່ານ ແລະ ບອກວ່າກຳລັງຊາດຢູ່ຫຼືບໍ່\n·ເວລາທີ່ທ່ານມາຮອດ ແລະ ເວລາອອກເດີນທາງ, ຖ້າພວກເຂົາເພີ່ມການແຈ້ງເຕືອນການແບ່ງປັນຕຳແໜ່ງ</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">ຈັດການ passkey</string>
     <string name="pref_passkey_manager_empty_title">ບໍ່ມີ passkey ທີ່ບັນທຶກໄວ້</string>

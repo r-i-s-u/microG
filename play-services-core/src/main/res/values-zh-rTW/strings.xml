@@ -96,9 +96,6 @@
     <string name="games_title">Google Play 遊戲</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> 想要使用 Play 遊戲</string>
     <string name="games_info_content">使用 Play 遊戲需要安裝 Google Play 遊戲應用程式。應用程式可能可以在沒有 Play 遊戲的情況下繼續運作，但可能會出現非預期的行為。</string>
-    <string name="pick_place_title">選擇地點</string>
-    <string name="place_picker_select_title">選取此位置</string>
-    <string name="place_picker_nearby_places">附近地點</string>
     <string name="network_type_mobile">行動網路</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">行動網路</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">當啟用時，驗證請求不會包含裝置名稱，這可能會允許未經授權的裝置登入，但也可能產生意料之外的後果.</string>
     <string name="pref_auth_two_step_verification_title">接收兩步驟驗證提示</string>
     <string name="pref_auth_two_step_verification_summary">啟用時，裝置可以接收來自 Google 的兩步驟驗證提示（需要雲端訊息）。</string>
-    <string name="pref_auth_allow_find_devices_title">允許回應 Google 裝置尋找器</string>
-    <string name="pref_auth_allow_find_devices_summary">啟用時，裝置可以回應來自 Google 的「尋找我的裝置」通知（需要雲端訊息）。</string>
     <string name="pref_checkin_enable_summary">將您的裝置註冊到 Google 服務，並建立唯一的裝置識別碼。microG 會從註冊資料中移除除您的 Google 帳戶名稱之外的識別資訊。</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">尚未註冊</string>
@@ -437,24 +432,6 @@ microG 以「盡力而為」的基礎提供，無法保證行為完全符合預�
     <string name="pref_app_install_other_apps_note">授權允許安裝來自其他來源的應用程式。</string>
     <string name="pref_app_install_permission_instruction">為確保您已安裝的應用程式正常運作，請授權 microG Companion 安裝從其他來源下載的應用程式。</string>
     <string name="prefcat_app_install_list_title">使用應用程式安裝程式的應用程式</string>
-    <string name="service_name_google_location_sharing">Google 位置分享</string>
-    <string name="location_sharing_description">從此裝置管理您在 Google 應用程式與服務中的即時位置分享</string>
-    <string name="location_sharing_learn_more">進一步了解 &quot;位置分享&quot;</string>
-    <string name="location_sharing_switch_text">使用位置分享</string>
-    <string name="location_sharing_turn_off_notify_hint">如果您關閉此裝置的位置分享，與您分享的人將不會收到通知。</string>
-    <string name="location_sharing_off_previous_hint">在您重新開啟之前，只會提供您上次分享的位置。</string>
-    <string name="location_sharing_disabled">此帳戶目前沒有進行中的位置分享</string>
-    <string name="location_sharing_turn_on_hint">當您從 Google 應用程式或服務開始分享位置後，即可從這裡管理位置分享。\n\n若要開始分享位置，請前往 Google 地圖或 Family Link。</string>
-    <string name="location_sharing_turn_off_title">關閉位置分享</string>
-    <string name="location_sharing_turn_off_hint">您仍可能透過登入相同 Google 帳戶的其他裝置或非 Google 應用程式分享位置。請務必檢查可能適用的所有位置分享設定。\n\n與您分享的人仍會看到您上次分享的位置。</string>
-    <string name="location_sharing_turn_off_cancel">保持開啟</string>
-    <string name="location_sharing_turn_off_confirm">關閉</string>
-    <string name="location_sharing_confirm_dialog_title">啟用位置分享</string>
-    <string name="location_sharing_confirm_dialog_text">與您分享位置的人隨時可以看見：
-·您的姓名與相片
-·您裝置的近期位置，即使您未使用 Google 服務
-·您裝置的電池電量，以及是否正在充電
-·您的到達與離開時間，如果他們新增位置分享通知</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">管理金鑰</string>
     <string name="pref_passkey_manager_empty_title">沒有已儲存的金鑰</string>

@@ -49,11 +49,6 @@ Inténtalo otra vez mas tarde."</string>
     <string name="games_title">Google Play Juegos</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> quiere usar Play Juegos</string>
     <string name="games_info_content">Para usar Play Juegos es necesario instalar la aplicación Google Play Juegos. La aplicación puede continuar sin Play Juegos, pero es posible que funcione inesperadamente.</string>
-    <string name="pick_place_title">Elija un lugar</string>
-    <string name="pick_place_desc">El selector de lugares no está disponible aún.</string>
-    <string name="place_picker_select_title">Seleccionar esta ubicación</string>
-    <string name="place_picker_nearby_places">Lugares cercanos</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">Servicios de microG: Sin permiso para <xliff:g example="acceso completo a la red">%1$s</xliff:g></string>
     <string name="network_type_mobile">Red móvil</string>
     <string name="network_type_wifi">Wifi</string>
@@ -83,7 +78,6 @@ Inténtalo otra vez mas tarde."</string>
     <string name="prefcat_components">Componentes</string>
     <string name="prefcat_configuration">Configuración</string>
     <string name="prefcat_google_services">Servicios de Google</string>
-    <string name="prefcat_location_service">Servicio de localización</string>
     <string name="prefcat_services">Servicios</string>
     <string name="prefcat_test">Prueba</string>
     <string name="cond_gcm_bat_title">Optimizaciones de la batería activadas</string>
@@ -382,28 +376,12 @@ Inténtalo otra vez mas tarde."</string>
     <string name="pref_app_install_other_apps_note">La autorización permite la instalación de aplicaciones proporcionadas desde otras fuentes.</string>
     <string name="pref_app_install_permission_instruction">Para asegurarte de que tus aplicaciones instaladas funcionen correctamente, por favor autoriza al acompañante de microG a instalar aplicaciones descargadas de otras fuentes.</string>
     <string name="prefcat_app_install_list_title">Aplicaciones que utilizan el instalador de aplicaciones</string>
-    <string name="service_name_google_location_sharing">Compartir ubicación de Google</string>
-    <string name="location_sharing_description">Gestiona el uso compartido de tu ubicación en tiempo real a través de las aplicaciones y servicios de Google desde este dispositivo</string>
-    <string name="location_sharing_learn_more">Obtén más información sobre el uso compartido de ubicación</string>
-    <string name="location_sharing_switch_text">Usar compartir ubicación</string>
-    <string name="location_sharing_turn_off_notify_hint">Si desactivas el uso compartido de ubicación en este dispositivo, las personas con las que compartes no serán notificadas.</string>
-    <string name="location_sharing_off_previous_hint">Solo tu última ubicación compartida estará disponible hasta que lo actives nuevamente.</string>
-    <string name="location_sharing_disabled">No hay ubicaciones compartidas activas para esta cuenta</string>
-    <string name="location_sharing_turn_on_hint">Una vez que empieces a compartir tu ubicación desde una aplicación o servicio de Google, podrás gestionar el uso compartido de ubicación desde aquí.\n\nPara empezar a compartir tu ubicación, ve a Google Maps o Family Link.</string>
-    <string name="location_sharing_turn_off_title">Desactivar el uso compartido de ubicación</string>
-    <string name="location_sharing_turn_off_hint">Aún podrías estar compartiendo tu ubicación desde otros dispositivos conectados a la misma cuenta de Google o desde aplicaciones que no sean de Google. Asegúrate de revisar la configuración de uso compartido de ubicación donde sea que aplique.\n\nLas personas con las que compartes seguirán viendo tu última ubicación compartida.</string>
-    <string name="location_sharing_turn_off_cancel">Mantener encendido</string>
-    <string name="location_sharing_turn_off_confirm">Desactivar</string>
-    <string name="location_sharing_confirm_dialog_title">Activar uso compartido de la ubicación</string>
-    <string name="location_sharing_confirm_dialog_text">Las personas con las que compartes tu ubicación siempre podrán ver:\n·Tu nombre y foto\n·La ubicación reciente de tu dispositivo, incluso cuando no estés usando un servicio de Google\n·El nivel de batería de tu dispositivo y si está cargando\n·Tu hora de llegada y salida, si agregan una notificación de uso compartido de ubicación</string>
     <string name="service_name_device_attestation">Certificación del dispositivo</string>
     <string name="prefcat_device_attestation_apps_title">Apps con certificación del dispositivo</string>
     <string name="pref_device_attestation_app_allow_requests_title">Permitir solicitudes</string>
     <string name="pref_device_attestation_app_allow_requests_summary">Permitir que la app solicite la certificación del dispositivo</string>
     <string name="credentials_service_sign_in_with_google_label">Iniciar sesión con Google</string>
     <string name="credentials_service_remote_custom_subtitle">Llave de seguridad, teléfono inteligente o tableta</string>
-    <string name="pref_auth_allow_find_devices_title">Permitir responder al Localizador de Google</string>
-    <string name="pref_auth_allow_find_devices_summary">Cuando está activado, el dispositivo puede responder a notificaciones de Encontrar mi dispositivo de Google (se requiere Cloud Messaging).</string>
     <string name="pref_passkey_manager_title">Gestionar las claves de acceso</string>
     <string name="pref_passkey_manager_empty_title">No hay claves de acceso guardadas</string>
     <string name="pref_passkey_manager_description">Cuando las aplicaciones de terceros registran claves de acceso, microG mantiene un registro local. Si una aplicación elimina una clave de acceso sin notificárselo a microG, el registro puede quedar abandonado. Aquí puede eliminar esas entradas residuales.</string>

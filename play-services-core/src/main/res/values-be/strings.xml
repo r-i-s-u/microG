@@ -45,11 +45,6 @@
     <string name="games_title">Google Play Гульні</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> хоча выкарыстоўваць Play Гульні</string>
     <string name="games_info_content">Каб выкарыстоўваць магчымасці Play Гульні, трэба ўсталяваць прыкладанне Google Play Гульні. Прыкладанне можа працаваць і без яго, але магчымыя праблемы у яго рабоце.</string>
-    <string name="pick_place_title">Вылучыце месца</string>
-    <string name="pick_place_desc">Сродак выбару месца часова недаступны.</string>
-    <string name="place_picker_select_title">Выберыце гэта месцазнаходжанне</string>
-    <string name="place_picker_nearby_places">Бліжэйшыя месцы</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG: Адсутнічае дазвол для <xliff:g example="have full network acccess">%1$s</xliff:g></string>
     <string name="network_type_mobile">Мабільная сетка</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -81,7 +76,6 @@
     <string name="prefcat_components">Кампоненты</string>
     <string name="prefcat_configuration">Канфігурацыя</string>
     <string name="prefcat_google_services">Google сэрвісы</string>
-    <string name="prefcat_location_service">Служба вызначэння месцазнаходжання</string>
     <string name="prefcat_services">Сэрвісы</string>
     <string name="prefcat_test">Тэст</string>
     <string name="cond_gcm_bat_title">Актыўная аптымізацыя энергаспажывання</string>

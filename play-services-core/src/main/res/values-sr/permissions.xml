@@ -14,7 +14,6 @@
   ~ See the License for the specific language governing permissions and
   ~ limitations under the License.
   --><resources>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Преглед и управљање вашим AdSense подацима</string>
     <string name="permission_scope_www.googleapis.com_auth_taskqueue.consumer">Извршавање задатака из ваших Taskqueues</string>
     <string name="permission_service_blogger_label">Blogger</string>
     <string name="permission_scope_www.googleapis.com_auth_tracks">Google Maps Tracks API, овај опсег омогућава приступ за читање и писање података вашег пројекта.</string>
@@ -24,7 +23,6 @@
     <string name="permission_scope_www.googleapis.com_auth_drive.readonly">Преглед фајлова и докумената на вашем Google диску</string>
     <string name="permission_scope_www.googleapis.com_auth_gmail.readonly">Читање свих ресурса и њихових метаподатака—нема операција писања.</string>
     <string name="permission_service_sitemaps_label">Google Webmaster алатке</string>
-    <string name="permission_service_adwords_label">AdWords</string>
     <string name="permission_service_gbase_description">Омогућава апликацији да приступи Google Base-у преко било ког повезаног Google налога.</string>
     <string name="permission_scope_www.googleapis.com_auth_coordinate.readonly">Преглед ваших Google Coordinate послова</string>
     <string name="permission_scope_www.googleapis.com_auth_drive.file">Преглед и управљање фајловима Google диска који су отворени или направљени помоћу ове апликације</string>
@@ -37,8 +35,6 @@
     <string name="permission_service_sitemaps_description">Дозвољава апликацији да приступи Google Webmaster алаткама преко било ког повезаног Google налога.</string>
     <string name="permission_scope_www.googleapis.com_auth_taskqueue">Управљање задацима</string>
     <string name="permission_service_finance_description">Дозвољава апликацији да приступи Google Finance-у преко било ког повезаног Google налога.</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Преглед и управљање вашим Google Maps Engine подацима</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Преглед ваших Google Maps Engine података</string>
     <string name="permission_scope_www.googleapis.com_auth_activity">Преглед историје активности ваших Google апликација</string>
     <string name="permission_scope_www.googleapis.com_auth_drive">Преглед и управљање фајловима и документима на вашем Google диску</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Преглед ваших Google Analytics података</string>
@@ -79,13 +75,10 @@
     <string name="permission_service_local_label">Google мапе</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">Управљање подешавањем Ad Exchange налога купца</string>
     <string name="permission_scope_www.googleapis.com_auth_gcm_for_chrome">Размена порука у облаку за Chrome</string>
-    <string name="permission_service_adsense_description">Дозвољава апликацији да приступи AdSense-у преко било ког повезаног Google налога.</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Преглед и управљање вашим Ad Exchange подацима</string>
     <string name="permission_scope_www.googleapis.com_auth_shoppingapi">Преглед ваших података производа</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Преглед и управљање подацима о AdSense хосту и повезаним налозима</string>
     <string name="permission_scope_www.googleapis.com_auth_drive.scripts">Измена понашања ваших Google Apps Script скрипата</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.read_write">Управљање вашим подацима у Google Cloud Storage-у</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Преглед и управљање вашим Google мапама за мобилно искуство</string>
     <string name="permission_service_grandcentral_description">Дозвољава апликацији да приступи Google Voice-у преко било ког повезаног Google налога.</string>
     <string name="permission_service_cl_description">Дозвољава апликацији да приступи Google календару преко било ког повезаног Google налога.</string>
     <string name="permission_service_cl_label">Google календар</string>
@@ -102,7 +95,6 @@
     <string name="permission_service_ig_description">Дозвољава апликацији да приступи iGoogle-у преко било ког повезаног Google налога.</string>
     <string name="permission_scope_www.googleapis.com_auth_fusiontables">Управљање вашим Fusion табелама</string>
     <string name="permission_scope_www.googleapis.com_auth_gan.readonly">Преглед ваших GAN података</string>
-    <string name="permission_service_adsense_label">AdSense</string>
     <string name="permission_scope_www.googleapis.com_auth_siteverification.verify_only">Управљање вашим потврдама нових сајтова са Google-ом</string>
     <string name="permission_service_orkut_description">Дозвољава апликацији да приступи Orkut-у преко било ког повезаног Google налога.</string>
     <string name="permission_service_sierrasandbox_label">Google Checkout Sandbox налози</string>
@@ -121,7 +113,6 @@
     <string name="permission_service_YouTubeUser_label">YouTube корисничка имена</string>
     <string name="permission_service_mail_label">Google мејл</string>
     <string name="permission_service_dodgeball_label">Dodgeball</string>
-    <string name="permission_service_adwords_description">Дозвољава апликацији да приступи AdWords-у преко било ког повезаног Google налога.</string>
     <string name="permission_scope_www.googleapis.com_auth_drive.install">Посебан опсег који се користи за омогућавање корисницима да одобре инсталацију апликације</string>
     <string name="permission_service_news_description">Дозвољава апликацији да приступа Google вестима преко било ког повезаног Google налога.</string>
     <string name="permission_scope_www.googleapis.com_auth_fusiontables.readonly">Преглед ваших Fusion табела</string>
@@ -157,7 +148,6 @@
     <string name="permission_service_dodgeball_description">Дозвољава апликацији да приступи Dodgeball-у преко било ког повезаног Google налога.</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.best">Управљање најбољом доступном локацијом и историјом локација</string>
     <string name="permission_service_cp_description">Дозвољава апликацији да приступи Контактима преко било ког повезаног Google налога.</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Преглед ваших AdSense података</string>
     <string name="permission_scope_www.googleapis.com_auth_youtube.readonly">Преглед вашег YouTube налога</string>
     <string name="permission_scope_www.googleapis.com_auth_cloudprint">Преглед и управљање вашим Google Cloud Print подацима</string>
     <string name="permission_scope_www.googleapis.com_auth_apps.order.readonly">Поред укупног OAuth опсега за читање/писање, користи се OAuth опсег само за читање када се преузимају подаци клијента.</string>

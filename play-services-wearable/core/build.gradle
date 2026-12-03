@@ -11,7 +11,6 @@ apply plugin: 'signing'
 dependencies {
     implementation project(':play-services-base-core')
 
-    implementation project(':play-services-location')
     implementation project(':play-services-wearable')
 
     implementation "org.microg:wearable:$wearableVersion"

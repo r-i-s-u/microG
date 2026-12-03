@@ -96,9 +96,6 @@ Si us plau, configureu una contrasenya, un PIN o un patró de bloqueig de pantal
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> vol utilitzar Play Games</string>
     <string name="games_info_content">Per utilitzar Play Games és necessari instal·lar l\'aplicació Google Play Games. L\'aplicació pot continuar sense Play Games, però és possible que es comporti de manera inesperada.</string>
-    <string name="pick_place_title">Tria un lloc</string>
-    <string name="place_picker_select_title">Selecciona aquesta ubicació</string>
-    <string name="place_picker_nearby_places">Llocs properos</string>
     <string name="network_type_mobile">Xarxa mòbil</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -138,8 +135,6 @@ Si us plau, configureu una contrasenya, un PIN o un patró de bloqueig de pantal
     <string name="pref_auth_strip_device_name_summary">Quan està activat, les sol·licituds d\'autenticació no inclouran el nom del dispositiu, cosa que pot permetre que dispositius no autoritzats inicin sessió, però pot tenir conseqüències imprevistes.</string>
     <string name="pref_auth_two_step_verification_title">Rebre avisos de verificació en dos passos</string>
     <string name="pref_auth_two_step_verification_summary">Quan està activat, el dispositiu pot rebre sol·licituds de verificació en dos passos de Google (cal disposar de Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Permetre respondre a Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Quan està activat, el dispositiu pot respondre a les notificacions de Troba el meu dispositiu de Google (cal disposar de Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Registra el teu dispositiu als serveis de Google i crea un identificador de dispositiu únic. microG elimina els bits d\'identificació dels dades de registre, exceptuant el nom del teu compte de Google.</string>
     <string name="pref_device_registration_android_id">ID d\'Android</string>
     <string name="checkin_not_registered">No registrat</string>
@@ -432,20 +427,6 @@ Potser algunes aplicacions no puguin tornar a registrar-se després d'aquesta ac
     <string name="pref_app_install_other_apps_note">L\'autorització permet la instal·lació d\'aplicacions proporcionades per altres fonts.</string>
     <string name="pref_app_install_permission_instruction">Per assegurar-vos que les aplicacions instal·lades funcionen correctament, autoritzeu microG Companion a instal·lar aplicacions descarregades de altres fonts.</string>
     <string name="prefcat_app_install_list_title">Aplicacions que utilitzen l\'instal·lador d\'aplicacions</string>
-    <string name="service_name_google_location_sharing">Compartir ubicació de Google</string>
-    <string name="location_sharing_description">Gestioneu des d\'aquest dispositiu la compartició de la vostra ubicació en temps real a través de les aplicacions i serveis de Google</string>
-    <string name="location_sharing_learn_more">Més informació sobre &quot;Compartir la ubicació&quot;</string>
-    <string name="location_sharing_switch_text">Utilitzar Compartir la ubicació</string>
-    <string name="location_sharing_turn_off_notify_hint">Si desactives Compartir la ubicació per a aquest dispositiu, no s\'avisarà les persones amb qui la comparteixes.</string>
-    <string name="location_sharing_off_previous_hint">Només estarà disponible l\'última ubicació compartida fins que tornis a activar-la.</string>
-    <string name="location_sharing_disabled">No hi ha cap compartició de ubicació activa per a aquest compte</string>
-    <string name="location_sharing_turn_on_hint">Un cop comencis a compartir la teva ubicació des d\'una aplicació o servei de Google, pots gestionar Compartir la ubicació des d\'aquí.\n\nPer començar a compartir la teva ubicació, ves a Google Maps o Family Link.</string>
-    <string name="location_sharing_turn_off_title">Desactivar Compartir la ubicació</string>
-    <string name="location_sharing_turn_off_hint">Potser encara comparteixes la teva ubicació des d\'altres dispositius connectats al mateix compte de Google o des d\'aplicacions que no siguin de Google. Assegura\'t de comprovar la configuració de compartició de ubicació on sigui aplicable.\n\nLes persones amb qui la comparteixes continuaran veient l\'última ubicació compartida.</string>
-    <string name="location_sharing_turn_off_cancel">Mantenir activat</string>
-    <string name="location_sharing_turn_off_confirm">Desactiva</string>
-    <string name="location_sharing_confirm_dialog_title">Habilita l\'inici de la ubicació</string>
-    <string name="location_sharing_confirm_dialog_text">Les persones amb qui comparteixes la ubicació sempre poden veure:\n·El teu nom i la teva foto\n·L\'ubicació recent del teu dispositiu, encara que no estiguis utilitzant un servei de Google\n·El nivell de bateria del teu dispositiu i si s\'està carregant\n·L\'hora d\'arribada i de sortida, si afegeixen una notificació d\'inici de la ubicació</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Gestiona les claus de pas</string>
     <string name="pref_passkey_manager_empty_title">No hi ha passkeys desades</string>

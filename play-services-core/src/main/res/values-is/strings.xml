@@ -33,10 +33,7 @@
     <string name="auth_notification_title">Auðkenningar krafist</string>
     <string name="auth_notification_content"><xliff:g example="F-Droid">%1$s</xliff:g> krefst heimilda frá þér til að fá aðgang að Google-reikningnum þinum.</string>
     <string name="service_name_snet">Google SafetyNet</string>
-    <string name="pick_place_title">Veldu stað</string>
-    <string name="pick_place_desc">Staðarveljari er ekki tiltækur ennþá.</string>
     <string name="service_name_mcs">Cloud Messaging</string>
-    <string name="place_picker_select_title">Velja þessa staðsetningu</string>
     <string name="self_check_name_system_spoofs">Kerfið falsar undirritun:</string>
     <string name="self_check_resolution_system_spoofs">Skoðaðu leiðbeiningarnar um hvaða skref gætu verið nauðsynleg.</string>
     <string name="self_check_pkg_vending">microG-fylgiforrit / Play Store</string>
@@ -91,9 +88,7 @@
     <string name="auth_action_step_completed_content_description">Skrefi lokið</string>
     <string name="auth_action_activity_finish">Ljúka</string>
     <string name="perm_c2dm_receive_label">fylgjast með C2DM-skilaboðum</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="service_name_checkin">Skráning tækis hjá Google</string>
-    <string name="place_picker_nearby_places">Nálægir staðir</string>
     <string name="network_type_mobile">Farsímanet</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="self_check_cat_gms_packages">Uppsettir pakkar</string>
@@ -105,7 +100,6 @@
     <string name="prefcat_components">Einingar</string>
     <string name="prefcat_configuration">Grunnstillingar</string>
     <string name="prefcat_google_services">Google-þjónustur</string>
-    <string name="prefcat_location_service">Staðsetningarþjónusta</string>
     <string name="prefcat_services">Þjónustur</string>
     <string name="prefcat_test">Prófun</string>
     <string name="cond_gcm_bat_title">Rafhlöðusparnaður virkur</string>

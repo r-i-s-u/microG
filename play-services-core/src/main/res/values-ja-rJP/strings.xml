@@ -96,9 +96,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> は Play Games を使用しようとしています</string>
     <string name="games_info_content">Play Games を使用するには、Google Play Games アプリをインストールする必要があります。Play Games がなくてもアプリは動作し続ける可能性がありますが、予期しない動作をする可能性があります。</string>
-    <string name="pick_place_title">場所を選択</string>
-    <string name="place_picker_select_title">この場所を選択</string>
-    <string name="place_picker_nearby_places">周辺の場所</string>
     <string name="network_type_mobile">モバイル ネットワーク</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">ローミング</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">有効にすると、認証要求にデバイス名が含まれなくなるため、不正なデバイスがサインインできる可能性がありますが、予期せぬ結果を招く可能性があります。</string>
     <string name="pref_auth_two_step_verification_title">2 段階認証の通知を受け取る</string>
     <string name="pref_auth_two_step_verification_summary">この機能を有効にすると、デバイスは Google からの 2 段階認証の通知を受信できるようになります（クラウド メッセージングが必要です）。</string>
-    <string name="pref_auth_allow_find_devices_title">Find Hub への応答を許可</string>
-    <string name="pref_auth_allow_find_devices_summary">この機能を有効にすると、デバイスは Google からの「Find My Device」通知に応答できるようになります（クラウド メッセージングが必要です）。</string>
     <string name="pref_checkin_enable_summary">お使いのデバイスを Google サービスに登録し、固有のデバイス識別子を作成します。microG は、登録データから Google アカウント名以外の識別情報を削除します。</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">登録されていません</string>
@@ -435,20 +430,6 @@
     <string name="pref_app_install_other_apps_note">承認により、他のソースから提供されたアプリのインストールが許可されます。</string>
     <string name="pref_app_install_permission_instruction">インストールされたアプリが正しく動作するように、microG Companion に他のソースからダウンロードしたアプリのインストールを許可してください。</string>
     <string name="prefcat_app_install_list_title">アプリ インストーラーを使用するアプリ</string>
-    <string name="service_name_google_location_sharing">Google 位置情報共有</string>
-    <string name="location_sharing_description">このデバイスから、Google アプリとサービス全体でリアルタイムの位置情報共有を管理できます</string>
-    <string name="location_sharing_learn_more">「位置情報共有」の詳細</string>
-    <string name="location_sharing_switch_text">位置情報共有を使用</string>
-    <string name="location_sharing_turn_off_notify_hint">このデバイスの位置情報共有をオフにすると、共有している相手には通知されません。</string>
-    <string name="location_sharing_off_previous_hint">再度オンにするまで、最後に共有した位置情報のみが利用可能です。</string>
-    <string name="location_sharing_disabled">このアカウントのアクティブな位置情報共有はありません</string>
-    <string name="location_sharing_turn_on_hint">Google アプリまたはサービスから位置情報の共有を開始すると、ここから位置情報の共有を管理できます。\n\n位置情報の共有を開始するには、Google マップまたはファミリー リンクにアクセスしてください。</string>
-    <string name="location_sharing_turn_off_title">位置情報共有をオフ</string>
-    <string name="location_sharing_turn_off_hint">同じ Google アカウントにログインしている他のデバイスや、Google 以外のアプリから位置情報が共有されている可能性があります。位置情報共有の設定が適用される可能性のある場所をすべて確認してください。\n\n位置情報を共有した相手には、最後に共有した位置情報が引き続き表示されます。</string>
-    <string name="location_sharing_turn_off_cancel">オンを維持</string>
-    <string name="location_sharing_turn_off_confirm">オフにする</string>
-    <string name="location_sharing_confirm_dialog_title">位置情報共有を有効にする</string>
-    <string name="location_sharing_confirm_dialog_text">位置情報を共有している相手には、常に以下の情報が表示されます：\n・あなたの名前と写真\n・デバイスの最近の位置情報（Google サービスを使用していない場合でも）\n・デバイスのバッテリー残量と充電状態\n・到着時刻と出発時刻（位置情報表有の通知が追加された場合）</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">パスキーを管理</string>
     <string name="pref_passkey_manager_empty_title">保存されたパスキーはありません</string>

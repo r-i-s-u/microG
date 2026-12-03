@@ -39,7 +39,6 @@ val TWO_STATE_SETTINGS = listOf(
     Auth.INCLUDE_ANDROID_ID,
     Auth.STRIP_DEVICE_NAME,
     Auth.TWO_STEP_VERIFICATION,
-    Auth.FIND_DEVICES,
 )
 
 class PrivacyFragment : PreferenceFragmentCompat() {
@@ -64,7 +63,6 @@ class PrivacyFragment : PreferenceFragmentCompat() {
                     SettingsContract.setSettings(context, Auth.getContentUri(context)) { put(preference.key, newValue) }
                     updateSettings()
                     if (preference.key == Auth.TWO_STEP_VERIFICATION && newValue) registerGcmInGms()
-                    if (preference.key == Auth.FIND_DEVICES && newValue) registerGcmInGms()
                     if (preference.key == Auth.VISIBLE && Build.VERSION.SDK_INT >= 26) {
                         val am = AccountManager.get(context)
                         for (account in am.getAccountsByType(AuthConstants.DEFAULT_ACCOUNT_TYPE)) {

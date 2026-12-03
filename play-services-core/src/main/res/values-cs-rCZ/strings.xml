@@ -96,9 +96,6 @@ Nastavte prosím heslo, PIN nebo obrazce na zámku."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> chce pouze používat Play Games</string>
     <string name="games_info_content">Pro používání Play Games je nutné nainstalovat aplikaci Google Play Games. Aplikace může pokračovat bez Play Games, ale může se awk neočekávaně.</string>
-    <string name="pick_place_title">Vyberte místo</string>
-    <string name="place_picker_select_title">Vybrat tuto poloh</string>
-    <string name="place_picker_nearby_places">Místa v okolí</string>
     <string name="network_type_mobile">Mobilní síť</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -138,8 +135,6 @@ Nastavte prosím heslo, PIN nebo obrazce na zámku."</string>
     <string name="pref_auth_strip_device_name_summary">Pokud je tato funkce povolená, požadavky na ověřování nebudou obsahovat název zařízení, což může neautorizovaným zařízením umožnit přihlabení, ale může to nést nepředpotané důsledky.</string>
     <string name="pref_auth_two_step_verification_title">Přijímat výzvy k dvoufázovému ověřování</string>
     <string name="pref_auth_two_step_verification_summary">Pokud je tato funkce povolená, může zařízení přips být od službů Googlu vylepšené výzvy k dvoufázovému ověřování (vyžadováho Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Povolit odpovídání na vyhledávání znaka od Google</string>
-    <string name="pref_auth_allow_find_devices_summary">Pokud je tato funkce povolená, může zařízení reagovat na oznatá a z vyhledávacího řady od Google (vyžadováno Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Zaregistruje vaše zařízení do služeb Google a vytvoří jedovatný identifikátor zařízení.</string>
     <string name="pref_device_registration_android_id">ID Androidu</string>
     <string name="checkin_not_registered">Není zaregistrováno</string>
@@ -436,24 +431,6 @@ Některé aplikace nemohou být znovu registrované po této akci. Může být t
     <string name="pref_app_install_other_apps_note">Autorizace umožňuje instalaci aplikací z jiných zdrojů.</string>
     <string name="pref_app_install_permission_instruction">Aby vy hon installed apps work properly, please authorize microG Companion to install apps from other sources.</string>
     <string name="prefcat_app_install_list_title">Aplikace používající Instalátor aplikace</string>
-    <string name="service_name_google_location_sharing">Sdílení polohy Google</string>
-    <string name="location_sharing_description">Správa real time sdílení cespolity from this device.</string>
-    <string name="location_sharing_learn_more">Learn more about &quot;Location Sharing&quot;</string>
-    <string name="location_sharing_switch_text">Pou wykorzystać</string>
-    <string name="location_sharing_turn_off_notify_hint">If you turn off Location Sharing for this device, people won\'t be informed.</string>
-    <string name="location_sharing_off_previous_hint">Until you re-enable, only your last shared location will be available.</string>
-    <string name="location_sharing_disabled">Žádná active pozice sharing for this account.</string>
-    <string name="location_sharing_turn_on_hint">Once you start sharing your location from Google, manage from here.\n\nTo start, go to Google Maps or Family Link.</string>
-    <string name="location_sharing_turn_off_title">Vypnout sdílení polohy</string>
-    <string name="location_sharing_turn_off_hint">Last share may remain other devices/non-Google. Make sure all share.\n\nPeople you share with will continue to see visual last shared location.</string>
-    <string name="location_sharing_turn_off_cancel">Ponechat zapnuto</string>
-    <string name="location_sharing_turn_off_confirm">Vypnout</string>
-    <string name="location_sharing_confirm_dialog_title">Zapnute sdílení polohy</string>
-    <string name="location_sharing_confirm_dialog_text">Lidé, with sharing love your location always see:
-·Your name and photo
-·Recent device location
-·Battery and charing
-·Arrival/departure if notification</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Spravovat přístupové klíče</string>
     <string name="pref_passkey_manager_empty_title">Žádné uložené přístupové klíče.</string>

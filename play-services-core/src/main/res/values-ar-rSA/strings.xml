@@ -96,9 +96,6 @@
     <string name="games_title">ألعاب Google Play</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> يرغب في استخدام ألعاب Play</string>
     <string name="games_info_content">لاستخدام ألعاب Play، يجب تثبيت تطبيق Google Play Games. قد يستمر التطبيق دون ألعاب Play، لكن من المحتمل أن يتصرف بشكل غير متوقع.</string>
-    <string name="pick_place_title">اختر مكان</string>
-    <string name="place_picker_select_title">تحديد هذا الموقع</string>
-    <string name="place_picker_nearby_places">الأماكن القريبة</string>
     <string name="network_type_mobile">شبكة الجوّال</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">التجوال</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">عند التمكين، لن تتضمن طلبات المصادقة اسم الجهاز، مما قد يسمح للأجهزة غير المصرح بها بتسجيل الدخول، ولكن قد يكون له عواقب غير متوقعة.</string>
     <string name="pref_auth_two_step_verification_title">تلقي مطالبات التحقق بخطوتين</string>
     <string name="pref_auth_two_step_verification_summary">عند التمكين، يمكن للجهاز تلقي مطالبات التحقق بخطوتين من Google (يتطلب ذلك Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">السماح بالاستجابة لخدمة العثور على الجهاز من Google</string>
-    <string name="pref_auth_allow_find_devices_summary">عند التمكين، يمكن للجهاز الاستجابة لإشعارات العثور على الجهاز من Google (يتطلب ذلك Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">يقوم بتسجيل جهازك في خدمات Google وإنشاء مُعرّف فريد للجهاز. يقوم microG بإزالة البيانات التعريفية الأخرى غير اسم حساب Google الخاص بك من بيانات التسجيل.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">غير مسجل</string>
@@ -437,20 +432,6 @@
     <string name="pref_app_install_other_apps_note">يسمح التفويض بتثبيت التطبيقات المقدمة من مصادر أخرى.</string>
     <string name="pref_app_install_permission_instruction">لضمان عمل التطبيقات المثبتة لديك بشكل صحيح، يرجى تفويض microG Companion لتثبيت التطبيقات التي تم تنزيلها من مصادر أخرى.</string>
     <string name="prefcat_app_install_list_title">التطبيقات التي تستخدم أداة تثبيت التطبيقات</string>
-    <string name="service_name_google_location_sharing">مشاركة الموقع من Google</string>
-    <string name="location_sharing_description">إدارة مشاركة موقعك في الوقت الفعلي عبر تطبيقات وخدمات Google من هذا الجهاز</string>
-    <string name="location_sharing_learn_more">اعرف المزيد عن &quot;مشاركة الموقع&quot;</string>
-    <string name="location_sharing_switch_text">استخدام مشاركة الموقع</string>
-    <string name="location_sharing_turn_off_notify_hint">إذا قمت بإيقاف مشاركة الموقع لهذا الجهاز، فلن يتم إشعار الأشخاص الذين تشارك موقعك معهم.</string>
-    <string name="location_sharing_off_previous_hint">لن يتوفر سوى آخر موقع شاركته حتى تعيد تشغيل الميزة.</string>
-    <string name="location_sharing_disabled">لا توجد مشاركات نشطة للموقع لهذا الحساب</string>
-    <string name="location_sharing_turn_on_hint">بمجرد بدء مشاركة موقعك من تطبيق أو خدمة Google، يمكنك إدارة مشاركة الموقع من هنا.\n\nلبدء مشاركة موقعك، انتقل إلى خرائط Google أو الخدمة المعنية Family Link.</string>
-    <string name="location_sharing_turn_off_title">إيقاف مشاركة الموقع</string>
-    <string name="location_sharing_turn_off_hint">قد تظل تشارك موقعك من أجهزة أخرى مسجلة الدخول إلى حساب Google نفسه أو من تطبيقات غير تابعة لـ Google. تأكد من مراجعة إعدادات مشاركة موقعك في كل مكان ينطبق فيه ذلك.\n\nسيستمر الأشخاص الذين تشارك معهم في رؤية آخر موقع قمت بمشاركته.</string>
-    <string name="location_sharing_turn_off_cancel">إبقاؤه مفعلًا</string>
-    <string name="location_sharing_turn_off_confirm">إيقاف</string>
-    <string name="location_sharing_confirm_dialog_title">تمكين مشاركة الموقع</string>
-    <string name="location_sharing_confirm_dialog_text">يمكن للأشخاص الذين تشاركهم موقعك دائمًا رؤية:\n·اسمك وصورتك\n·آخر موقع لجهازك، حتى عندما لا تستخدم خدمة Google\n·مستوى بطارية جهازك، وما إذا كانت تشحن\n·وقت وصولك ومغادرتك، إذا أضافوا إشعار مشاركة الموقع</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">إدارة مفاتيح المرور</string>
     <string name="pref_passkey_manager_empty_title">لا توجد مفاتيح مرور محفوظة</string>

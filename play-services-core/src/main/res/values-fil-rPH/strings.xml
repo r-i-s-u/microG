@@ -96,9 +96,6 @@ Mangyaring mag-set up ng password, PIN, o pattern lock screen."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> ay gustong gumamit ng Play Games</string>
     <string name="games_info_content">Upang magamit ang Play Games, kinakailangan i-install ang app na Google Play Games. Maaaring magpatuloy ang application nang walang Play Games, ngunit posible na kumilos ito nang hindi inaasahan.</string>
-    <string name="pick_place_title">Pumili ng lugar</string>
-    <string name="place_picker_select_title">Piliin ang lokasyong ito</string>
-    <string name="place_picker_nearby_places">Mga lugar na malapit</string>
     <string name="network_type_mobile">Mobile network</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -138,8 +135,6 @@ Mangyaring mag-set up ng password, PIN, o pattern lock screen."</string>
     <string name="pref_auth_strip_device_name_summary">Kapag pinagana, hindi isasama sa mga kahilingan sa pagpapatunay ang pangalan ng device, na maaaring magpapahintulot sa mga hindi awtorisadong device na mag-sign in, ngunit maaaring magkaroon ng mga hindi inaasahang kahihinatnan.</string>
     <string name="pref_auth_two_step_verification_title">Tumanggap ng mga prompt ng two-step verification</string>
     <string name="pref_auth_two_step_verification_summary">Kapag pinagana, ang device ay maaaring tumanggap ng mga prompt ng two-step verification mula sa Google (kinakailangan ang Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Payagan ang pagtugon sa Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Kapag pinagana, ang device ay maaaring tumugon sa mga notification ng Find My Device mula sa Google (kinakailangan ang Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Nirerehistro ang iyong device sa mga serbisyo ng Google at gumagawa ng natatanging identifier ng device. Inaalis ng microG ang pira-pirasong pagkakakilanlan maliban sa pangalan ng iyong Google account mula sa data ng pagpaparehistro.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Hindi nakarehistro</string>
@@ -436,20 +431,6 @@ Maaaring hindi na muling makapagrehistro ang ilang aplikasyon pagkatapos ng pagk
     <string name="pref_app_install_other_apps_note">Pinapayagan ang Pag-install ng App mula sa Ibang Pinagmulan</string>
     <string name="pref_app_install_permission_instruction">Upang matiyak na gumagana nang maayos ang iyong mga naka-install na app, mangyaring bigyan ng pahintulot ang microG Companion na mag-install ng mga app na na-download mula sa ibang mga pinagmulan.</string>
     <string name="prefcat_app_install_list_title">Mga Gumagamit ng Installer ng App</string>
-    <string name="service_name_google_location_sharing">Google Location Sharing</string>
-    <string name="location_sharing_description">Pamahalaan ang iyong real-time na Pagbabahagi ng Lokasyon sa mga app at serbisyo ng Google mula sa device na ito</string>
-    <string name="location_sharing_learn_more">Magbasa pa tungkol sa &quot;Location Sharing&quot;</string>
-    <string name="location_sharing_switch_text">Gamitin ang Pagbabahagi ng Lokasyon</string>
-    <string name="location_sharing_turn_off_notify_hint">Kung i-off mo ang Pagbabahagi ng Lokasyon para sa device na ito, hindi maaabisuhan ang mga taong kasama mo.</string>
-    <string name="location_sharing_off_previous_hint">Ang iyong huling ibinahaging lokasyon lamang ang magagamit hanggang sa i-on mo ito muli.</string>
-    <string name="location_sharing_disabled">Walang aktibong pagbabahagi ng lokasyon para sa account na ito</string>
-    <string name="location_sharing_turn_on_hint">Kapag nagsimula kang magbahagi ng iyong lokasyon mula sa isang app o serbisyo ng Google, maaari mong pamahalaan ang Pagbabahagi ng Lokasyon mula dito.\n\nPara magsimulang magbahagi ng iyong lokasyon, pumunta sa Google Maps o Family Link.</string>
-    <string name="location_sharing_turn_off_title">I-off ang Pagbabahagi ng Lokasyon</string>
-    <string name="location_sharing_turn_off_hint">Maaari ka pa ring nagbabahagi ng iyong lokasyon mula sa iba pang mga device na naka-sign in sa parehong Google Account o mula sa mga hindi Google app. Siguraduhing tingnan ang iyong mga setting sa pagbabahagi ng lokasyon kahit saan ito maaaring mag-apply.\n\nAng mga taong kasama mo ay patuloy na makikita ang iyong huling ibinahaging lokasyon.</string>
-    <string name="location_sharing_turn_off_cancel">Panatilihin</string>
-    <string name="location_sharing_turn_off_confirm">I-off</string>
-    <string name="location_sharing_confirm_dialog_title">Paganahin ang Pagbabahagi ng Lokasyon</string>
-    <string name="location_sharing_confirm_dialog_text">Ang mga taong ibinabahagi mo ang iyong lokasyon ay palaging makikita:\n·Ang iyong pangalan at larawan\n·Ang kamakailang lokasyon ng iyong device, kahit na hindi ka gumagamit ng serbisyo ng Google\n·Ang lakas ng baterya ng iyong device, at kung ito ay nagcha-charge\n·Ang iyong oras ng pagdating at pag-alis, kung magdagdag sila ng notification sa Pagbabahagi ng Lokasyon</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Pamahalaan ang mga passkey</string>
     <string name="pref_passkey_manager_empty_title">Walang na-save na passkey</string>

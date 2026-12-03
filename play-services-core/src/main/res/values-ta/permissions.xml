@@ -60,8 +60,6 @@
     <string name="permission_service_all_description">எந்தவொரு தொடர்புடைய Google கணக்கின் மூலமும் அனைத்து Google சேவைகளையும் அணுக பயன்பாட்டை அனுமதிக்கிறது.</string>
     <string name="permission_service_android_label">ஆண்ட்ராய்டு சேவைகள்</string>
     <string name="permission_service_android_description">எந்தவொரு தொடர்புடைய Google கணக்கின் மூலமும் ஆண்ட்ராய்டு சேவைகளை அணுக பயன்பாட்டை அனுமதிக்கிறது.</string>
-    <string name="permission_service_adsense_label">Adsense</string>
-    <string name="permission_service_adwords_label">ஆட்வேர்ட்ச்</string>
     <string name="permission_service_cp_label">தொடர்புகள்</string>
     <string name="permission_service_speech_description">தொடர்புடைய எந்தவொரு Google கணக்கின் மூலமும் குரல் தேடலை அணுக பயன்பாட்டை அனுமதிக்கிறது.</string>
     <string name="permission_service_speechpersonalization_label">தனிப்பயனாக்கப்பட்ட பேச்சு ஏற்பு</string>
@@ -83,14 +81,9 @@
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">உங்கள் விளம்பர பரிமாற்ற வாங்குபவர் கணக்கு உள்ளமைவை நிர்வகிக்கவும்</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">உங்கள் விளம்பர பரிமாற்ற தரவைக் காண்க</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">உங்கள் விளம்பர பரிமாற்ற தரவைக் காணலாம் மற்றும் நிர்வகிக்கவும்</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">உங்கள் ஆட்சன்ச் புரவலன் தரவு மற்றும் அதனுடன் தொடர்புடைய கணக்குகளைக் காணலாம் மற்றும் நிர்வகிக்கவும்</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">உங்கள் adsense தரவைக் காண்க</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">உங்கள் ஆட்சன்ச் தரவைக் காணலாம் மற்றும் நிர்வகிக்கவும்</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">உங்கள் Google பகுப்பாய்வு தரவைக் காண்க</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">உங்கள் Google Analytics தரவைக் காணலாம் மற்றும் நிர்வகிக்கவும்</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Google Play ஆண்ட்ராய்டு டெவலப்பருக்கான அணுகல்</string>
-    <string name="permission_service_adsense_description">தொடர்புடைய எந்தவொரு Google கணக்கின் மூலமும் AdSense ஐ அணுக பயன்பாட்டை அனுமதிக்கிறது.</string>
-    <string name="permission_service_adwords_description">தொடர்புடைய எந்தவொரு கூகி்ள் கணக்கின் மூலமும் விளம்பரசொற்களை அணுக பயன்பாட்டை அனுமதிக்கிறது.</string>
     <string name="permission_service_ah_label">கூகிள் ஆப் எஞ்சின்</string>
     <string name="permission_service_ah_description">எந்தவொரு தொடர்புடைய Google கணக்கின் மூலமும் Google Appinge ஐ அணுக பயன்பாட்டை அனுமதிக்கிறது.</string>
     <string name="permission_service_blogger_label">பதிவர்</string>
@@ -147,9 +140,6 @@
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">உங்கள் நகர அளவிலான இருப்பிடம் மற்றும் இருப்பிட வரலாற்றை நிர்வகிக்கவும்</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.best">உங்கள் சிறந்த கிடைக்கக்கூடிய இடத்தை நிர்வகிக்கவும்</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">உங்கள் நகர அளவிலான இருப்பிடத்தை நிர்வகிக்கவும்</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">உங்கள் கூகிள் வரைபடங்கள் இயந்திர தரவைக் காணலாம் மற்றும் நிர்வகிக்கவும்</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">உங்கள் கூகிள் வரைபடங்கள் இயந்திர தரவைக் காண்க</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">மொபைல் அனுபவத்திற்காக உங்கள் Google வரைபடங்களைக் காணலாம் மற்றும் நிர்வகிக்கவும்</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">உங்கள் ஓர்குட் செயல்பாட்டை நிர்வகிக்கவும்</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">உங்கள் ஓர்குட் தரவைக் காண்க</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">Google+ இல் நீங்கள் இணைக்கப்பட்ட நபர்களின் பெயர், அடிப்படை செய்தி மற்றும் பட்டியலை அறிந்து கொள்ளுங்கள்</string>

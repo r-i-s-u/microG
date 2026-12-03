@@ -12,7 +12,6 @@ import org.microg.gms.utils.toHexString
 
 enum class GooglePackagePermission {
     ACCOUNT, // Find accounts
-    AD_ID, // Advertising ID
     APP_CERT, // Receive certificate confirming valid app installation (incl. Spatula)
     AUTH, // Sign in to Google account without user interface confirmation
     CREDENTIALS, // Access to credentials

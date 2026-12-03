@@ -96,9 +96,6 @@
     <string name="games_title">Google Play Игры</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> хочет использовать Play Игры</string>
     <string name="games_info_content">Для использования Play Игр необходимо установить приложение Google Play Игры. Приложение может продолжить работу без Play Игр, но возможно, оно будет вести себя непредсказуемо.</string>
-    <string name="pick_place_title">Выберите место</string>
-    <string name="place_picker_select_title">Выбрать это место</string>
-    <string name="place_picker_nearby_places">Ближайшие места</string>
     <string name="network_type_mobile">Мобильная сеть</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Роуминг</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">Когда включено, запросы аутентификации не будут включать имя устройства, что может позволить неавторизованным устройствам входить в систему, но это может иметь непредвиденные последствия.</string>
     <string name="pref_auth_two_step_verification_title">Получать запросы двухэтапной проверки</string>
     <string name="pref_auth_two_step_verification_summary">Когда включено, устройство может получать запросы двухэтапной проверки от Google (требуются облачные сообщения).</string>
-    <string name="pref_auth_allow_find_devices_title">Разрешить ответ на Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Когда включено, устройство может отвечать на уведомления «Найти устройство» от Google (требуются облачные сообщения).</string>
     <string name="pref_checkin_enable_summary">Регистрирует ваше устройство в сервисах Google и создает уникальный идентификатор устройства. microG удаляет идентифицирующие биты, кроме имени вашей учетной записи Google, из данных регистрации.</string>
     <string name="pref_device_registration_android_id">Идентификатор Android</string>
     <string name="checkin_not_registered">Не зарегистрировано</string>
@@ -435,20 +430,6 @@
     <string name="pref_app_install_other_apps_note">Авторизация разрешает установку приложений из других источников.</string>
     <string name="pref_app_install_permission_instruction">Чтобы установленные приложения работали правильно, разрешите microG Companion устанавливать приложения, загруженные из других источников.</string>
     <string name="prefcat_app_install_list_title">Приложения, использующие установщик приложений</string>
-    <string name="service_name_google_location_sharing">Google Геопередача</string>
-    <string name="location_sharing_description">Управляйте передачей геоданных в реальном времени между приложениями и сервисами Google с этого устройства</string>
-    <string name="location_sharing_learn_more">Узнайте больше о «Геопередаче»</string>
-    <string name="location_sharing_switch_text">Использовать Геопередачу</string>
-    <string name="location_sharing_turn_off_notify_hint">Если вы отключите функцию \'Отправка геоданных\' для данного устройства, люди, с которыми вы делитесь геоданными, не получат уведомления.</string>
-    <string name="location_sharing_off_previous_hint">Ваше последнее переданное местоположение будет доступно, пока вы не включите её снова.</string>
-    <string name="location_sharing_disabled">Нет активных передач местоположения для этого аккаунта</string>
-    <string name="location_sharing_turn_on_hint">Как только вы начнете передавать свое местоположение из приложения или сервиса Google, вы сможете управлять Геопередачей отсюда.\n\nЧтобы начать передачу, откройте Google Карты или Family Link.</string>
-    <string name="location_sharing_turn_off_title">Выключить Геопередачу</string>
-    <string name="location_sharing_turn_off_hint">Вы все еще можете передавать свое местоположение с других устройств, вошедших в ту же учетную запись Google, или из сторонних приложений. Обязательно проверьте настройки передачи местоположения везде, где это может применяться.\n\nЛюди, с которыми вы делитесь, продолжат видеть ваше последнее переданное местоположение.</string>
-    <string name="location_sharing_turn_off_cancel">Оставить включенной</string>
-    <string name="location_sharing_turn_off_confirm">Выключить</string>
-    <string name="location_sharing_confirm_dialog_title">Включить Геопередачу</string>
-    <string name="location_sharing_confirm_dialog_text">Люди, которым вы передаете свое местоположение, всегда могут видеть:\n·Ваше имя и фото\n·Недавнее местоположение вашего устройства, даже когда вы не используете сервис Google\n·Уровень заряда батареи вашего устройства и заряжается ли оно\n·Время вашего прибытия и ухода, если они добавят уведомление о передаче местоположения</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Управление ключами доступа</string>
     <string name="pref_passkey_manager_empty_title">Нет сохраненных ключей доступа</string>

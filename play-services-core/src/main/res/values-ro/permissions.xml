@@ -16,21 +16,17 @@
   --><resources>
     <string name="permission_service_blogger_label">Blogger</string>
     <string name="permission_service_blogger_description">Permite aplicației să acceseze Blogger prin orice cont Google asociat.</string>
-    <string name="permission_service_adwords_label">AdWords</string>
     <string name="permission_service_gbase_description">Permite aplicației să acceseze Google Base prin orice cont Google asociat.</string>
     <string name="permission_service_all_label">Toate serviciile Google</string>
     <string name="permission_service_finance_description">Permite aplicației să acceseze Google Finance prin orice cont Google asociat.</string>
     <string name="permission_service_android_label">Servicii Android</string>
     <string name="permission_service_cp_label">Contacte</string>
-    <string name="permission_service_adsense_description">Permite aplicației să acceseze AdSense prin orice cont Google asociat.</string>
     <string name="permission_service_grandcentral_description">Permite aplicației să acceseze Google Voice prin orice cont Google asociat.</string>
     <string name="permission_service_cl_description">Permite aplicației să acceseze Calendar Google prin orice cont Google asociat.</string>
     <string name="permission_service_cl_label">Calendar Google</string>
     <string name="permission_service_android_description">Permite aplicației să acceseze serviciile Android prin orice cont Google asociat.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
     <string name="permission_service_all_description">Permite aplicației să acceseze toate serviciile Google prin orice cont Google asociat.</string>
     <string name="permission_service_dodgeball_label">Dodgeball</string>
-    <string name="permission_service_adwords_description">Permite aplicației să acceseze AdWords prin orice cont Google asociat.</string>
     <string name="permission_service_gbase_label">Google Base</string>
     <string name="permission_service_groups2_label">Google Groups</string>
     <string name="permission_service_ah_description">Permite aplicației să acceseze Google App Engine prin orice cont Google asociat.</string>
@@ -39,7 +35,6 @@
     <string name="permission_service_cp_description">Permite aplicației să acceseze Contacte prin orice cont Google asociat.</string>
     <string name="permission_service_grandcentral_label">Google Voice</string>
     <string name="permission_service_finance_label">Google Finance</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Vizualizează și gestionează datele AdSense</string>
     <string name="permission_scope_www.googleapis.com_auth_taskqueue.consumer">Execută sarcinile din TaskQueue</string>
     <string name="permission_scope_www.googleapis.com_auth_tracks">Google Maps Tracks API, acest domeniu permite accesul de citire și scriere la datele proiectului.</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.full_control">Gestionează datele și permisiunile în Google Cloud Storage</string>
@@ -56,8 +51,6 @@
     <string name="permission_service_speechpersonalization_description">Permite aplicației să acceseze Recunoașterea vocală personalizată prin orice cont Google asociat.</string>
     <string name="permission_service_sitemaps_description">Permite aplicației să acceseze Instrumentele Google Webmaster prin orice cont Google asociat.</string>
     <string name="permission_scope_www.googleapis.com_auth_taskqueue">Gestionează sarcinile</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Vizualizează și gestionează datele Google Maps Engine</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Vizualizează datele Google Maps Engine</string>
     <string name="permission_scope_www.googleapis.com_auth_activity">Vizualizează istoricul activității Google Apps</string>
     <string name="permission_scope_www.googleapis.com_auth_drive">Vizualizează și gestionează fișierele și documentele din Google Drive</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Vizualizează datele Google Analytics</string>
@@ -98,10 +91,8 @@
     <string name="permission_scope_www.googleapis.com_auth_gcm_for_chrome">CloudMessaging pentru Chrome</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Vizualizează și gestionează datele Ad Exchange</string>
     <string name="permission_scope_www.googleapis.com_auth_shoppingapi">Vizualizează datele despre produse</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Vizualizează și gestionează datele de gazdă AdSense și conturile asociate</string>
     <string name="permission_scope_www.googleapis.com_auth_drive.scripts">Modifică comportamentul scripturilor Google Apps Script</string>
     <string name="permission_scope_www.googleapis.com_auth_devstorage.read_write">Gestionează datele în Google Cloud Storage</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Vizualizează și gestionează Google Maps pentru experiență mobilă</string>
     <string name="permission_scope_www.googleapis.com_auth_appstate">Domeniul de aplicare pentru utilizarea serviciului App State.</string>
     <string name="permission_scope_www.googleapis.com_auth_yt_analytics_monetary.readonly">Vizualizează rapoarte monetare YouTube Analytics pentru conținutul YouTube</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">Gestionează locația la nivel de oraș și istoricul locațiilor</string>
@@ -159,7 +150,6 @@
     <string name="permission_service_sierraqa_label">Conturi Google Checkout QA</string>
     <string name="permission_scope_www.googleapis.com_auth_tasks.readonly">Vizualizează sarcinile</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.best">Gestionează cea mai bună locație disponibilă și istoricul locațiilor</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Vizualizează datele AdSense</string>
     <string name="permission_scope_www.googleapis.com_auth_youtube.readonly">Vizualizează contul YouTube</string>
     <string name="permission_scope_www.googleapis.com_auth_cloudprint">Vizualizează și gestionează datele Google Cloud Print</string>
     <string name="permission_scope_www.googleapis.com_auth_apps.order.readonly">În plus față de domeniul OAuth de citire/scriere generală, utilizează domeniul OAuth numai pentru citire atunci când se preiau datele clientului.</string>

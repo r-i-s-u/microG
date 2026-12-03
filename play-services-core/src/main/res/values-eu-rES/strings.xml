@@ -96,9 +96,6 @@ Kontuaren konfigurazioa amaitu ondoren, Google-en gailu-erregistroa desaktibaezu
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g>-k Play Games erabili nahi du</string>
     <string name="games_info_content">Play Games erabiltzeko Google Play Games aplikazioa instalatzea beharrezkoa da. Aplikazioak Play Games gabe jarrai diezake, baina posible da espero ez den moduan jokatzea.</string>
-    <string name="pick_place_title">Aukeratu lekura bat</string>
-    <string name="place_picker_select_title">Aukeratu kokapen hau</string>
-    <string name="place_picker_nearby_places">Leku hurbilak</string>
     <string name="network_type_mobile">Sare mugikorra</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -138,8 +135,6 @@ Kontuaren konfigurazioa amaitu ondoren, Google-en gailu-erregistroa desaktibaezu
     <string name="pref_auth_strip_device_name_summary">Gaitzituta dagoenean, autentifikazio eskaerei ez zaie gailuaren izena gehitu, eta horrek gailu baimenik gabekoei sartzea ahalbide diezaioke, baina ondorio aurreikusizirik gabekoak izan ditzake.</string>
     <string name="pref_auth_two_step_verification_title">Jaso bi-urratsko berifizazioagoak</string>
     <string name="pref_auth_two_step_verification_summary">Gaitzituta dagoenean, gailuak Google-en bi-urratsko berifizazioagoak jaso ditzake (Cloud Messaging beharrezkoa da).</string>
-    <string name="pref_auth_allow_find_devices_title">Google Gailuak Bilatzaileari erantzuteko baimena eman</string>
-    <string name="pref_auth_allow_find_devices_summary">Gaitzituta dagoenean, gailuak Google-en Nire Gailua Bilatu jakinarazpenak jaso ditzake (Cloud Messaging beharrezkoa da).</string>
     <string name="pref_checkin_enable_summary">Zure gailua Google zerbitzuan erregistratzen du eta gailu identifikatzaile unikoki bat sortzen du. microG-k zure Google kontuaren izena ez den informazio identifikatzailea kentzen du erregistratze datuetan.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Ez dago erregistratuta</string>
@@ -433,20 +428,6 @@ Batzuetan, ekintza honen ondoren aplikazio batzuk ezin dute berriro izen kaydedu
     <string name="pref_app_install_other_apps_note">Baimenak beste iturki batzuetatik etorritako aplikazioak instalatzea ahalbidetzen du.</string>
     <string name="pref_app_install_permission_instruction">Instalatu dituzun aplikazioak behar bezala funtzionatzen dutela ziurtatzeko, baimendu microG Companion-i beste iturki batzuetatik deskargatutako aplikazioak instalatzea.</string>
     <string name="prefcat_app_install_list_title">App Installer erabiltzen duten aplikazioak</string>
-    <string name="service_name_google_location_sharing">Google Kokapen Partekatzea</string>
-    <string name="location_sharing_description">Kudeatu zure kokapen real-time partekatzea Google aplikazioetan eta zerbitzuetan gailu honez</string>
-    <string name="location_sharing_learn_more">Jakinarazi gehiago &quot;Kokapen Partekatzeari&quot; buruz</string>
-    <string name="location_sharing_switch_text">Erabili Kokapen Partekatzea</string>
-    <string name="location_sharing_turn_off_notify_hint">Gailu honen Kokapen Partekatzea txukutu egiten baduzu, partekatzen ari zaren pertsonei ez zaie jakinaraziko.</string>
-    <string name="location_sharing_off_previous_hint">Zure azken kokapen partekatua soilik egongo da eskuragarri berriz aktibatzen duten arte.</string>
-    <string name="location_sharing_disabled">Ez da kokapenik partekatzen kontu honen bidez</string>
-    <string name="location_sharing_turn_on_hint">Google aplikazio edo zerbitzu batetik zure kokapena partekatzen hasten zara bezain laster, Kokapen Partekatzea hemen kudeatu dezakezu.\n\nZure kokapena partekatzen hasteko, joan Google Maps-era edo Family Link-era.</string>
-    <string name="location_sharing_turn_off_title">Txukutu Kokapen Partekatzea</string>
-    <string name="location_sharing_turn_off_hint">Posible da zure kokapenik partekitzen ari zaren beste gailu batzuetatik, Google kontu berean saioa has duten, edo Google-aren aplikazio ez diren beste aplikazio batzuetatik. Egiaztatu kokapen partekitzearen konfigurazioa aplikagarria den edozein lekutan.\n\nZure kokapena partekitzen dion jendeari azken kokapen partekitua ikusten jarraituko zaio.</string>
-    <string name="location_sharing_turn_off_cancel">Mantendu</string>
-    <string name="location_sharing_turn_off_confirm">Desaktibu</string>
-    <string name="location_sharing_confirm_dialog_title">Aktibu Kokapen Partekitzea</string>
-    <string name="location_sharing_confirm_dialog_text">Zure kokapena partekitzen dion jendeari beti ikusi ahal izio:\n·Zure izena eta argazkia\n·Zure gailuaren azken kokapena, Google zerbitzu bat erabili ez zuen arren\n·Zure gailuaren bateriaren maila eta kargatzen ari den ala ez\n·Zure iriste eta kanbateze orduak, Kokapen Partekitzearen jakinarazpena gehituta</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Kudeatu pasagabeak</string>
     <string name="pref_passkey_manager_empty_title">Ez daun pasagabeebarik gorduta</string>

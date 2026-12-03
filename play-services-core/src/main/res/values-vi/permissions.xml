@@ -4,8 +4,6 @@
     <string name="permission_service_cp_description">Cho phép ứng dụng truy cập Danh bạ thông qua bất kỳ tài khoản Google nào được liên kết.</string>
     <string name="permission_service_android_label">Dịch vụ Android</string>
     <string name="permission_service_android_description">Cho phép ứng dụng truy cập các dịch vụ của Android thông qua bất kỳ tài khoản Google nào được liên kết.</string>
-    <string name="permission_service_adwords_label">Google Ads</string>
-    <string name="permission_service_adwords_description">Cho phép ứng dụng truy cập Google Ads thông qua bất kỳ tài khoản Google nào được liên kết.</string>
     <string name="permission_service_ah_label">Google App Engine</string>
     <string name="permission_service_blogger_label">Blogger</string>
     <string name="permission_service_blogger_description">Cho phép ứng dụng truy cập Blogger thông qua bất kỳ tài khoản Google nào được liên kết.</string>
@@ -15,8 +13,6 @@
     <string name="permission_scope_www.googleapis.com_auth_yt_analytics.readonly">Xem báo cáo phân tích YouTube cho nội dung YouTube của bạn</string>
     <string name="permission_service_all_label">Tất cả dịch vụ Google</string>
     <string name="permission_service_all_description">Cho phép ứng dụng truy cập tất cả dịch vụ của Google thông qua bất kỳ tài khoản Google nào được liên kết.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
-    <string name="permission_service_adsense_description">Cho phép ứng dụng truy cập AdSense thông qua bất kỳ tài khoản Google nào được liên kết.</string>
     <string name="permission_service_ah_description">Cho phép ứng dụng truy cập Google App Engine thông qua bất kỳ tài khoản Google nào được liên kết.</string>
     <string name="permission_scope_www.googleapis.com_auth_yt_analytics_monetary.readonly">Xem báo cáo doanh thu của YouTube Analytics cho nội dung YouTube của bạn</string>
     <string name="permission_scope_www.googleapis.com_auth_youtube.upload">Quản lý video YouTube của bạn</string>
@@ -77,10 +73,7 @@
     <string name="permission_scope_www.googleapis.com_auth_activity">Xem lại những hoạt động bạn đã thực hiện trên các ứng dụng Google</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">Quản lý cấu hình tài khoản người mua Ad Exchange của bạn</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">Xem dữ liệu Ad Exchange của bạn</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Quản lý dữ liệu máy chủ AdSense của bạn và các tài khoản liên kết</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Quản lý dữ liệu Ad Exchange của bạn</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Xem dữ liệu AdSense của bạn</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Quản lý dữ liệu AdSense của bạn</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Xem dữ liệu Google Analytics của bạn</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">Quản lý dữ liệu Google Analytics của bạn</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Truy cập vào Google Play Android Developer</string>
@@ -132,9 +125,6 @@
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">Quản lý vị trí thành phố và lịch sử vị trí của bạn</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.best">Quản lý vị trí chính xác nhất của bạn</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">Quản lý vị trí thành phố của bạn</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Quản lý dữ liệu Google Maps Engine của bạn</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Xem dữ liệu Google Maps Engine của bạn</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Quản lý trải nghiệm Google Maps dành cho thiết bị di động của bạn</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">Quản lý hoạt động Orkut của bạn</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">Xem dữ liệu Orkut của bạn</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">Biết tên của bạn, thông tin cơ bản và danh sách những người bạn kết nối trên Google+</string>

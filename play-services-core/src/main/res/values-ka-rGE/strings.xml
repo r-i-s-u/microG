@@ -96,9 +96,6 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> სურს Play Games-ის გამოყენება</string>
     <string name="games_info_content">Play Games-ის გამოსაყენებლად საჭიროა Google Play Games აპლიკაციის ინსტალაცია. აპლიკაციამ შესაძლოა გააგრძელოს მუშაობა Play Games-ის გარეშე, თუმცა შესაძლოა ის მოულოდნელად იმოკვრდეს.</string>
-    <string name="pick_place_title">აირჩიეთ ადგილი</string>
-    <string name="place_picker_select_title">აირჩიეთ ეს მდებარეობა</string>
-    <string name="place_picker_nearby_places">ახლოს მდებარე ადგილები</string>
     <string name="network_type_mobile">მობილური ქსელი</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">როუმინგი</string>
@@ -138,8 +135,6 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="pref_auth_strip_device_name_summary">გააქტიურების შემთხვევაში, ავტორიზაციის მოთხოვნები არ მოიცავს მოწყობილობის სახელს, რამაც შესაძლოა უფლებამოსილების არმქონე მოწყობილობებს შესვლის საშუალება მისცეს, თუმცა ამას შესაძლოა გაუთვალისწინებელი შედეგები მოჰყვეს.</string>
     <string name="pref_auth_two_step_verification_title">ორეტაპიანი ვერიფიკაციის შეტყობინებების მიღება</string>
     <string name="pref_auth_two_step_verification_summary">გააქტიურების შემთხვევაში, მოწყობილობას შეუძლია მიიღოს ორეტაპიანი ვერიფიკაციის შეტყობინებები Google-იდან (საჭიროა Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Google-ის მოწყობილობის ამ選びთის პასუხის გაცემის დაშვება</string>
-    <string name="pref_auth_allow_find_devices_summary">გააქტიურების შემთხვევაში, მოწყობილობას შეუძლია უპასუხოს Google-ის „მოიძიე ჩემი მოწყობილება“ შეტყობინებებს (საჭიროა Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">არეგისტრირებს თქვენს მოწყობილობას Google-ის სერვისებში და ქმნის მოწყობილობის უნიკალურ იდენტიფიკატორს. microG რეგისტრაციის მონაცემებიდან აშორებს საიდენტიფიკაციო ბიტებს, გარდა თქვენი Google-ის ანგარიშის სახელისა.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">არ არის რეგისტრირებული</string>
@@ -436,24 +431,6 @@ Google-ის მოწყობილობის რეგისტრაც�
     <string name="pref_app_install_other_apps_note">ავტორიზაცია იძლევა სხვა წყაროებიდან მოწოდებული აპლიკაციების ინსტალაციის საშუალებას.</string>
     <string name="pref_app_install_permission_instruction">იმისათვის, რომ თქვენს მიერ დაინსტალირებული აპლიკაციები გამართულად ამუშაონ, გთხოვთ, მიანიჭოთ microG Companion-ს ავტორიზაცია სხვა წყაროებიდან ჩამოტვირთული აპლიკაციების დასაინსტალირებლად.</string>
     <string name="prefcat_app_install_list_title">აპლიკაციები, რომლებიც იყენებენ აპლიკაციების ინსტალატორს</string>
-    <string name="service_name_google_location_sharing">Google-ის მდებარეობის გაზიარება</string>
-    <string name="location_sharing_description">მართეთ თქვენი მდებარეობის რეალურ დროში გაზიარება Google-ის აპლიკაციებსა და სერვისებს შორის ამ მოწყობილობიდან</string>
-    <string name="location_sharing_learn_more">გაიგეთ მეტი &quot;მდებარეობის გაზიარების&quot; შესახებ</string>
-    <string name="location_sharing_switch_text">გამოიყენეთ ადგილმდებარეობის გაზიარება</string>
-    <string name="location_sharing_turn_off_notify_hint">თუ ამ მოწყობილობისთვის გამორთავთ ადგილმდებარეობის გაზიარებას, ადამიანები, რომლებსაც უზიარებთ, არ zostდებიან შეტყობინებულები.</string>
-    <string name="location_sharing_off_previous_hint">მხოლოდ თქვენი ბოლო გაზიარებული ადგილმდებარეობა იქნება ხელმისაწვდომი, სანამ მას კვლავ არ ჩართავთ.</string>
-    <string name="location_sharing_disabled">ამ ანგარიშისთვის არ არის გააქტიურებული ადგილმდებარეობის გაზიარება</string>
-    <string name="location_sharing_turn_on_hint">მას შემდეგ, რაც Google-ის აპლიკაციიდან ან სერვისიდან დაიწყებთ ადგილმდებარეობის გაზიარებას, ამის მართვა შეძლებთ აქედან.\n\nადგილმდებარეობის გაზიარების დასაწყებად გადადით Google Maps-ში ან Family Link-ში.</string>
-    <string name="location_sharing_turn_off_title">ადგილმდებარეობის გაზიარების გამორთვა</string>
-    <string name="location_sharing_turn_off_hint">შესაძლოა, კვლავ აზიარებთ ადგილმდებარეობას სხვა მოწყობილობებიდან, რომლებზეც შესული ხართ იმავე Google ანგარიშით, ან არაგუგლური აპლიკაციების მეშვეობით. გადაამოწმეთ ადგილმდებარეობის გაზიარების პარამეტრები ყველგან, სადაც ეს შესაძლებელია.\n\nადამიანები, რომლებსაც გაუზიარეთ, კვლავინდებურად დაინახავენ თქვენს ბოლო გაზიარებულ ადგილმდებარეობას.</string>
-    <string name="location_sharing_turn_off_cancel">დატოვება</string>
-    <string name="location_sharing_turn_off_confirm">გამორთვა</string>
-    <string name="location_sharing_confirm_dialog_title">ლოკაციის გაზიარების ჩართვა</string>
-    <string name="location_sharing_confirm_dialog_text">ადამიანებს, რომლებსაც უზიარებთ თქვენს მდებარეობას, ყოველთვის შეუძლიათ ნახონ:
-·თქვენი სახელი და ფოტო
-·თქვენი მოწყობილობის ბოლო მდებარეობა, მაშინაც კი, როდესაც არ იყენებთ Google-ის სერვისს
-·თქვენი მოწყობილობის ელემენტის მუხტი და მუხტავა თუ არა იგი
-·თქვენი ჩასვლისა და გასვლის დრო, თუ ისინი დაამატებენ მდებარეობის გაზიარების შეტყობინებას</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">გასაღებების მართვა</string>
     <string name="pref_passkey_manager_empty_title">შენახული გასაღებები არ არის</string>

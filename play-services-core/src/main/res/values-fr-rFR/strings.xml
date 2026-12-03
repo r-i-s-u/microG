@@ -97,9 +97,6 @@ Veuillez configurer un écran de verrouillage avec un mot de passe, un code PIN 
     <string name="games_title">Google Play Jeux</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> souhaite utiliser Google Play Jeux.</string>
     <string name="games_info_content">Pour utiliser Google Play Jeux, il est nécessaire d\'installer l\'application Google Play Jeux. L\'application peut continuer sans Play Jeux, mais il est possible qu\'elle se comporte de manière inattendue.</string>
-    <string name="pick_place_title">Choisir un lieu</string>
-    <string name="place_picker_select_title">Sélectionner cet emplacement</string>
-    <string name="place_picker_nearby_places">Lieux à proximité</string>
     <string name="network_type_mobile">Réseau mobile</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Itinérance</string>
@@ -140,8 +137,6 @@ Veuillez configurer un écran de verrouillage avec un mot de passe, un code PIN 
     <string name="pref_auth_strip_device_name_summary">Lorsque activée, les demandes d\'authentification n\'incluront pas le nom de l\'appareil, ce qui peut permettre à des appareils non autorisés de se connecter, mais peut entraîner des conséquences imprévues.</string>
     <string name="pref_auth_two_step_verification_title">Recevoir les demandes de validation en deux étapes</string>
     <string name="pref_auth_two_step_verification_summary">Lorsque activée, l\'appareil peut recevoir les demandes de validation en deux étapes de Google (Cloud Messaging est nécessaire).</string>
-    <string name="pref_auth_allow_find_devices_title">Autoriser la réponse à Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Lorsque activée, l\'appareil peut répondre aux notifications de Localiser mon appareil de Google (Cloud Messaging est nécessaire).</string>
     <string name="pref_checkin_enable_summary">Enregistre votre appareil auprès des services Google et crée un identifiant unique pour l\'appareil. microG supprime des données d\'enregistrement les éléments d\'identification autres que le nom de votre compte Google.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Non enregistré</string>
@@ -447,22 +442,6 @@ Vérifiez le statut d'enregistrement de l'appareil. Certaines applications pourr
     <string name="pref_app_install_permission_instruction">Pour garantir le bon fonctionnement de vos applications installées, veuillez autoriser microG Companion à installer des applications téléchargées depuis d\'autres sources.</string>
     <string name="prefcat_app_install_list_title">Applications utilisant L\'installateur D\'applications
 </string>
-    <string name="service_name_google_location_sharing">Partage de position Google</string>
-    <string name="location_sharing_description">Gérez le partage de votre position en temps réel dans les applications et services Google depuis cet appareil.
-</string>
-    <string name="location_sharing_learn_more">En savoir plus sur le &quot;Partage de position&quot;</string>
-    <string name="location_sharing_switch_text">Utiliser le partage de position</string>
-    <string name="location_sharing_turn_off_notify_hint">Si vous désactivez le partage de position pour cet appareil, les personnes avec qui vous la partagez ne recevront pas de notification.</string>
-    <string name="location_sharing_off_previous_hint">Seule votre dernière position partagée sera disponible jusqu\'à ce que vous la réactiviez.</string>
-    <string name="location_sharing_disabled">Aucun partage de position actif pour ce compte</string>
-    <string name="location_sharing_turn_on_hint">Dès que vous commencez à partager votre position depuis une application ou un service Google, vous pouvez gérer le partage de position d\'ici.\n\nPour commencer à partager votre position, rendez-vous sur Google Maps ou Family Link.</string>
-    <string name="location_sharing_turn_off_title">Désactiver le partage de position</string>
-    <string name="location_sharing_turn_off_hint">Vous pourriez toujours partager votre position depuis d\'autres appareils connectés au même compte Google ou depuis des applications non Google. Veillez à vérifier vos paramètres de partage de position partout où cela s\'applique.
-​\n\nLes personnes avec qui vous la partagez continueront de voir votre dernière position partagée.</string>
-    <string name="location_sharing_turn_off_cancel">Continuer</string>
-    <string name="location_sharing_turn_off_confirm">Désactiver</string>
-    <string name="location_sharing_confirm_dialog_title">Activer le partage de position</string>
-    <string name="location_sharing_confirm_dialog_text">Les personnes avec qui vous partagez votre position peuvent toujours voir :\n·Votre nom et votre photo\n· La position récente de votre appareil, même lorsque vous n\'utilisez pas de service Google\n· Le niveau de batterie de votre appareil et s\'il est en charge\n· Votre heure d\'arrivée et de départ, si elles ajoutent une notification de partage de position</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Gérer les passkeys</string>
     <string name="pref_passkey_manager_empty_title">Aucune passkey enregistrée</string>

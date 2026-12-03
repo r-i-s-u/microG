@@ -96,9 +96,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> Play Games का उपयोग करना चाहता है</string>
     <string name="games_info_content">Play Games का उपयोग करने के लिए Google Play Games ऐप इंस्टॉल करना आवश्यक है। एप्लिकेशन Play Games के बिना जारी रह सकता है, लेकिन संभव है कि यह अप्रत्याशित व्यवहार करे।</string>
-    <string name="pick_place_title">स्थान चुनें</string>
-    <string name="place_picker_select_title">इस स्थान का चयन करें</string>
-    <string name="place_picker_nearby_places">आस-पास के स्थान</string>
     <string name="network_type_mobile">मोबाइल नेटवर्क</string>
     <string name="network_type_wifi">वाई-फाई</string>
     <string name="network_type_roaming">रोमिंग</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">सक्षम होने पर, प्रमाणीकरण अनुरोध में डिवाइस का नाम शामिल नहीं होगा, जो अनधिकृत डिवाइसों को साइन इन करने की अनुमति दे सकता है, लेकिन इसके अप्रत्याशित परिणाम हो सकते हैं।</string>
     <string name="pref_auth_two_step_verification_title">दो-चरणीय सत्यापन संकेत प्राप्त करें</string>
     <string name="pref_auth_two_step_verification_summary">सक्षम होने पर, डिवाइस Google से दो-चरणीय सत्यापन संकेत प्राप्त कर सकता है (क्लाउड मैसेजिंग आवश्यक है)।</string>
-    <string name="pref_auth_allow_find_devices_title">Google डिवाइस फ़ाइंडर को जवाब देने की अनुमति दें</string>
-    <string name="pref_auth_allow_find_devices_summary">सक्षम होने पर, डिवाइस Google से Find My Device सूचनाओं का जवाब दे सकता है (क्लाउड मैसेजिंग आवश्यक है)।</string>
     <string name="pref_checkin_enable_summary">आपके डिवाइस को Google सेवाओं में पंजीकृत करता है और एक अद्वितीय डिवाइस पहचानकर्ता बनाता है। microG पंजीकरण डेटा से आपके Google खाता नाम के अलावा अन्य पहचान करने वाले बिट्स को हटा देता है।</string>
     <string name="pref_device_registration_android_id">एंड्रॉइड आईडी</string>
     <string name="checkin_not_registered">रजिस्टर नहीं किया गया</string>
@@ -434,20 +429,6 @@
     <string name="pref_app_install_other_apps_note">प्राधिकरण अन्य स्रोतों से प्रदान किए गए ऐप्स की स्थापना की अनुमति देता है।</string>
     <string name="pref_app_install_permission_instruction">यह सुनिश्चित करने के लिए कि आपके इंस्टॉल किए गए ऐप्स ठीक से काम करें, कृपया अन्य स्रोतों से डाउनलोड किए गए ऐप्स स्थापित करने के लिए microG Companion को अधिकृत करें।</string>
     <string name="prefcat_app_install_list_title">ऐप इंस्टॉलर का उपयोग करने वाले ऐप्स</string>
-    <string name="service_name_google_location_sharing">Google स्थान साझाकरण</string>
-    <string name="location_sharing_description">इस डिवाइस से Google ऐप्स और सेवाओं में अपने रीयल-टाइम स्थान साझाकरण का प्रबंधन करें</string>
-    <string name="location_sharing_learn_more">&quot;स्थान साझाकरण&quot; के बारे में अधिक जानें</string>
-    <string name="location_sharing_switch_text">स्थान साझाकरण का उपयोग करें</string>
-    <string name="location_sharing_turn_off_notify_hint">यदि आप इस डिवाइस के लिए स्थान साझाकरण बंद करते हैं, तो जिन लोगों के साथ आप साझा कर रहे हैं उन्हें सूचित नहीं किया जाएगा।</string>
-    <string name="location_sharing_off_previous_hint">जब तक आप इसे वापस चालू नहीं करते, केवल आपका अंतिम साझा किया गया स्थान उपलब्ध रहेगा।</string>
-    <string name="location_sharing_disabled">इस खाते के लिए कोई सक्रिय स्थान शेयर नहीं है</string>
-    <string name="location_sharing_turn_on_hint">एक बार जब आप किसी Google ऐप या सेवा से अपना स्थान साझा करना शुरू करते हैं, तो आप यहां से स्थान साझाकरण प्रबंधित कर सकते हैं।\n\nअपना स्थान साझा करना शुरू करने के लिए, Google Maps या Family Link पर जाएं।</string>
-    <string name="location_sharing_turn_off_title">स्थान साझाकरण बंद करें</string>
-    <string name="location_sharing_turn_off_hint">आप अभी भी उसी Google खाते में साइन इन किए गए अन्य डिवाइसों से या गैर-Google ऐप्स से अपना स्थान साझा कर रहे हो सकते हैं। जहाँ कहीं भी यह लागू हो सकता है, अपनी स्थान साझाकरण सेटिंग्स की जाँच करना सुनिश्चित करें।\n\nआपके साथ साझा करने वाले लोग आपका अंतिम साझा किया गया स्थान देखते रहेंगे।</string>
-    <string name="location_sharing_turn_off_cancel">चालू रखें</string>
-    <string name="location_sharing_turn_off_confirm">बंद करें</string>
-    <string name="location_sharing_confirm_dialog_title">स्थान साझाकरण सक्षम करें</string>
-    <string name="location_sharing_confirm_dialog_text">जिन लोगों के साथ आप अपना स्थान साझा करते हैं वे हमेशा देख सकते हैं:\n·आपका नाम और फोटो\n·आपके डिवाइस का हाल का स्थान, भले ही आप Google सेवा का उपयोग नहीं कर रहे हों\n·आपके डिवाइस की बैटरी पावर, और यह चार्ज हो रही है या नहीं\n·आपके आगमन और प्रस्थान का समय, यदि वे स्थान साझाकरण सूचना जोड़ते हैं</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">पासकी प्रबंधित करें</string>
     <string name="pref_passkey_manager_empty_title">कोई सहेजी गई पासकी नहीं</string>

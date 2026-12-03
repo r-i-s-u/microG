@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="permission_service_all_label">جميع خدمات جوجل</string>
-    <string name="permission_service_adsense_description">يتيح للتطبيق الوصول إلى أدسنس من خلال أي حساب جوجل مرتبط.</string>
-    <string name="permission_service_adwords_label">أدوردز</string>
-    <string name="permission_service_adwords_description">يتيح للتطبيق الوصول إلى أدوردز من خلال أي حساب جوجل مرتبط.</string>
     <string name="permission_service_ah_label">محرك تطبيقات جوجل</string>
     <string name="permission_service_ah_description">يتيح للتطبيق الوصول إلى محرك تطبيقات جوجل من خلال أي حساب جوجل مرتبط.</string>
     <string name="permission_service_blogger_label">بلوجر</string>
@@ -42,8 +39,6 @@
     <string name="permission_service_wifi_description">يتيح للتطبيق الوصول إلى جوجل Wi-Fi من خلال أي حساب جوجل مرتبط.</string>
     <string name="permission_service_YouTubeUser_label">اسم المستخدم على يوتيوب</string>
     <string name="permission_scope_www.googleapis.com_auth_activity">عرض سِجِل أنشطة تطبيقات جوجل</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">عرض بياناتك في أدسنس</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">عرض وإدارة بياناتك في أدسنس</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">عرض بياناتك في تحليلات جوجل</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">عرض وإدارة بياناتك في تحليلات جوجل</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">الوصول إلى مطور جوجل بلاي على أندرويد</string>
@@ -54,7 +49,6 @@
     <string name="permission_service_all_description">يتيح للتطبيق الوصول إلى جميع خدمات جوجل من خلال أي حساب جوجل مرتبط.</string>
     <string name="permission_service_android_label">خدمات أندرويد</string>
     <string name="permission_service_android_description">يتيح للتطبيق الوصول إلى خدمات أندرويد من خلال أي حساب جوجل مرتبط.</string>
-    <string name="permission_service_adsense_label">أدسنس</string>
     <string name="permission_service_blogger_description">يتيح للتطبيق الوصول إلى بلوجر من خلال أي حساب جوجل مرتبط.</string>
     <string name="permission_service_dodgeball_label">دودج بول</string>
     <string name="permission_service_dodgeball_description">يتيح للتطبيق الوصول إلى خدمة دودج بول من خلال أي حساب جوجل مرتبط.</string>
@@ -83,7 +77,6 @@
     <string name="permission_service_youtube_description">يتيح للتطبيق الوصول إلى يوتيوب من خلال أي حساب جوجل مرتبط.</string>
     <string name="permission_service_YouTubeUser_description">يتيح للتطبيق الوصول إلى اسم المستخدم على يوتيوب من خلال أي حساب جوجل مرتبط.</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">إدارة إعدادات حساب المشتري في منصة التبادلات الإعلانية</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">عرض وإدارة بياناتك في أدسنس الخاصة بالاستضافة والحسابات المرتبطة</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">عرض بياناتك في منصة التبادلات الإعلانية</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">عرض وإدارة بياناتك في منصة التبادلات الإعلانية</string>
     <string name="permission_scope_www.googleapis.com_auth_apps.order">بالنسبة لمسؤولي ومستخدمي البائعين المعتمدين، إذن القراءة والكتابة عند الاختبار في وضع الملعب للـ API، أو إذن القراءة والكتابة عند استدعاء عملية API مباشرة.</string>
@@ -128,9 +121,6 @@
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">إدارة موقعك على مستوى المدينة وسِجِل مواقعك</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.best">إدارة أفضل موقع متاح لك</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">إدارة موقعك على مستوى المدينة</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">عرض وإدارة بيانات محرك خرائط جوجل</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">عرض بيانات محرك خرائط جوجل</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">عرض خرائط جوحل وإدارتها لتجربة الجوال</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">عرض بياناتك في أوركوت</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">إدارة نشاطك في أوركوت</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.me">اعرف من أنت على جوجل</string>

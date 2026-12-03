@@ -18,8 +18,6 @@
     <string name="permission_service_all_description">允许应用通过任何已关联的 Google 账号访问所有 Google 服务。</string>
     <string name="permission_service_android_label">Android 服务</string>
     <string name="permission_service_android_description">允许应用通过任何已关联的 Google 账号访问所有 Android 服务。</string>
-    <string name="permission_service_adsense_description">允许应用通过任何已关联的 Google 账号访问 AdSense。</string>
-    <string name="permission_service_adwords_description">允许应用通过任何已关联的 Google 账号访问 AdWords。</string>
     <string name="permission_service_ah_description">允许应用通过任何已关联的 Google 账号访问 Google App Engine。</string>
     <string name="permission_service_blogger_description">允许应用通过任何已关联的 Google 账号访问 Blogger。</string>
     <string name="permission_service_cl_description">允许应用通过任何已关联的 Google 账号访问 Google 日历。</string>
@@ -66,8 +64,6 @@
     <string name="permission_service_dodgeball_label">Dodgeball</string>
     <string name="permission_service_gbase_label">Google Base</string>
     <string name="permission_service_grandcentral_label">Google 语音</string>
-    <string name="permission_service_adsense_label">AdSense</string>
-    <string name="permission_service_adwords_label">Adwords</string>
     <string name="permission_service_ah_label">Google App Engine</string>
     <string name="permission_service_blogger_label">Blogger</string>
     <string name="permission_service_health_label">Google 健康</string>
@@ -97,8 +93,6 @@
     <string name="permission_scope_www.googleapis.com_auth_compute.readonly">查看您的 Google Compute Engine 资源</string>
     <string name="permission_scope_www.googleapis.com_auth_compute">查看并管理您的 Google Compute Engine 资源</string>
     <string name="permission_scope_www.googleapis.com_auth_activity">查看您在 Google 应用中的活动历史</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">查看您的 AdSense 数据</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">查看并管理您的 AdSense 数据</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">查看您的 Google Analytics 数据</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">查看并管理您的 Google Analytics 数据</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">访问 Google Play Android 开发者的权限</string>
@@ -118,7 +112,6 @@
     <string name="permission_scope_www.googleapis.com_auth_drive">查看并管理您 Google 云端硬盘中的文件和档案</string>
     <string name="permission_scope_www.googleapis.com_auth_fusiontables">管理您的 Fusion Tables</string>
     <string name="permission_scope_www.googleapis.com_auth_fusiontables.readonly">"查看您的 Fusion Tables"</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">查看并管理您的 AdSense 服务资料和关联账号</string>
     <string name="permission_scope_www.googleapis.com_auth_apps.licensing">License Manager API 的读写权限。</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.me">知道您在 Google 是谁</string>
     <string name="permission_service_jotspot_description">允许应用通过任何已关联的 Google 账号访问 JotSpot。</string>
@@ -138,7 +131,6 @@
     <string name="permission_service_sierraqa_description">允许应用通过任何已关联的 Google 账号访问 Google Checkout QA账号。</string>
     <string name="permission_service_sitemaps_description">允许应用通过任何已关联的 Google 账号访问 Google Webmaster 工具。</string>
     <string name="permission_scope_www.googleapis.com_auth_appengine.admin">应用引擎管理范围。</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">查看和管理您的 Google Maps Engine 数据</string>
     <string name="permission_scope_www.googleapis.com_auth_drive.scripts">修改你的谷歌应用脚本的行为</string>
     <string name="permission_scope_www.googleapis.com_auth_gmail.readonly">读取所有资源及其元数据—无需写操作。</string>
     <string name="permission_service_jotspot_label">JotSpot</string>
@@ -151,8 +143,6 @@
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">管理您的城市级位置和位置历史记录</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.best">管理您的最佳可用位置</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">管理您的城市级位置</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">查看您的 Google Maps Engine 数据</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">查看和管理您的 Google Maps 以获得移动体验</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">管理您的Orkut活动</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">查看您的Orkut活动</string>
     <string name="permission_scope_www.googleapis.com_auth_tracks">Google Maps Tracks API，此权限允许读写您的计划数据。</string>

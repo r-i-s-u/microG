@@ -11,10 +11,6 @@
     <string name="signin_picker_add_account_label">மற்றொரு கணக்கைச் சேர்க்கவும்</string>
     <string name="signin_confirm_button_text">அனுமதிக்கவும் பகிரவும்</string>
     <string name="games_info_content">பிளே கேம்களைப் பயன்படுத்த கூகிள் பிளே கேம்ச் பயன்பாட்டை நிறுவ வேண்டும். விளையாட்டு விளையாட்டுகள் இல்லாமல் பயன்பாடு தொடரக்கூடும், ஆனால் அது எதிர்பாராத விதமாக நடந்து கொள்ளும்.</string>
-    <string name="pick_place_title">ஒரு இடத்தைத் தேர்ந்தெடுங்கள்</string>
-    <string name="pick_place_desc">இடம் எடுப்பவர் இன்னும் கிடைக்கவில்லை.</string>
-    <string name="place_picker_select_title">இந்த இருப்பிடத்தைத் தேர்ந்தெடுக்கவும்</string>
-    <string name="place_picker_nearby_places">அருகிலுள்ள இடங்கள்</string>
     <string name="prefcat_about">பற்றி</string>
     <string name="pref_device_registration_android_id">ஆண்ட்ராய்டு ஐடி</string>
     <string name="checkin_enable_switch">சாதனம் பதிவு செய்யுங்கள்</string>
@@ -147,7 +143,6 @@
     <string name="prefcat_components">கூறுகள்</string>
     <string name="prefcat_configuration">உள்ளமைவு</string>
     <string name="prefcat_google_services">கூகிள் சேவைகள்</string>
-    <string name="prefcat_location_service">இருப்பிட பணி</string>
     <string name="self_check_resolution_system_spoofs">எந்த படிகள் தேவைப்படலாம் என்று ஆவணங்களை சரிபார்க்கவும்.</string>
     <string name="self_check_pkg_gms">மைக்ரோஜி சேவைகள்</string>
     <string name="self_check_pkg_vending">மைக்ரோஜி கம்பானியன் / ப்ளே ஸ்டோர்</string>
@@ -276,7 +271,6 @@
     <string name="ask_service_permission_title">&lt;xliff: g எடுத்துக்காட்டு = \"f-droid\"&gt;%1$s &lt;/xliff: g&gt; பயன்படுத்த விரும்புகிறது:</string>
     <string name="auth_notification_content">&lt;xliff: g எடுத்துக்காட்டு = \"f-droid\"&gt;%1$s &lt;/xliff: g&gt; உங்கள் Google கணக்கை அணுக உங்கள் ஏற்பு தேவை.</string>
     <string name="games_info_title">&lt;xliff: g எடுத்துக்காட்டு = \"f-droid\"&gt;%1$s &lt;/xliff: g&gt; பிளே கேம்களைப் பயன்படுத்த விரும்புகிறது</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="self_check_name_app_installed">&lt;xliff: g எடுத்துக்காட்டு = \"f-droid\"&gt;%1$s &lt;/xliff: g&gt; நிறுவப்பட்டுள்ளது:</string>
     <string name="credentials_assisted_choose_account_error_tips">கணக்கு அசாதாரணமானது</string>
     <string name="credentials_assisted_signin_add_account">கணக்கைச் சேர்க்கவும்</string>
@@ -367,18 +361,4 @@
     <string name="pref_app_install_other_apps_note">பிற ஆதாரங்களில் இருந்து வழங்கப்பட்ட பயன்பாடுகளை நிறுவ ஏற்பு அனுமதிக்கிறது.</string>
     <string name="pref_app_install_permission_instruction">நீங்கள் நிறுவிய பயன்பாடுகள் சரியாகச் செயல்படுவதை உறுதிசெய்ய, பிற ஆதாரங்களில் இருந்து பதிவிறக்கம் செய்யப்பட்ட பயன்பாடுகளை நிறுவ microG Companionஐ அங்கீகரிக்கவும்.</string>
     <string name="prefcat_app_install_list_title">ஆப்ச் நிறுவியைப் பயன்படுத்தும் பயன்பாடுகள்</string>
-    <string name="service_name_google_location_sharing">Google இருப்பிடப் பகிர்வு</string>
-    <string name="location_sharing_description">இந்தச் சாதனத்திலிருந்து Google ஆப்ச் மற்றும் சேவைகள் முழுவதும் உங்கள் நிகழ்நேர இருப்பிடப் பகிர்வை நிர்வகிக்கவும்</string>
-    <string name="location_sharing_learn_more">இருப்பிடப் பகிர்வு பற்றி மேலும் அறிக</string>
-    <string name="location_sharing_switch_text">இருப்பிடப் பகிர்வைப் பயன்படுத்தவும்</string>
-    <string name="location_sharing_turn_off_notify_hint">இந்தச் சாதனத்தில் இருப்பிடப் பகிர்வை முடக்கினால், நீங்கள் பகிரும் நபர்களுக்கு அறிவிக்கப்படாது.</string>
-    <string name="location_sharing_off_previous_hint">நீங்கள் கடைசியாகப் பகிர்ந்த இருப்பிடத்தை நீங்கள் மீண்டும் இயக்கும் வரை மட்டுமே கிடைக்கும்.</string>
-    <string name="location_sharing_disabled">இந்தக் கணக்கிற்கான செயலில் இருப்பிடப் பகிர்வுகள் இல்லை</string>
-    <string name="location_sharing_turn_on_hint">Google ஆப்ச் அல்லது சேவையிலிருந்து உங்கள் இருப்பிடத்தைப் பகிரத் தொடங்கியவுடன், இங்கிருந்து இருப்பிடப் பகிர்வை நிர்வகிக்கலாம். \n\nஉங்கள் இருப்பிடத்தைப் பகிரத் தொடங்க, Google Maps அல்லது Family Linkக்குச் செல்லவும்.</string>
-    <string name="location_sharing_turn_off_title">இருப்பிடப் பகிர்வை முடக்கு</string>
-    <string name="location_sharing_turn_off_hint">அதே Google கணக்கில் உள்நுழைந்துள்ள பிற சாதனங்களிலோ அல்லது Google அல்லாத பயன்பாடுகளிலோ உங்கள் இருப்பிடத்தைப் பகிர்ந்திருக்கலாம். எங்கு வேண்டுமானாலும் உங்கள் இருப்பிடப் பகிர்வு அமைப்புகளைச் சரிபார்க்கவும். \n\nநீங்கள் பகிர்ந்தவர்கள் உங்களின் கடைசியாகப் பகிர்ந்த இருப்பிடத்தைத் தொடர்ந்து பார்ப்பார்கள்.</string>
-    <string name="location_sharing_turn_off_cancel">தொடருங்கள்</string>
-    <string name="location_sharing_turn_off_confirm">அணைக்க</string>
-    <string name="location_sharing_confirm_dialog_title">இருப்பிடப் பகிர்வை இயக்கு</string>
-    <string name="location_sharing_confirm_dialog_text">உங்கள் இருப்பிடத்தைப் பகிர்பவர்கள் எப்போதும் பார்க்க முடியும்: \n·உங்கள் பெயர் மற்றும் புகைப்படம் \n· நீங்கள் Google சேவையைப் பயன்படுத்தாவிட்டாலும் கூட, உங்கள் சாதனத்தின் அண்மைக் கால இருப்பிடம் \n·உங்கள் சாதனத்தின் பேட்டரி ஆற்றல் மற்றும் அது சார்ச் ஆக இருந்தால் \nஅவர்கள் இருப்பிடப் பகிர்வு அறிவிப்பைச் சேர்த்தால், உங்கள் வருகை மற்றும் புறப்படும் நேரம்</string>
 </resources>

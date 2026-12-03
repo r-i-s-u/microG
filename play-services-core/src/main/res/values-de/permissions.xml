@@ -37,7 +37,6 @@
     <string name="permission_service_blogger_label">Blogger</string>
     <string name="permission_service_all_description">Ermöglicht der App den Zugriff auf alle Google-Dienste über ein beliebiges verbundenes Google-Konto.</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.best">Deinen bestverfügbaren Standort und den Standortverlauf verwalten</string>
-    <string name="permission_service_adwords_label">AdWords</string>
     <string name="permission_service_cl_description">Ermöglicht der App den Zugriff auf den Google-Kalender über ein beliebiges verbundenes Google-Konto.</string>
     <string name="permission_service_finance_description">Ermöglicht der App den Zugriff auf Google-Finanzen über ein beliebiges verbundenes Google-Konto.</string>
     <string name="permission_service_lh2_description">Ermöglicht der App den Zugriff auf Picasa-Webalben über ein beliebiges verbundenes Google-Konto.</string>
@@ -68,9 +67,6 @@
     <string name="permission_scope_www.googleapis.com_auth_plus.login">Kenne deinen Namen, grundlegende Informationen und die Liste der Personen, mit denen du auf Google+ verbunden bist</string>
     <string name="permission_scope_www.googleapis.com_auth_tasks">Deine Aufgaben verwalten</string>
     <string name="permission_service_android_description">Ermöglicht der App den Zugriff auf Android-Dienste über ein beliebiges verbundenes Google-Konto.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
-    <string name="permission_service_adsense_description">Ermöglicht der App den Zugriff auf AdSense über ein beliebiges verbundenes Google-Konto.</string>
-    <string name="permission_service_adwords_description">Ermöglicht der App den Zugriff auf AdWords über ein beliebiges verbundenes Google-Konto.</string>
     <string name="permission_service_blogger_description">Ermöglicht der App den Zugriff auf Blogger über ein beliebiges verbundenes Google-Konto.</string>
     <string name="permission_service_cp_description">Ermöglicht der App den Zugriff auf Kontakte über ein beliebiges verbundenes Google-Konto.</string>
     <string name="permission_service_ig_description">Ermöglicht der App den Zugriff auf iGoogle über ein beliebiges verbundenes Google-Konto.</string>
@@ -89,9 +85,6 @@
     <string name="permission_service_knol_label">Knol</string>
     <string name="permission_service_YouTubeUser_description">Ermöglicht der App den Zugriff auf den/die YouTube-Benutzernamen, der/die mit einem beliebigen verbundenen Google-Konto verwendet wird/werden.</string>
     <string name="permission_scope_www.googleapis.com_auth_activity">Aktivitätsverlauf deiner Google-Apps anzeigen</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Deine AdSense-Hostdaten und zugehörigen Konten anzeigen und verwalten</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Deine AdSense-Daten anzeigen</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Deine AdSense-Daten anzeigen und verwalten</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Deine Google-Analytics-Daten anzeigen</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">Deine Google-Analytics-Daten anzeigen und verwalten</string>
     <string name="permission_scope_www.googleapis.com_auth_apps.groups.migration">Lese- und Schreibzugriff auf die Gruppenmigrations-API.</string>
@@ -156,13 +149,10 @@
     <string name="permission_scope_www.googleapis.com_auth_fusiontables">Verwalte deine Fusion Tables</string>
     <string name="permission_scope_www.googleapis.com_auth_fusiontables.readonly">Deine Fusion Tables ansehen</string>
     <string name="permission_scope_www.googleapis.com_auth_games">Umfang für den Zugriff aus Daten von Google-Play-Spielen.</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Deine Google-Maps-Engine-Daten einsehen und verwalten</string>
     <string name="permission_scope_www.googleapis.com_auth_dfareporting">Deine DoubleClick-for-Advertisers-Berichte einsehen und verwalten</string>
     <string name="permission_scope_www.googleapis.com_auth_coordinate.readonly">Deine Google-Coordinate-Jobs einsehen</string>
     <string name="permission_scope_www.googleapis.com_auth_compute.readonly">Deine Google-Compute-Engine-Ressourcen einsehen</string>
     <string name="permission_scope_www.googleapis.com_auth_compute">Deine Google-Compute-Engine-Ressourcen einsehen und verwalten</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Deine Google-Maps-Engine-Daten einsehen</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Deine Erfahrung mit Google Maps für unterwegs einsehen und verwalten</string>
     <string name="permission_scope_www.googleapis.com_auth_structuredcontent">Lese-/Schreibzugriff auf die Shopping-Content-API.</string>
     <string name="permission_scope_www.googleapis.com_auth_taskqueue.consumer">Aufgaben aus deinen Taskqueues verarbeiten</string>
     <string name="permission_scope_www.googleapis.com_auth_tracks">Google-Maps-Tracks-API, dieser Umfang erlaubt Lese- und Schreibzugriff auf deine Projektdaten.</string>

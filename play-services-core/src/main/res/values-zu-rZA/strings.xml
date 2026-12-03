@@ -96,9 +96,6 @@ Sicela usethele ipasiwedi, i-PIN, noma ukuvalwa kwesikrini kwephethamu."</string
     <string name="games_title">Imidlalo ye-Google Play</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> ifuna ukusebenzisa i-Play Games</string>
     <string name="games_info_content">Ukuze usebenzise i-Play Games kudingeka ukufaka i-app ye-Google Play Games. I-application ingaqhubeka ngaphandle kwe-Play Games, kodwa kungenzeka ukuthi izisebenze ngendlela engalindelekile.</string>
-    <string name="pick_place_title">Khetha indawo</string>
-    <string name="place_picker_select_title">Khetha le ndawo</string>
-    <string name="place_picker_nearby_places">Izindawo eziseduze</string>
     <string name="network_type_mobile">Inethiwekhi yeselula</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -138,8 +135,6 @@ Sicela usethele ipasiwedi, i-PIN, noma ukuvalwa kwesikrini kwephethamu."</string
     <string name="pref_auth_strip_device_name_summary">Uma kuvunyelwe, izicelo zokugunyazwa ngeke zihlanganise igama le-device, okungase kuvumele ama-device angafunwanga ukuthi anginize, kodwa kungaba nemiphumela engalindelekile.</string>
     <string name="pref_auth_two_step_verification_title">Thola iziboniso zokuqinisekisa zezinyathelo ezimbili</string>
     <string name="pref_auth_two_step_verification_summary">Uma kuvunyelwe, i-device ingathola iziboniso zokuqinisekisa zezinyathelo ezimbili ku-Google (Cloud Messaging idingeka).</string>
-    <string name="pref_auth_allow_find_devices_title">Vumela ukuphendula i-Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Uma kuvunyelwe, i-device ingaphendula izaziso ze-Find My Device ku-Google (Cloud Messaging idingeka).</string>
     <string name="pref_checkin_enable_summary">Ibhalisa i-device yakho ezinsizweni ze-Google futhi idala u-identifier we-device okungavamile. I-microG isusa ama-bits okuhlonza ngaphandle kwegama le-Google account yakho kudatha yokubhalisa.</string>
     <string name="pref_device_registration_android_id">I-Android ID</string>
     <string name="checkin_not_registered">Ayibhaliswanga</string>
@@ -435,20 +430,6 @@ Ezinye izinhlelo zingase zingakwazi ukubhalisa futhi ngemuva kwalesi senzo. Kung
     <string name="pref_app_install_other_apps_note">Ukugunyazwa kuvumela ukufakwa kwezi-app ezivela kwezinye izimina.</string>
     <string name="pref_app_install_permission_instruction">Ukuze uqinisekise ukuthi izi-app zakho ezifakiwe zisebenza ngendlela efanele, sicela ugunyaze i-microG Companion ukuba ifake izi-app ezilandawe kwezinye izimina.</string>
     <string name="prefcat_app_install_list_title">Izinhlelo ezisebenzisa i-App Installer</string>
-    <string name="service_name_google_location_sharing">Ukuphakelana kwezindawo kwase-Google</string>
-    <string name="location_sharing_description">Phatha ukuphakelana kwezindawo kwakho kwesikhathi sangempela kuzo zonke izinhlelo nezinsizakalo ze-Google kuleli device</string>
-    <string name="location_sharing_learn_more">Funda kabanzi ngo &quot;Ukuphakelana kwezindawo&quot;</string>
-    <string name="location_sharing_switch_text">Sebenzisa Ukuphakelana kwezindawo</string>
-    <string name="location_sharing_turn_off_notify_hint">Uma ucisha Ukuphakelana kwezindawo kuleli device, abantu ophakela bona ngeke baziswe.</string>
-    <string name="location_sharing_off_previous_hint">Indawo yakho yokugcina ophakelana ngayo kuphela yiyo ezobe itholakala kuze kube yilapho uyivula futhi.</string>
-    <string name="location_sharing_disabled">Ayikho imizamo yokuhlanganyela indawo esebenzayo kule akhawunti</string>
-    <string name="location_sharing_turn_on_hint">Uma usuqale ukuphakela indawo yakho kusuka ohlelweni noma ensizakalo ye-Google, ungakuphatha Ukuphakelana kwezindawo lapha.\n\nUkuze uqale ukuphakela indawo yakho, iya ku-Google Maps noma ku-Family Link.</string>
-    <string name="location_sharing_turn_off_title">Cisha Ukuphakelana kwezindawo</string>
-    <string name="location_sharing_turn_off_hint">Usengasebe usahlanganyela indawo yakho kusuka kwezinye izikhomputhi eziningi ezingena ku-Account yaka-Google efanayo noma kusuka ezinhlelweni ezingeyo zika-Google. Qiniseka ukuthi uhlola izilungiselelo zakho zokuhlanganyela indawo noma kuphi lapho kufanele kwenziwe khona.\n\nAbantu ohlanganyela nabo bazoqhubeka babona indawo yakho yokugcina ohlanganyele ngayo.</string>
-    <string name="location_sharing_turn_off_cancel">Qhubeka</string>
-    <string name="location_sharing_turn_off_confirm">Cima</string>
-    <string name="location_sharing_confirm_dialog_title">Vula Ukuhlanganyela Indawo</string>
-    <string name="location_sharing_confirm_dialog_text">Abantu ohlanganyela nabo indawo yakho bangahlale babona:\n·Igama lakho nesithombe sakho\n·Indawo yakamuva yesikhomputhi sakho, ngisho noma ungasebenzi ngenkonzo yaka-Google\n·Amandla ebhethri likesikhomputhi sakho, nokuthi liya-shaja yini\n·Isikhathi sakho sokufika nokuhamba,Uma bafaka isaziso Sokuhlanganyela Indawo</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Phatha ama-passkey</string>
     <string name="pref_passkey_manager_empty_title">Azikho ama-passkey agcinwe</string>

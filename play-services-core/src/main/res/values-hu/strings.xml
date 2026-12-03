@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gms_app_name">microG szolgáltatások</string>
-    <string name="location_sharing_turn_off_hint">Ettől függetlenül más bejelentkezett eszközéről továbbra is meg tud osztani helyzetet, legyen az Google vagy nem Google app. Minden eszközén ellenőrizze a helyzetmegosztás beállításokat.\n\nMásokkal való megosztás esetén továbbra is látni fogják az utolsó aktív helyzetet.</string>
-    <string name="location_sharing_turn_off_title">Helymegosztás kikapcsolása</string>
     <string name="limited_services_app_name">microG korlátolt szolgáltatások</string>
     <string name="gms_settings_name">microG beállítások</string>
     <string name="gms_settings_summary">microG szolgáltatások beállítása.</string>
@@ -79,11 +77,6 @@
     <string name="games_title">Google Play Játékok</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> szeretné használni a Play Játékokat</string>
     <string name="games_info_content">A Play Játékok használatához szükség van a Google Play Játékok app telepítésére. Az app működése folyamatos maradhat a Play Játékok nélkül is, de akár váratlanul be is záródhat.</string>
-    <string name="pick_place_title">Válasszon egy helyet</string>
-    <string name="pick_place_desc">A hely kiválasztó még nem érhető el.</string>
-    <string name="place_picker_select_title">Ennek a kiválasztása</string>
-    <string name="place_picker_nearby_places">Közeli helyek</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG szolgáltatások: A <xliff:g example="have full network acccess">%1$s</xliff:g> eléréséhez nincs meg minden engedély</string>
     <string name="network_type_mobile">Mobil hálózat</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -111,7 +104,6 @@
     <string name="prefcat_components">Összetevők</string>
     <string name="prefcat_configuration">Konfiguráció</string>
     <string name="prefcat_google_services">Google szolgáltatások</string>
-    <string name="prefcat_location_service">Helymeghatározási szolgáltatás</string>
     <string name="prefcat_services">Szolgáltatások</string>
     <string name="prefcat_test">Teszt</string>
     <string name="cond_gcm_bat_title">Akkumulátor optimalizációk engedélyezve</string>
@@ -131,8 +123,6 @@
     <string name="pref_auth_strip_device_name_summary">Bekapcsolt állapotban a hitelesítés folyamatban nem lesz benne az eszköz neve, amely nem engedélyezett eszközök belépéséhez is vezethet, de előre nem látott eseményeket is vonhat maga után.</string>
     <string name="pref_auth_two_step_verification_title">Kétlépcsős ellenőrzési értesítők megjelenítése</string>
     <string name="pref_auth_two_step_verification_summary">Bekapcsolt állapotban az eszköz fogadhat kétlépcsős ellenőrző értesítőket a Google-től (felhő alapú csevegés szüükséges).</string>
-    <string name="pref_auth_allow_find_devices_title">A Google Eszköz Keresőre való válasz engedélyezése</string>
-    <string name="pref_auth_allow_find_devices_summary">Bekapcsolt állapotban az eszköz válaszolhat a Google Eszközkereső értesítésekre (felhő alapú csevegés szükséges).</string>
     <string name="pref_checkin_enable_summary">Regisztrálja eszközét a Google szolgáltatásokkal, és egy egyéni eszközazonosítót hoz létre. A microG csak a Google fiók neven kívül minden egyéni azonosítót lecsupaszít a regisztrációs adatokból.</string>
     <string name="pref_device_registration_android_id">Android azonosító</string>
     <string name="checkin_not_registered">Nem regisztrált</string>
@@ -374,18 +364,6 @@
     <string name="pref_app_install_other_apps_note">Külső forrásokból származó appok telepítésének engedélyezése.</string>
     <string name="pref_app_install_permission_instruction">A telepített appok működésének biztosítása érdekében engedélyezze a microG Társat, hogy a külső forrásból származó appok is települjenek.</string>
     <string name="prefcat_app_install_list_title">App-ok melyek az App telepítőt használják</string>
-    <string name="service_name_google_location_sharing">Google Helyzetmegosztás</string>
-    <string name="location_sharing_description">Kezelje az élőben megosztott pozícióját a Google appok és szolgáltatások számára ezen az eszközön</string>
-    <string name="location_sharing_learn_more">Tudjon meg többet a helyzetmegosztásról</string>
-    <string name="location_sharing_switch_text">Helyzetmegosztás használata</string>
-    <string name="location_sharing_turn_off_notify_hint">Ha kikapcsolja a helyzetmegosztást erre az eszközre, a személyek akikkel megosztotta nem lesznek értesítve.</string>
-    <string name="location_sharing_off_previous_hint">Csak az utoljára megosztott helyzet lesz elérhető számukra amíg vissza nem kapcsolja.</string>
-    <string name="location_sharing_disabled">Nincsenek aktív helyzetmegosztások ennél a fióknál</string>
-    <string name="location_sharing_turn_on_hint">Miután megosztja a helyzetét egy Google appból vagy szolgáltatásból, itt kezelheti a megosztást.\n\nA helyzetének megosztásához menjen a Google Térképbe, vagy a Family Linkhez.</string>
-    <string name="location_sharing_turn_off_cancel">Maradjon bekapcsolva</string>
-    <string name="location_sharing_turn_off_confirm">Kikapcsolás</string>
-    <string name="location_sharing_confirm_dialog_title">Helyzetmegosztás bekapcsolása</string>
-    <string name="location_sharing_confirm_dialog_text">A személyek akikkel megosztja helyzetét mindig látják a következőket:\n·Nevét és fotóit\n·Eszközének utolsó pozíciója, akkor is ha nem Google szolgáltatást használ\n·Eszközének töltösségi szintjét, és töltés alatt van e\n·Érkezésének időpontja és az út hosszát ha helyzetmegosztási értesítés is társul hozzá</string>
     <string name="pref_passkey_manager_title">Azonosítókulcsok kezelése</string>
     <string name="pref_passkey_manager_empty_title">Nincs mentett azonosítókulcs</string>
     <string name="pref_passkey_manager_description">Ha harmadik fél szoftverei regisztrálnak azonosítókulcsot, a microG helyileg listázza azokat. Ha egy app úgy töröl azonosítókulcsot, hogy nem értesíti a microG-t, ez a lista változatlan marad. Ilyen hátra maradt bejegyzéseket tud itt törölni.</string>

@@ -44,11 +44,6 @@ Ceci peut prendre plusieurs minutes."</string>
     <string name="games_title">Google Play Jeux</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> voudrait utiliser Google Play Jeux</string>
     <string name="games_info_content">Pour utiliser Play Jeux il est requis d’installer l’application Google Play Jeux. L’application peut poursuivre sans Play Jeux, mais il est possible qu’elle se comporte de manière imprévue.</string>
-    <string name="pick_place_title">Sélectionner un emplacement</string>
-    <string name="pick_place_desc">La sélection d’emplacement n’est pas encore disponible.</string>
-    <string name="place_picker_select_title">Sélectionner cette position</string>
-    <string name="place_picker_nearby_places">Lieux environnants</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">Services microG : L\'autorisation <xliff:g example="have full network acccess">%1$s</xliff:g> est manquante</string>
     <string name="network_type_mobile">Réseau mobile</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -80,7 +75,6 @@ Ceci peut prendre plusieurs minutes."</string>
     <string name="prefcat_components">Composants</string>
     <string name="prefcat_configuration">Configuration</string>
     <string name="prefcat_google_services">Services Google</string>
-    <string name="prefcat_location_service">Service de localisation</string>
     <string name="prefcat_services">Services</string>
     <string name="prefcat_test">Test</string>
     <string name="cond_gcm_bat_title">Optimisations de la batterie activées</string>
@@ -358,20 +352,6 @@ Ceci peut prendre plusieurs minutes."</string>
     <string name="games_delete_profile_fail">Impossible de supprimer votre profil. Veuillez réessayer ultérieurement.</string>
     <string name="games_delete_game_data_confirm_dialog_title">Supprimer les données pour %1$s</string>
     <string name="games_delete_game_data_confirm_dialog_message">La suppression définitive de vos données pour %1$s supprimera vos scores, votre progression (parties sauvegardées) et vos paramètres de jeu dans Google Play Jeux.</string>
-    <string name="service_name_google_location_sharing">Partage de position Google</string>
-    <string name="location_sharing_description">Gérez votre partage de position en temps réel sur les applications et services Google à partir de cet appareil</string>
-    <string name="location_sharing_learn_more">En savoir plus sur le partage de localisation</string>
-    <string name="location_sharing_switch_text">Utiliser le partage de localisation</string>
-    <string name="location_sharing_turn_off_notify_hint">Si vous désactivez le partage de position pour cet appareil, les personnes avec lesquelles vous partagez ne seront pas averties.</string>
-    <string name="location_sharing_off_previous_hint">Seul votre dernier emplacement partagé sera disponible jusqu\'à ce que vous le réactiviez.</string>
-    <string name="location_sharing_disabled">Aucun partage de localisation actif pour ce compte</string>
-    <string name="location_sharing_turn_on_hint">Une fois que vous avez commencé à partager votre position depuis une application ou un service Google, vous pouvez gérer le partage de position ici.\n\nPour commencer à partager votre position, accédez à Google Maps ou Family Link.</string>
-    <string name="location_sharing_turn_off_title">Désactiver le partage de position</string>
-    <string name="location_sharing_turn_off_hint">Vous pourriez continuer à partager votre position depuis d\'autres appareils connectés au même compte Google ou depuis des applications autres que Google. Vérifiez vos paramètres de partage de position, le cas échéant.\n\nLes personnes avec lesquelles vous partagez vos données continueront de voir votre dernière position partagée.</string>
-    <string name="location_sharing_turn_off_cancel">Continuer</string>
-    <string name="location_sharing_turn_off_confirm">Éteindre</string>
-    <string name="location_sharing_confirm_dialog_title">Activer le partage de localisation</string>
-    <string name="location_sharing_confirm_dialog_text">Les personnes avec lesquelles vous partagez votre position peuvent toujours voir :\n· Votre nom et votre photo\n· La position récente de votre appareil, même lorsque vous n\'utilisez pas de service Google\n· Le niveau de batterie de votre appareil et s\'il est en charge\n· Vos heures d\'arrivée et de départ, si elles ajoutent une notification de partage de position</string>
     <string name="family_management_title">Famille</string>
     <string name="family_management_retry">Réessayer</string>
     <string name="family_management_load_error">Le chargement du contenu a échoué</string>
@@ -409,8 +389,6 @@ Ceci peut prendre plusieurs minutes."</string>
     <string name="prefcat_device_attestation_apps_title">Applis utilisant la certification de l\'appareil</string>
     <string name="pref_device_attestation_app_allow_requests_title">Autoriser requêtes</string>
     <string name="pref_device_attestation_app_allow_requests_summary">Autorise l\'appli à demander la certification de l\'appareil</string>
-    <string name="pref_auth_allow_find_devices_title">Permettre de répondre à Localiser mon appareil de Google</string>
-    <string name="pref_auth_allow_find_devices_summary">Quand activé, l\'appareil peut répondre aux notifications Localiser mon appareil de Google (Cloud Messaging est nécessaire).</string>
     <string name="credentials_service_sign_in_with_google_label">Se connecter avec Google</string>
     <string name="credentials_service_remote_custom_subtitle">Clé de sécurité, smartphone ou tablette</string>
     <string name="pref_passkey_manager_delete_dialog_confirm">Supprimer</string>

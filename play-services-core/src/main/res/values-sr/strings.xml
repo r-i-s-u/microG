@@ -45,11 +45,6 @@
     <string name="games_title">Google Play игре</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> жели да користи Play игре</string>
     <string name="games_info_content">Да бисте користили Play игре, потребно је да инсталирате Google Play игре. Апликација би могла да настави и без тога, али ће можда да се понаша неочекивано.</string>
-    <string name="pick_place_title">Изаберите место</string>
-    <string name="pick_place_desc">Бирач места још није доступан.</string>
-    <string name="place_picker_select_title">Изаберите ову локацију</string>
-    <string name="place_picker_nearby_places">Оближња места</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG услуге: недостаје дозвола за <xliff:g example="have full network acccess"> %1$s</xliff:g></string>
     <string name="network_type_mobile">Мобилна мрежа</string>
     <string name="network_type_wifi">Wi-Fi мрежа</string>
@@ -77,7 +72,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">О програму</string>
     <string name="prefcat_components">Компоненте</string>
-    <string name="prefcat_location_service">Услуга локације</string>
     <string name="prefcat_services">Услуге</string>
     <string name="cond_gcm_bat_title">Оптимизације батерије омогућене</string>
     <string name="cond_gcm_bat_summary">Омогућили сте размену порука у облаку, али имате активне оптимизације батерије за microG услуге. Да би стигла push-обавештења, занемарите оптимизације батерије.</string>

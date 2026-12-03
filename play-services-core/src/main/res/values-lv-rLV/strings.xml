@@ -80,9 +80,6 @@ Lūdzu, iestatiet paroles, PIN koda vai raksta bloķēšanu ekrānam."</string>
     <string name="games_title">Google Play spēles</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> vēlas izmantot Play Games</string>
     <string name="games_info_content">Lai izmantotu Play Games, ir jāinstalē Google Play Games lietotne. Lietums var turpināt darbību bez Play Games, taču iespējams, ka tas darbosies negaidīti.</string>
-    <string name="pick_place_title">Izvēlieties vietu</string>
-    <string name="place_picker_select_title">Atlasiet šo atrašanās vietu</string>
-    <string name="place_picker_nearby_places">Tuvāk esošas vietas</string>
     <!-- Self check -->
     <string name="self_check_name_system_spoofs">Sistēmas parakstura viltotājs: </string>
     <string name="self_check_resolution_system_spoofs">Lūdzu, pārbaudiet dokumentāciju, lai uzzinātu, kādas darbības varētu būt nepieciešamas.</string>
@@ -106,8 +103,6 @@ Lūdzu, iestatiet paroles, PIN koda vai raksta bloķēšanu ekrānam."</string>
     <string name="pref_auth_strip_device_name_summary">Ja šī iespēja ir iespējota, autentifikācijas pieprasījumi neskaitīs ierīces nosaukumu, kas var ļaut pieslēgties neautorizētām ierīcēm, taču tam var būt neparedzētas sekas.</string>
     <string name="pref_auth_two_step_verification_title">Saņemt divpakāpes verificācijas paziņojumus</string>
     <string name="pref_auth_two_step_verification_summary">Ja šī iespēja ir iespējota, ierīce var saņemt divpakāpes verificācijas paziņojumus no Google (nepieciešams Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Atļaut reaģēt uz Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Ja šī iespēja ir iespējota, ierīce var reaģēt uz Google paziņojumiem \"Atrast manu ierīci\" (nepieciešams Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Reģistrē jūsu ierīci Google pakalpojumiem un izveido unikālu ierīces identifikatoru. microG no reģistrācijas datiem izslēdz identificējošos bitus, izņemot jūsu Google konta nosaukumu.</string>
     <string name="checkin_last_registration">Pēdējā reģistrācija: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_info_status">Statuss</string>
@@ -356,20 +351,6 @@ iestatīšanas process var mēģināt savienoties ar Google, lai iespējotu liet
     <string name="pref_app_install_other_apps_note">Autorizācija ļauj instalēt lietotnes no citiem avotiem.</string>
     <string name="pref_app_install_permission_instruction">Lai nodrošinātu, ka instalētās lietotnes darbojas pareizi, lūdzu, autorizējiet microG Companion, lai instalētu no citiem avotiem lejupielādētas lietotnes.</string>
     <string name="prefcat_app_install_list_title">Programmas, kas izmanto programmu instalatoru</string>
-    <string name="service_name_google_location_sharing">Google atrašanās vietas kopīgošana</string>
-    <string name="location_sharing_description">Pārvaldi reāllaika atrašanās vietas kopīgošanu Google programmās un pakalpojumu šīs ierīces ietvaros</string>
-    <string name="location_sharing_learn_more">Uzzini vairāk par &quot;Atrašanās vietas kopīgošanu&quot;</string>
-    <string name="location_sharing_switch_text">Izmantot atrašanās vietas kopīgošanu</string>
-    <string name="location_sharing_turn_off_notify_hint">Ja šai ierīcei izslēgsi atrašanās vietas kopīgošanu, cilvēkiem, ar kuriem kopīgo, par to netiks paziņots.</string>
-    <string name="location_sharing_off_previous_hint">Līdz šīs funkcijas atslēgšanai būs pieejama tikai pēdējā kopīgā atrašanās vieta.</string>
-    <string name="location_sharing_disabled">Šim kontam nav aktīvas atrašanās vietas kopīgošanas</string>
-    <string name="location_sharing_turn_on_hint">Kad sāksi kopīgot savu atrašanās vietu no Google programmas vai pakalpojuma, vari pārvaldīt atrašanās vietas kopīgošanu šeit.\n\nLai sāktu kopīgot savu atrašanās vietu, dodies uz Google Maps vai Family Link.</string>
-    <string name="location_sharing_turn_off_title">Izslēgt atrašanās vietas kopīgošanu</string>
-    <string name="location_sharing_turn_off_hint">Jūs joprojām varat kopīgot savu atrašanās vietu no citām ierīcēm, kas ir pieteiktas tajam pašam Google kontam, vai no lietotnēm, kas nav Google lietotnes. Pārliecinieties, ka pārbaudījāt savus atrašanās vietas kopīgošanas iestatījumus visās vietās, kur tie varētu būt piemērojamie.\n\nPersonas, ar kurām dalāties, turpinās redzēt jūsu pēdējo kopīgoto atrašanās vietu.</string>
-    <string name="location_sharing_turn_off_cancel">Atstāt ieslēgtu</string>
-    <string name="location_sharing_turn_off_confirm">Izeslēgt</string>
-    <string name="location_sharing_confirm_dialog_title">Iespējot atrašanās vietas kopīgošanu</string>
-    <string name="location_sharing_confirm_dialog_text">Personas, ar kurām kopīgojat savu atrašanās vietu, vienmēr var redzēt:\n·Jūsu vārdu un fotoattēlu\n·Jūsu ierīces pēdējo atrašanās vietu, pat ja neizmantojat Google pakalpojumu\n·Jūsu ierīces akumulatora līmeni un to, vai tā tiek uzlādēta\n·Jūsu ankomstas un izbraukšanas laiku, ja tās pievieno paziņojumu par atrašanās vietas kopīgošanu</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Pārvaldīt pākses atslēgas</string>
     <string name="pref_passkey_manager_empty_title">Nav saglabātu pākses atslēgu</string>

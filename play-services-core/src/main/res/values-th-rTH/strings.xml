@@ -96,9 +96,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> ต้องการใช้ Play Games</string>
     <string name="games_info_content">เพื่อที่จะใช้งาน Play Games จำเป็นต้องติดตั้งแอป Google Play Games ก่อน แอปพลิเคชันอาจทำงานได้ต่อไปโดยไม่ต้องติดตั้ง Play Games แต่ก็อาจทำงานผิดปกติได้</string>
-    <string name="pick_place_title">เลือกสถานที่</string>
-    <string name="place_picker_select_title">เลือกสถานที่นี้</string>
-    <string name="place_picker_nearby_places">สถานที่ใกล้เคียง</string>
     <string name="network_type_mobile">เครือข่ายมือถือ</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">โรมมิ่ง</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">เมื่อเปิดใช้งาน การร้องขอการตรวจสอบสิทธิ์จะไม่รวมชื่ออุปกรณ์ ซึ่งอาจทำให้อุปกรณ์ที่ไม่ได้รับอนุญาตสามารถเข้าสู่ระบบได้ แต่ก็อาจมีผลกระทบที่ไม่คาดคิดเกิดขึ้นได้</string>
     <string name="pref_auth_two_step_verification_title">รับข้อความแจ้งเตือนการยืนยันตัวตนสองขั้นตอน</string>
     <string name="pref_auth_two_step_verification_summary">เมื่อเปิดใช้งาน อุปกรณ์จะสามารถรับข้อความแจ้งเตือนการยืนยันตัวตนสองขั้นตอนจาก Google (ต้องใช้ Cloud Messaging)</string>
-    <string name="pref_auth_allow_find_devices_title">อนุญาตให้ตอบกลับ Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">เมื่อเปิดใช้งาน อุปกรณ์จะสามารถตอบสนองต่อการแจ้งเตือน \'ค้นหาอุปกรณ์ของฉัน\' จาก Google (ต้องใช้ Cloud Messaging)</string>
     <string name="pref_checkin_enable_summary">ลงทะเบียนอุปกรณ์ของคุณกับบริการของ Google และสร้างตัวระบุอุปกรณ์ที่ไม่ซ้ำกัน microG จะลบข้อมูลระบุที่ไม่ใช่ชื่อบัญชี Google ของคุณออกจากข้อมูลการลงทะเบียน.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">ยังไม่ได้ลงทะเบียน</string>
@@ -436,20 +431,6 @@
     <string name="pref_app_install_other_apps_note">การอนุญาตทำให้สามารถติดตั้งแอปที่มาจากแหล่งอื่นได้</string>
     <string name="pref_app_install_permission_instruction">เพื่อให้แน่ใจว่าแอปที่ติดตั้งของคุณทำงานอย่างถูกต้อง โปรดอนุญาตให้ microG Companion ติดตั้งแอปที่ดาวน์โหลดจากแหล่งอื่น</string>
     <string name="prefcat_app_install_list_title">แอปที่ใช้โปรแกรมติดตั้งแอป</string>
-    <string name="service_name_google_location_sharing">การแชร์ตำแหน่งของ Google</string>
-    <string name="location_sharing_description">จัดการการแชร์ตำแหน่งแบบเรียลไทม์ของคุณในแอปและบริการของ Google จากอุปกรณ์นี้</string>
-    <string name="location_sharing_learn_more">เรียนรู้เพิ่มเติมเกี่ยวกับ &quot;การแชร์ตำแหน่ง&quot;</string>
-    <string name="location_sharing_switch_text">ใช้การแชร์ตำแหน่ง</string>
-    <string name="location_sharing_turn_off_notify_hint">หากคุณปิดการแชร์ตำแหน่งสำหรับอุปกรณ์นี้ คนที่คุณแชร์ด้วยจะไม่ได้รับการแจ้งเตือน</string>
-    <string name="location_sharing_off_previous_hint">เฉพาะตำแหน่งที่แชร์ล่าสุดของคุณเท่านั้นที่จะใช้งานได้จนกว่าคุณจะเปิดใหม่</string>
-    <string name="location_sharing_disabled">ไม่มีการแชร์ตำแหน่งที่ใช้งานสำหรับบัญชีนี้</string>
-    <string name="location_sharing_turn_on_hint">เมื่อคุณเริ่มแชร์ตำแหน่งของคุณจากแอปหรือบริการของ Google คุณสามารถจัดการการแชร์ตำแหน่งได้จากที่นี่.\n\nหากต้องการเริ่มแชร์ตำแหน่ง ไปที่ Google Maps หรือ Family Link</string>
-    <string name="location_sharing_turn_off_title">ปิดการแชร์ตำแหน่ง</string>
-    <string name="location_sharing_turn_off_hint">คุณอาจยังคงแชร์ตำแหน่งของคุณจากอุปกรณ์อื่นที่ลงชื่อเข้าใช้บัญชี Google เดียวกัน หรือจากแอปที่ไม่ใช่ Google ตรวจสอบให้แน่ใจว่าคุณได้ตรวจสอบการตั้งค่าการแชร์ตำแหน่งทุกที่ที่เกี่ยวข้อง.\n\nคนที่คุณแชร์ด้วยจะยังคงเห็นตำแหน่งที่แชร์ล่าสุดของคุณ</string>
-    <string name="location_sharing_turn_off_cancel">เปิดไว้</string>
-    <string name="location_sharing_turn_off_confirm">ปิด</string>
-    <string name="location_sharing_confirm_dialog_title">เปิดใช้งานการแชร์ตำแหน่ง</string>
-    <string name="location_sharing_confirm_dialog_text">คนที่คุณแชร์ตำแหน่งด้วยสามารถเห็นได้เสมอ:\n·ชื่อและรูปภาพของคุณ\n·ตำแหน่งล่าสุดของอุปกรณ์ของคุณ แม้เมื่อคุณไม่ได้ใช้บริการของ Google\n·พลังงานแบตเตอรี่ของอุปกรณ์ และหากกำลังชาร์จ\n·เวลาเข้าถึงและออกเดินทาง หากพวกเขาเพิ่มการแจ้งเตือนการแชร์ตำแหน่ง</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">จัดการคีย์การเข้าถึง</string>
     <string name="pref_passkey_manager_empty_title">ไม่มีคีย์การเข้าถึงที่บันทึกไว้</string>

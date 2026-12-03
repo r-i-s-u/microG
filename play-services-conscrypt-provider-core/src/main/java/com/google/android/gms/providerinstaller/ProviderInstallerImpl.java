@@ -130,7 +130,7 @@ public class ProviderInstallerImpl {
     private static void loadConscryptDirect(Context context, String packageName) throws Exception {
         ApplicationInfo otherAppInfo = context.getPackageManager().getApplicationInfo(packageName, 0);
 
-        // TODO: Move manual loading into helper function (as it is also used in both maps implementations)
+        // TODO: Move manual loading into a helper function shared by both core implementations.
         String primaryCpuAbi = (String) ApplicationInfo.class.getField("primaryCpuAbi").get(otherAppInfo);
         if (primaryCpuAbi != null) {
             String path = "lib/" + primaryCpuAbi + "/libconscrypt_gmscore_jni.so";

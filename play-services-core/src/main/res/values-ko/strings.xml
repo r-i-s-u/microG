@@ -75,11 +75,6 @@
     <string name="games_title">Google Play 게임즈</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g>이/가 Play 게임즈를 사용하려고 합니다</string>
     <string name="games_info_content">Play 게임즈를 사용하려면 Google Play 게임즈 앱을 설치해야 합니다. Play 게임즈 없이도 애플리케이션이 작동할 수도 있지만 예기치 않게 작동할 수 있습니다.</string>
-    <string name="pick_place_title">장소 선택</string>
-    <string name="pick_place_desc">장소 선택은 아직 사용할 수 없습니다.</string>
-    <string name="place_picker_select_title">이 장소 선택</string>
-    <string name="place_picker_nearby_places">주변 장소</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG: <xliff:g example="have full network acccess">%1$s</xliff:g> 권한 없음</string>
     <string name="network_type_mobile">모바일 네트워크</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -119,7 +114,6 @@
     <string name="games_change_button_text">변경</string>
     <string name="self_check_pkg_gms">microG 서비스</string>
     <string name="prefcat_google_services">Google 서비스</string>
-    <string name="prefcat_location_service">위치 서비스</string>
     <string name="cond_gcm_bat_action">최적화 무시</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">등록되지 않음</string>
@@ -261,18 +255,6 @@
     <string name="family_management_pwd_error">잘못된 비밀번호입니다, 다시 입력하세요</string>
     <string name="pref_app_install_settings_title">앱 설치 설정</string>
     <string name="pref_app_install_switch_title">앱 설치 허용</string>
-    <string name="service_name_google_location_sharing">Google 위치 공유</string>
-    <string name="location_sharing_switch_text">위치 공유 사용</string>
-    <string name="location_sharing_turn_off_notify_hint">이 기기의 위치 공유를 끄면 위치 공유 대상에게 알림이 전송되지 않습니다.</string>
-    <string name="location_sharing_off_previous_hint">마지막으로 공유한 위치 정보만 다시 활성화할 때까지 사용할 수 있습니다.</string>
-    <string name="location_sharing_disabled">이 계정에는 활성화된 위치 공유가 없습니다</string>
-    <string name="location_sharing_turn_on_hint">Google 앱 또는 서비스에서 위치 공유를 시작하면 여기에서 위치 공유를 관리할 수 있습니다.\n\n위치 공유를 시작하려면 Google 지도 또는 Family Link로 이동하세요.</string>
-    <string name="location_sharing_turn_off_title">위치 공유 끄기</string>
-    <string name="location_sharing_turn_off_confirm">끄기</string>
-    <string name="location_sharing_turn_off_cancel">켜놓기</string>
-    <string name="location_sharing_confirm_dialog_title">위치 공유 활성화</string>
-    <string name="location_sharing_confirm_dialog_text">위치 정보를 공유하는 상대방은 항상 다음 정보를 볼 수 있습니다.\n· 내 이름과 사진\n· Google 서비스를 사용하지 않는 상황에서의 기기의 최근 위치\n· 기기의 배터리 잔량 및 충전 여부\n· 위치 공유 알림을 추가한 경우 도착 및 출발 시간</string>
-    <string name="location_sharing_turn_off_hint">같은 Google 계정에 로그인한 다른 기기나 Google 앱이 아닌 다른 앱에서 위치 정보를 공유하고 있을 수 있습니다. 위치 공유 설정이 적용되는 모든 곳에서 설정을 확인하세요.\n\n위치 정보를 공유하는 사람들은 마지막으로 공유한 위치를 계속 볼 수 있습니다.</string>
     <string name="self_check_resolution_perm_granted">이는 해당 ROM이 서명 스푸핑을 지원하지만 활성화하려면 추가 조치가 필요하다는 강력한 증거입니다. 필요한 단계는 설명서를 참조하세요.</string>
     <string name="self_check_resolution_system_spoofs">필요한 절차에 대한 자세한 내용은 문서를 참조하세요</string>
     <string name="self_check_pkg_vending">microG Companion / Play Store</string>
@@ -379,6 +361,4 @@
     <string name="pref_app_install_other_apps_note">권한을 부여하면 다른 출처에서 제공하는 앱을 설치할 수 있습니다.</string>
     <string name="pref_app_install_permission_instruction">설치된 앱이 제대로 작동하도록 하려면 microG Companion이 다른 소스에서 다운로드한 앱을 설치할 수 있도록 승인해 주세요.</string>
     <string name="prefcat_app_install_list_title">앱 설치 프로그램을 사용하는 앱</string>
-    <string name="location_sharing_description">이 기기에서 Google 앱 및 서비스 전반에 걸쳐 실시간 위치 공유를 관리하세요</string>
-    <string name="location_sharing_learn_more">위치 공유에 대해 자세히 알아보세요</string>
 </resources>

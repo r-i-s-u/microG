@@ -96,9 +96,6 @@ Lütfen bir parola, PIN veya desen ekran kilidi ayarlayın."</string>
     <string name="games_title">Google Play Oyunlar</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g>, Play Oyunlar\'ı kullanmak istiyor</string>
     <string name="games_info_content">Play Oyunlar\'ı kullanmak için Google Play Oyunlar uygulamasının kurulması gerekiyor. Uygulama Play Oyunlar olmadan devam edebilir, ancak beklenmedik davranışlar sergileyebilir.</string>
-    <string name="pick_place_title">Bir yer seçin</string>
-    <string name="place_picker_select_title">Bu konumu seç</string>
-    <string name="place_picker_nearby_places">Yakındaki yerler</string>
     <string name="network_type_mobile">Mobil ağ</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Dolaşım</string>
@@ -138,8 +135,6 @@ Lütfen bir parola, PIN veya desen ekran kilidi ayarlayın."</string>
     <string name="pref_auth_strip_device_name_summary">Etkinleştirildiğinde, kimlik doğrulama istekleri cihazın adını içermeyecektir bu da yetkisiz cihazların oturum açmasına olanak sağlayabilir ancak öngörülemeyen sonuçlara yol açabilir.</string>
     <string name="pref_auth_two_step_verification_title">İki adımlı doğrulama istemlerini al</string>
     <string name="pref_auth_two_step_verification_summary">Etkinleştirildiğinde, cihaz Google\'dan iki adımlı doğrulama istemleri alabilir (Bulut Mesajlaşma gereklidir).</string>
-    <string name="pref_auth_allow_find_devices_title">Google Cihaz Bulucu\'ya yanıt vermeye izin ver</string>
-    <string name="pref_auth_allow_find_devices_summary">Etkinleştirildiğinde, cihaz Google\'dan Cihazımı Bul bildirimlerine yanıt verebilir (Bulut Mesajlaşma gereklidir).</string>
     <string name="pref_checkin_enable_summary">Cihazınızı Google hizmetlerine kaydeder ve benzersiz bir cihaz tanımlayıcısı oluşturur. microG, kayıt verilerinden Google hesap adınız dışındaki tanımlayıcı bilgileri kaldırır.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Kayıtlı değil</string>
@@ -434,20 +429,6 @@ Bazı uygulamalar bu işlemden sonra tekrar kayıt olamayabilir. Bu uygulamalar�
     <string name="pref_app_install_other_apps_note">Yetkilendirme, diğer kaynaklardan sağlanan uygulamaların kurulmasına izin verir.</string>
     <string name="pref_app_install_permission_instruction">Yüklü uygulamalarınızın düzgün çalıştığından emin olmak için microG Companion\'a başka kaynaklardan indirilen uygulamaları kurma izni verin.</string>
     <string name="prefcat_app_install_list_title">Uygulama Yükleyici kullanan uygulamalar</string>
-    <string name="service_name_google_location_sharing">Google Konum Paylaşımı</string>
-    <string name="location_sharing_description">Bu cihazdaki konumunuzu Google uygulamaları ve hizmetleri arasında gerçek zamanlı paylaşımı yönetin</string>
-    <string name="location_sharing_learn_more">Learn more about &quot;Location Sharing&quot;</string>
-    <string name="location_sharing_switch_text">Konum Paylaşımı\'nı kullan</string>
-    <string name="location_sharing_turn_off_notify_hint">Bu cihaz için Konum Paylaşımı\'nı kapatırsanız, paylaşım yaptığınız kişilere bildirim gönderilmez.</string>
-    <string name="location_sharing_off_previous_hint">Tekrar açana kadar yalnızca son paylaşılan konumunuz kullanılabilir olacaktır.</string>
-    <string name="location_sharing_disabled">Bu hesap için etkin konum paylaşımı yok</string>
-    <string name="location_sharing_turn_on_hint">Bir Google uygulamasından veya hizmetinden konumunuzu paylaşmaya başladığınızda Konum Paylaşımı\'nı buradan yönetebilirsiniz.\n\nKonum paylaşmaya başlamak için Google Haritalar veya Aile Bağları\'na gidin.</string>
-    <string name="location_sharing_turn_off_title">Konum Paylaşımı\'nı kapat</string>
-    <string name="location_sharing_turn_off_hint">Aynı Google hesabıyla oturum açtığınız diğer cihazlardan veya Google dışı uygulamalardan konumunuzu hâlâ paylaşıyor olabilirsiniz. Konum paylaşım ayarlarınızı geçerli olabilecek her yerde kontrol ettiğinizden emin olun.\n\nPaylaşım yaptığınız kişiler son paylaşılan konumunuzu görmeye devam edecektir.</string>
-    <string name="location_sharing_turn_off_cancel">Açık tut</string>
-    <string name="location_sharing_turn_off_confirm">Kapat</string>
-    <string name="location_sharing_confirm_dialog_title">Konum Paylaşımı\'nı Etkinleştir</string>
-    <string name="location_sharing_confirm_dialog_text">Konumunuzu paylaştığınız kişiler her zaman şunları görebilir:\n·Adınız ve fotoğrafınız\n·Cihazınızın son konumu, Google hizmeti kullanmıyor olsanız bile\n·Cihazınızın pil gücü ve şarj olup olmadığı\n·Konum Paylaşımı bildirimi eklerlerse varış ve ayrılış saatiniz</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Anahtarları yönet</string>
     <string name="pref_passkey_manager_empty_title">Kayıtlı anahtar yok</string>

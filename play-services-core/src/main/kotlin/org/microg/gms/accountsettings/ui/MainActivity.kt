@@ -29,7 +29,6 @@ import androidx.appcompat.widget.Toolbar
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.drawable.DrawableCompat
 import com.google.android.gms.R
-import org.microg.gms.accountsettings.ui.bridge.OcAdvertisingIdBridge
 import org.microg.gms.accountsettings.ui.bridge.OcAndroidIdBridge
 import org.microg.gms.accountsettings.ui.bridge.OcAppBarBridge
 import org.microg.gms.accountsettings.ui.bridge.OcAppPermissionsBridge
@@ -67,7 +66,6 @@ private val SCREEN_ID_TO_URL = hashMapOf(
     204 to "https://myaccount.google.com/phone",
     205 to "https://myaccount.google.com/birthday",
     206 to "https://myaccount.google.com/gender",
-    210 to "https://myaccount.google.com/locationsharing",
     212 to "https://myactivity.google.com/activitycontrols",
     214 to "https://myaccount.google.com/dashboard",
     215 to "https://takeout.google.com",
@@ -75,9 +73,7 @@ private val SCREEN_ID_TO_URL = hashMapOf(
     217 to "https://myaccount.google.com/blocklist",
     218 to "https://myaccount.google.com/profile-picture?interop=o",
     219 to "https://myactivity.google.com/myactivity",
-    220 to "https://www.google.com/maps/timeline",
     224 to "https://myactivity.google.com/activitycontrols?settings=search",
-    227 to "https://myactivity.google.com/activitycontrols?settings=location",
     231 to "https://myactivity.google.com/activitycontrols?settings=youtube",
     235 to "https://myactivity.google.com/activitycontrols/youtube",
     238 to "https://www.google.com/setting/search/privateresults/",
@@ -100,7 +96,6 @@ private val SCREEN_ID_TO_URL = hashMapOf(
     407 to "https://myaccount.google.com/recovery/email",
     409 to "https://myaccount.google.com/notifications",
     410 to "https://myaccount.google.com/device-activity",
-    417 to "https://myaccount.google.com/find-your-phone",
     425 to "https://myaccount.google.com/account-enhanced-safe-browsing",
     426 to "https://myaccount.google.com/two-step-verification/authenticator",
     427 to "https://myaccount.google.com/two-step-verification/backup-codes",
@@ -112,7 +107,6 @@ private val SCREEN_ID_TO_URL = hashMapOf(
     437 to "https://myaccount.google.com/signinoptions/passwordoptional",
     500 to "https://policies.google.com/privacy",
     503 to "https://policies.google.com/terms",
-    519 to "https://myaccount.google.com/yourdata/maps",
     520 to "https://myaccount.google.com/yourdata/search",
     530 to "https://fit.google.com/privacy/settings",
     547 to "https://myactivity.google.com/product/search",
@@ -143,9 +137,7 @@ private val ALLOWED_WEB_PREFIXES = setOf(
     "https://myaccount.google.com/",
     "https://one.google.com/",
     "https://myactivity.google.com/",
-    "https://timeline.google.com/",
     "https://takeout.google.com/",
-    "https://www.google.com/maps/",
     "https://www.google.com/setting/",
     "https://drive.google.com/settings/",
     "https://drive.google.com/accounts/",
@@ -153,7 +145,6 @@ private val ALLOWED_WEB_PREFIXES = setOf(
     "https://payments.google.com/",
     "https://policies.google.com/",
     "https://fit.google.com/privacy/settings",
-    "https://maps.google.com/maps/timeline",
     "https://myadcenter.google.com/controls",
     "https://families.google.com/kidonboarding",
     "https://profilewidgets.google.com/alternate-profile/edit",
@@ -163,7 +154,6 @@ private val ALLOWED_WEB_PREFIXES = setOf(
 private val ACTION_TO_SCREEN_ID = hashMapOf(
     ACTION_SECURITY_SETTINGS to 10006,
     ACTION_PRIVACY_SETTINGS to 10004,
-    ACTION_LOCATION_SHARING to 210,
 )
 
 class MainActivity : AppCompatActivity() {
@@ -302,7 +292,6 @@ class MainActivity : AppCompatActivity() {
         addJavascriptInterface(OcClientInfoBridge(), OcClientInfoBridge.NAME)
         addJavascriptInterface(OcTelephonyBridge(), OcTelephonyBridge.NAME)
         addJavascriptInterface(OcUdcBridge(this), OcUdcBridge.NAME)
-        addJavascriptInterface(OcAdvertisingIdBridge(this@MainActivity), OcAdvertisingIdBridge.NAME)
         addJavascriptInterface(OcAndroidIdBridge(this@MainActivity), OcAndroidIdBridge.NAME)
         addJavascriptInterface(OcAppPermissionsBridge(this), OcAppPermissionsBridge.NAME)
         addJavascriptInterface(OcFolsomBridge(), OcFolsomBridge.NAME)

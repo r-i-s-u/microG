@@ -45,11 +45,6 @@
     <string name="games_title">Google Play Игры</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> хочет использовать Play Игры</string>
     <string name="games_info_content">Чтобы использовать возможности Play Игры, нужно установить приложение Google Play Игры . Приложение может работать и без него, но возможны проблемы в его работе.</string>
-    <string name="pick_place_title">Выберите место</string>
-    <string name="pick_place_desc">Средство выбора места временно недоступно.</string>
-    <string name="place_picker_select_title">Выберите это месторасположение</string>
-    <string name="place_picker_nearby_places">Ближайшие места</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG: Отсутствует разрешение для <xliff:g example="have full network acccess">%1$s</xliff:g></string>
     <string name="network_type_mobile">Мобильная сеть</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -81,7 +76,6 @@
     <string name="prefcat_components">Компоненты</string>
     <string name="prefcat_configuration">Конфигурация</string>
     <string name="prefcat_google_services">Google сервисы</string>
-    <string name="prefcat_location_service">Служба определения местоположения</string>
     <string name="prefcat_services">Сервисы</string>
     <string name="prefcat_test">Тест</string>
     <string name="cond_gcm_bat_title">Активна оптимизация энергопотребления</string>
@@ -347,20 +341,6 @@
     <string name="games_delete_game_data_confirm_dialog_title">Удаление данных для %1$s</string>
     <string name="games_delete_game_data_confirm_dialog_message">Удаление данных навсегда для %1$s приведет к потере достижений, прогресса (сохранённых игр) и игровых настроек в Google Play Играх.</string>
     <string name="games_change_per_game_dialog_option_use_player">Использовать %1$s</string>
-    <string name="location_sharing_description">Управляйте обменом местоположения в реальном времени во всех приложениях Google и сервисах на этом устройстве</string>
-    <string name="location_sharing_learn_more">Узнайте больше об обмене местоположением</string>
-    <string name="location_sharing_switch_text">Использовать обмен местоположением</string>
-    <string name="location_sharing_turn_off_notify_hint">Если вы отключите обмен местоположением на этом устройстве, то люди, с которыми вы обмениваетесь им, не будут оповещены.</string>
-    <string name="location_sharing_off_previous_hint">Только ваше последнее местоположение будет доступно до тех пор, пока вы не включите его снова.</string>
-    <string name="location_sharing_disabled">Нет активного обмена местоположением на этом аккаунте</string>
-    <string name="location_sharing_turn_on_hint">Когда вы начнёте делиться местоположением из приложения Google или сервиса, вы можете управлять обменом местоположения здесь. \n\nЧтобы начать делиться местоположением, перейдите в Google Карты или Family Link.</string>
-    <string name="location_sharing_turn_off_title">Выключить обмен местоположением</string>
-    <string name="location_sharing_turn_off_hint">Вы можете продолжать делиться местоположением с других устройств, на которых вы вошли в тот-же аккаунт Google, или через сторонние приложения. Проверьте свои настройки обменом местоположения везде, где они могут применяться.\n\nЛюди, с которыми вы делились местоположением, продолжат видеть ваше последнее сохранённое местоположение.</string>
-    <string name="location_sharing_turn_off_cancel">Оставить включенным</string>
-    <string name="location_sharing_turn_off_confirm">Выключить</string>
-    <string name="location_sharing_confirm_dialog_title">Включить обмен местоположением</string>
-    <string name="location_sharing_confirm_dialog_text">Люди, с которыми вы поделитесь местоположением, будут видеть:\n• Ваше имя и фото\n• Ваше последнее местоположение устройства, даже когда вы не будете использовать сервис Google\n• Заряд батареи вашего устройства и когда оно заряжается\n• Ваше время отправления и прибытия, если они добавят уведомление обмена местоположением</string>
-    <string name="service_name_google_location_sharing">Обмен местоположением Google</string>
     <string name="pref_app_install_other_apps_note">Данное разрешение даёт добро на установку приложений, предоставляемых из других источников.</string>
     <string name="pref_app_install_permission_instruction">Чтобы убедиться, что Ваши установленные приложения работают без проблем, пожалуйста, разрешите Компаньону microG устанавливать приложения, загруженные из других источников.</string>
     <string name="pref_app_install_settings_title">Настройки установщика приложений</string>
@@ -398,8 +378,6 @@
     <string name="prefcat_device_attestation_apps_title">Приложения, использующие сертификацию устройства</string>
     <string name="pref_device_attestation_app_allow_requests_title">Разрешить запросы</string>
     <string name="pref_device_attestation_app_allow_requests_summary">Разрешить приложению запрашивать сертификацию устройства</string>
-    <string name="pref_auth_allow_find_devices_title">Разрешить отвечать на запрос Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Если эта функция включена, устройство может отвечать на уведомления \"Найти мое устройство»\"от Google (требуется Cloud Messaging).</string>
     <string name="credentials_service_sign_in_with_google_label">Войти через Google</string>
     <string name="credentials_service_remote_custom_subtitle">Ключ безопасности, смартфон или планшет</string>
     <string name="pref_passkey_manager_title">Управление ключами доступа</string>

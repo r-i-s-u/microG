@@ -51,11 +51,6 @@
     <string name="games_title">Ігри Google Play</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> бажає використовувати Play ігри</string>
     <string name="games_info_content">Для використання можливостей Play Games, необхідно встановити додаток Google Play Games. Додаток може працювати і без нього, але можливі проблеми під час роботи.</string>
-    <string name="pick_place_title">Оберіть місце</string>
-    <string name="pick_place_desc">Засіб вибору місця ще не доступний.</string>
-    <string name="place_picker_select_title">Оберіть місце-розташування</string>
-    <string name="place_picker_nearby_places">Найближчі місця</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG: Відсутній дозвіл на <xliff:g example="have full network acccess">%1$s</xliff:g></string>
     <string name="network_type_mobile">Мобільні мережі</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -85,7 +80,6 @@
     <string name="prefcat_components">Компоненти</string>
     <string name="prefcat_configuration">Конфігурація</string>
     <string name="prefcat_google_services">Сервіси Google</string>
-    <string name="prefcat_location_service">Сервіси позиціювання</string>
     <string name="prefcat_services">Сервіси</string>
     <string name="prefcat_test">Тест</string>
     <string name="cond_gcm_bat_title">Увімкнута оптимізація енергоспоживання</string>
@@ -356,20 +350,6 @@
     <string name="games_popup_signin_welcome">Вітаємо, %1$s</string>
     <string name="pref_auth_two_step_verification_title">Отримувати запити на двоетапну перевірку</string>
     <string name="pref_auth_two_step_verification_summary">Якщо ця функція ввімкнена, пристрій може отримувати запити на двоетапну перевірку від Google (потрібна служба Cloud Messaging).</string>
-    <string name="service_name_google_location_sharing">Надсилання геоданих Google</string>
-    <string name="location_sharing_description">Керуйте надсиланням геоданих у реальному часі в застосунках і сервісах Google із цього пристрою</string>
-    <string name="location_sharing_learn_more">Дізнатися більше про надсилання геоданих</string>
-    <string name="location_sharing_switch_text">Використовувати надсилання геоданих</string>
-    <string name="location_sharing_turn_off_notify_hint">Якщо ви вимкнете функцію «Надсилання геоданих» для цього пристрою, люди, з якими ви ділитеся даними, не отримають сповіщення.</string>
-    <string name="location_sharing_off_previous_hint">Лише ваше останнє розташування буде доступне, доки ви не ввімкнете його знову.</string>
-    <string name="location_sharing_disabled">Немає активних надсилань геоданих для цього облікового запису</string>
-    <string name="location_sharing_turn_on_hint">Коли ви почнете ділитися геоданими із застосунку чи сервісу Google, керувати функцією «Надсилання геоданих» можна буде тут.\n\nЩоби почати ділитися геоданими, перейдіть у Google Карти або Family Link.</string>
-    <string name="location_sharing_turn_off_title">Вимкнути надсилання геоданих</string>
-    <string name="location_sharing_turn_off_hint">Ви все ще можете ділитися своїм розташуванням з інших пристроїв, на яких виконано вхід в той самий обліковий запис Google, або із застосунків не від Google. Переконайтеся, що ви перевірили налаштування надсилання геоданих скрізь, де це може застосовуватися.\n\nЛюди, з якими ви ділитеся, продовжуватимуть бачити ваше останнє надіслане розташування.</string>
-    <string name="location_sharing_turn_off_cancel">Залишити увімкненим</string>
-    <string name="location_sharing_turn_off_confirm">Вимкнути</string>
-    <string name="location_sharing_confirm_dialog_title">Увімкнути надсилання геоданих</string>
-    <string name="location_sharing_confirm_dialog_text">Люди, яким ви надаєте доступ до свого розташування, завжди бачитимуть:\n· Ваше ім’я та фото\n· Останнє розташування вашого пристрою, навіть якщо ви не користуєтеся сервісом Google\n· Заряд акумулятора вашого пристрою та чи заряджається він\n· Час вашого прибуття та відправлення, якщо вони додадуть сповіщення про надсилання геоданих</string>
     <string name="family_management_title">Родина</string>
     <string name="family_management_retry">Повторити</string>
     <string name="family_management_load_error">Не вдалося завантажити вміст</string>
@@ -407,8 +387,6 @@
     <string name="prefcat_device_attestation_apps_title">Програми, які використовують сертифікацію пристрою</string>
     <string name="pref_device_attestation_app_allow_requests_title">Дозволити запити</string>
     <string name="pref_device_attestation_app_allow_requests_summary">Дозволити програмі запитувати сертифікацію пристрою</string>
-    <string name="pref_auth_allow_find_devices_title">Дозволити відповідь для Google Пошук телефона</string>
-    <string name="pref_auth_allow_find_devices_summary">Якщо цю функцію ввімкнено, пристрій зможе відповідати на сповіщення Google Пошук телефона (потрібна служба Cloud Messaging).</string>
     <string name="credentials_service_sign_in_with_google_label">Увійти через Google</string>
     <string name="credentials_service_remote_custom_subtitle">Ключ безпеки, смартфон або планшет</string>
     <string name="pref_passkey_manager_title">Керування ключами доступу</string>

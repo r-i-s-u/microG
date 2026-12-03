@@ -19,8 +19,6 @@
     <string name="games_title">Cluichí Google Play</string>
     <string name="games_info_content">Chun Cluichí Súgartha a úsáid ní mór an aip Google Play Games a shuiteáil. D\'fhéadfadh an t-iarratas leanúint ar aghaidh gan Cluichí Imeartha, ach is féidir go n-iompródh sé é féin gan choinne.</string>
     <string name="games_info_title">Ba mhaith le <xliff:g example="F-Droid">%1$s</xliff:g> Play Games a úsáid</string>
-    <string name="pick_place_title">Roghnaigh áit</string>
-    <string name="pick_place_desc">Níl roghnóir áite ar fáil go fóill.</string>
     <string name="lacking_permission_toast">Seirbhísí microG: Níl cead <xliff:g example="rochtain iomlán líonra a bheith agat">%1$s</xliff:g></string>
     <string name="self_check_cat_gms_packages">Pacáistí suiteáilte</string>
     <string name="self_check_cat_system">Córas</string>
@@ -114,8 +112,6 @@
     <string name="service_name_mcs">Teachtaireachtaí Scamall</string>
     <string name="perm_car_vendor_extension_description">Rochtain a fháil ar chainéal díoltóra do ghluaisteáin chun faisnéis a bhaineann go sonrach le carr a mhalartú</string>
     <string name="service_name_snet">Google SafetyNet</string>
-    <string name="place_picker_select_title">Roghnaigh an suíomh seo</string>
-    <string name="place_picker_nearby_places">Áiteanna in aice láimhe</string>
     <string name="network_type_mobile">Líonra soghluaiste</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Fánaíocht</string>
@@ -141,7 +137,6 @@
     <string name="cond_perm_title">Cead ar iarraidh</string>
     <string name="prefs_account">Sainroghanna cuntais</string>
     <string name="pref_auth_trust_google_summary">Nuair atá sé díchumasaithe, iarrtar ar an úsáideoir sula seoltar iarratas údaraithe feidhmchláir chuig Google. Teipfidh ar roinnt feidhmchlár an cuntas Google a úsáid má tá sé seo díchumasaithe.</string>
-    <string name="prefcat_location_service">Seirbhís suímh</string>
     <string name="prefcat_services">Seirbhísí</string>
     <string name="prefcat_test">Tástáil</string>
     <string name="pref_auth_visible_summary">Nuair a chumasaítear é, beidh gach feidhmchlár ar an ngléas seo in ann seoladh ríomhphoist do Chuntais Google a fheiceáil gan údarú roimh ré.</string>
@@ -236,7 +231,6 @@
     <string name="auth_notification_content">Tá d\'údarú ag teastáil ó <xliff:g example="F-Droid">%1$s</xliff:g> chun rochtain a fháil ar do Chuntas Google.</string>
     <string name="auth_package_override_request_title">Ceadaigh rochtain phribhléideach do <b><xliff:g example="F-Droid">%1$s</xliff:g></b> ar <xliff:g example="account@example.com">%2$s</xliff:g>\?</string>
     <string name="signin_picker_subtitle">chun leanúint ar aghaidh chuig <xliff:g example="F-Droid">%1$s</xliff:g></string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="credentials_assisted_sign_back_title">Sínigh isteach arís i %1$s le Google</string>
     <string name="credentials_assisted_continue_as_user_button_label">Lean ar aghaidh mar %1$s</string>
     <string name="pref_vending_licensing_purchase_free_apps_switch">Cuir aipeanna saor in aisce leis an leabharlann go huathoibríoch</string>
@@ -343,20 +337,6 @@
     <string name="games_popup_signin_welcome">Haigh, %1$s</string>
     <string name="pref_auth_two_step_verification_title">Faigh leideanna fíoraithe dhá chéim</string>
     <string name="pref_auth_two_step_verification_summary">Nuair a bhíonn sé cumasaithe, is féidir leis an bhfeiste leideanna fíoraithe dhá chéim a fháil ó Google (tá Cloud Messenger ag teastáil).</string>
-    <string name="service_name_google_location_sharing">Comhroinnt Suímh Google</string>
-    <string name="location_sharing_description">Bainistigh do chomhroinnt Suímh fíor-ama ar fud aipeanna agus seirbhísí Google ón ngléas seo</string>
-    <string name="location_sharing_learn_more">Foghlaim tuilleadh faoi Chomhroinnt Suímh</string>
-    <string name="location_sharing_switch_text">Úsáid Comhroinnt Suímh</string>
-    <string name="location_sharing_turn_off_notify_hint">Mura múchfaidh tú Comhroinnt Suímh don ghléas seo, ní chuirfear na daoine a bhfuil tú ag roinnt leo ar an eolas.</string>
-    <string name="location_sharing_off_previous_hint">Ní bheidh ar fáil ach an suíomh comhroinnte deireanach a bhí agat go dtí go gcuirfidh tú air arís é.</string>
-    <string name="location_sharing_disabled">Níl aon chomhroinnt suímh ghníomhacha don chuntas seo</string>
-    <string name="location_sharing_turn_on_hint">Nuair a thosaíonn tú ag roinnt do shuíomh ó aip nó seirbhís Google, is féidir leat Comhroinnt Suímh a bhainistiú as seo.\n\nChun tús a chur le do shuíomh a roinnt, téigh chuig Google Maps nó Family Link.</string>
-    <string name="location_sharing_turn_off_title">Múch Comhroinnt Suímh</string>
-    <string name="location_sharing_turn_off_hint">D’fhéadfá a bheith ag roinnt do shuíomh fós ó ghléasanna eile atá sínithe isteach sa Chuntas Google céanna nó ó aipeanna nach de chuid Google iad. Déan cinnte go seiceálann tú do shocruithe comhroinnte suímh in aon áit a bhféadfadh sé a bheith i bhfeidhm.\n\nLeanfaidh daoine a roinneann tú leo de do shuíomh comhroinnte deireanach a fheiceáil.</string>
-    <string name="location_sharing_turn_off_cancel">Coinnigh ar aghaidh</string>
-    <string name="location_sharing_turn_off_confirm">Múch</string>
-    <string name="location_sharing_confirm_dialog_title">Cumasaigh Comhroinnt Suímh</string>
-    <string name="location_sharing_confirm_dialog_text">Is féidir le daoine a roinneann tú do shuíomh leo na nithe seo a leanas a fheiceáil i gcónaí:\n·D’ainm agus do ghrianghraf\n·Suíomh le déanaí do ghléis, fiú nuair nach bhfuil tú ag úsáid seirbhís Google\n·Cumhacht ceallraí do ghléis, agus an bhfuil sé á mhuirearú\n·D’am teachta agus imeachta, má chuireann siad fógra Comhroinnte Suímh leis</string>
     <string name="family_management_title">Teaghlach</string>
     <string name="family_management_retry">Déan iarracht eile</string>
     <string name="family_management_load_error">Theip ar luchtú ábhair</string>
@@ -394,8 +374,6 @@
     <string name="prefcat_device_attestation_apps_title">Aipeanna a úsáideann Deimhniú Gléas</string>
     <string name="pref_device_attestation_app_allow_requests_title">Ceadaigh iarratais</string>
     <string name="pref_device_attestation_app_allow_requests_summary">Lig don aip dearbhú gléis a iarraidh</string>
-    <string name="pref_auth_allow_find_devices_title">Ceadaigh freagairt do Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Nuair a bhíonn sé cumasaithe, is féidir leis an bhfeiste freagairt d’fhógraí Aimsigh Mo Ghléas ó Google (tá Cloud Teachtaireachtaí ag teastáil).</string>
     <string name="credentials_service_sign_in_with_google_label">Sínigh isteach le Google</string>
     <string name="credentials_service_remote_custom_subtitle">Eochair slándála, fón cliste nó táibléad</string>
     <string name="pref_passkey_manager_title">Bainistigh eochracha pas</string>

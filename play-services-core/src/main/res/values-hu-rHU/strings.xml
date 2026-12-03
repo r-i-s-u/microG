@@ -97,9 +97,6 @@ A Google-eszközregisztrációt a fiókbeállítás befejezése után letilthatj
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> a Play Games szolgáltatást szeretné használni</string>
     <string name="games_info_content">A Play Games használatához telepíteni kell a Google Play Games alkalmazást. Az alkalmazás a Play Games nélkül is működhet, de előfordulhat, hogy váratlanul viselkedik.</string>
-    <string name="pick_place_title">Válasszon helyet</string>
-    <string name="place_picker_select_title">Hely kiválasztása</string>
-    <string name="place_picker_nearby_places">Közeli helyek</string>
     <string name="network_type_mobile">Mobilhálózat</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -139,8 +136,6 @@ A Google-eszközregisztrációt a fiókbeállítás befejezése után letilthatj
     <string name="pref_auth_strip_device_name_summary">Ha bekapcsolja, az authentikációs kérések nem fogják tartalmazni a eszköz nevét, ami lehetővé teszi, hogy nem engedélyezett eszközök jelentkezzenek be, de lehetnek váratlan következményei is.</string>
     <string name="pref_auth_two_step_verification_title">Kétlépéses ellenőrzési kérések fogadása</string>
     <string name="pref_auth_two_step_verification_summary">Ha engedélyezve van, az eszköz fogadhat kétlépéses ellenőrzési kéréseket a Google-tól (Cloud Messaging szükséges).</string>
-    <string name="pref_auth_allow_find_devices_title">Válaszadás a Google Eszközkeresőnek</string>
-    <string name="pref_auth_allow_find_devices_summary">Ha engedélyezve van, az eszköz válaszolhat a Google Find My Device értesítéseire (Cloud Messaging szükséges).</string>
     <string name="pref_checkin_enable_summary">Regisztrálja eszközét a Google-szolgáltatásokhoz és létrehoz egy egyedi eszközazonosítót. A microG lecseréli a regisztrációs adatokból az azonosítókat, kivéve a Google-fiók nevét.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Nem regisztrált</string>
@@ -439,20 +434,6 @@ Egyes alkalmazások nem tudnak újraregisztrálni a műveletet követően. Ezekn
     <string name="pref_app_install_other_apps_note">Az engedély lehetővé teszi a más forrásból származó alkalmazások telepítését.</string>
     <string name="pref_app_install_permission_instruction">A telepített alkalmazások megfelelő működésének biztosítása érdekében engedélyezd a microG Companion alkalmazás telepítését más forrásból származó alkalmazások számára.</string>
     <string name="prefcat_app_install_list_title">Alkalmazás telepítő alkalmazások</string>
-    <string name="service_name_google_location_sharing">Google Helyezőkönyvtár megosztása</string>
-    <string name="location_sharing_description">Kezeld a valós idejű helyzetmegosztást a Google alkalmazások és szolgáltatások között ebből a készülékről</string>
-    <string name="location_sharing_learn_more">Tudj meg többet a „Helyzetmegosztás” lehetőségről</string>
-    <string name="location_sharing_switch_text">Helyzet megosztása</string>
-    <string name="location_sharing_turn_off_notify_hint">Ha kikapcsolod a Helyzet megosztását ezen a készüléken, azok, akikkel megosztod, nem kapnak értesítést.</string>
-    <string name="location_sharing_off_previous_hint">Csak a legutóbbi megosztott helyzeted lesz elérhető, amíg vissza nem kapcsold.</string>
-    <string name="location_sharing_disabled">Nincs aktív helyzetmegosztás ehhez a fiókhoz</string>
-    <string name="location_sharing_turn_on_hint">Ha elkezded megosztani a helyzetedet egy Google alkalmazásban vagy szolgáltatásban, innen kezelheted a Helyzetmegosztást.\n\nA helyzet megosztásának megkezdéséhez látogass el a Google Térképekhez vagy a CsaládLinkhez.</string>
-    <string name="location_sharing_turn_off_title">Helyzetmegosztás kikapcsolása</string>
-    <string name="location_sharing_turn_off_hint">Lehetséges, hogy a helyzetedet más eszközökről is megosztod, amelyek ugyanahhoz a Google fiókhoz vannak bejelentkezve, vagy nem Google alkalmazásokból. Győződj meg róla, hogy ellenőrizted a helyzetmegosztási beállításaid mindenhol, ahol alkalmazhatók.\n\nAzok, akikkel megosztod, továbbra is láthatják a legutóbbi megosztott helyzeted.</string>
-    <string name="location_sharing_turn_off_cancel">Megmarad</string>
-    <string name="location_sharing_turn_off_confirm">Helyzetmegosztás kikapcsolása</string>
-    <string name="location_sharing_confirm_dialog_title">Helyzetmegosztás engedélyezése</string>
-    <string name="location_sharing_confirm_dialog_text">Azok, akikkel megosztod a helyzetedet, mindig láthatják:\n·A neved és a fotódat\n·A készüléked legutóbbi helyzetét, még akkor is, ha nem használsz Google szolgáltatást\n·A készüléked akkumulátorának töltöttségi szintjét, és hogy töltődik-e\n·Az érkezési és távozási időt, ha Helyzetmegosztási értesítést adnak hozzá</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Jelszavak kezelése</string>
     <string name="pref_passkey_manager_empty_title">Nincs mentett jelszó</string>

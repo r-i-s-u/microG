@@ -96,9 +96,6 @@ Vaši podaci neće biti izgubljeni"</string>
     <string name="games_title">Гоогле Плаи игре</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> би желео да користи Play Games</string>
     <string name="games_info_content">Да бисте користили Play Games потребно је инсталирати апликацију Google Play Games. Апликација можда може наставити без Play Games-а, али је могуће да ће се понашати неочекивано.</string>
-    <string name="pick_place_title">Изаберите место</string>
-    <string name="place_picker_select_title">Изаберите ову локацију</string>
-    <string name="place_picker_nearby_places">Оближња места</string>
     <string name="network_type_mobile">Мобилна мрежа</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Роуминг</string>
@@ -138,8 +135,6 @@ Vaši podaci neće biti izgubljeni"</string>
     <string name="pref_auth_strip_device_name_summary">Када је омогућено, захтеви за аутентификацију неће укључивати име уређаја, што може омогућити неовлашћеним уређајима да се пријаве, али може имати непредвиђене последице.</string>
     <string name="pref_auth_two_step_verification_title">Примајте упите за двофакторску верификацију</string>
     <string name="pref_auth_two_step_verification_summary">Када је омогућено, уређај може примати упите за двофакторску верификацију од Google-а (потребан је Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Дозволи одговоре на Google проналазач уређаја</string>
-    <string name="pref_auth_allow_find_devices_summary">Када је омогућено, уређај може одговорити на обавештења „Пронађи мој уређај“ од Google-а (потребан је Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Када је омогућено, све апликације на овом уређају моћи ће да виде имејл адресу ваших Google налога без претходне ауторизације.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Не регистровано</string>
@@ -436,20 +431,6 @@ Vaši podaci neće biti izgubljeni"</string>
     <string name="pref_app_install_other_apps_note">Скенирао microG у име %1$s</string>
     <string name="pref_app_install_permission_instruction">У реду</string>
     <string name="prefcat_app_install_list_title">microG услуге требају приступ камери вашег уређаја да би скенирале код за %1$s.\n\nДа бисте омогућили, одобрите дозволу за камеру microG услугама у Подешавањима.</string>
-    <string name="service_name_google_location_sharing">Потребна је дозвола за камеру</string>
-    <string name="location_sharing_description">Подешавања инсталатера апликација</string>
-    <string name="location_sharing_learn_more">Дозволи инсталацију апликација</string>
-    <string name="location_sharing_switch_text">Ауторизација омогућава инсталацију апликација из других извора.</string>
-    <string name="location_sharing_turn_off_notify_hint">Да бисте били сигурни да вашe инсталиране апликације раде исправно, молимо вас да одобрите microG Companion-у да инсталира апликације преузете из других извора.</string>
-    <string name="location_sharing_off_previous_hint">Апликације које користе инсталатер</string>
-    <string name="location_sharing_disabled">Google дељење локације</string>
-    <string name="location_sharing_turn_on_hint">Управљајте дељењем локације у реалном времену преко Google апликација и услуга са овог уређаја</string>
-    <string name="location_sharing_turn_off_title">Сазнајте више о \"Дељењу локације\"</string>
-    <string name="location_sharing_turn_off_hint">Користи дељење локације</string>
-    <string name="location_sharing_turn_off_cancel">Ако искључите дељење локације за овај уређај, особе са којима делите локацију неће бити обавештене.</string>
-    <string name="location_sharing_turn_off_confirm">Само ваша последња дељена локација ће бити доступна док је поново не укључите.</string>
-    <string name="location_sharing_confirm_dialog_title">Нема активних дељења локације за овај налог</string>
-    <string name="location_sharing_confirm_dialog_text">Када почнете да делите локацију из Google апликације или услуге, можете управљати дељењем локације одавде.\n\nДа бисте почели да делите локацију, идите у Google мапе или Family Link.</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Искључи дељење локације</string>
     <string name="pref_passkey_manager_empty_title">Можда још увек делите локацију са других уређаја пријављених на исти Google налог или из не-Google апликација. Обавезно проверите подешавања дељења локације тамо где је то применљиво.\n\nОсобе са којима делите и даље ће видети вашу последњу дељену локацију.</string>

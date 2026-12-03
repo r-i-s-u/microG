@@ -4,10 +4,6 @@
     <string name="permission_service_all_description">Ligeann sé don aip rochtain a fháil ar gach seirbhís Google trí aon chuntas Google a bhaineann leis.</string>
     <string name="permission_service_android_label">Seirbhísí Android</string>
     <string name="permission_service_android_description">Ligeann sé don aip rochtain a fháil ar sheirbhísí Android trí aon chuntas Google a bhaineann leis.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
-    <string name="permission_service_adsense_description">Ligeann sé don aip rochtain a fháil ar AdSense trí aon chuntas Google a bhaineann leis.</string>
-    <string name="permission_service_adwords_label">AdWords</string>
-    <string name="permission_service_adwords_description">Ligeann sé don aip rochtain a fháil ar AdWords trí aon chuntas Google a bhaineann leis.</string>
     <string name="permission_service_ah_label">Google App Engine</string>
     <string name="permission_service_blogger_label">Bhlagadóir</string>
     <string name="permission_service_ah_description">Ligeann sé don aip rochtain a fháil ar Google App Engine trí aon chuntas Google a bhaineann leis.</string>
@@ -54,9 +50,6 @@
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">Bainistigh do chumraíocht chuntais cheannaitheora Ad Exchange</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">Féach ar do shonraí Ad Exchange</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Féach ar agus bainistigh do shonraí Ad Exchange</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Féach ar agus bainistigh do shonraí óstaigh AdSense agus cuntais ghaolmhara</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Féach ar do shonraí AdSense</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Féach ar agus bainistigh do shonraí AdSense</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Féach ar do shonraí Google Analytics</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">Féach ar agus bainistigh do shonraí Google Analytics</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Rochtain ar Fhorbróir Android Google Play</string>
@@ -89,9 +82,6 @@
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">Bainistigh do shuíomh ar leibhéal na cathrach agus do stair suímh</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.best">Bainistigh do shuíomh is fearr atá ar fáil</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">Bainistigh do shuíomh ar leibhéal na cathrach</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Féach ar agus bainistigh do shonraí Google Maps Engine</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Féach ar do shonraí Google Maps Engine</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Féach ar agus bainistigh do Google Maps le haghaidh eispéireas soghluaiste</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">Bainistigh do ghníomhaíocht Orkut</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">Féach ar do shonraí Orkut</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">Bíodh d\'ainm, faisnéis bhunúsach agus liosta de na daoine a bhfuil tú nasctha leo ar Google+ ar eolas agat</string>

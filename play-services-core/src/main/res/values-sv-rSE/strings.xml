@@ -96,9 +96,6 @@ Please set up a password, PIN, or pattern lock screen."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> would like to use Play Games</string>
     <string name="games_info_content">To use Play Games it is required to install the Google Play Games app. The application might continue without Play Games, but it is possible that it will behave unexpectedly.</string>
-    <string name="pick_place_title">Pick a place</string>
-    <string name="place_picker_select_title">Select this location</string>
-    <string name="place_picker_nearby_places">Nearby places</string>
     <string name="network_type_mobile">Mobilnätverk</string>
     <string name="network_type_wifi">Wifi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -138,8 +135,6 @@ Please set up a password, PIN, or pattern lock screen."</string>
     <string name="pref_auth_strip_device_name_summary">När det här alternativet är aktiverat ingår inte enhetens namn i begäranden om autentisering, vilket kan göra att obehöriga enheter kan logga in, men det kan få oavsiktliga konsekvenser.</string>
     <string name="pref_auth_two_step_verification_title">Receive two-step verification prompts</string>
     <string name="pref_auth_two_step_verification_summary">When enabled, the device can receive two-step verification prompts from Google (Cloud Messaging is required).</string>
-    <string name="pref_auth_allow_find_devices_title">Allow responding to Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">When enabled, the device can respond to Find My Device notifications from Google (Cloud Messaging is required).</string>
     <string name="pref_checkin_enable_summary">Registrerar din enhet för Googles tjänster och skapar en unik enhetsidentifierare. microG tar bort alla identifierande bitar förutom namnet för ditt Google-konto från registreringsdata.</string>
     <string name="pref_device_registration_android_id">Android-id</string>
     <string name="checkin_not_registered">Inte registrerad</string>
@@ -436,20 +431,6 @@ Vissa appar kanske inte kan registrera sig igen efter denna åtgärd. Du kan beh
     <string name="pref_app_install_other_apps_note">Authorization allows installation of apps provided from other sources.</string>
     <string name="pref_app_install_permission_instruction">To ensure that your installed apps work properly, please authorize microG Companion to install apps downloaded from other sources.</string>
     <string name="prefcat_app_install_list_title">Apps using App Installer</string>
-    <string name="service_name_google_location_sharing">Google Location Sharing</string>
-    <string name="location_sharing_description">Manage your real-time Location sharing across Google apps and services from this device</string>
-    <string name="location_sharing_learn_more">Learn more about &quot;Location Sharing&quot;</string>
-    <string name="location_sharing_switch_text">Use Location Sharing</string>
-    <string name="location_sharing_turn_off_notify_hint">If you turn off Location Sharing for this device, people you\'re sharing with will not be notified.</string>
-    <string name="location_sharing_off_previous_hint">Only your last shared location will be available until you turn it back on.</string>
-    <string name="location_sharing_disabled">No active location shares for this account</string>
-    <string name="location_sharing_turn_on_hint">Once you start sharing your location from a Google app or service, you can manage Location Sharing from here.\n\nTo start sharing your location, go to Google Maps or Family Link.</string>
-    <string name="location_sharing_turn_off_title">Turn off Location Sharing</string>
-    <string name="location_sharing_turn_off_hint">You could still be sharing your location from other devices signed in to the same Google Account or from non-Google apps. Make sure to check your location sharing settings anywhere it may apply.\n\nPeople you share with will continue to see your last shared location.</string>
-    <string name="location_sharing_turn_off_cancel">Keep on</string>
-    <string name="location_sharing_turn_off_confirm">Turn off</string>
-    <string name="location_sharing_confirm_dialog_title">Enable Location Sharing</string>
-    <string name="location_sharing_confirm_dialog_text">People you share your location with can always see:\n·Your name and photo\n·Your device\'s recent location,even when you\'re not using a Google service\n·Your device\'s battery power,and if it\'s charging\n·Your arrival and departure time,if they add a Location Sharing notification</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Manage passkeys</string>
     <string name="pref_passkey_manager_empty_title">No saved passkeys</string>

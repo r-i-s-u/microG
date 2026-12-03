@@ -9,8 +9,6 @@
     <string name="sorry">پوزش…</string>
     <string name="auth_action_step_enable_lockscreen">پیکربندی قفل امن صفحه</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> مایل به استفاده از بازی‌های پلی است</string>
-    <string name="place_picker_nearby_places">مکان‌های نزدیک</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f، %2$.7f)</string>
     <string name="lacking_permission_toast">خدمات میکروجی: فقدان دسترسی برای <xliff:g example="have full network acccess">%1$s</xliff:g></string>
     <string name="network_type_mobile">شبکه همراه</string>
     <string name="network_type_wifi">وای‌فای</string>
@@ -70,9 +68,6 @@
     <string name="perm_extended_access_label">دسترسی گسترده به خدمات گوگل</string>
     <string name="service_name_snet">شبکه ایمنی</string>
     <string name="games_info_content">برای استفاده از بازی‌های پلی، نصب برنامه بازی‌های گوگل پلی لازم است. برنامه ممکن است بدون بازی‌های پلی ادامه دهد، اما ممکن است رفتار غیرمنتظره‌ای داشته باشد.</string>
-    <string name="pick_place_title">انتخاب مکان</string>
-    <string name="pick_place_desc">انتخاب‌گر مکان هنوز در دسترس نیست.</string>
-    <string name="place_picker_select_title">انتخاب این مکان</string>
     <string name="self_check_cat_fake_sig">پشتیبانی از جعل امضا</string>
     <string name="self_check_resolution_perm_granted">این نشانه قوی است که رام از جعل امضا پشتیبانی می‌کند، اما نیاز به کنش بیشتری برای فعال‌سازی دارد. لطفاً مستندات را بررسی کنید تا ببینید چه مراحلی ممکن است لازم باشد.</string>
     <string name="prefcat_about">درباره</string>
@@ -164,7 +159,6 @@
     <string name="self_check_resolution_battery_optimizations">اینجا بزنید تا بهینه‌سازی‌های باتری غیرفعال شوند. انجام ندادن این کار ممکن است باعث رفتار نادرست برنامه‌ها شود.</string>
     <string name="prefcat_configuration">پیکربندی</string>
     <string name="prefcat_google_services">خدمات گوگل</string>
-    <string name="prefcat_location_service">خدمت مکان‌یابی</string>
     <string name="prefcat_services">خدمات</string>
     <string name="prefcat_test">آزمایش</string>
     <string name="cond_gcm_bat_title">بهینه‌سازی‌های باتری فعال است</string>
@@ -348,12 +342,6 @@
     <string name="family_management_invite_send">دعوت فرستاده شد</string>
     <string name="family_management_pwd_error">رمز اشتباه، لطفا دوباره وارد کنید</string>
     <string name="pref_app_install_settings_title">تنظیمات نصب کننده برنامه</string>
-    <string name="service_name_google_location_sharing">اشتراک مکان گوگل</string>
-    <string name="location_sharing_switch_text">استفاده از اشتراک مکان</string>
-    <string name="location_sharing_turn_off_title">خاموش کردن اشتراک مکان</string>
-    <string name="location_sharing_turn_off_cancel">ادامه</string>
-    <string name="location_sharing_turn_off_confirm">خاموش کردن</string>
-    <string name="location_sharing_confirm_dialog_title">فعالسازی اشتراک مکان</string>
     <string name="family_management_load_error">اشکال دریافت محتوی</string>
     <string name="family_management_leave_family_password_title">تأیید رمزعبور برای خروج از گروه خانوادگی</string>
     <string name="family_management_delete_family_password_title">تأیید رمزعبور برای حذف گروه خانوادگی</string>

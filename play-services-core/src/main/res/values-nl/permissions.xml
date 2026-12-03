@@ -4,10 +4,6 @@
     <string name="permission_service_all_description">Hiermee krijgt de app toegang tot alle Google-services via elk gekoppeld Google-account.</string>
     <string name="permission_service_android_label">Android-diensten</string>
     <string name="permission_service_android_description">Hiermee krijgt de app toegang tot Android-services via een geassocieerd Google-account.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
-    <string name="permission_service_adsense_description">Hiermee krijgt de app toegang tot AdSense via elk gekoppeld Google-account.</string>
-    <string name="permission_service_adwords_label">AdWords</string>
-    <string name="permission_service_adwords_description">Hiermee krijgt de app toegang tot AdWords via elk gekoppeld Google-account.</string>
     <string name="permission_service_ah_label">Google App Engine</string>
     <string name="permission_service_ah_description">Hiermee krijgt een app toegang tot Google App Engine via een geassocieerd Google-account.</string>
     <string name="permission_service_blogger_label">Blogger</string>
@@ -76,9 +72,6 @@
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">De configuratie van uw Ad Exchange-kopersaccount beheren</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">Uw Ad Exchange-gegevens bekijken</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Uw Ad Exchange-gegevens bekijken en beheren</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Bekijk en beheer je AdSense-hostgegevens en bijbehorende accounts</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Je AdSense-gegevens bekijken</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Bekijk en beheer je AdSense-gegevens</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Uw Google Analytics-gegevens bekijken</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">Uw Google Analytics-gegevens bekijken en beheren</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Toegang tot de Google Play Android-ontwikkelaar</string>

@@ -96,9 +96,6 @@
     <string name="games_title">የጉግል ፕሌይ ጨዋታዎች</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> Play Gamesን መጠቀም ይፈልጋል</string>
     <string name="games_info_content">Play Gamesን ለመጠቀም የGoogle Play Games መተግበሪያን መጫን ያስፈልጋል። መተግበሪያው ያለ Play Games መቀጠል ይችላል፣ ነገር ግን ያልተጠበቀ ባህሪ ሊያሳይ ይችላል።</string>
-    <string name="pick_place_title">ቦታ ይምረጡ</string>
-    <string name="place_picker_select_title">ይህን ቦታ ይምረጡ</string>
-    <string name="place_picker_nearby_places">በአቅራቢያ ያሉ ቦታዎች</string>
     <string name="network_type_mobile">የሞባይል ኔትወርክ</string>
     <string name="network_type_wifi">ዋይ-ፋይ</string>
     <string name="network_type_roaming">ሮሚንግ</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">ሲበራ፣ የማረጋገጫ ጥያቄዎች የመሳሪያውን ስም አያካትቱም፣ ይህም ያልተፈቀዱ መሳሪያዎች እንዲገቡ ሊያደርግ ይችላል፣ ነገር ግን ያልተጠበቁ ውጤቶች ሊኖሩት ይችላል።</string>
     <string name="pref_auth_two_step_verification_title">ባለ ሁለት ደረጃ ማረጋገጫ ጥያቄዎችን ይቀበሉ</string>
     <string name="pref_auth_two_step_verification_summary">ሲበራ፣ መሳሪያው ከጉግል ባለ ሁለት ደረጃ ማረጋገጫ ጥያቄዎችን መቀበል ይችላል (Cloud Messaging ያስፈልጋል)።</string>
-    <string name="pref_auth_allow_find_devices_title">ለጉግል መሳሪያ ማሚያ ምላሽ መስጠትን ይፍቀዱ</string>
-    <string name="pref_auth_allow_find_devices_summary">ሲበራ፣ መሳሪያው ከጉግል Find My Device ማሳወቂያዎች ላይ ምላሽ መስጠት ይችላል (Cloud Messaging ያስፈልጋል)።</string>
     <string name="pref_checkin_enable_summary">መሳሪያዎን ለጉግል አገልግሎቶች ይመዘግባል እና ልዩ የመሳሪያ መለያ ይፈጥራል። microG ከጉግል አካውንት ስምዎ ውጭ ያሉ መለያ बिटዎችን ከምዝገባ መረጃው ውስጥ ያስወግዳል።</string>
     <string name="pref_device_registration_android_id">የአንድሮይድ መታወቂያ</string>
     <string name="checkin_not_registered">አልተመዘገበም</string>
@@ -435,20 +430,6 @@
     <string name="pref_app_install_other_apps_note">ፈቃድ መስጠት ከሌሎች ምንጮች የሚመጡ መተግበሪያዎችን መጫን ያስችላል።</string>
     <string name="pref_app_install_permission_instruction">የጫኑዋቸው መተግበሪያዎች በትክክል መስራታቸውን ለማረጋገጥ፣ እባክዎን microG Companion ከሌሎች ምንጮች የተጫኑ መተግበሪያዎችን እንዲጭን ይፍቀዱለት።</string>
     <string name="prefcat_app_install_list_title">የመተግበሪያ መጫኛን የሚጠቀሙ መተግበሪያዎች</string>
-    <string name="service_name_google_location_sharing">የጉግል የቦታ பகிራ</string>
-    <string name="location_sharing_description">ከዚህ መሳሪያ ላይ በጉግል መተግበሪያዎች እና አገልግሎቶች መካከል ያለውን የእውነተኛ ጊዜ የቦታ பகிራ ያስተዳድሩ</string>
-    <string name="location_sharing_learn_more">ስለ \"የቦታ பகிራ\" የበለጠ ይረዱ</string>
-    <string name="location_sharing_switch_text">የቦታ பகிራን ይጠቀሙ</string>
-    <string name="location_sharing_turn_off_notify_hint">ለዚህ መሳሪያ የቦታ பகிራን ካጠፉ፣ የሚያጋሩላቸው ሰዎች አይነገራቸውም።</string>
-    <string name="location_sharing_off_previous_hint">ድጋሚ እስኪያበሩት ድረስ የመጨረሻው የተጋራው ቦታዎ ብቻ ይገኛል።</string>
-    <string name="location_sharing_disabled">ለዚህ አካውንት ምንም ንቁ የቦታ பகிራዎች የሉም</string>
-    <string name="location_sharing_turn_on_hint">ከጉግል መተግበሪያ ወይም አገልግሎት የቦታዎን ማጋራት ሲጀምሩ፣ የቦታ பகிራን ከዚህ ቦታ ማስተዳደር ይችላሉ።\n\nየቦታዎን ማጋራት ለመጀመር ወደ Google Maps ወይም Family Link ይሂዱ።</string>
-    <string name="location_sharing_turn_off_title">የቦታ பகிራን ያጥፉ</string>
-    <string name="location_sharing_turn_off_hint">በተመሳሳይ የGoogle አካውንት ውስጥ በገቡ ሌሎች መሳሪያዎች ወይም ከGoogle ውጪ በሆኑ አፖች አሁንም ቦታዎን እያጋሩ ሊሆን ይችላል። ቦታዎን የሚያጋሩባቸውን ቅንብሮች በሁሉም ቦታዎች ላይ ማረጋገጥዎን ያረጋግጡ።\n\nየሚያጋሩላቸው ሰዎች መጨረሻ ላይ ያጋሩትን ቦታ ማየት ይቀጥላሉ።</string>
-    <string name="location_sharing_turn_off_cancel">ቀጥል</string>
-    <string name="location_sharing_turn_off_confirm">አጥፋ</string>
-    <string name="location_sharing_confirm_dialog_title">የቦታ ማጋራትን አግብር</string>
-    <string name="location_sharing_confirm_dialog_text">ቦታዎን የሚያጋሩላቸው ሰዎች ሁል ጊዜ ማየት የሚችሉት፦\n·ስምዎን እና ፎቶዎን\n·የGoogle አገልግሎትን ባልተጠቀሙበት ጊዜም እንኳ የመሳሪያዎን የቅርብ ጊዜ ቦታ\n·የመሳሪያዎን የባትሪ መጠን እና እየተሞላ መሆኑን\n·የቦታ ማጋሪያ ማሳወቂያን ካከሉ የደረሱበትን እና የወጡበትን ሰዓት</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">ፓስኪዎችን አስተዳድር</string>
     <string name="pref_passkey_manager_empty_title">የተቀመጡ ፓስኪዎች የሉም</string>

@@ -96,9 +96,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> хоча выкарыстоўваць Play Games</string>
     <string name="games_info_content">Для выкарыстання Play Games патрабуецца ўсталяваць праграму Google Play Games. Праграма можа працягнуць працу без Play Games, але яна можа паводзіць сябе непрадказана.</string>
-    <string name="pick_place_title">Выберыце месца</string>
-    <string name="place_picker_select_title">Выбраць гэтую лакацыю</string>
-    <string name="place_picker_nearby_places">Месцы побач</string>
     <string name="network_type_mobile">Мабільная сетка</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Роўмінг</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">Калі гэтая функцыя ўключана, запыты на аўтэнтыфікацыю не будуць уключаць назву прыладнасці, што можа дазволіць увайсці з недазволеных прылад, але можа мець непрадзіменыя наступствы.</string>
     <string name="pref_auth_two_step_verification_title">Атрымліваць паведамленні для двухэтапнай пацверкі</string>
     <string name="pref_auth_two_step_verification_summary">Калі гэтая функцыя ўключана, прыладнасць можа атрымліваць паведамленні для двухэтапнай пацверкі ад Google (патрабуецца Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Дазволіць адказваць на запыты Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Калі гэтая функцыя ўключана, прыладнасць можа адказваць на паведамленні «Знайсці маю прыладу» ад Google (патрабуецца Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Рэгіструе вашу прыладу ў сэрвісах Google і стварае ўнікальны ідэнтыфікатар прылады. microG выдаляе ідэнтыфікацыйныя біты з даных рэгістрацыі, за выключэння назвы вашага ўліковага запісу Google.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Не зарэгістравана</string>
@@ -436,20 +431,6 @@
     <string name="pref_app_install_other_apps_note">Аўтарызацыя дазваляе ўсталёўку праграм з іншых крыніц.</string>
     <string name="pref_app_install_permission_instruction">Каб забяспечыць правільную працу ўсталяваных праграм, калі ласка, дайце microG Companion дазвол на ўсталёўку праграм, спампоўваючых з іншых крыніц.</string>
     <string name="prefcat_app_install_list_title">Праграмы, якія выкарыстоўваюць App Installer</string>
-    <string name="service_name_google_location_sharing">Google Location Sharing</string>
-    <string name="location_sharing_description">Кіруйце перадачай вашага месцазнаходжання ў рэальным часе ў праграмах і сэрвісах Google з гэтай прылады</string>
-    <string name="location_sharing_learn_more">Даведацься больш пра &quot;Передачу месцазнаходжання&quot;</string>
-    <string name="location_sharing_switch_text">Выкарыстоўваць перадачу месцазнаходжання</string>
-    <string name="location_sharing_turn_off_notify_hint">Калі вы выключаеце перадачу месцазнаходжання для гэтай прылады, людзі, з якімі вы дзеліцеся, не будуць паведомленыя.</string>
-    <string name="location_sharing_off_previous_hint">Да таго часу, пакуль вы не ўключыце гэтую функцыю зноў, будзе даступна толькі ваша апошняя падзеленая лакацыя.</string>
-    <string name="location_sharing_disabled">Для гэтага акаўнта няма актыўных сесій перадачы месцазнаходжання</string>
-    <string name="location_sharing_turn_on_hint">Як толькі вы пачнеце перадаваць сваё меснасць з праграмы або сэрвіса Google, вы зможаце кіраваць функцыяй «Перадача меснасці» тут.\n\nКаб пачаць перадаваць сваё меснасць, перайдзіце ў Google Maps або Family Link.</string>
-    <string name="location_sharing_turn_off_title">Выключаць перадачу меснасці</string>
-    <string name="location_sharing_turn_off_hint">Вы ўсё яшчэ можаце перадаваць сваё меснасць з іншых прылад, увайшоўшых у той жа ўлічовы запіс Google, або з праграм не ад Google. Абавязкова праверце налады перадачы меснасці ў усіх адпаведных месцах.\n\nЛюдзі, з якімі вы дзеліцеся, будуць і надалей бачыць вашае апошняе перададзенае меснасць.</string>
-    <string name="location_sharing_turn_off_cancel">Закахаць</string>
-    <string name="location_sharing_turn_off_confirm">Выключаць</string>
-    <string name="location_sharing_confirm_dialog_title">Уключаць перадачу меснасці</string>
-    <string name="location_sharing_confirm_dialog_text">Людзі, з якімі вы дзеліцеся сваім меснасцю, заўсёды могуць бачыць:\n·Ваша імя і фота\n·Нядаўняе меснасць вашай прылады, нават калі вы не карыстаецеся сэрвісам Google\n·Зарадзаванасць акумулятара вашай прылады і тое, ці зараджаецца яна\n·Час вашага прыбыцця і ад\'езду, калі яны дададуць паведамленне аб перадачы меснасці</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Кіраваць ключамі доступа</string>
     <string name="pref_passkey_manager_empty_title">Захаваных паскіёў няма</string>

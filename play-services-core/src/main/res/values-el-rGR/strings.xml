@@ -96,9 +96,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> θα ήθελε να χρησιμοποιήσει το Play Games</string>
     <string name="games_info_content">Για να χρησιμοποιήσετε το Play Games απαιτείται η εγκατάσταση της εφαρμογής Google Play Games. Η εφαρμογή μπορεί να συνεχίσει χωρίς το Play Games, αλλά είναι πιθανό να συμπεριφερθεί απροσδόκητα.</string>
-    <string name="pick_place_title">Επιλέξτε ένα μέρος</string>
-    <string name="place_picker_select_title">Επιλογή αυτής της τοποθεσίας</string>
-    <string name="place_picker_nearby_places">Κοντινά μέρη</string>
     <string name="network_type_mobile">Δίκτυο κινητής τηλεφωνίας</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Περιαγωγή</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">Εάν είναι ενεργοποιημένο, οι αιτήσεις ταυτοποίησης δε θα περιέχουν το όνομα της συσκευής, η οποία μπορεί να επιτρέπει σε μη εξουσιοδοτημένες συσκευές να συνδεθούν, αλλά μπορεί να έχει απρόοπτες συνέπειες.</string>
     <string name="pref_auth_two_step_verification_title">Λήψη προτροπών επαλήθευσης δύο βημάτων</string>
     <string name="pref_auth_two_step_verification_summary">Όταν είναι ενεργοποιημένο, η συσκευή μπορεί να λαμβάνει προτροπές επαλήθευσης δύο βημάτων από το Google (απαιτείται Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Να επιτρέπεται η ανταπόκριση στο Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Όταν είναι ενεργοποιημένο, η συσκευή μπορεί να ανταποκρίνεται σε ειδοποιήσεις Find My Device από το Google (απαιτείται Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Εγγράφει το τηλέφωνο σας στις υπηρεσίες Google και δημιουργεί έναν μοναδικό αναγνωριστικό συσκευής. Το microG αφαιρεί τα στοιχεία ταυτοποίησης εκτός από το όνομα του λογαριασμού Google από τα δεδομένα εγγραφής.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Μη εγγεγραμμένο</string>
@@ -436,20 +431,6 @@
     <string name="pref_app_install_other_apps_note">Η εξουσιοδότηση επιτρέπει την εγκατάσταση εφαρμογών από άλλες πηγές.</string>
     <string name="pref_app_install_permission_instruction">Για να διασφαλίσετε ότι οι εγκατεστημένες εφαρμογές σας λειτουργούν σωστά, παρακαλώ εξουσιοδοτήστε το microG Companion να εγκαθιστά εφαρμογές που λαμβάνονται από άλλες πηγές.</string>
     <string name="prefcat_app_install_list_title">Εφαρμογές που χρησιμοποιούν το App Installer</string>
-    <string name="service_name_google_location_sharing">Κοινοποίηση τοποθεσίας Google</string>
-    <string name="location_sharing_description">Διαχειριστείτε την κοινοποίηση τοποθεσίας σε πραγματικό χρόνο σε εφαρμογές και υπηρεσίες Google από αυτή τη συσκευή</string>
-    <string name="location_sharing_learn_more">Μάθετε περισσότερα για την &quot;Κοινοποίηση τοποθεσίας&quot;</string>
-    <string name="location_sharing_switch_text">Χρήση κοινοποίησης τοποθεσίας</string>
-    <string name="location_sharing_turn_off_notify_hint">Εάν απενεργοποιήσετε την κοινοποίηση τοποθεσίας για αυτή τη συσκευή, τα άτομα με τα οποία μοιράζεστε δεν θα ειδοποιηθούν.</string>
-    <string name="location_sharing_off_previous_hint">Μόνο η τελευταία κοινοποιημένη τοποθεσία σας θα είναι διαθέσιμη μέχρι να την ενεργοποιήσετε ξανά.</string>
-    <string name="location_sharing_disabled">Καμία ενεργή κοινοποίηση τοποθεσίας για αυτόν τον λογαριασμό</string>
-    <string name="location_sharing_turn_on_hint">Μόλις ξεκινήσετε να κοινοποιείτε την τοποθεσία σας από μια εφαρμογή ή υπηρεσία Google, μπορείτε να διαχειριστείτε την Κοινοποίηση τοποθεσίας από εδώ.\n\nΓια να ξεκινήσετε την κοινοποίηση, μεταβείτε στο Google Maps ή στο Family Link.</string>
-    <string name="location_sharing_turn_off_title">Απενεργοποίηση κοινοποίησης τοποθεσίας</string>
-    <string name="location_sharing_turn_off_hint">Μπορεί να εξακολουθείτε να κοινοποιείτε την τοποθεσία σας από άλλες συσκευές συνδεδεμένες στον ίδιο Λογαριασμό Google ή από εφαρμογές που δεν είναι Google. Βεβαιωθείτε ότι ελέγξτε τις ρυθμίσεις κοινοποίησης τοποθεσίας όπου μπορεί να ισχύει.\n\nΤα άτομα με τα οποία μοιράζεστε θα συνεχίσουν να βλέπουν την τελευταία κοινοποιημένη τοποθεσία σας.</string>
-    <string name="location_sharing_turn_off_cancel">Συνέχιση</string>
-    <string name="location_sharing_turn_off_confirm">Απενεργοποίηση</string>
-    <string name="location_sharing_confirm_dialog_title">Ενεργοποίηση κοινοποίησης τοποθεσίας</string>
-    <string name="location_sharing_confirm_dialog_text">Τα άτομα με τα οποία κοινοποιείτε την τοποθεσία σας μπορούν πάντα να βλέπουν:\n·Το όνομά σας και τη φωτογραφία σας\n·Την πρόσφατη τοποθεσία της συσκευής σας, ακόμη και όταν δεν χρησιμοποιείτε μια υπηρεσία Google\n·Την ισχύ της μπαταρίας της συσκευής σας, και αν φορτίζει\n·Τον χρόνο άφιξης και αναχώρησής σας, αν προσθέσουν μια ειδοποίηση Κοινοποίησης τοποθεσίας</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Διαχείριση κλειδιών πρόσβασης</string>
     <string name="pref_passkey_manager_empty_title">Δεν υπάρχουν αποθηκευμένα κλειδιά πρόσβασης</string>

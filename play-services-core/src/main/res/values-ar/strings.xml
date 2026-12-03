@@ -48,11 +48,7 @@
     <string name="service_name_snet">جوجل سيفتي-نت</string>
     <string name="games_title">ألعاب جوجل بلاي</string>
     <string name="service_name_vending">خدمات متجر جوجل بلاي</string>
-    <string name="pick_place_title">اختر مكانًا</string>
-    <string name="pick_place_desc">أداة اختيار المكان غير متاحة بعد.</string>
-    <string name="place_picker_select_title">حدد هذا الموقع</string>
     <string name="lacking_permission_toast">خدمات مايكرو-جي: بحاجة إذن ل<xliff:g example="have full network acccess">%1$s</xliff:g></string>
-    <string name="place_picker_location_lat_lng">‭(%1$.7f, %2$.7f)</string>
     <string name="network_type_mobile">الشبكة الخلوية</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">تجوال</string>
@@ -82,7 +78,6 @@
     <string name="games_info_title">يريد <xliff:g example="F-Droid">%1$s</xliff:g> أن يستخدم ألعاب جوجل بلاي</string>
     <string name="games_info_content">لاستخدام ألعاب جوجل بلاي، من الضروري تثبيت تطبيق ألعاب جوجل بلاي. قد يواصل التطبيق العمل من دون ألعاب جوجل بلاي، لكن من الممكن أن يتصرف بشكل غير متوقع.</string>
     <string name="network_type_other">شبكات أخرى</string>
-    <string name="place_picker_nearby_places">أماكن قريبة</string>
     <string name="self_check_cat_fake_sig">دعم تزوير التوقيع الرقمي</string>
     <string name="self_check_name_perm_granted">النظام يمنح إذن تزوير التوقيع الرقمي:</string>
     <string name="self_check_resolution_perm_granted">هذه علامة قوية على أن النظام يدعم تزوير التوقيع الرقمي، ولكن يتطلب إجراءات إضافية لتفعيله. يرجى مراجعة المستندات لمعرفة الخطوات التي قد تكون مطلوبة.</string>
@@ -93,7 +88,6 @@
     <string name="prefcat_components">مكونات</string>
     <string name="prefcat_configuration">ضبط</string>
     <string name="prefcat_google_services">خدمات جوجل</string>
-    <string name="prefcat_location_service">خدمة الموقع</string>
     <string name="prefcat_services">خدمات</string>
     <string name="prefcat_test">اختبار</string>
     <string name="cond_gcm_bat_title">توفير شحن البطارية مفعل</string>

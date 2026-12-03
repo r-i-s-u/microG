@@ -83,10 +83,6 @@ public class DynamiteLoaderImpl extends IDynamiteLoader.Stub {
         if (moduleId.equals("com.google.android.gms.googlecertificates")) {
             return com.google.android.gms.dynamite.descriptors.com.google.android.gms.googlecertificates.ModuleDescriptor.MODULE_VERSION;
         }
-        if (moduleId.equals("com.google.android.gms.maps_dynamite")) {
-            Log.d(TAG, "returning v1 for maps");
-            return 1;
-        }
 
         Log.d(TAG, "unimplemented Method: getModuleVersion for " + moduleId);
         return 0;

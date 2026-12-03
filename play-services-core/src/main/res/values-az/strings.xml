@@ -54,11 +54,6 @@
     <string name="games_title">Google Play Oyunlar</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> Play Oyunları istifadə etmək istərdim</string>
     <string name="games_info_content">Play Oyunları istifadə etmək üçün Google Play Oyunlar tətbiqin quraşdırmaq tələb olunur. Tətbiq Play Oyunlar-sız davam edə bilər, lakin onun gözlənilməz fəaliyyəti mümkündür.</string>
-    <string name="pick_place_title">Məkan seç</string>
-    <string name="pick_place_desc">Məkan seçici hələ mövcud deyil.</string>
-    <string name="place_picker_select_title">Bu məkanı seçin</string>
-    <string name="place_picker_nearby_places">Yaxındakı məkanlar</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG Xidmətləri: icazə yoxdur<xliff:g example="tam şəbəkə girişi var"> %1$s</xliff:g></string>
     <string name="self_check_name_fake_sig_perm">Sistemin imza saxtakarlığı dəstəyi var:</string>
     <string name="self_check_resolution_fake_sig_perm">ROM-unuzun imza saxtakarlığı üçün yerli dəstəyi yoxdur. Siz hələ də imzanı saxtalaşdırmaq üçün Xposed və ya digər sistemləri istifadə edə bilərsiniz. Zəhmət olmasa, hansı ROM-ların imza saxtakarlığını dəstəklədiyi və olmayan ROM-larda microG-dən necə istifadə olunacağı ilə bağlı sənədləri yoxlayın.</string>
@@ -188,7 +183,6 @@
     <string name="self_check_resolution_correct_sig">Ya quraşdırılmış<xliff:g example="F-Droid"> %1$s</xliff:g> uyğun deyil və ya imza saxtakarlığı onun üçün aktiv deyil. Hansı tətbiqlərin və ROM-ların uyğun olduğuna dair sənədləri yoxlayın.</string>
     <string name="prefcat_components">Elementlər</string>
     <string name="prefcat_google_services">Google Xidmətləri</string>
-    <string name="prefcat_location_service">Məkan xidməti</string>
     <string name="prefcat_configuration">Qurulma</string>
     <string name="pref_auth_trust_google_summary">İşlək deyilsə, tətbiq icazə sorğusu Google-a göndərilməzdən əvvəl istifadəçidən soruşulur. Bu bağlansa, bəzi tətbiqlər Google hesabını istifadə edə bilməyəcək.</string>
     <string name="pref_auth_visible_summary">Aktivləşdirildikdə, bu cihazdakı bütün tətbiqlər əvvəlcədən icazə olmadan Google Hesablarınızın e-poçt ünvanlarını görə biləcək.</string>

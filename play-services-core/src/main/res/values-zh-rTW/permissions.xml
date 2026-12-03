@@ -18,10 +18,6 @@
     <string name="permission_service_all_description">允許應用程式透過任何關聯的 Google 帳戶存取所有 Google 服務。</string>
     <string name="permission_service_android_label">Android 服務</string>
     <string name="permission_service_android_description">允許應用程式透過任何關聯的 Google 帳戶存取 Android 服務。</string>
-    <string name="permission_service_adsense_label">AdSense</string>
-    <string name="permission_service_adsense_description">允許應用程式透過任何關聯的 Google 帳戶存取 AdSense。</string>
-    <string name="permission_service_adwords_label">AdWords</string>
-    <string name="permission_service_adwords_description">允許應用程式透過任何關聯的 Google 帳戶存取 AdWords。</string>
     <string name="permission_service_ah_label">Google App Engine</string>
     <string name="permission_service_ah_description">允許應用程式透過任何關聯的 Google 帳戶存取 Google App Engine。</string>
     <string name="permission_service_blogger_label">Blogger</string>
@@ -90,9 +86,6 @@
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">管理您的 Ad Exchange 買家帳戶設定</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">檢視您的 Ad Exchange 資料</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">檢視及管理您的 Ad Exchange 資料</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">檢視及管理您的 AdSense 主機資料及關聯帳戶</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">檢視您的 AdSense 資料</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">檢視及管理您的 AdSense 資料</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">檢視您的 Google Analytics (分析) 資料</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">檢視及管理您的 Google Analytics (分析) 資料</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">存取 Google Play Android Developer</string>
@@ -144,9 +137,6 @@
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">管理您的城市層級位置與位置記錄</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.best">管理您的最佳可用位置</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">管理您的城市層級位置</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">檢視及管理您的 Google Maps Engine 資料</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">檢視您的 Google Maps Engine 資料</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">檢視及管理您的行動版 Google 地圖體驗</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">管理您的 Orkut 活動</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">檢視您的 Orkut 資料</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">得知您的名稱、基本資訊與您在 Google+ 上的連結人員名單</string>

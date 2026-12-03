@@ -73,9 +73,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> Play Games қолданғысы келеді</string>
     <string name="games_info_content">Play Games қолдану үшін Google Play Games қолданбасын орнату қажет. Қолданба Play Games-сіз жұмыс істеуі мүмкін, бірақ ол күтпеген жерден қателіктермен жұмыс істеуі ықтимал.</string>
-    <string name="pick_place_title">Орынды таңдаңыз</string>
-    <string name="place_picker_select_title">Осы орнатылған жерді таңдаңыз</string>
-    <string name="place_picker_nearby_places">Жақын маңдағы жерлер</string>
     <!-- Self check -->
     <string name="self_check_name_system_spoofs">Жүйелік қолтаңбаны жалғандау: </string>
     <string name="self_check_resolution_system_spoofs">Қандай қадамдар қажет болуы мүмкін екендігі туралы құжаттаманы тексеріңіз.</string>
@@ -99,8 +96,6 @@
     <string name="pref_auth_strip_device_name_summary">Қосылған кезде, аутентификация сұраныстарына құрылғының атауы қосылмайды, бұл рұқсат етілмеген құрылғылардың кіруіне жол ашуы мүмкін, бірақ күтілмеген салдарлары болуы мүмкін.</string>
     <string name="pref_auth_two_step_verification_title">Екі кезеңді верификация сұрауларын алу</string>
     <string name="pref_auth_two_step_verification_summary">Қосылған кезде, құрылғы Google-ден екі кезеңді верификация сұрауларын ала алады (Cloud Messaging қажет).</string>
-    <string name="pref_auth_allow_find_devices_title">Google Device Finder-ға жауап беруге рұқсат беру</string>
-    <string name="pref_auth_allow_find_devices_summary">Қосылған кезде, құрылғы Google-дың «Құрылғымды тап» хабарламаларына жауап бере алады (Cloud Messaging талап етіледі).</string>
     <string name="pref_checkin_enable_summary">Құрылғыңызды Google сервистеріне тіркейді және бірегей құрылғы идентификаторын жасайды. microG тіркеу деректерінен Google аккаунтыңыздың атауынан басқа сәйкестендіру биттерін алып тастайды.</string>
     <string name="checkin_last_registration">Соңғы тіркеу: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_accounts_title">Есептер</string>
@@ -296,20 +291,6 @@
     <string name="pref_app_install_other_apps_note">Авторизация басқа дереккөздерден ұсынылған қосымшаларды орнатуға мүмкіндік береді.</string>
     <string name="pref_app_install_permission_instruction">Орнатылған қосымшаларыңыздың дұрыс жұмыс істеуін қамтамасыз ету үшін, microG Companion-ға басқа дереккөздерден жүктелген қосымшаларды орнатуға рұқсат беріңіз.</string>
     <string name="prefcat_app_install_list_title">Қолданба орнатушыны қолданатын қолданбалар</string>
-    <string name="service_name_google_location_sharing">Google орналасқан жерін бөлісу</string>
-    <string name="location_sharing_description">Осы құрылғы арқылы Google қолданбалары мен сервистеріндегі нақты уақыттағы орналасқан жерді бөлісуді басқарыңыз</string>
-    <string name="location_sharing_learn_more">&quot;Орналасқан жерді бөлісу&quot; туралы көбірек біліңіз</string>
-    <string name="location_sharing_switch_text">Орналасқан жерді бөлісуді қолдану</string>
-    <string name="location_sharing_turn_off_notify_hint">Егер осы құрылғы үшін Орналасқан жерді бөлісуді өшірсеңіз, бөлісуіңізді алған адамдарға хабарлама жіберілмейді.</string>
-    <string name="location_sharing_off_previous_hint">Қайта қосылғанға дейін тек соңғы бөлісілген орналасқан жеріңіз қолжетімді болады.</string>
-    <string name="location_sharing_disabled">Бұл аккаунт үшін белсенді орналасқан жер бөлісулері жоқ</string>
-    <string name="location_sharing_turn_on_hint">Google қолданбасынан немесе сервисінен орналасқан жеріңізді бөлісе бастаған соң, Орналасқан жерді бөлісуді осы жерден басқара аласыз.\n\nОрналасқан жерді бөлісе бастау үшін Google Maps немесе Family Link бөліміне өтіңіз.</string>
-    <string name="location_sharing_turn_off_title">Орналасқан жерді бөлісуді өшіру</string>
-    <string name="location_sharing_turn_off_hint">Сіз әлі де бір Google аккаунтына кіріс жасалған басқа құрылғылардан немесе Google емес қолданбалардан өз тұрған жеріңізді бөлісе беруіңіз мүмкін. Тұрған жерді бөлісу параметрлерін тиісті жерлерден тексеріңіз.\n\nСіз бөліскен адамдар сіздің соңғы бөлісілген тұрған жеріңізді көре береді.</string>
-    <string name="location_sharing_turn_off_cancel">Қалдыру</string>
-    <string name="location_sharing_turn_off_confirm">Өшіру</string>
-    <string name="location_sharing_confirm_dialog_title">Тұрған жерді бөлісуді қосу</string>
-    <string name="location_sharing_confirm_dialog_text">Тұрған жеріңізді бөлісетін адамдар әрдайым мыналарды көре алады:\n·Атыңыз бен фотосуретіңіз\n·Google сервисін қолданбаған кезде де құрылғыңыздың соңғы тұрған жері\n·Құрылғыңыздың батарея қуаты және оның зарядталуы\n·Егер олар Тұрған жерді бөлісу хабарландыруын қосса, келу және кету уақытыңыз</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Passkey-лерді басқару</string>
     <string name="pref_passkey_manager_empty_title">Сақталған passkey-лер жоқ</string>

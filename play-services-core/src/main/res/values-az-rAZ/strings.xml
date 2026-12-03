@@ -96,9 +96,6 @@ Hesabın qurulması tamamlandıqdan sonra Google cihaz qeydiyyatını qapada bil
     <string name="games_title">Google Play Oyunları</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> Play Games xidmətini istifadə etmək istəyir</string>
     <string name="games_info_content">Play Games-i istifadə etmək üçün Google Play Games tətbiqini quraşdırmaq tələb olunur. Tətbiq Play Games olmadan da işinə davam edə bilər, lakin gözlənilməz halların olması mümkündür.</string>
-    <string name="pick_place_title">Məkan seç</string>
-    <string name="place_picker_select_title">Bu məkanı seç</string>
-    <string name="place_picker_nearby_places">Yaxınlıqdakı məkanlar</string>
     <string name="network_type_mobile">Mobil şəbəkə</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Rouminq gəzinti</string>
@@ -138,8 +135,6 @@ Hesabın qurulması tamamlandıqdan sonra Google cihaz qeydiyyatını qapada bil
     <string name="pref_auth_strip_device_name_summary">Aktivləşdirildikdə, təsdiqlənmə sorğularında cihazın adı olmayacaq, hansısa icazəsiz cihazların daxil olmasına imkan verə bilər, lakin gözlənilməz nəticələr ola bilər.</string>
     <string name="pref_auth_two_step_verification_title">İki mərhələli təsdiqlənmə sorğularını qəbul et</string>
     <string name="pref_auth_two_step_verification_summary">Aktiv edildikdə, cihaz Google-dan iki mərhələli təsdiqlənmə sorğularını qəbul edə bilər (Bulud Mesajlaşması tələb olunur).</string>
-    <string name="pref_auth_allow_find_devices_title">Google Cihaz Axtarışına cavab verməyə icazə ver</string>
-    <string name="pref_auth_allow_find_devices_summary">Aktiv edildikdə, cihaz Google-dan gələn Cihazımı Axtar bildirişlərinə cavab verə bilər (Bulud Mesajlaşması tələb olunur).</string>
     <string name="pref_checkin_enable_summary">Cihazınızı Google xidmətlərinə qeyd edir və unikal cihaz kimliyi yaradır. microG qeydiyyat məlumatlarından, Google hesabınızın adından başqa bitləri müəyyən edənləri silir.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Qeydə alınmayıb</string>
@@ -434,20 +429,6 @@ Bəzi tətbiqlər bu proses sonrası təkrar qeydə alınmaya bilər. Tətbiqlə
     <string name="pref_app_install_other_apps_note">İcazə vermə başqa mənbələrdən təqdim edilən tətbiqlərin quraşdırılmasına icazə verir.</string>
     <string name="pref_app_install_permission_instruction">Quraşdırılmış tətbiqlərinizin düzgün işləməsini təmin etmək üçün, xahiş olunur, microG Companion-a digər mənbələrdən endirilmiş tətbiqləri quraşdırmaq səlahiyyəti verin.</string>
     <string name="prefcat_app_install_list_title">Tətbiq Quraşdırıcısı istifadə edən tətbiqlər</string>
-    <string name="service_name_google_location_sharing">Google Məkan Paylaşımı</string>
-    <string name="location_sharing_description">Bu cihazdan Google tətbiqləri və xidmətləri üzrə real vaxtlı Məkan paylaşımınızı idarə edin</string>
-    <string name="location_sharing_learn_more">&quot;Məkan Paylaşımı&quot; haqqında ətraflı öyrənin</string>
-    <string name="location_sharing_switch_text">Məkan Paylaşımın İstifadə Et</string>
-    <string name="location_sharing_turn_off_notify_hint">Bu cihaz üçün Məkan Paylaşımını qapatsanız, məkanınızı paylaşdığınız şəxslərə bildirilməyəcək.</string>
-    <string name="location_sharing_off_previous_hint">Yenidən aktivləşdirənədək yalnız son paylaşılan məkanınız əlçatan olacaq.</string>
-    <string name="location_sharing_disabled">Bu hesab üçün aktiv məkan paylaşımı yoxdur</string>
-    <string name="location_sharing_turn_on_hint">Google tətbiqi və ya xidmətindən məkanınızı paylaşmağa başladıqdan sonra Məkan Paylaşımını buradan idarə edə bilərsiniz.\n\nMəkanınızı paylaşmağa başlamaq üçün Google Maps və ya Family Link tətbiqinə keçin.</string>
-    <string name="location_sharing_turn_off_title">Məkan Paylaşımını Qapat</string>
-    <string name="location_sharing_turn_off_hint">Eyni Google Hesabına daxil olmuş digər cihazlardan və ya Google-a aid olmayan tətbiqlərdən məkanınızı paylaşmağa davam edə bilərsiniz. Məkan paylaşımı tənzimləmələrinizi aidiyyəti olan hər yerdə yoxladığınıza əmin olun.\n\nMəkanınızı paylaşdığınız şəxslər son paylaşılan məkanınızı görməyə davam edəcəklər.</string>
-    <string name="location_sharing_turn_off_cancel">İşlək saxla</string>
-    <string name="location_sharing_turn_off_confirm">Qapat</string>
-    <string name="location_sharing_confirm_dialog_title">Məkan Paylaşımını Aktivləşdir</string>
-    <string name="location_sharing_confirm_dialog_text">Məkanınızı paylaşdığınız şəxslər həmişə bunları görə bilər:\n·Adınız və şəkliniz\n·Hətta Google xidmətin istifadə etmədiyinizdə belə, cihazınızın son məkanı\n·Cihazınızın batareya gücü və enerji yığması\n·Məkan Paylaşımı bildirişi əlavə ediblərsə, gəlmə və getmə vaxtınız</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Giriş açarlarını idarə et</string>
     <string name="pref_passkey_manager_empty_title">Saxlanılan giriş açarları yoxdur</string>

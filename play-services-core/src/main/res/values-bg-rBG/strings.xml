@@ -98,9 +98,6 @@
     <string name="games_title">Google Play Игри</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> иска да използва Play Игри</string>
     <string name="games_info_content">За да използвате Play Игри, е необходимо да инсталирате приложението Google Play Игри. Приложението може да продължи без Play Игри, но може втомат taсе үсastbe провинат.</string>
-    <string name="pick_place_title">Избери място</string>
-    <string name="place_picker_select_title">Избери това местоположение</string>
-    <string name="place_picker_nearby_places">Близо места</string>
     <string name="network_type_mobile">Мобільна мережа</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Роумінг</string>
@@ -140,8 +137,6 @@
     <string name="pref_auth_strip_device_name_summary">Когато е включено, автентикационните заявки няма да включват името на устройството, което може да позволи на неоторизирани устройства давлят, но може да има странични ефектори.</string>
     <string name="pref_auth_two_step_verification_title">Получаване на подканвания за двустъпно потвърждаване</string>
     <string name="pref_auth_two_step_verification_summary">Когато е включено, устройството може да получава подканвания за двустъпно потвърждаване от Google (Изисква Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Разрешаване на отговор на Google Find My Device</string>
-    <string name="pref_auth_allow_find_devices_summary">Когато е включено, устройството може да отговаря на известията Find My Device от Google (Изисква Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Регистрираอุปไทย на устройството за Google услуги и создава уникален идентификатор. microG извлича идентифициращищ данни, цв различни и от имена на вашия Google акаунт, от регистрационните данни.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Не зареєстровано</string>
@@ -438,20 +433,6 @@
     <string name="pref_app_install_other_apps_note">Разрешаването позволява инсталиране на приложения от други източници.</string>
     <string name="pref_app_install_permission_instruction">За да се уверите, че инсталираните ви приложения работят правилно, моля, разрешете на microG Companion да инсталира приложения, изтеглени от други източници.</string>
     <string name="prefcat_app_install_list_title">Приложения, използващи инсталатора на приложения</string>
-    <string name="service_name_google_location_sharing">Google Споделяне на местоположение</string>
-    <string name="location_sharing_description">Управлявайте споделянето на местоположение в реално време през приложения и услуги на Google от това устройство</string>
-    <string name="location_sharing_learn_more">Научете повече за &quot;Споделяне на местоположение&quot;</string>
-    <string name="location_sharing_switch_text">Използване на споделяне на местоположение</string>
-    <string name="location_sharing_turn_off_notify_hint">Ако изключите споделянето на местоположение за това устройство, хората, с които споделяте, няма да бъдат уведомени.</string>
-    <string name="location_sharing_off_previous_hint">Само последното ви споделено местоположение ще бъде достъпно, докато не го включите отново.</string>
-    <string name="location_sharing_disabled">Няма активни споделяния на местоположение за този акаунт</string>
-    <string name="location_sharing_turn_on_hint">След като започнете да споделяте местоположението си от приложение или услуга на Google, можете да управлявате споделянето на местоположение оттук.\n\nЗа да започнете да споделяте местоположението си, отидете в Google Maps или Family Link.</string>
-    <string name="location_sharing_turn_off_title">Изключване на споделянето на местоположение</string>
-    <string name="location_sharing_turn_off_hint">Може все още да споделяте местоположението си от други устройства, влезли в същия Google акаунт, или от приложения, които не са на Google. Уверете се, че проверявате настройките за споделяне на местоположение, където е приложимо.\n\nХората, с които споделяте, ще продължат да виждат последното ви споделено местоположение.</string>
-    <string name="location_sharing_turn_off_cancel">Продължи</string>
-    <string name="location_sharing_turn_off_confirm">Изключи</string>
-    <string name="location_sharing_confirm_dialog_title">Активиране на споделяне на местоположение</string>
-    <string name="location_sharing_confirm_dialog_text">Хората, с които споделяте местоположението си, винаги могат да виждат:\n·Вашето име и снимка\n·Последното местоположение на устройството ви, дори когато не използвате Google услуга\n·Захранването на устройството ви, и дали се зарежда\n·Времето на пристигане и заминаване, ако добавят известие за споделяне на местоположение</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Управление на ключове за достъп</string>
     <string name="pref_passkey_manager_empty_title">Няма запазени ключове за достъп</string>

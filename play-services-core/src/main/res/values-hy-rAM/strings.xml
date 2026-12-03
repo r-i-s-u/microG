@@ -98,9 +98,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g>-ը ցանկանում է օգտագործել Play Games-ը</string>
     <string name="games_info_content">Play Games-ն օգտագործելու համար անհրաժեշտ է տեղադրել Google Play Games հավելվածը: Հավելվածը կարող է շարունակել աշխատել առանց Play Games-ի, սակայն հնարավոր է, որ այն իրեն անսպասելիորեն դրսևորի:</string>
-    <string name="pick_place_title">Ընտրեք վայրը</string>
-    <string name="place_picker_select_title">Ընտրել այս տեղադրությունը</string>
-    <string name="place_picker_nearby_places">Մոտակա վայրերը</string>
     <string name="network_type_mobile">Բջջային ցանց</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Ռոումինգ</string>
@@ -140,8 +137,6 @@
     <string name="pref_auth_strip_device_name_summary">Երբ միացված է, հավաստիացման հարցումները չեն ներառի սարքի անվանումը, ինչը կարող է թույլ տալ չարտոնված սարքերին մուտք գործել, սակայն կարող է ունենալ անկանխատեսելի հետևանքներ:</string>
     <string name="pref_auth_two_step_verification_title">Ստանալ երկփուլային հավաստիացման հարցումներ</string>
     <string name="pref_auth_two_step_verification_summary">Երբ միացված է, սարքը կարող է ստանալ երկփուլային հավաստիացման հարցումներ Google-ից (պահանջվում է Cloud Messaging):</string>
-    <string name="pref_auth_allow_find_devices_title">Թույլ տալ արձագանքել Google Device Finder-ին</string>
-    <string name="pref_auth_allow_find_devices_summary">Երբ միացված է, սարքը կարող է արձագանքել Google-ի Find My Device ծանուցումներին (պահանջվում է Cloud Messaging):</string>
     <string name="pref_checkin_enable_summary">Գրանցում է ձեր սարքը Google-ի ծառայություններում և ստեղծում սարքի եզակի նույնացուցիչ: microG-ն գրանցման տվյալներից հեռացնում է նույնացնող բիթերը, բացի ձեր Google հաշվի անվանումից:</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Չգրանցված է</string>
@@ -437,24 +432,6 @@
     <string name="pref_app_install_other_apps_note">Լիազորումը թույլ է տալիս տեղադրել այլ աղբյուրներից տրամադրված հավելվածներ։</string>
     <string name="pref_app_install_permission_instruction">Համոզվելու համար, որ ձեր տեղադրված հավելվածները ճիշտ են աշխատում, խնդրում ենք լիազորել microG Companion-ին տեղադրել այլ աղբյուրներից ներբեռնված հավելվածները։</string>
     <string name="prefcat_app_install_list_title">Հավելվածներ, որոնք օգտագործում են Հավելվածի տեղադրիչը</string>
-    <string name="service_name_google_location_sharing">Google-ի տեղադրության փոխանակում</string>
-    <string name="location_sharing_description">Կառավարեք ձեր տեղադրության իրական ժամանակում փոխանակումը Google-ի հավելվածների և ծառայությունների միջև այս սարքից</string>
-    <string name="location_sharing_learn_more">Իմացեք ավելին &quot;Տեղադրության փոխանակման&quot; մասին</string>
-    <string name="location_sharing_switch_text">Օգտագործել տեղադրության փոխանակումը</string>
-    <string name="location_sharing_turn_off_notify_hint">Եթե այս սարքի համար անջատեք Տեղադրության փոխանակումը, այն մարդիկ, ում հետ փոխանակում եք, չեն ծանուցվի:</string>
-    <string name="location_sharing_off_previous_hint">Միայն ձեր վերջին փոխանակված տեղադրությունը կլինի հասանելի, մինչև դուք այն նորից միացնեք:</string>
-    <string name="location_sharing_disabled">Այս հաշվի համար ակտիվ տեղադրության փոխանակումներ չկան</string>
-    <string name="location_sharing_turn_on_hint">Երբ սկսեք փոխանակել ձեր տեղադրությունը Google-ի հավելվածից կամ ծառայությունից, կարող եք կառավարել Տեղադրության փոխանակումը այստեղ។\n\nՏեղադրության փոխանակումը սկսելու համար անցեք Google Maps կամ Family Link:</string>
-    <string name="location_sharing_turn_off_title">Անջատել տեղադրության փոխանակումը</string>
-    <string name="location_sharing_turn_off_hint">Դուք դեռ կարող եք կիսվել ձեր տեղադրությամբ նույն Google հաշվով մուտք գործած այլ սարքերից կամ ոչ Google հավելվածներից: Համոզվեք ստուգել տեղադրության կիսման կարգավորումները բոլոր համապատասխան տեղերում:\n\nԱյն մարդիկ, ում հետ կիսվում եք, կշարունակեն տեսնել ձեր վերջին կիսված տեղադրությունը:</string>
-    <string name="location_sharing_turn_off_cancel">Թողնել</string>
-    <string name="location_sharing_turn_off_confirm">Անջատել</string>
-    <string name="location_sharing_confirm_dialog_title">Միացնել տեղադրության կիսումը</string>
-    <string name="location_sharing_confirm_dialog_text">Այն մարդիկ, ում հետ կիսվում եք ձեր տեղադրությամբ, միշտ կարող են տեսնել
-·Ձեր անունը և լուսանկարը
-·Ձեր սարքի վերջին տեղադրությունը, նույնիսկ երբ դուք չեք օգտվում Google-ի ծառայությունից
-·Ձեր սարքի մարտկոցի մակարդակը և արդյոք այն լիցքավորվում է
-·Ձեր ժամանման և մեկնման ժամանակը, եթե նրանք ավելացնեն Տեղադրության կիսման ծանուցում</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Կառավարել անցնաբանալիքները</string>
     <string name="pref_passkey_manager_empty_title">Պահպանված անցնաբանալիքներ չկան</string>

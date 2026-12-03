@@ -96,9 +96,6 @@ Indstil venligst en adgangskode, pinkode eller mønsterlås."</string>
     <string name="games_title">Google Play Spil</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> vil gerne bruge Play Spil</string>
     <string name="games_info_content">For at bruge Play Spil er det nødvendigt at installere Google Play Spil-appen. Applikationen kører muligvis videre uden Play Spil, men det er muligt, at den opfører sig uventet.</string>
-    <string name="pick_place_title">Vælg et sted</string>
-    <string name="place_picker_select_title">Nærliggende steder</string>
-    <string name="place_picker_nearby_places">Steder i nærheden</string>
     <string name="network_type_mobile">Mobilnetværk</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -138,8 +135,6 @@ Indstil venligst en adgangskode, pinkode eller mønsterlås."</string>
     <string name="pref_auth_strip_device_name_summary">Når det er aktiveret, vil godkendelsesanmodninger ikke indeholde enhedens navn, hvilket kan tillade uautoriserede enheder at logge ind, men kan have uforudsete konsekvenser.</string>
     <string name="pref_auth_two_step_verification_title">Modtag anmodninger om totrinsbekræftelse</string>
     <string name="pref_auth_two_step_verification_summary">Når det er aktiveret, kan enheden modtage anmodninger om totrinsbekræftelse fra Google (Cloud Messaging er påkrævet).</string>
-    <string name="pref_auth_allow_find_devices_title">Modtag push-beskeder</string>
-    <string name="pref_auth_allow_find_devices_summary">Når det er aktiveret, kan enheden svare på Google Find min enhed-notifikationer (Cloud Messaging er påkrævet).</string>
     <string name="pref_checkin_enable_summary">Registrerer din enhed til Google-tjenester og opretter et unikt enheds-id. microG fjerner identificerende dele udover dit Google-konto-navn fra registreringsdata.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Ikke registreret</string>
@@ -436,20 +431,6 @@ Nogle apps kan måske ikke registreres igen efter denne handling. Du skal måske
     <string name="pref_app_install_other_apps_note">Autorisation tillader installation af apps fra andre kilder.</string>
     <string name="pref_app_install_permission_instruction">For at sikre, at dine installerede apps fungerer korrekt, skal du give microG Companion tilladelse til at installere apps, der er downloadet fra andre kilder.</string>
     <string name="prefcat_app_install_list_title">Apps, der bruger App Installer</string>
-    <string name="service_name_google_location_sharing">Google-placeringsdeling</string>
-    <string name="location_sharing_description">Administrer din realtidsplaceringsdeling på tværs af Google-apps og -tjenester fra denne enhed</string>
-    <string name="location_sharing_learn_more">Få mere at vide om &quot;Placeringsdeling&quot;</string>
-    <string name="location_sharing_switch_text">Brug Placeringsdeling</string>
-    <string name="location_sharing_turn_off_notify_hint">Hvis du slår Placeringsdeling fra for denne enhed, får de personer, du deler med, ikke besked.</string>
-    <string name="location_sharing_off_previous_hint">Kun din senest delte placering er tilgængelig, indtil du slår den til igen.</string>
-    <string name="location_sharing_disabled">Ingen aktive placeringsdelinger for denne konto</string>
-    <string name="location_sharing_turn_on_hint">Når du begynder at dele din placering fra en Google-app eller -tjeneste, kan du administrere Placeringsdeling herfra.\n\nFor at begynde at dele din placering skal du gå til Google Maps eller Family Link.</string>
-    <string name="location_sharing_turn_off_title">Slå Placeringsdeling fra</string>
-    <string name="location_sharing_turn_off_hint">Du kan stadig dele din placering fra andre enheder, der er logget på den samme Google-konto, eller fra ikke-Google-apps. Sørg for at tjekke dine indstillinger for placeringsdeling, hvor det er relevant.\n\nDe personer, du deler med, vil fortsat se din seneste delte placering.</string>
-    <string name="location_sharing_turn_off_cancel">Behold tændt</string>
-    <string name="location_sharing_turn_off_confirm">Slå fra</string>
-    <string name="location_sharing_confirm_dialog_title">Aktivér Placeringsdeling</string>
-    <string name="location_sharing_confirm_dialog_text">Personer, du deler din placering med, kan altid se:\n· Dit navn og billede\n· Din enheds seneste placering, selv når du ikke bruger en Google-tjeneste\n· Din enheds batteriniveau, og om den oplades\n· Din ankomst- og afgangstid, hvis de tilføjer en notifikation om Placeringsdeling</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Administrer adgangsnøgler</string>
     <string name="pref_passkey_manager_empty_title">Ingen gemte adgangsnøgler</string>

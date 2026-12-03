@@ -48,11 +48,6 @@ Questa operazione può richiedere alcuni secondi."</string>
     <string name="games_title">Google Play Giochi</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> vorrebbe utilizzare Play Giochi</string>
     <string name="games_info_content">Per usare Play Giochi è necessario installare l\'applicazione Google Play Giochi. L\'applicazione può continuare ad essere utilizzata senza Play Giochi, ma è possibile che funzioni in modo anomalo.</string>
-    <string name="pick_place_title">Seleziona un luogo</string>
-    <string name="pick_place_desc">Non è ancora possibile selezionare un luogo.</string>
-    <string name="place_picker_select_title">Seleziona questo luogo</string>
-    <string name="place_picker_nearby_places">Luoghi vicini</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">microG: Il permesso di <xliff:g example="have full network acccess">%1$s</xliff:g> non è stato concesso</string>
     <string name="network_type_mobile">Reti mobili</string>
     <string name="network_type_wifi">Wi-Fi</string>
@@ -82,7 +77,6 @@ Questa operazione può richiedere alcuni secondi."</string>
     <string name="prefcat_components">Componenti</string>
     <string name="prefcat_configuration">Configurazione</string>
     <string name="prefcat_google_services">Servizi Google</string>
-    <string name="prefcat_location_service">Servizi di localizzazione</string>
     <string name="prefcat_services">Servizi</string>
     <string name="prefcat_test">Sperimentale</string>
     <string name="cond_gcm_bat_title">Ottimizzazioni della batteria abilitate</string>
@@ -385,18 +379,4 @@ Questa operazione può richiedere alcuni secondi."</string>
     <string name="pref_app_install_other_apps_note">L’autorizzazione consente l’installazione di app provenienti da altre fonti.</string>
     <string name="pref_app_install_permission_instruction">Per garantire il corretto funzionamento delle app installate, autorizza microG Companion a installare app scaricate da altre fonti.</string>
     <string name="prefcat_app_install_list_title">Apps che usano Installatore app</string>
-    <string name="service_name_google_location_sharing">Condivisione della posizione Google</string>
-    <string name="location_sharing_description">Gestisci la condivisione della posizione in tempo reale tra le app e i servizi Google di questo dispositivo</string>
-    <string name="location_sharing_learn_more">Scopri di più sulla Condivisione della posizione</string>
-    <string name="location_sharing_switch_text">Usa Condivisione della posizione</string>
-    <string name="location_sharing_turn_off_notify_hint">Se disattivi la Condivisione posizione su questo dispositivo, le persone con cui la condividi non riceveranno alcuna notifica.</string>
-    <string name="location_sharing_off_previous_hint">Fino a quando non la riattivi, rimarrà visibile solo l’ultima posizione condivisa.</string>
-    <string name="location_sharing_disabled">Nessuna condivisione attiva per questo account</string>
-    <string name="location_sharing_turn_on_hint">Quando inizi a condividere la posizione da un’app o servizio Google, puoi gestire la Condivisione della posizione da qui.\n\nPer iniziare, vai su Google Maps o Family Link.</string>
-    <string name="location_sharing_turn_off_title">Disattiva Condivisione della posizione</string>
-    <string name="location_sharing_turn_off_hint">Potresti ancora condividere la posizione da altri dispositivi connessi allo stesso account Google o da app non Google: controlla le impostazioni di condivisione ovunque sia attiva.\n\nLe persone con cui la condividi continueranno a vedere l’ultima posizione inviata.</string>
-    <string name="location_sharing_turn_off_cancel">Mantieni attiva</string>
-    <string name="location_sharing_turn_off_confirm">Disattiva</string>
-    <string name="location_sharing_confirm_dialog_title">Attiva Condivisione della posizione</string>
-    <string name="location_sharing_confirm_dialog_text">Le persone con cui condividi la posizione possono sempre vedere:\n·Nome e foto \n·La posizione recente del dispositivo, anche se non stai usando un servizio Google\n·La batteria del dispositivo e se è in carica\n·orario di arrivo e partenza, se impostano una notifica di Condivisione posizione</string>
 </resources>

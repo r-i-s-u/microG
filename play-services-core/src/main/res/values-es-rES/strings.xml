@@ -96,9 +96,6 @@ Configure una contraseña, un PIN o una pantalla de bloqueo de patrones."</strin
     <string name="games_title">Google Play Juegos</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> me gustaría utilizar Google Play Juegos</string>
     <string name="games_info_content">Para utilizar Google Play Juegos es necesario instalar la aplicación Google Play Juegos. Es posible que la aplicación continúe sin Google Play Juegos, pero es posible que se comporte inesperadamente.</string>
-    <string name="pick_place_title">Elige un lugar</string>
-    <string name="place_picker_select_title">Seleccione esta ubicación</string>
-    <string name="place_picker_nearby_places">Lugares cercanos</string>
     <string name="network_type_mobile">Red móvil</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Itinerancia</string>
@@ -138,8 +135,6 @@ Configure una contraseña, un PIN o una pantalla de bloqueo de patrones."</strin
     <string name="pref_auth_strip_device_name_summary">Cuando están habilitadas, las solicitudes de autenticación no incluirán el nombre del dispositivo, lo que puede permitir que dispositivos no autorizados inicien sesión, pero puede tener consecuencias imprevistas.</string>
     <string name="pref_auth_two_step_verification_title">Reciba indicaciones de verificación en dos pasos</string>
     <string name="pref_auth_two_step_verification_summary">Cuando está habilitado, el dispositivo puede recibir indicaciones de verificación en dos pasos de Google (se requiere mensajería en la nube).</string>
-    <string name="pref_auth_allow_find_devices_title">Permitir responder al Buscador de dispositivos de Google</string>
-    <string name="pref_auth_allow_find_devices_summary">Cuando está habilitado, el dispositivo puede responder a las notificaciones Buscar mi dispositivo de Google (se requiere Mensajería en la Nube).</string>
     <string name="pref_checkin_enable_summary">Registra su dispositivo en los servicios de Google y crea un identificador de dispositivo único. microG elimina los bits de identificación distintos del nombre de su cuenta de Google de los datos de registro.</string>
     <string name="pref_device_registration_android_id">ID de Android</string>
     <string name="checkin_not_registered">No registrado</string>
@@ -436,20 +431,6 @@ Es posible que algunas apps no puedan volver a registrarse después de esta acci
     <string name="pref_app_install_other_apps_note">La autorización permite la instalación de aplicaciones proporcionadas desde otras fuentes.</string>
     <string name="pref_app_install_permission_instruction">Para garantizar que las aplicaciones instaladas funcionen correctamente, autorice a microG Companion a instalar aplicaciones descargadas de otras fuentes.</string>
     <string name="prefcat_app_install_list_title">Aplicaciones que utilizan el instalador de aplicaciones</string>
-    <string name="service_name_google_location_sharing">Compartir ubicación de Google</string>
-    <string name="location_sharing_description">Administre su uso compartido de ubicación en tiempo real entre aplicaciones y servicios de Google desde este dispositivo</string>
-    <string name="location_sharing_learn_more">Obtenga más información sobre &quot;Compartir ubicación&quot;</string>
-    <string name="location_sharing_switch_text">Utilice el uso compartido de ubicación</string>
-    <string name="location_sharing_turn_off_notify_hint">Si desactiva el uso compartido de ubicación para este dispositivo, las personas con las que comparte no recibirán notificaciones.</string>
-    <string name="location_sharing_off_previous_hint">Solo tu última ubicación compartida estará disponible hasta que la vuelvas a activar.</string>
-    <string name="location_sharing_disabled">No hay ubicaciones compartidas activas para esta cuenta</string>
-    <string name="location_sharing_turn_on_hint">Una vez que comience a compartir su ubicación desde una aplicación o servicio de Google, puede administrar el uso compartido de ubicación desde aquí.\n\nPara comenzar a compartir su ubicación, vaya a Google Maps o Family Link.</string>
-    <string name="location_sharing_turn_off_title">Desactivar el uso compartido de la ubicación</string>
-    <string name="location_sharing_turn_off_hint">Aún podrías compartir tu ubicación desde otros dispositivos que hayan iniciado sesión en la misma cuenta de Google o desde aplicaciones que no sean de Google. Asegúrese de verificar la configuración para compartir su ubicación en cualquier lugar donde pueda aplicarse.\n\nLas personas con las que comparte continuarán viendo su última ubicación compartida.</string>
-    <string name="location_sharing_turn_off_cancel">Seguir</string>
-    <string name="location_sharing_turn_off_confirm">Apagar</string>
-    <string name="location_sharing_confirm_dialog_title">Habilitar el uso compartido de la ubicación</string>
-    <string name="location_sharing_confirm_dialog_text">Las personas con las que compartes tu ubicación siempre pueden ver:\n·Tu nombre y foto\n·La ubicación reciente de tu dispositivo،incluso cuando no estás usando un servicio de Google\n·La energía de la batería de tu dispositivo y si se está cargando\n·Tu hora de llegada y salida،si agregan una notificación de ubicación compartida</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Administrar claves de acceso</string>
     <string name="pref_passkey_manager_empty_title">No hay claves de acceso guardadas</string>

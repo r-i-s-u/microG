@@ -94,9 +94,6 @@ Voit poistaa Google-laitteen rekisteröinnin käytöstä tilin asennuksen jälke
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> haluaisi käyttää Play Games -palvelua</string>
     <string name="games_info_content">Play Gamesin käyttö edellyttää Google Play Games -sovelluksen asentamista. Sovellus voi jatkaa ilman Play Gamesiä, mutta se saattaa käyttäytyä arvaamattomasti.</string>
-    <string name="pick_place_title">Valitse paikka</string>
-    <string name="place_picker_select_title">Valitse tämä sijainti</string>
-    <string name="place_picker_nearby_places">Lähellä olevat paikat</string>
     <string name="network_type_mobile">Mobiiliverkko</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -136,8 +133,6 @@ Voit poistaa Google-laitteen rekisteröinnin käytöstä tilin asennuksen jälke
     <string name="pref_auth_strip_device_name_summary">Kun tämä on käytössä, tunnistautumispyyntöihin ei sisällytetä laitteen nimeä. Tämä voi mahdollistaa kirjautumisen valtuuttamattomilta laitteilta, mutta sillä voi olla ennalta arvaamattomia seurauksia.</string>
     <string name="pref_auth_two_step_verification_title">Vastaanota kaksivaiheisen vahvistusky? </string>
     <string name="pref_auth_two_step_verification_summary">Kun käytössä on, laite voi vastaanottaa kaksivaiheisen vahvistuksen pyyntöjä Googlelta (Cloud Messaging vaatitaan).</string>
-    <string name="pref_auth_allow_find_devices_title">Salli vastaaminen Google Device Finderille</string>
-    <string name="pref_auth_allow_find_devices_summary">Kun käytössä, laite voi vastata Find My Device -ilmoituksiin Googlelta (Cloud Messaging vaatitaan).</string>
     <string name="pref_checkin_enable_summary">Rekisteröi laitteesi Google-palveluihin ja luo yksilöllisen laitetunnisteen. microG poistaa rekisteröintitiedoista tunnistettavat osat, lukuun ottamatta Google-tilisi nimeä.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Ei rekisteröity</string>
@@ -433,20 +428,6 @@ Jotkin sovellukset eivät välttämättä pysty rekisteröitymään uudelleen t�
     <string name="pref_app_install_other_apps_note">Valtuutus mahdollistaa muista lähteistä perä otule</string>
     <string name="pref_app_install_permission_instruction">Jotta asennetut sovellukset toimisivat oikein, valtuuta microG Companion asentamaan muista lähteistä ladatut sovellukset.</string>
     <string name="prefcat_app_install_list_title">Sovellukset, jotka käyttävät App Installeria</string>
-    <string name="service_name_google_location_sharing">Googlen sijainnin jakaminen</string>
-    <string name="location_sharing_description">Hallitse tämän laitteen reaaliaikaista sijainnin jakamista Google-sovelluksissa ja -palveluissa</string>
-    <string name="location_sharing_learn_more">Lue lisää &quot;Sijainnin jakamisesta&quot;</string>
-    <string name="location_sharing_switch_text">Käytä sijainnin jakamista</string>
-    <string name="location_sharing_turn_off_notify_hint">Jos boutat </string>
-    <string name="location_sharing_off_previous_hint">Viimeisin jaettu sijaintisi on käytettävissä, kunnes otat sen uudelleen käyttöön.</string>
-    <string name="location_sharing_disabled">Ei aktiivisia sijainnin jakvia tälle tilille</string>
-    <string name="location_sharing_turn_on_hint">Kun al jarak sijaintia Google-sovelluksesta tai -palvelusta, voit manage hallita Location Sharing from täältä.\n\nAloia sinaa</string>
-    <string name="location_sharing_turn_off_title">Ota sijainnin jakaminen käytöstä</string>
-    <string name="location_sharing_turn_off_hint">Voit yhä jakaa valvalue</string>
-    <string name="location_sharing_turn_off_cancel">Pidä käytössä</string>
-    <string name="location_sharing_turn_off_confirm">Ota pois käytöstä</string>
-    <string name="location_sharing_confirm_dialog_title">Ota sijainnin jakaminen käyttöön</string>
-    <string name="location_sharing_confirm_dialog_text">Ihmis</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Halliise psskeys</string>
     <string name="pref_passkey_manager_empty_title">Ei tallennettuja salasanoja</string>

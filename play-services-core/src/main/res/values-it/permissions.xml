@@ -18,10 +18,6 @@
     <string name="permission_service_all_description">Permette alle applicazioni di accedere a tutti i servizi Google mediante l\'account Google.</string>
     <string name="permission_service_android_label">Servizi Android</string>
     <string name="permission_service_android_description">Permette alle applicazioni di accedere ai servizi Android mediante l\'account Google.</string>
-    <string name="permission_service_adsense_label">Google AdSense</string>
-    <string name="permission_service_adsense_description">Permette alle applicazioni di accedere a Google AdSense mediante l\'account Google.</string>
-    <string name="permission_service_adwords_label">Google AdWords</string>
-    <string name="permission_service_adwords_description">Permette alle applicazioni di accedere a Google AdWords mediante l\'account Google.</string>
     <string name="permission_service_ah_label">Google App Engine</string>
     <string name="permission_service_ah_description">Permette alle applicazioni di accedere a Google App Engine mediante l\'account Google.</string>
     <string name="permission_service_blogger_label">Google Blogger</string>
@@ -90,9 +86,6 @@
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">Gestisci la configurazione del tuo account Ad Echange per gli acquirenti</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">Visualizza i tuoi dati Ad Exchange</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Visualizza e gestisci i tuoi dati di Ad Exchange</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Visualizza e gestisci i tuoi dati host di AdSense e gli account associati</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">Visualizza i tuoi dati AdSense</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">Visualizza e gestisci i tuoi dati di AdSense</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Visualizza i tuoi dati di Google Analytics</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">Visualizza e gestisci i tuoi dati di Google Analytics</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">Accedi a Google Play Android Developer</string>
@@ -144,9 +137,6 @@
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">Gestisci la tua localizzazione a livello urbano e la cronologia delle localizzazioni</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.best">Gestisci la tua migliore posizione disponibile</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">Gestisci la localizzazione a livello urbano</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Visualizza e gestisci i tuoi dati del motore delle mappe Google</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Visualizza i tuoi dati del motore delle mappe Google</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Visualizza e gestisci l\'esperienza mobile dell mappe Google</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">Gestisci le tue attività di Orkut</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">Visualizza i tuoi dati di Orkut</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">Conoscere il tuo nome, le tue informazioni di base e la lista di persone con cui sei connesso su Google+</string>

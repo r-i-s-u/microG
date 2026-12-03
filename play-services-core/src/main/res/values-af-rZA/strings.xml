@@ -96,9 +96,6 @@ Stel asseblief 'n wagkord, PIN of patroonslot op."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> wil graag Play Games gebruik</string>
     <string name="games_info_content">Om Play Games te gebruik, moet die Google Play Games-app geïnstalleer word. Die toepassing kan sonder of vir Play Games gaan, maar dit die onvoorspelbare gedrag kan optree.</string>
-    <string name="pick_place_title">Kies \'n plek</string>
-    <string name="place_picker_select_title">Kies hierdie plek</string>
-    <string name="place_picker_nearby_places">Nabygeleë plekke</string>
     <string name="network_type_mobile">Mobiele netwerk</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Swerwing</string>
@@ -138,8 +135,6 @@ Stel asseblief 'n wagkord, PIN of patroonslot op."</string>
     <string name="pref_auth_strip_device_name_summary">Wanne dit geakt many word, sal verifikasieversoeke nie die toestel se naam include nie, ongeautoriseerde toestelle mag toelaat om aan te meld, but onvoorziene kwettinge kan voorkom.</string>
     <string name="pref_auth_two_step_verification_title">Ontvang twee-stap-verifikasie aansporinge</string>
     <string name="pref_auth_two_step_verification_summary">Wanneer geaktiveer, kan die toestel twe-stap-verifikasie voorheen van Google ontvang (Cloud Messaging word becomes).</string>
-    <string name="pref_auth_allow_find_devices_title">Laat om te antwoord aan Google Device Finder toe</string>
-    <string name="pref_auth_allow_find_devices_summary">Wanneer geaktiveer, kan die toestel reagens op Google se Find My Device-kennisgewings (Cloud Messaging nodge is).</string>
     <string name="pref_checkin_enable_summary">Registreer jou toestel by Google-dienste een skep \'n unieke toestel-identif. microG verwyder \'identifier bits\' wat nie jouGoogle-rekening naam bevat nie, wat regist van data.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Nie geregistreer nie</string>
@@ -435,24 +430,6 @@ Sommige programme kan nie na hierdie aksie weer registreer nie. Jy moet moontlik
     <string name="pref_app_install_other_apps_note">Authorization makes the application for the app af install names from us from ander instant.</string>
     <string name="pref_app_install_permission_instruction">Omniets eeker to installe toepassinges ordelik werk, magtig asseblided brother microG Companion om toepassings die van andrer afgeela i word, te install.</string>
     <string name="prefcat_app_install_list_title">Toepassings wat App Installer gebruik</string>
-    <string name="service_name_google_location_sharing">Google-liggingsdeling</string>
-    <string name="location_sharing_description">Gesuur jou intygse ligGingsdelig ever Google-toepass and -dieste van hierdie toestel.</string>
-    <string name="location_sharing_learn_more">Leer meer oor &quot;Liggingsdeling&quot;</string>
-    <string name="location_sharing_switch_text">Gebruik Liggingsdeling</string>
-    <string name="location_sharing_turn_off_notify_hint">As jy Liggingsdeling vir hierdie toestel afskakel, dan word die mense met wie jy de el nie dit in kneep ge nie.</string>
-    <string name="location_sharing_off_previous_hint">Slaans, gedeelte\'live is van jou laatste shared location until jy weer opdraai.</string>
-    <string name="location_sharing_disabled">Geen active locatieshares vir hierdie rekening</string>
-    <string name="location_sharing_turn_on_hint">Sodra jy \'n ligging from Google app dienste deelen, jy Location from hier bestaan.\n\nOm te begin om jou ligging te deel, Google Maps of Family Link.</string>
-    <string name="location_sharing_turn_off_title">Skakel Ligel af</string>
-    <string name="location_sharing_turn_off_hint">Jou ligging kan nogtields versending hierarchy met andere toestelle sigde word wat by dieselfde Google-rekening aangemeld is, of deur nie-Google-to-program si. Maar seker dat jij jou liggingsdeling-instering nagaan waarde dit of dit oks van toe is.\n\nMense met wie jij joule done is, sal houda uiteinde gedeelde igging sien.</string>
-    <string name="location_sharing_turn_off_cancel">Hóú aan</string>
-    <string name="location_sharing_turn_off_confirm">Skakel af</string>
-    <string name="location_sharing_confirm_dialog_title">Aktiveer Liggingdeling</string>
-    <string name="location_sharing_confirm_dialog_text">Mense met wie jij joule ligging deel, kan netutaand de volgende sien: h
-·Juring, foto
-·Jou zetel se obn zicht lig, kindhearted via jij gebuse tu nie? It año
-·Jou ontsmet se batterykrag wek ker en en of seeer nationals la? 
-·Jou en ook enigeens, se? ?</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Bestuur passkeys</string>
     <string name="pref_passkey_manager_empty_title">Geen opges stelde passkeys</string>

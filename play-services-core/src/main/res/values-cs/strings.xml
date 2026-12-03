@@ -47,11 +47,6 @@
     <string name="service_name_snet">Google SafetyNet</string>
     <string name="games_title">Hry Google Play</string>
     <string name="games_info_title">Aplikace <xliff:g example="F-Droid">%1$s</xliff:g> požaduje používání Her Play</string>
-    <string name="pick_place_title">Vyberte místo</string>
-    <string name="pick_place_desc">Výběr místa zatím není dostupný.</string>
-    <string name="place_picker_select_title">Vybrat toto umístění</string>
-    <string name="place_picker_nearby_places">Místa v okolí</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="lacking_permission_toast">Služby microG: chybějící oprávnění <xliff:g example="plný přístup k síti">%1$s</xliff:g></string>
     <string name="network_type_mobile">Mobilní síť</string>
     <string name="network_type_other">Další sítě</string>
@@ -184,7 +179,6 @@
     <string name="network_type_roaming">Roaming</string>
     <string name="self_check_resolution_app_installed">Nainstalujte aplikaci <xliff:g example="F-Droid">%1$s</xliff:g> nebo jinou kompatibilní. Pro informace o kompatibilních aplikacích navštivte dokumentaci.</string>
     <string name="self_check_name_battery_optimizations">Optimalizace baterie ignorovány:</string>
-    <string name="prefcat_location_service">Služba polohy</string>
     <string name="prefcat_components">Součásti</string>
     <string name="self_check_name_perm_granted">Systém uděluje oprávnění k falšování podpisu:</string>
     <string name="self_check_name_system_spoofs">Systém falšuje podpis:</string>
@@ -343,20 +337,6 @@
     <string name="games_popup_signin_welcome">Zdravíme, %1$s</string>
     <string name="pref_auth_two_step_verification_title">Dostávat výzvy k dvoufázovému ověření</string>
     <string name="pref_auth_two_step_verification_summary">Pokud je tato možnost povolena, bude moci zařízení dostávat výzvyk dvoufázovému ověření od Googlu (vyžadovány cloudové zprávy).</string>
-    <string name="service_name_google_location_sharing">Sdílení polohy Google</string>
-    <string name="location_sharing_description">Spravujte sdílení své polohy v reálném čase napříč aplikacemi a službami Google z tohoto zařízení</string>
-    <string name="location_sharing_learn_more">Zjistěte více o sdílení polohy</string>
-    <string name="location_sharing_switch_text">Použít sdílení polohy</string>
-    <string name="location_sharing_turn_off_notify_hint">Pokud vypnete sdílení polohy tohoto zařízení, nebudou lidé, se kterými ji sdílíte, upozorněni.</string>
-    <string name="location_sharing_off_previous_hint">Dokud ji znovu nezapnete, bude k dispozici pouze vaše poslední sdílená poloha.</string>
-    <string name="location_sharing_disabled">Tento účet nemá žádnou aktivní sdílenou polohu</string>
-    <string name="location_sharing_turn_on_hint">Jakmile začnete sdílet svou polohu z aplikace nebo služby Google, budete jej odsud moci spravovat.\n\nPro spuštění sdílení přejděte do Map Google nebo Family Linku.</string>
-    <string name="location_sharing_turn_off_title">Vypnout sdílení polohy</string>
-    <string name="location_sharing_turn_off_cancel">Ponechat zapnuté</string>
-    <string name="location_sharing_turn_off_confirm">Vypnout</string>
-    <string name="location_sharing_confirm_dialog_title">Povolit sdílení polohy</string>
-    <string name="location_sharing_confirm_dialog_text">Lidé, se kterými sdílíte svou polohu, budou moci vždy vidět:\n· Vaše jméno a fotografii\n· Nedávnou polohu vašeho zařízení, i když nepoužíváte službu Google\n· Nabití baterie vašeho zařízení, a zda se nabíjí\n· Váš čas odjezdu a příjezdu, pokud přidá oznámení o sdílení polohy</string>
-    <string name="location_sharing_turn_off_hint">Je možné, že stále sdílíte svou polohu z jiných zařízení přihlášených do stejného účtu Google nebo z aplikací nepatřících společnosti Google. Nezapomeňte zkontrolovat nastavení sdílení polohy kdekoli, kde může platit.\n\nLidé, se kterými polohu sdílíte, nadále uvidí vaši poslední sdílenou polohu.</string>
     <string name="family_management_title">Rodina</string>
     <string name="family_management_retry">Zkusit znovu</string>
     <string name="family_management_load_error">Nepodařilo se načíst obsah</string>
@@ -394,8 +374,6 @@
     <string name="prefcat_device_attestation_apps_title">Aplikace využívající atestaci zařízení</string>
     <string name="pref_device_attestation_app_allow_requests_title">Povolit žádosti</string>
     <string name="pref_device_attestation_app_allow_requests_summary">Povolit aplikaci požádat o atestaci zařízení</string>
-    <string name="pref_auth_allow_find_devices_title">Povolit odpovídání funkci Google Najít zařízení</string>
-    <string name="pref_auth_allow_find_devices_summary">Pokud je tato možnost povolena, zařízení může odpovědět na oznámení ze služby Najít moje zařízení od společnosti Google (jsou vyžadovány cloudové zprávy).</string>
     <string name="credentials_service_sign_in_with_google_label">Přihlášení přes Google</string>
     <string name="credentials_service_remote_custom_subtitle">Bezpečnostní klíč, mobilní telefon nebo tablet</string>
     <string name="pref_passkey_manager_title">Spravovat přístupové klíče</string>

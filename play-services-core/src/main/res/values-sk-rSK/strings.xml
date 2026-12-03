@@ -96,9 +96,6 @@ Nastavte si heslo, PIN alebo zámok obrazovky so vzorom."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> by chcela používať Play Games</string>
     <string name="games_info_content">Pre používanie Play Games je potrebné nainštalovať aplikáciu Google Play Games. Aplikácia môže pokračovať bez Play Games, ale je možné, že sa bude správať neočakávane.</string>
-    <string name="pick_place_title">Vyberte miesto</string>
-    <string name="place_picker_select_title">Vybrať túto polohu</string>
-    <string name="place_picker_nearby_places">Blízke miesta</string>
     <string name="network_type_mobile">Mobilná sieť</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Roaming</string>
@@ -138,8 +135,6 @@ Nastavte si heslo, PIN alebo zámok obrazovky so vzorom."</string>
     <string name="pref_auth_strip_device_name_summary">Keď je toto povolené, požiadavky na overenie nebudú obsahovať názov zariadenia, čo môže umožniť neautorizovaným zariadeniam prihlásiť sa, ale môže to mať nepredvídané dôsledky.</string>
     <string name="pref_auth_two_step_verification_title">Dostávať výzvy na dvojstupňové overenie</string>
     <string name="pref_auth_two_step_verification_summary">Keď je zapnuté, zariadenie môže dostávať výzvy na dvojstupňové overenie od Google (vyžaduje sa Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Povoliť odpovedanie na Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Keď je zapnuté, zariadenie môže odpovedať na notifikácie Find My Device od Google (vyžaduje sa Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Registruje vaše zariadenie do služieb Google a vytvorí jedinečný identifikátor zariadenia. microG z registračných údajov odstráni identifikačné údaje okrem názvu vášho účtu Google.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Nezaregistrované</string>
@@ -438,28 +433,6 @@ microG GmsCore obsahuje bezplatnú implementáciu SafetyNet, ale oficiálny serv
     <string name="pref_app_install_other_apps_note">Autorizácia umožňuje inštaláciu aplikácií z iných zdrojov.</string>
     <string name="pref_app_install_permission_instruction">Aby vaše nainštalované aplikácie fungovali správne, autorizujte microG Companion na inštaláciu aplikácií stiahnutých z iných zdrojov.</string>
     <string name="prefcat_app_install_list_title">Aplikácie používajúce Inštalátor aplikácií</string>
-    <string name="service_name_google_location_sharing">Zdieľanie polohy Google</string>
-    <string name="location_sharing_description">Spravujte zdieľanie polohy v reálnom čase v aplikáciách a službách Google z tohto zariadenia</string>
-    <string name="location_sharing_learn_more">Viac informácií o &quot;Zdieľaní polohy&quot;</string>
-    <string name="location_sharing_switch_text">Používať zdieľanie polohy</string>
-    <string name="location_sharing_turn_off_notify_hint">Ak vypnete zdieľanie polohy pre toto zariadenie, ľudia, s ktorými zdieľate polohu, nebudú upozornení.</string>
-    <string name="location_sharing_off_previous_hint">Dostupná bude iba vaša posledná zdieľaná poloha, kým ju opäť nezapnete.</string>
-    <string name="location_sharing_disabled">Žiadne aktívne zdieľania polohy pre tento účet</string>
-    <string name="location_sharing_turn_on_hint">Keď začnete zdieľať svoju polohu z aplikácie alebo služby Google, môžete zdieľanie polohy spravovať odtiaľto.
-
-Ak chcete začať zdieľať svoju polohu, prejdite do Map Google alebo Family Link.</string>
-    <string name="location_sharing_turn_off_title">Vypnúť zdieľanie polohy</string>
-    <string name="location_sharing_turn_off_hint">Stále môžete zdieľať svoju polohu z iných zariadení prihlásených do rovnakého účtu Google alebo z aplikácií, ktoré nie sú od Googlu. Nezabudnite skontrolovať nastavenia zdieľania polohy všade, kde sa to môže uplatňovať.
-
-Ľudia, s ktorými zdieľate, budú naďalej vidieť vašu poslednú zdieľanú polohu.</string>
-    <string name="location_sharing_turn_off_cancel">Nechať zapnuté</string>
-    <string name="location_sharing_turn_off_confirm">Vypnúť</string>
-    <string name="location_sharing_confirm_dialog_title">Povoliť zdieľanie polohy</string>
-    <string name="location_sharing_confirm_dialog_text">Ľudia, s ktorými zdieľate svoju polohu, môžu vždy vidieť:
-·Vaše meno a fotografiu
-·Nedávnu polohu vášho zariadenia, aj keď nepoužívate službu Google
-·Stav batérie vášho zariadenia a či sa nabíja
-·Čas vášho príchodu a odchodu, ak pridajú upozornenie na zdieľanie polohy</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Spravovať prístupové kľúče</string>
     <string name="pref_passkey_manager_empty_title">Žiadne uložené prístupové kľúče</string>

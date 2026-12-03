@@ -96,9 +96,6 @@ Bitte richten Sie eine Bildschirmsperre mit Passwort, PIN oder Muster ein."</str
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> möchte Play Games verwenden</string>
     <string name="games_info_content">Für die Nutzung von Play Games ist die Installation der Google Play Games-App erforderlich. Die Anwendung kann möglicherweise ohne Play Games fortgesetzt werden, aber es ist möglich, dass sie sich unerwartet verhält.</string>
-    <string name="pick_place_title">Wählen Sie einen Ort</string>
-    <string name="place_picker_select_title">Diesen Standort auswählen</string>
-    <string name="place_picker_nearby_places">Nahegelegene Orte</string>
     <string name="network_type_mobile">Mobilfunknetz</string>
     <string name="network_type_wifi">WLAN-Netzwerk</string>
     <string name="network_type_roaming">Roaming</string>
@@ -138,8 +135,6 @@ Bitte richten Sie eine Bildschirmsperre mit Passwort, PIN oder Muster ein."</str
     <string name="pref_auth_strip_device_name_summary">Wenn sie aktiviert sind, enthalten Authentifizierungsanfragen nicht den Namen des Geräts, wodurch sich nicht autorisierte Geräte anmelden können, aber möglicherweise unvorhergesehene Folgen haben.</string>
     <string name="pref_auth_two_step_verification_title">Zwei-Schritte-Verifizierungsaufforderungen empfangen</string>
     <string name="pref_auth_two_step_verification_summary">Wenn aktiviert, kann das Gerät Zwei-Schritte-Verifizierungsaufforderungen von Google empfangen (Cloud-Messaging ist erforderlich).</string>
-    <string name="pref_auth_allow_find_devices_title">Antworten auf Google-Gerätefinder erlauben</string>
-    <string name="pref_auth_allow_find_devices_summary">Wenn diese Funktion aktiviert ist, kann das Gerät auf „Mein Gerät finden“-Benachrichtigungen von Google reagieren (Cloud Messaging ist erforderlich).</string>
     <string name="pref_checkin_enable_summary">Registriert Ihr Gerät bei den Google-Diensten und erstellt eine eindeutige Gerätekennung. microG entfernt dabei alle Identifikationsmerkmale aus den Registrierungsdaten, mit Ausnahme Ihres Google-Kontonamens.</string>
     <string name="pref_device_registration_android_id">Android-ID</string>
     <string name="checkin_not_registered">Nicht registriert</string>
@@ -437,20 +432,6 @@ Einige Apps können danach möglicherweise nicht erneut registriert werden. Sie 
     <string name="pref_app_install_other_apps_note">Diese Berechtigung erlaubt die Installation von Apps aus anderen Quellen.</string>
     <string name="pref_app_install_permission_instruction">Um sicherzustellen, dass Ihre installierten Apps ordnungsgemäß funktionieren, genehmigen Sie bitte microG Companion, Apps zu installieren, die aus anderen Quellen heruntergeladen wurden.</string>
     <string name="prefcat_app_install_list_title">Apps, die App-Installer verwenden</string>
-    <string name="service_name_google_location_sharing">Google-Standortfreigabe</string>
-    <string name="location_sharing_description">Verwalten Sie Ihre Standortfreigabe in Echtzeit über Google-Apps und -Dienste von diesem Gerät</string>
-    <string name="location_sharing_learn_more">Mehr über \"Standortfreigabe\" erfahren</string>
-    <string name="location_sharing_switch_text">Standortfreigabe verwenden</string>
-    <string name="location_sharing_turn_off_notify_hint">Wenn Sie die Standortfreigabe für dieses Gerät deaktivieren, werden die Personen, mit denen Sie Ihren Standort teilen, nicht benachrichtigt.</string>
-    <string name="location_sharing_off_previous_hint">Nur Ihr zuletzt geteilter Standort ist verfügbar, bis Sie ihn wieder einschalten.</string>
-    <string name="location_sharing_disabled">Keine aktiven Standortfreigaben für dieses Konto</string>
-    <string name="location_sharing_turn_on_hint">Wenn Sie die Standortfreigabe über eine Google-App oder einen Google-Dienst starten, können Sie die Standortfreigabe hier verwalten.\n\nUm die Standortfreigabe zu starten, gehen Sie zu Google Maps oder Family Link.</string>
-    <string name="location_sharing_turn_off_title">Standortfreigabe deaktivieren</string>
-    <string name="location_sharing_turn_off_hint">Sie könnten Ihren Standort immer noch von anderen Geräten teilen, auf denen dasselbe Google-Konto angemeldet ist oder von Nicht-Google-Apps. Stellen Sie sicher, dass Sie Ihre Standortfreigabeeinstellungen überall dort überprüfen, wo sie gelten könnten.\n\nDie Personen, mit denen Sie Ihren Standort teilen, sehen weiterhin Ihren zuletzt geteilten Standort.</string>
-    <string name="location_sharing_turn_off_cancel">Beibehalten</string>
-    <string name="location_sharing_turn_off_confirm">Deaktivieren</string>
-    <string name="location_sharing_confirm_dialog_title">Standortfreigabe aktivieren</string>
-    <string name="location_sharing_confirm_dialog_text">Die Personen, mit denen Sie Ihren Standort teilen, können immer sehen:\n· Ihren Namen und Ihr Foto\n· Den letzten Standort Ihres Geräts, auch wenn Sie keinen Google-Dienst nutzen\n· Den Akkustand Ihres Geräts und ob es sich im Ladezustand befindet\n· Ihre Ankunfts- und Abfahrtszeit, falls sie eine Standortfreigabe-Benachrichtigung hinzufügen</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Passkeys verwalten</string>
     <string name="pref_passkey_manager_empty_title">Keine gespeicherten Passkeys</string>

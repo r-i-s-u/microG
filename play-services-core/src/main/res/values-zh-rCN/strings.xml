@@ -96,9 +96,6 @@
     <string name="games_title">Google Play 游戏</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> 想要使用 Play 游戏</string>
     <string name="games_info_content">要使用 Play 游戏，需要安装 Google Play 游戏应用。应用可能在没有 Play 游戏的情况下继续运行，但它可能会表现异常。</string>
-    <string name="pick_place_title">选择地点</string>
-    <string name="place_picker_select_title">选择此位置</string>
-    <string name="place_picker_nearby_places">附近地点</string>
     <string name="network_type_mobile">移动网络</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">漫游</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">启用后，身份验证请求将不包含设备名称，这可能会导致未经授权的设备登录，但可能会带来不可预见的后果。</string>
     <string name="pref_auth_two_step_verification_title">接收两步验证提示</string>
     <string name="pref_auth_two_step_verification_summary">启用后，设备可以接收来自 Google 的两步验证提示（需要云消息传递）。</string>
-    <string name="pref_auth_allow_find_devices_title">允许响应 Google 设备查找</string>
-    <string name="pref_auth_allow_find_devices_summary">启用后，设备可以响应来自 Google 的“查找我的设备”通知（需要云消息传递）。</string>
     <string name="pref_checkin_enable_summary">将您的设备注册到 Google 服务，并创建唯一的设备标识符。microG 会从注册数据中移除除您的 Google 账户名称之外的标识信息。</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">未注册</string>
@@ -436,20 +431,6 @@
     <string name="pref_app_install_other_apps_note">授权后，可以安装从其他来源提供的应用。</string>
     <string name="pref_app_install_permission_instruction">为确保已安装的应用正常运行，请授权 microG Companion 安装从其他来源下载的应用。</string>
     <string name="prefcat_app_install_list_title">使用应用安装程序的应用</string>
-    <string name="service_name_google_location_sharing">Google 位置共享</string>
-    <string name="location_sharing_description">从这台设备管理您在 Google 应用和服务中的实时位置共享</string>
-    <string name="location_sharing_learn_more">详细了解“位置共享”</string>
-    <string name="location_sharing_switch_text">使用位置共享</string>
-    <string name="location_sharing_turn_off_notify_hint">如果您关闭此设备的位置共享，与您共享位置的人不会收到通知。</string>
-    <string name="location_sharing_off_previous_hint">在您重新开启之前，只有您最后共享的位置可用。</string>
-    <string name="location_sharing_disabled">此账户当前没有活跃的位置共享</string>
-    <string name="location_sharing_turn_on_hint">一旦您开始从 Google 应用或服务共享位置，就可以在此管理位置共享。\n\n要开始共享位置，请转到 Google 地图或 Family Link。</string>
-    <string name="location_sharing_turn_off_title">关闭位置共享</string>
-    <string name="location_sharing_turn_off_hint">您可能仍在共享同一 Google 账户上其他设备或非 Google 应用的位置。请确保检查任何可能适用的位置共享设置。\n\n与您共享的人将继续看到您最后共享的位置。</string>
-    <string name="location_sharing_turn_off_cancel">保持开启</string>
-    <string name="location_sharing_turn_off_confirm">关闭</string>
-    <string name="location_sharing_confirm_dialog_title">启用位置共享</string>
-    <string name="location_sharing_confirm_dialog_text">与您共享位置的人始终可以看到：\n·您的姓名和照片\n·您设备的近期位置，即使您未使用 Google 服务\n·您设备的电量，以及是否正在充电\n·如果您添加了位置共享通知，他们还能看到您的到达和离开时间</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">管理密钥</string>
     <string name="pref_passkey_manager_empty_title">没有已保存的密钥</string>

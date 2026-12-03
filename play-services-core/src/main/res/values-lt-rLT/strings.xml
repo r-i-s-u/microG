@@ -96,9 +96,6 @@ Nustatykite ekrano užraktą naudodami slaptažodį, PIN kodą arba šabloną."<
     <string name="games_title">Google Play žaidimai</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> norėtų naudoti Play Games</string>
     <string name="games_info_content">Norint naudoti Play Games, reikia įdiegti „Google Play Games“ programėlę. Programa gali veikti ir be Play Games, tačiau gali elgtis netikėtai.</string>
-    <string name="pick_place_title">Pasirinkite vietą</string>
-    <string name="place_picker_select_title">Pasirinkti šią vietą</string>
-    <string name="place_picker_nearby_places">Netoliese esančios vietos</string>
     <string name="network_type_mobile">Mobilusis ryšys</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Rovingas</string>
@@ -138,8 +135,6 @@ Nustatykite ekrano užraktą naudodami slaptažodį, PIN kodą arba šabloną."<
     <string name="pref_auth_strip_device_name_summary">Kai įjungta, autentifikavimo užklausose nebus įrenginio pavadinimo. Tai gali leisti neautorizuotiems įrenginiams prisijungti, tačiau gali sukelti nenumatytų pasekmių.</string>
     <string name="pref_auth_two_step_verification_title">Gauti dviejų veiksmų patvirtinimo raginimus</string>
     <string name="pref_auth_two_step_verification_summary">Kai įjungta, įrenginys gali gauti dviejų veiksmų patvirtinimo raginimus iš Google (reikia Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">Leisti reaguoti į Google įrenginio paiešką</string>
-    <string name="pref_auth_allow_find_devices_summary">Kai įjungta, įrenginys gali reaguoti į „Find My Device“ pranešimus iš Google (reikia Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">Registruoja jūsų įrenginį Google paslaugose ir sukuria unikalų įrenginio identifikatorių. microG pašalina iš registracijos duomenų identifikuojančias dalis, išskyrus jūsų Google paskyros pavadinimą.</string>
     <string name="pref_device_registration_android_id">„Android“ ID</string>
     <string name="checkin_not_registered">Neužregistruota</string>
@@ -436,20 +431,6 @@ Kai kurios programėlės po šio veiksmo gali nebegalėti registruotis. Prieš s
     <string name="pref_app_install_other_apps_note">Įgaliojimas leidžia diegti programas iš kitų šaltinių.</string>
     <string name="pref_app_install_permission_instruction">Kad įdiegtos programos veiktų tinkamai, suteikite microG Companion leidimą diegti programas, atsisiųstas iš kitų šaltinių.</string>
     <string name="prefcat_app_install_list_title">Programos, naudojančios programų diegimo priemonę</string>
-    <string name="service_name_google_location_sharing">„Google“ vietos bendrinimas</string>
-    <string name="location_sharing_description">Valdykite savo realaus laiko vietos bendrinimą „Google“ programose ir paslaugose iš šio įrenginio</string>
-    <string name="location_sharing_learn_more">Sužinokite daugiau apie &quot;Vietos bendrinimą&quot;</string>
-    <string name="location_sharing_switch_text">Naudoti vietos bendrinimą</string>
-    <string name="location_sharing_turn_off_notify_hint">Jei išjungsite šio įrenginio vietos bendrinimą, asmenys, su kuriais bendrinate vietą, nebus apie tai informuoti.</string>
-    <string name="location_sharing_off_previous_hint">Kol vėl jį įjungsite, bus pasiekiama tik paskutinė jūsų bendrinta vieta.</string>
-    <string name="location_sharing_disabled">Šiai paskyrai nėra aktyvių vietos bendrinimų</string>
-    <string name="location_sharing_turn_on_hint">Kai pradėsite bendrinti savo vietą iš „Google“ programėlės ar paslaugos, vietos bendrinimą galėsite valdyti čia.\n\nNorėdami pradėti bendrinti vietą, eikite į „Google Maps“ arba „Family Link“.</string>
-    <string name="location_sharing_turn_off_title">Išjungti vietos bendrinimą</string>
-    <string name="location_sharing_turn_off_hint">Vis tiek galite bendrinti savo vietą iš kitų įrenginių, kuriuose prisijungta prie tos pačios „Google“ paskyros, arba iš ne „Google“ programų. Būtinai patikrinkite vietos bendrinimo nustatymus ten, kur jie gali būti taikomi.\n\nAsmenys, su kuriais bendrinate vietą, ir toliau matys paskutinę jūsų bendrintą vietą.</string>
-    <string name="location_sharing_turn_off_cancel">Palikti įjungta</string>
-    <string name="location_sharing_turn_off_confirm">Išjungti</string>
-    <string name="location_sharing_confirm_dialog_title">Įjungti vietos bendrinimą</string>
-    <string name="location_sharing_confirm_dialog_text">Asmenys, su kuriais bendrinate savo vietą, visada gali matyti:\n·Jūsų vardą ir nuotrauką\n·Naujausią jūsų įrenginio vietą, net kai nenaudojate „Google“ paslaugų\n·Jūsų įrenginio baterijos įkrovą ir ar ji kraunama\n·Jūsų atvykimo ir išvykimo laiką, jei jie pridės vietos bendrinimo pranešimą</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Tvarkyti prisijungimo raktus</string>
     <string name="pref_passkey_manager_empty_title">Nėra išsaugotų prisijungimo raktų</string>

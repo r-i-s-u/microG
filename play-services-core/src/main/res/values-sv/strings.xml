@@ -9,7 +9,6 @@
     <string name="gcm_no_message_yet">Inga meddelanden hittills</string>
     <string name="pref_about_title">Om MicroG-tjänster</string>
     <string name="signin_subtext_policy_privacy">Sekretesspolicy</string>
-    <string name="pick_place_title">Välj en plats</string>
     <string name="games_info_content">För att använda Play Games krävs det att du installerar appen Google Play Games. Appen kan fortsätta utan Play Games, men det är möjligt att den kommer att bete sig oväntat.</string>
     <string name="gcm_unregister_after_deny_message">Du nekade en app, att registrera dig för push-meddelanden, som redan är registrerad.
 \nVill du avregistrera den nu så den inte får push-meddelanden i framtiden?</string>
@@ -27,7 +26,6 @@
     <string name="gcm_last_message_at">Senaste meddelandet: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="prefcat_configuration">Konfiguration</string>
     <string name="perm_c2dm_receive_label">lyssna på C2DM-meddelanden</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="prefcat_google_services">Google Services</string>
     <string name="prefcat_components">Komponenter</string>
     <string name="just_a_sec">En sekund…</string>
@@ -40,11 +38,9 @@
 \nFörsök igen senare.</string>
     <string name="google_account_label">Google</string>
     <string name="checkin_enable_switch">Registrera enhet</string>
-    <string name="place_picker_nearby_places">Närliggande platser</string>
     <string name="perm_provision_label">tillhandahållande av mikro G-tjänster</string>
     <string name="service_name_snet">Google SafetyNet</string>
     <string name="self_check_cat_system">System</string>
-    <string name="pick_place_desc">Platsväljaren är ännu inte tillgänglig.</string>
     <string name="prefcat_test">Testa</string>
     <string name="gcm_network_state_connected">Ansluten sedan <xliff:g example="2 hours ago">%1$s</xliff:g></string>
     <string name="gcm_registered">Registrerad</string>
@@ -60,7 +56,6 @@
     <string name="pref_push_app_wake_for_delivery_title">Starta app på push-meddelande</string>
     <string name="cond_gcm_bat_action">Inaktivera optimering</string>
     <string name="pref_about_summary">Versionsinformation och använda bibliotek</string>
-    <string name="place_picker_select_title">Välj denna plats</string>
     <string name="perm_provision_description">Tillåter appen att konfigurera mikro G-tjänster utan användarinteraktion</string>
     <string name="gcm_enable_switch">Ta emot push-meddelanden</string>
     <string name="perm_extended_access_label">Utökad åtkomst till Google-tjänster</string>
@@ -135,7 +130,6 @@
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging är en push-meddelandeleverantör som används av många tredjepartsprogram. För att använda den måste du aktivera enhetsregistrering.</string>
     <string name="signin_subtext_policy_terms">villkor för tjänsten</string>
     <string name="prefcat_push_apps_registered_title">Registrerade appar</string>
-    <string name="prefcat_location_service">Platstjänster</string>
     <string name="gcm_app_not_installed_anymore">Inte längre installerad</string>
     <string name="prefcat_push_networks_title">Nätverk att använda för push-meddelanden</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> vill använda:</string>
@@ -343,20 +337,6 @@
     <string name="games_popup_signin_welcome">Hej där, %1$s</string>
     <string name="pref_auth_two_step_verification_title">Ta emot 2-stegsverifiering</string>
     <string name="pref_auth_two_step_verification_summary">När det är aktiverat kan enheten få tvåstegsverifiering från Google (Cloud Messaging krävs).</string>
-    <string name="service_name_google_location_sharing">Google platsdelning</string>
-    <string name="location_sharing_description">Hantera din realtids platsdelning mellan Google-appar och tjänster från den här enheten</string>
-    <string name="location_sharing_learn_more">Läs mer om platsdelning</string>
-    <string name="location_sharing_switch_text">Använd platsdelning</string>
-    <string name="location_sharing_turn_off_notify_hint">Om du stänger av platsdelning för den här enheten kommer personer du delar med inte att meddelas.</string>
-    <string name="location_sharing_off_previous_hint">Endast din sista delade plats kommer att finnas tillgänglig tills du slår på den igen.</string>
-    <string name="location_sharing_disabled">Inga aktiva platsdelningar för detta konto</string>
-    <string name="location_sharing_turn_on_hint">När du börjar dela din plats från en Google-app eller tjänst kan du hantera platsdelningen härifrån.\n\nFör att börja dela din plats, gå till Google Maps eller Family Link.</string>
-    <string name="location_sharing_turn_off_title">Stäng av platsdelning</string>
-    <string name="location_sharing_turn_off_hint">Du kan fortfarande dela din plats från andra enheter som är inloggade på samma Google-konto eller från icke-Google-appar. Se till att kontrollera dina platsdelningsinställningar var det än kan gälla.\n\nPersoner du delar med kommer att fortsätta att se din sista delade plats.</string>
-    <string name="location_sharing_turn_off_cancel">Fortsätt</string>
-    <string name="location_sharing_turn_off_confirm">Stäng av</string>
-    <string name="location_sharing_confirm_dialog_title">Aktivera platsdelning</string>
-    <string name="location_sharing_confirm_dialog_text">Personer du delar din plats med kan alltid se:\n·Ditt namn och foto\n·Din enhets senaste plats, även när du inte använder en Google-tjänst\n·Din enhets batterikraft, och om den laddas\n·Din ankomst- och avgångstid, om de lägger till en platsdelningsmeddelande</string>
     <string name="family_management_title">Familj</string>
     <string name="family_management_retry">Försök igen</string>
     <string name="family_management_load_error">Kunde inte läsa in innehåll</string>

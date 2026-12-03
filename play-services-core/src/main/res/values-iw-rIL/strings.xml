@@ -96,9 +96,6 @@
     <string name="games_title">משחקי Google Play</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> רוצה להשתמש ב-Play Games</string>
     <string name="games_info_content">כדי להשתמש ב-Play Games, יש להתקן את אפלאיקציית של Google Play Games. האפליקציה יכול להמשיך בלי Play Games, אך יונכון שהתנההג בד בלתי צפוי.</string>
-    <string name="pick_place_title">בחר מקום</string>
-    <string name="place_picker_select_title">בחר מיקום זה</string>
-    <string name="place_picker_nearby_places">מקומות קרוב</string>
     <string name="network_type_mobile">רשת מובייל</string>
     <string name="network_type_wifi">רשת אלחוטית</string>
     <string name="network_type_roaming">רשת חיצונית</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">כאשר מופעל, בקשות אימות לא יכללו את שם המכשיר, מה שיכול לאפשר למכשירים לא מורשים להיכנס, אך עשויות להיות תוצאות בלתי צפויות.</string>
     <string name="pref_auth_two_step_verification_title">קבלת הנחיות אימות דו-שלבי</string>
     <string name="pref_auth_two_step_verification_summary">כשמופעל, המכשיר יכול לקבל הנחיית אימות דו-שלבי מ-Google (נדרש Cloud Messaging).</string>
-    <string name="pref_auth_allow_find_devices_title">אפשר תגובה ל-Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">כשהתל, המח Rest can הגשות הוצדות Find My Device מ-Google (נדרש Cloud Messaging).</string>
     <string name="pref_checkin_enable_summary">רושם את המכשיר ל-Google, ויוצר מזהה מכשיר ייחודי. microG מרציר את הפרטים המזהים הוצמד לידתאה ברית מהרישום.</string>
     <string name="pref_device_registration_android_id">מזהה אנדרואיד</string>
     <string name="checkin_not_registered">לא רשום</string>
@@ -436,24 +431,6 @@
     <string name="pref_app_install_other_apps_note">ההרשאה מאפשרת התקנת אפליקציות ממקורות אחרים.</string>
     <string name="pref_app_install_permission_instruction">כדי לוודא שהאפליקציות המותקנות שלך פועלות כראוי, אנא הענק ל-microG Companion הרשאה להתקין אפליקציות שהורו.דו ממקורות שונים.</string>
     <string name="prefcat_app_install_list_title">אפליקציות המשתמשות במתקין האפליקציות</string>
-    <string name="service_name_google_location_sharing">שיתוף מיקום של Google</string>
-    <string name="location_sharing_description">נהל את שיתוף המיקום שלך בזמן אמת ברחבי אפליקציות ושירותי Google מהמכשיר הזה</string>
-    <string name="location_sharing_learn_more">קרא עוד על &quot;שיתוף מיקום&quot;</string>
-    <string name="location_sharing_switch_text">השתמש בשיתוף מיקום</string>
-    <string name="location_sharing_turn_off_notify_hint">אם תכבה את שיתוף המיקום במכשיר הזה, האנשים שאתה משתף איתם לא יקבלו הודעה.</string>
-    <string name="location_sharing_off_previous_hint">רק המיקום האחרון ששיתף יהיה זמין עד שתזהה אותו שוב.</string>
-    <string name="location_sharing_disabled">אין שיתופי מיקום פעילים עבור החשבון הזה</string>
-    <string name="location_sharing_turn_on_hint">ברגע שתתחיל לשתף את המיקום שלך מאפליקציה או שירות של Google, תוכל לנהל את שיתוף המיקום מכאן.\n\nכדי להתחיל לשתף את המיקום שלך, עבור אל Google Maps או Family Link.</string>
-    <string name="location_sharing_turn_off_title">השבת שיתוף מיקום</string>
-    <string name="location_sharing_turn_off_hint">ייתכן שאתה עדיין משתף את המיקום שלך ממכשירים אחרים המחוברים לאותו חשבון Google או מאפליקציות שאינן של Google. הקפד לבדוק את הגדרות שיתוף המיקום שלך בכל מקום שבו הן עשויות לחול.\n\nהאנשים שאתה משתף איתם ימשיכו לראות את המיקום האחרון ששיתפת.</string>
-    <string name="location_sharing_turn_off_cancel">השאר</string>
-    <string name="location_sharing_turn_off_confirm">כבה</string>
-    <string name="location_sharing_confirm_dialog_title">הפעל שיתוף מיקום</string>
-    <string name="location_sharing_confirm_dialog_text">אנשים שאיתם אתה משתף את מיקום can see:
-·Your name and piture
-·Your recent location, even when you not use a Google service
-·Your device battery, and if it\'s charging
-·Your arrival and departure, if they add a Location Sharing notification</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">ניהול מפתחות מעבר</string>
     <string name="pref_passkey_manager_empty_title">אין מפתחות מעבר שמורים</string>

@@ -126,13 +126,6 @@ public abstract class AbstractGmsServiceBroker extends IGmsServiceBroker.Stub {
 
     @Deprecated
     @Override
-    public void getAdMobService(IGmsCallbacks callback, int versionCode, String packageName,
-                                Bundle params) throws RemoteException {
-        callGetService(GmsService.ADMOB, callback, versionCode, packageName, params);
-    }
-
-    @Deprecated
-    @Override
     public void getDroidGuardService(IGmsCallbacks callback, int versionCode, String packageName,
                                      Bundle params) throws RemoteException {
         callGetService(GmsService.DROID_GUARD, callback, versionCode, packageName, params);

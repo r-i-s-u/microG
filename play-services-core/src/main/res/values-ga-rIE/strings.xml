@@ -98,9 +98,6 @@ Socraigh pasfhocal, PIN, nó patrún glas scáileáin le do thoil."</string>
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title">Ba mhaith le <xliff:g example="F-Droid">%1$s</xliff:g> Play Games a úsáid</string>
     <string name="games_info_content">Chun Play Games a úsáid, ní mór duit an aip Google Play Games a shuiteáil. D’fhéadfadh an feidhmchlár leanúint ar aghaidh gan Play Games, ach is féidir go n-iompróidh sé go gan choinne.</string>
-    <string name="pick_place_title">Roghnaigh áit</string>
-    <string name="place_picker_select_title">Roghnaigh an suíomh seo</string>
-    <string name="place_picker_nearby_places">Áiteanna in aice láimhe</string>
     <string name="network_type_mobile">Líonra soghluaiste</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">Fánaíocht</string>
@@ -140,8 +137,6 @@ Socraigh pasfhocal, PIN, nó patrún glas scáileáin le do thoil."</string>
     <string name="pref_auth_strip_device_name_summary">Nuair a bheidh sé cumasaithe, ní bheidh ainm an ghléis san áireamh in iarratais fíordheimhnithe, rud a d\'fhéadfadh ligean do ghléasanna neamhúdaraithe síniú isteach, ach d\'fhéadfadh iarmhairtí gan choinne a bheith aige.</string>
     <string name="pref_auth_two_step_verification_title">Faigh leideanna fíoraithe dhá chéim</string>
     <string name="pref_auth_two_step_verification_summary">Nuair a bhíonn sé cumasaithe, is féidir leis an bhfeiste leideanna fíoraithe dhá chéim a fháil ó Google (tá Cloud Messenger ag teastáil).</string>
-    <string name="pref_auth_allow_find_devices_title">Ceadaigh freagairt do Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">Nuair a bhíonn sé cumasaithe, is féidir leis an bhfeiste freagairt d’fhógraí Aimsigh Mo Ghléas ó Google (tá Cloud Teachtaireachtaí ag teastáil).</string>
     <string name="pref_checkin_enable_summary">Cláraíonn sé do ghléas le seirbhísí Google agus cruthaíonn sé aitheantóir gléis uathúil. Baintear giotáin aitheantais seachas ainm do chuntais Google ó shonraí clárúcháin le microG.</string>
     <string name="pref_device_registration_android_id">Aitheantas Android</string>
     <string name="checkin_not_registered">Gan chlárú</string>
@@ -440,20 +435,6 @@ Tá cur i bhfeidhm saor ó SafetyNet i microG GmsCore, ach éilíonn an príomho
     <string name="pref_app_install_other_apps_note">Ceadaíonn údarú suiteáil aipeanna a chuirtear ar fáil ó fhoinsí eile.</string>
     <string name="pref_app_install_permission_instruction">Chun a chinntiú go n-oibríonn do chuid aipeanna suiteáilte i gceart, údaraigh microG Companion chun aipeanna a shuiteáil atá íoslódáilte ó fhoinsí eile.</string>
     <string name="prefcat_app_install_list_title">Aipeanna ag baint úsáide as Suiteálaí Aipeanna</string>
-    <string name="service_name_google_location_sharing">Comhroinnt Suímh Google</string>
-    <string name="location_sharing_description">Bainistigh do chomhroinnt Suímh fíor-ama ar fud aipeanna agus seirbhísí Google ón ngléas seo</string>
-    <string name="location_sharing_learn_more">Foghlaim tuilleadh faoi &quot;Comhroinnt Suímh&quot;</string>
-    <string name="location_sharing_switch_text">Úsáid Comhroinnt Suímh</string>
-    <string name="location_sharing_turn_off_notify_hint">Mura múchfaidh tú Comhroinnt Suímh don ghléas seo, ní chuirfear na daoine a bhfuil tú ag roinnt leo ar an eolas.</string>
-    <string name="location_sharing_off_previous_hint">Ní bheidh ar fáil ach an suíomh comhroinnte deireanach a bhí agat go dtí go gcuirfidh tú air arís é.</string>
-    <string name="location_sharing_disabled">Níl aon chomhroinnt suímh ghníomhacha don chuntas seo</string>
-    <string name="location_sharing_turn_on_hint">Nuair a thosaíonn tú ag roinnt do shuíomh ó aip nó seirbhís Google, is féidir leat Comhroinnt Suímh a bhainistiú as seo.\n\nChun tús a chur le do shuíomh a roinnt, téigh chuig Google Maps nó Family Link.</string>
-    <string name="location_sharing_turn_off_title">Múch Comhroinnt Suímh</string>
-    <string name="location_sharing_turn_off_hint">D’fhéadfá a bheith ag roinnt do shuímh fós ó ghléasanna eile atá sínithe isteach sa Chuntas Google céanna nó ó aipeanna nach de chuid Google iad. Déan cinnte go seiceálann tú do shocruithe comhroinnte suímh in aon áit a bhféadfadh sé a bheith i bhfeidhm.\n\nLeanfaidh daoine a roinneann tú leo de do shuíomh comhroinnte deireanach a fheiceáil.</string>
-    <string name="location_sharing_turn_off_cancel">Coinnigh ar siúl</string>
-    <string name="location_sharing_turn_off_confirm">Múch</string>
-    <string name="location_sharing_confirm_dialog_title">Cumasaigh Comhroinnt Suímh</string>
-    <string name="location_sharing_confirm_dialog_text">Is féidir le daoine a roinneann tú do shuíomh leo na nithe seo a leanas a fheiceáil i gcónaí:\n·D\'ainm agus do ghrianghraf\n·Suíomh le déanaí do ghléis, fiú nuair nach bhfuil tú ag úsáid seirbhís Google\n·Cumhacht ceallraí do ghléis, agus an bhfuil sé á mhuirearú\n·D\'am teachta agus imeachta, má chuireann siad fógra Comhroinnte Suímh leis</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Bainistigh eochracha pas</string>
     <string name="pref_passkey_manager_empty_title">Gan aon eochracha pas sábháilte</string>

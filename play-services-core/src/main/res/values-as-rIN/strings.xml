@@ -98,9 +98,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g>-এ Play Games ব্যৱহাৰ কৰিব বিচাৰে</string>
     <string name="games_info_content">Play Games ব্যৱহাৰ কৰিবলৈ Google Play Games এপটো ইনস্টল কৰাটো প্ৰয়োজনীয়। Play Games অবিহনেও এপটো চলিব পাৰে, কিন্তু ই অনিশ্চিতভাৱে কাম কৰিব পাৰে।</string>
-    <string name="pick_place_title">এটা ঠাই বাছনি কৰক</string>
-    <string name="place_picker_select_title">এই স্থানটো বাছনি কৰক</string>
-    <string name="place_picker_nearby_places">প্ৰতিবেশৰ ঠাইসমূহ</string>
     <string name="network_type_mobile">মবাইল নেটৱৰ্ক</string>
     <string name="network_type_wifi">ৱাই-ফাই</string>
     <string name="network_type_roaming">ৰোমিং</string>
@@ -140,8 +137,6 @@
     <string name="pref_auth_strip_device_name_summary">সক্ৰিয় কৰিলে, প্ৰমাণীকৰণৰ অনুৰোধত ডিভাইচৰ নাম অন্তৰ্ভুক্ত নহ\'ব, যাৰ ফলত অননুমোদিত ডিভাইচসমূহে ছাইন-ইন কৰিব পাৰে, কিন্তু ইয়াৰ কিছু অপ্ৰত্যাশিত পৰিণাম হ\'ব পাৰে।</string>
     <string name="pref_auth_two_step_verification_title">দুটি-ধাপৰ সত্যপন প্ৰম্প্টসমূহ লাভ কৰক</string>
     <string name="pref_auth_two_step_verification_summary">সক্ৰিয় কৰিলে, ডিভাইচটোৱে গুগলৰ পৰা দুটি-ধাপৰ সত্যপন প্ৰম্প্ট লাভ কৰিব পাৰিব (Cloud Messaging প্ৰয়োজনীয়)।</string>
-    <string name="pref_auth_allow_find_devices_title">Google Device Finder-ৰ প্ৰতিক্ৰিয়া জনাবলৈ অনুমতি দিয়ক</string>
-    <string name="pref_auth_allow_find_devices_summary">সক্ৰিয় কৰিলে, ডিভাইচটোৱে গুগলৰ পৰা Find My Device জাননীসমূহৰ প্ৰতিক্ৰিয়া জনাব পাৰিব (Cloud Messaging প্ৰয়োজনীয়)।</string>
     <string name="pref_checkin_enable_summary">আপোনাৰ ডিভাইচটো গুগল সেৱাসমূহত পঞ্জীয়ন কৰে আৰু এটা অনন্য ডিভাইচ চিনাক্তকৰ্তা সৃষ্টি কৰে। microG-এ পঞ্জীয়নৰ ডাটাৰ পৰা আপোনাৰ গুগল একাউণ্টৰ নামৰ বাহিৰে অন্যান্য চিনাক্তকৰ্তা বিটসমূহ আঁতৰ কৰি দিয়ে।</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">পঞ্জীয়ন কৰা হোৱা নাই</string>
@@ -438,20 +433,6 @@
     <string name="pref_app_install_other_apps_note">অনুমতিকৰণে অন্যান্য উৎসৰ পৰা প্ৰদান কৰা এপসমূহ ইনষ্টলেচন কৰিবলৈ অনুমতি দিয়ে।</string>
     <string name="pref_app_install_permission_instruction">আপোনাৰ ইনষ্টল কৰা এপসমূহ সঠিকভাৱে কাম কৰাটো নিশ্চিত কৰিবলৈ, অনুগ্ৰহ কৰি অন্যান্য উৎসৰ পৰা ডাউনলোড কৰা এপসমূহ ইনষ্টল কৰিবলৈ microG Companion-ক অনুমতি দিয়ক।</string>
     <string name="prefcat_app_install_list_title">App Installer ব্যৱহাৰ কৰা এপসমূহ</string>
-    <string name="service_name_google_location_sharing">Google লোকেচন চেৰিং</string>
-    <string name="location_sharing_description">এই ডিভাইচৰ পৰা Google এপ আৰু সেৱাসমূহৰ মাজত আপোনাৰ ৰিয়েল-টাইম লোকেচন শ্বেৰিং পৰিচালনা কৰক</string>
-    <string name="location_sharing_learn_more">&quot;Location Sharing&quot; ৰ বিষয়ে অধিক জানক</string>
-    <string name="location_sharing_switch_text">Location Sharing ব্যৱহাৰ কৰক</string>
-    <string name="location_sharing_turn_off_notify_hint">যদি আপুনি এই ডিভাইচটোৰ বাবে লোকেচন চেয়াৰিং বন্ধ কৰে, তেন্তে আপুনি যাৰ সৈতে চেয়াৰ কৰিছে তেওঁলোকক জনোৱা নহ\'ব।</string>
-    <string name="location_sharing_off_previous_hint">আপুনি ইয়াৰ পুনৰ আৰম্ভ নকৰা পৰ্যন্ত কেৱল আপোনাৰ শেহতীয়া চেয়াৰ কৰা লোকেচনটো উপলব্ধ হ\'ব।</string>
-    <string name="location_sharing_disabled">এই একাউণ্টটোৰ বাবে কোনো সক্ৰিয় লোকেচন চেয়াৰিং নাই</string>
-    <string name="location_sharing_turn_on_hint">একবাৰ আপুনি Google এপ বা সেৱাৰ পৰা আপোনাৰ লোকেচন চেয়াৰ কৰিবলৈ আৰম্ভ কৰিলে, আপুনি ইয়াৰ পৰা লোকেচন চেয়াৰিং পৰিচালনা কৰিব পাৰিব।\n\nআপোনাৰ লোকেচন চেয়াৰ কৰিবলৈ আৰম্ভ কৰিবলৈ Google Maps বা Family Link-লৈ যাওক।</string>
-    <string name="location_sharing_turn_off_title">লোকেচন চেয়াৰিং বন্ধ কৰক</string>
-    <string name="location_sharing_turn_off_hint">একেটা একেটা গুগল একাউণ্টত ছাইন-ইন কৰা অন্যান্য ডিভাইচ বা গুগলৰ বাহিৰৰ এপৰ পৰাও আপুনি হয়তো এতিয়াও আপোনাৰ লোকেচেন শ্বেয়াৰ কৰি আছে। য’ত প্ৰয়োজন হয় ত’ত আপোনাৰ লোকেচেন শ্বেয়াৰিং ছেটিংছসমূহ পৰীক্ষা কৰক।\n\nআপুনি যাৰ সৈতে শ্বেয়াৰ কৰিছে তেওঁলোকে আপোনাৰ শেষৰ শ্বেয়াৰ কৰা লোকেচেনটো দেখিবলৈ থাকিব।</string>
-    <string name="location_sharing_turn_off_cancel">চালু ৰাখক</string>
-    <string name="location_sharing_turn_off_confirm">বন্ধ কৰক</string>
-    <string name="location_sharing_confirm_dialog_title">লোকেচেন শ্বেয়াৰিং সক্ৰিয় কৰক</string>
-    <string name="location_sharing_confirm_dialog_text">আপুনি যাৰ সৈতে আপোনাৰ লোকেচেন শ্বেয়াৰ কৰিছে তেওঁলোকে সদায় দেখিব পাৰিব:\n·আপোনাৰ নাম আৰু ফটো\n·আপোনাৰ ডিভাইচৰ শেহতীয়া লোকেচেন, আনকি যেতিয়া আপুনি কোনো গুগল সেৱা ব্যৱহাৰ কৰা নাই তেতিয়াও\n·আপোনাৰ ডিভাইচৰ বেটাৰীৰ শক্তি আৰু ই চাৰ্জ হৈছে নে নাই\n·আপোনাৰ অহা আৰু যোৱাৰ সময়, যদি তেওঁলোকে এটা লোকেচেন শ্বেয়াৰিং নোটিফিকেচনে যোগ কৰে</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">পাসকি সমূহ মেনেজ কৰক</string>
     <string name="pref_passkey_manager_empty_title">কোনো সেভ কৰা পাসকি নাই</string>

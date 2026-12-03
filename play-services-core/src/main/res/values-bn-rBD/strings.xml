@@ -96,9 +96,6 @@
     <string name="games_title">Google Play Games</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> Play Games ব্যবহার করতে চায়</string>
     <string name="games_info_content">Play Games ব্যবহার করতে Google Play Games অ্যাপ ইনস্টল করা প্রয়োজন। অ্যাপ্লিকেশনটি Play Games ছাড়াই চলতে পারে, তবে এটি অপ্রত্যাশিত আচরণ করতে পারে।</string>
-    <string name="pick_place_title">একটি স্থান চয়ন করুন</string>
-    <string name="place_picker_select_title">এই অবস্থান নির্বাচন করুন</string>
-    <string name="place_picker_nearby_places">কাছাকাছি স্থান</string>
     <string name="network_type_mobile">মোবাইল নেটওয়ার্ক</string>
     <string name="network_type_wifi">উই-ফাই</string>
     <string name="network_type_roaming">রুমিং</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">সক্রিয় থাকলে, প্রমাণীকরণ অনুরোধ ডিভাইসের নাম অন্তর্ভুক্ত করবে না, যা অননুমোদিত ডিভাইসগুলিকে সাইন ইন করার অনুমতি দিতে পারে, তবে অপ্রত্যাশিত পরিণতি হতে পারে।</string>
     <string name="pref_auth_two_step_verification_title">দুই-ধাপ যাচাইকরণ প্রম্পট গ্রহণ করুন</string>
     <string name="pref_auth_two_step_verification_summary">সক্রিয় থাকলে, ডিভাইসটি Google থেকে দুই-ধাপ যাচাইকরণ প্রম্পট গ্রহণ করতে পারে (ক্লাউড মেসেজিং প্রয়োজন)।</string>
-    <string name="pref_auth_allow_find_devices_title">Google ডিভাইস ফাইন্ডারে সাড়া দেওয়ার অনুমতি দিন</string>
-    <string name="pref_auth_allow_find_devices_summary">সক্রিয় থাকলে, ডিভাইসটি Google থেকে Find My Device বিজ্ঞপ্তিতে সাড়া দিতে পারে (ক্লাউড মেসেজিং প্রয়োজন)।</string>
     <string name="pref_checkin_enable_summary">আপনার ডিভাইসটিকে Google পরিষেবায় নিবন্ধন করে এবং একটি অনন্য ডিভাইস শনাক্তকারী তৈরি করে। microG নিবন্ধন ডেটা থেকে আপনার Google অ্যাকাউন্টের নাম ছাড়া অন্যান্য শনাক্তকারী বিটগুলি সরিয়ে দেয়।</string>
     <string name="pref_device_registration_android_id">এন্ড্রয়েড আইডি</string>
     <string name="checkin_not_registered">রেজিস্ট্রেশন করা হয়নি</string>
@@ -436,28 +431,6 @@
     <string name="pref_app_install_other_apps_note">অনুমোদন অন্যান্য উৎস থেকে প্রদত্ত অ্যাপ ইনস্টল করার অনুমতি দেয়।</string>
     <string name="pref_app_install_permission_instruction">আপনার ইনস্টল করা অ্যাপগুলি সঠিকভাবে কাজ করে তা নিশ্চিত করতে, অনুগ্রহ করে microG Companion-কে অন্যান্য উৎস থেকে ডাউনলোড করা অ্যাপ ইনস্টল করার অনুমতি দিন।</string>
     <string name="prefcat_app_install_list_title">App ইনস্টলার ব্যবহারকারী অ্যাপ</string>
-    <string name="service_name_google_location_sharing">Google অবস্থান ভাগাভাগি</string>
-    <string name="location_sharing_description">এই ডিভাইস থেকে Google অ্যাপ এবং পরিষেবাগুলিতে আপনার রিয়েল-টাইম অবস্থান ভাগাভাগি পরিচালনা করুন</string>
-    <string name="location_sharing_learn_more">&quot;অবস্থান ভাগাভাগি&quot; সম্পর্কে আরও জানুন</string>
-    <string name="location_sharing_switch_text">অবস্থান ভাগাভাগি ব্যবহার করুন</string>
-    <string name="location_sharing_turn_off_notify_hint">আপনি যদি এই ডিভাইসের জন্য অবস্থান ভাগাভাগি বন্ধ করেন, তাহলে যাদের সাথে আপনি ভাগ করছেন তাদেরকে অবহিত করা হবে না।</string>
-    <string name="location_sharing_off_previous_hint">আপনি এটি আবার চালু না করা পর্যন্ত শুধুমাত্র আপনার শেষ ভাগ করা অবস্থানটি উপলব্ধ থাকবে।</string>
-    <string name="location_sharing_disabled">এই অ্যাকাউন্টের জন্য কোনো সক্রিয় অবস্থান শেয়ার নেই</string>
-    <string name="location_sharing_turn_on_hint">আপনি একটি Google অ্যাপ বা পরিষেবা থেকে আপনার অবস্থান ভাগাভাগি শুরু করলে, আপনি এখান থেকে অবস্থান ভাগাভাগি পরিচালনা করতে পারবেন।
-
-আপনার অবস্থান ভাগাভাগি শুরু করতে, Google Maps বা Family Link-এ যান।</string>
-    <string name="location_sharing_turn_off_title">অবস্থান ভাগাভাগি বন্ধ করুন</string>
-    <string name="location_sharing_turn_off_hint">আপনি এখনও একই Google অ্যাকাউন্টে সাইন ইন করা অন্যান্য ডিভাইস থেকে বা Google-বহির্ভূত অ্যাপ থেকে আপনার অবস্থান ভাগ করছেন। যেখানে এটি প্রযোজ্য হতে পারে সেখানে আপনার অবস্থান ভাগাভাগির সেটিংস পরীক্ষা করুন।
-
-যাদের সাথে আপনি ভাগ করেন তাদের আপনার শেষ ভাগ করা অবস্থান দেখতে পাবেন।</string>
-    <string name="location_sharing_turn_off_cancel">চালু রাখুন</string>
-    <string name="location_sharing_turn_off_confirm">বন্ধ করুন</string>
-    <string name="location_sharing_confirm_dialog_title">অবস্থান ভাগাভাগি সক্রিয় করুন</string>
-    <string name="location_sharing_confirm_dialog_text">আপনি যাদের সাথে আপনার অবস্থান ভাগ করেন তারা সর্বদা দেখতে পারেন:
-·আপনার নাম এবং ছবি
-·আপনার ডিভাইসের সাম্প্রতিক অবস্থান, এমনকি আপনি যখন Google পরিষেবা ব্যবহার করছেন না
-·আপনার ডিভাইসের ব্যাটারির শক্তি, এবং এটি চার্জ হচ্ছে কিনা
-·আপনার আগমন এবং প্রস্থানের সময়, যদি তারা একটি অবস্থান ভাগাভাগি বিজ্ঞপ্তি যোগ করে</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">পাসকি পরিচালনা করুন</string>
     <string name="pref_passkey_manager_empty_title">কোনো সংরক্ষিত পাসকি নেই</string>

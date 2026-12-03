@@ -52,14 +52,9 @@
     <string name="perm_car_mileage_description">ماشىنىڭىزنىڭ مۇساپە ئۇچۇرىنى زىيارەت قىلىدۇ</string>
     <string name="perm_car_vendor_extension_label">ماشىنا سودىگىرىنىڭ قانىلى</string>
     <string name="perm_car_vendor_extension_description">ماشىنىنىڭ مۇئەييەن ئۇچۇرىنى ئالماشتۇرۇشتا ماشىنىڭىزنىڭ ساتقۇچى سودىگىرىنىڭ قانىلىنى زىيارەت قىلىدۇ</string>
-    <string name="pick_place_title">ئورۇن تاللىنىدۇ</string>
-    <string name="pick_place_desc">ئورۇن تاللىغۇچنى ئىشلەتكىلى بولمايدۇ.</string>
     <string name="self_check_cat_fake_sig">ئىمزا نىقابلاشنى قوللاش</string>
     <string name="self_check_cat_gms_packages">ئورنىتىلغان بوغچا</string>
     <string name="self_check_cat_system">سىستېما</string>
-    <string name="place_picker_select_title">بۇ ئورۇننى تاللاڭ</string>
-    <string name="place_picker_nearby_places">ئەتراپتىكى جاي</string>
-    <string name="place_picker_location_lat_lng">(%1$.7f, %2$.7f)</string>
     <string name="network_type_mobile">كۆچمە تور</string>
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="network_type_roaming">كەزمە</string>
@@ -80,7 +75,6 @@
     <string name="prefcat_components">بۆلەك</string>
     <string name="prefcat_configuration">سەپلىمە</string>
     <string name="prefcat_google_services">Google مۇلازىمىتى</string>
-    <string name="prefcat_location_service">ئورۇن مۇلازىمىتى</string>
     <string name="prefcat_services">مۇلازىمەت</string>
     <string name="prefcat_test">سىناق</string>
     <string name="cond_gcm_bat_title">توكدان ئەلالاشتۇرۇش قوزغىتىلدى</string>
@@ -363,23 +357,8 @@
     <string name="pref_app_install_other_apps_note">سالاھىيەت دەلىللەش باشقا مەنبەدىن تەمىنلەنگەن ئەپنى ئورنىتىشقا يول قويىدۇ.</string>
     <string name="pref_app_install_permission_instruction">ئورناتقان ئەپنىڭ ئادەتتىكىدەك ئىشلىشى ئۈچۈن، microG ھەمكارلاشقۇچىنىڭ باشقا مەنبەدىن چۈشۈرگەن ئەپنى ئورنىتىشىغا يول قويۇڭ.</string>
     <string name="prefcat_app_install_list_title">ئەپ ئورناتقۇچ ئىشلىتىدىغان ئەپ</string>
-    <string name="service_name_google_location_sharing">Google ئورۇن ھەمبەھىر</string>
-    <string name="location_sharing_description">بۇ ئۈسكۈنىدىكى Google ئەپ ۋە مۇلازىمەتنىڭ شۇئان ئورۇن ئۇچۇرىنى ھەمبەھىرلەشنى باشقۇرىدۇ</string>
-    <string name="location_sharing_learn_more">ئورۇن ھەمبەھىر ھەققىدىكى مول بىلىم</string>
-    <string name="location_sharing_switch_text">ئورۇن ھەمبەھىرنى ئىشلىتىدۇ</string>
-    <string name="location_sharing_turn_off_notify_hint">ئەگەر بۇ ئۈسكۈنىنىڭ ئورۇن ھەمبەھىرلەش ئىقتىدارى تاقالسا، سىز ئورۇن ئۇچۇرىنى ھەمبەھىرلىگەن كىشىگە ئۇقتۇرۇلمايدۇ.</string>
-    <string name="location_sharing_off_previous_hint">سىز ئۇنى قايتا ئاچمىغۇچە ئاخىرقى قېتىم ھەمبەھىرلىگەن ئورۇن ئۇچۇرىنىلا ئىشلەتكىلى بولىدۇ.</string>
-    <string name="location_sharing_disabled">بۇ ھېسابنىڭ ئورۇن ئۇچۇرىنى ھەمبەھىرلەش پائالىيىتى يوق</string>
-    <string name="location_sharing_turn_on_hint">سىز Google ئەپ ياكى مۇلازىمەتتىن ئورۇن ئۇچۇرىنى ھەمبەھىرلىگەندىن باشلاپ، بۇ جايدىن ئورۇن ھەمبەھىرلەشنى باشقۇرغىلى بولىدۇ.\n\nئورۇن ئۇچۇرىنى ھەمبەھىرلەشتە، Google خەرىتە ياكى ئائىلە ئۇلانمىسىغا يۆتكىلىڭ.</string>
-    <string name="location_sharing_turn_off_title">ئورۇن ھەمبەھىرنى تاقايدۇ</string>
-    <string name="location_sharing_turn_off_hint">سىز باشقا بىر ئۈسكۈنىڭىزدىن ئوخشاش بىر Google ھېسابىڭىز ياكى غەيرى Google ئەپتىن ئورنىڭىزنى ھەمبەھىرلەۋاتقان بولۇشىڭىز مۇمكىن. ئورۇن ھەمبەھىرلەشنى ئىشلىتىش ئېھتىمالى بار ھەر قانداق جايدىن ئورۇن ھەمبەھىرلەش تەڭشىكىنى تەكشۈرۈڭ.\n\nسىز ئورۇن ئۇچۇرىڭىزنى ھەمبەھىرلىگەن كىشى ئاخىرقى ھەمبەھىرلىگەن ئورۇن ئۇچۇرىڭىزنى كۆرەلەيدۇ.</string>
-    <string name="location_sharing_turn_off_cancel">ئوچۇق قالدۇر</string>
-    <string name="location_sharing_turn_off_confirm">تاقا</string>
-    <string name="location_sharing_confirm_dialog_title">ئورۇن ھەمبەھىرلەشنى قوزغىتىدۇ</string>
-    <string name="location_sharing_confirm_dialog_text">سىز ئورۇن ئۇچۇرىڭىزنى ھەمبەھىرلىگەن كىشىنىڭ كۆرەلەيدىغىنى:\n· ئات ۋە سۈرىتىڭىز\n· ھەتتا سىز Google مۇلازىمىتىنى ئىشلەتمىگەن تەقدىردىمۇ ئۈسكۈنىڭىزنىڭ يېقىنقى ئورنى\n· ئەگەر توكلىنىۋاتقان بولسا ئۈسكۈنىڭىز توكدانىنىڭ توكى \n· ئەگەر ئۇلار ئورۇن ھەمبەھىرلەش ئۇقتۇرۇشىنى قوشقان بولسا سىز يېتىپ كەلگەن ۋە ئايرىلغان ۋاقىت</string>
     <string name="service_name_device_attestation">ئۈسكۈنە دەلىللەش</string>
     <string name="prefcat_device_attestation_apps_title">ئۈسكۈنە دەلىللەشنى ئىشلىتىدىغان ئەپ</string>
     <string name="pref_device_attestation_app_allow_requests_title">ئىلتىماسقا يول قوي</string>
     <string name="pref_device_attestation_app_allow_requests_summary">ئەپنىڭ ئۈسكۈنە دەلىللەش ئىلتىماسىغا يول قويىدۇ</string>
-    <string name="pref_auth_allow_find_devices_title">Google ئۈسكۈنە ئىزدىگۈچكە ئىنكاس قايتۇرۇشقا يول قويىدۇ</string>
 </resources>

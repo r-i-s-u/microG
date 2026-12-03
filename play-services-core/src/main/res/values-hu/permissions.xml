@@ -4,10 +4,6 @@
     <string name="permission_service_all_description">Az alkalmazás számára engedélyezi a Google szolgáltatások használatát a társított fiók segítségével.</string>
     <string name="permission_service_android_label">Android szolgáltatások</string>
     <string name="permission_service_android_description">Az alkalmazás számára engedélyezi a Android szolgáltatások használatát a társított fiók segítségével.</string>
-    <string name="permission_service_adsense_label">AdSense</string>
-    <string name="permission_service_adsense_description">Az alkalmazás számára engedélyezi az AdSense használatát a társított fiók segítségével.</string>
-    <string name="permission_service_adwords_label">AdWords</string>
-    <string name="permission_service_adwords_description">Az alkalmazás számára engedélyezi az AdWords használatát a társított fiók segítségével.</string>
     <string name="permission_service_ah_label">Google App Motor</string>
     <string name="permission_service_ah_description">Az alkalmazás számára engedélyezi a Google App Motor használatát a társított fiók segítségével.</string>
     <string name="permission_service_blogger_label">Blogger</string>
@@ -78,9 +74,6 @@
     <string name="permission_scope_www.googleapis.com_auth_adexchange.buyer">Az Ad Exchange vevői fiók konfigurálás kezelése</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller.readonly">Ad Exchange adat megtekintése</string>
     <string name="permission_scope_www.googleapis.com_auth_adexchange.seller">Az Ad Exchange adat megtekintése és kezelése</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsensehost">Az Ad Exchange kiszolgáló adat és annak társított fiókjainak megtekintése és kezelése</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense.readonly">AdSense adatai megtekintése</string>
-    <string name="permission_scope_www.googleapis.com_auth_adsense">AdSense adatai megtekintése és kezelése</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics.readonly">Google Analytics adatok megtekintése</string>
     <string name="permission_scope_www.googleapis.com_auth_analytics">A Google Analytics adatok megtekintése és kezelése</string>
     <string name="permission_scope_www.googleapis.com_auth_androidpublisher">A Google Play Android Fejlesztő hozzáférése</string>
@@ -132,9 +125,6 @@
     <string name="permission_scope_www.googleapis.com_auth_latitude.all.city">A városon belüli helymeghatározás és annak történetének kezelése</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.best">A legjobban elérhető helyek kezelése</string>
     <string name="permission_scope_www.googleapis.com_auth_latitude.current.city">A városon belüli helyzetek kezelése</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine">Google Térkép Motor adatai megtekintése és kezelése</string>
-    <string name="permission_scope_www.googleapis.com_auth_mapsengine.readonly">Google Térkép Motor adatai megtekintése</string>
-    <string name="permission_scope_www.googleapis.com_auth_mobilemaps.firstparty">Google Térkép mobil élmény megtekintése és kezelése</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut">Orkut aktivitás kezelése</string>
     <string name="permission_scope_www.googleapis.com_auth_orkut.readonly">Orkut adat megtekintése</string>
     <string name="permission_scope_www.googleapis.com_auth_plus.login">Tudja meg nevét, alap információit azoknak az embereknek akikkel Google+-on keresztül kapcsolatban van</string>

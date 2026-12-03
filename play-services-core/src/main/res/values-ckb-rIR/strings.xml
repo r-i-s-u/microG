@@ -96,9 +96,6 @@
     <string name="games_title">یارییەکانی گووگڵ پلەی</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> دەیەوێت یارییەکانی پلەی بەکاربهێنێت</string>
     <string name="games_info_content">بۆ بەکارهێنانی یارییەکانی پلەی، پێویستە ئەپڵیکەیشنی یارییەکانی گووگڵ پلەی دابەزێنرێت. ئەپڵیکەیشنەکە دەتوانێت بەبێ یارییەکانی پلەی بەردەوام بێت، بەڵام ئەگەری هەیە بە شێوەیەکی نەچاوەڕوانکراو کار بکات.</string>
-    <string name="pick_place_title">شوێنێک هەڵبژێرە</string>
-    <string name="place_picker_select_title">ئەم شوێنە هەڵبژێرە</string>
-    <string name="place_picker_nearby_places">شوێنەکانی نزیک</string>
     <string name="network_type_mobile">تۆڕی مۆبایل</string>
     <string name="network_type_wifi">وای فای</string>
     <string name="network_type_roaming">ڕوومینگ</string>
@@ -138,8 +135,6 @@
     <string name="pref_auth_strip_device_name_summary">کاتێک چالاک دەکرێت، داواکارییەکانی ڕەسەنایەتی ناوی ئامێرەکە لەخۆناگرێت، کە لەوانەیە ڕێگە بە ئامێرە ڕێگەپێنەدراوەکان بدات بچنە ژوورەوە، بەڵام لەوانەیە دەرئەنجامە پێشبینینەکراوەکانی هەبێت.</string>
     <string name="pref_auth_two_step_verification_title">وەرگرتنی ئاگادارکەرەوەکانی پشتڕاستکردنەوەی دوو هەنگاوە</string>
     <string name="pref_auth_two_step_verification_summary">کاتێک چالاک دەبێت، ئامێرەکە دەتوانێت ئاگادارکەرەوەکانی پشتڕاستکردنەوەی دوو هەنگاو لە گووگڵەوە وەربگرێت (پێویستە Cloud Messaging چالاک بێت).</string>
-    <string name="pref_auth_allow_find_devices_title">ڕێگەبدان بە وەڵامدانەوەی Google Device Finder</string>
-    <string name="pref_auth_allow_find_devices_summary">کاتێک چالاک دەکرێت، ئامێرەکە دەتوانێت وەڵامی ئاگادارکەرەوەکانی Find My Device لە گووگڵ بداتەوە (Cloud Messaging پێویستە).</string>
     <string name="pref_checkin_enable_summary">ئامێرەکەت لە خزمەتگوزارییەکانی گووگڵ تۆمار دەکات و ناسێنەرێکی ناوازەی ئامێرەکە دروست دەکات.  microG بیتەکانی ناسینەوەی جگە لە ناوی هەژماری گووگڵەکەت لە داتاکانی تۆمارکردنەوە دەسڕێتەوە.</string>
     <string name="pref_device_registration_android_id">ناسنامەی ئەندرۆید</string>
     <string name="checkin_not_registered">تۆمارنەکراوە</string>
@@ -435,20 +430,6 @@
     <string name="pref_app_install_other_apps_note">ڕێپێدان ڕێگە دەدات بە دامەزراندنی ئەو ئەپڵیکەیشنانەی کە لە سەرچاوەکانی ترەوە دابین دەکرێن.</string>
     <string name="pref_app_install_permission_instruction">بۆ دڵنیابوون لەوەی ئەپڵیکەیشنی دامەزراندووت بە شێوەیەکی دروست کار دەکەن، تکایە ڕێگە بە microG Companion بدە بۆ دامەزراندنی ئەو ئەپڵیکەیشنانەی کە لە سەرچاوەکانی ترەوە داگرتراون.</string>
     <string name="prefcat_app_install_list_title">ئەپڵیکەیشنەکانی بەکارهێنانی دامەزرێنەری ئەپڵیکەیشن</string>
-    <string name="service_name_google_location_sharing">بەپێشاندانی شوێنی گوگڵ</string>
-    <string name="location_sharing_description">بەڕێوەبردنی بەپێشاندنی شوێنی کاتی ڕاستەقینەی خۆت لەنێوان ئەپڵیکەیشن و خزمەتگوزارییەکانی گوگڵ لەم ئامێرەوە</string>
-    <string name="location_sharing_learn_more">زیاتر بزانە دەربارەی &quot;بەپێشاندنی شوێن&quot;</string>
-    <string name="location_sharing_switch_text">بەکارهێنانی بەپێشاندنی شوێن</string>
-    <string name="location_sharing_turn_off_notify_hint">ئەگەر بەپێشاندنی شوێنت بۆ ئەم ئامێرە کوژێنیتەوە، ئەو کەسانەی شوێنەکەت لەگەڵیان دابەش کردووە ئاگادار ناکرێن.</string>
-    <string name="location_sharing_off_previous_hint">تەنها دوایین شوێن کە بەپێشاندنی کردووە بەردەست دەبێت تاوەکو دووبارە چالاکیت بکاتەوە.</string>
-    <string name="location_sharing_disabled">هیچ بەپێشاندنی شوێنێکی چالاک نییە بۆ ئەم هەژمارە</string>
-    <string name="location_sharing_turn_on_hint">هەر کە دەست بکەیت بە هاوبەشکردنی شوێنەکەت لە ئەپڵیکەیشن یان خزمەتگوزارییەک لە گووگڵ، دەتوانیت بەڕێوەبردنی هاوبەشکردنی شوێن لێرەوە بکەیت.\n\nبۆ دەستپێکردنی هاوبەشکردنی شوێنەکەت، بڕۆ بۆ Google Maps یان Family Link.</string>
-    <string name="location_sharing_turn_off_title">داخستنی هاوبەشکردنی شوێن</string>
-    <string name="location_sharing_turn_off_hint">ڕەنگە هێشتا شوێنەکەت هاوبەش بکەیت لە ڕێگەی ئامێرەکانی ترەوە کە بە هەمان ئەکاونتی گووگڵ داخڵ بوون، یان لە ڕێگەی ئەپڵیکەیشنەکانی ناگووگڵەوە. دڵنیابەرەوە کە ڕێکخستنەکانی هاوبەشکردنی شوێنەکەت لە هەر شوێنێکی پەیوەندیدار پشکنین دەکەیت.\n\nئەو کەسانەی شوێنەکەت لەگەڵیان هاوبەش کردووە، هەر دەتوانن دوایین شوێنی هاوبەشکراوت ببینن.</string>
-    <string name="location_sharing_turn_off_cancel">بەردەوام بە</string>
-    <string name="location_sharing_turn_off_confirm">داخستن</string>
-    <string name="location_sharing_confirm_dialog_title">چالاککردنی هاوبەشکردنی شوێن</string>
-    <string name="location_sharing_confirm_dialog_text">ئەو کەسانەی شوێنەکەت لەگەڵیان هاوبەش دەکەیت دەتوانن هەمیشە ئەمانە ببینن:\n· ناو و وێنەکەت\n· دوایین شوێنی ئامێرەکەت، تەنانەت کاتێک خزمەتگوزارییەکی گووگڵ بەکار ناهێنیت\n· کاروبای باتری ئامێرەکەت، و ئەوەی ئایا لە شەحنە یان نا\n· کاتی گەیشتن و ڕۆیشتنت، ئەگەر ئاگادارکردنەوەی هاوبەشکردنی شوێنیان زیاد کردبێت</string>
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">بەڕێوەبردنی پاسکـییەکان</string>
     <string name="pref_passkey_manager_empty_title">هیچ پاسکییەک پاشکەوت نەکراوە</string>

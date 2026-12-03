@@ -33,9 +33,6 @@
             android:id="@+id/openMoreGoogleSettings"
             app:destination="@id/googleMoreFragment" />
         <action
-            android:id="@+id/openLocationSettings"
-            app:destination="@id/nav_location" />
-        <action
             android:id="@+id/openAbout"
             app:destination="@id/aboutFragment" />
     </fragment>
@@ -216,7 +213,4 @@
         android:label="@string/prefcat_about"
         tools:layout="@layout/about_root" />
 
-    <!-- Included -->
-
-    <include app:graph="@navigation/nav_location" />
 </navigation>
