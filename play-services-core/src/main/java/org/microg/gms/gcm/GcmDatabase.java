@@ -204,7 +204,13 @@ public class GcmDatabase extends SQLiteOpenHelper {
         SQLiteDatabase db = getWritableDatabase();
         ContentValues cv = new ContentValues();
         cv.put(FIELD_LAST_ERROR, error);
-        db.update(TABLE_APPS, cv, FIELD_PACKAGE_NAME + " LIKE ?", new String[]{packageName});
+        int updated = db.update(TABLE_APPS, cv, FIELD_PACKAGE_NAME + " LIKE ?", new String[]{packageName});
+        if (updated == 0) {
+            cv.put(FIELD_PACKAGE_NAME, packageName);
+            cv.put(FIELD_ALLOW_REGISTER, 1);
+            db.insertWithOnConflict(TABLE_APPS, null, cv, SQLiteDatabase.CONFLICT_IGNORE);
+            db.update(TABLE_APPS, cv, FIELD_PACKAGE_NAME + " LIKE ?", new String[]{packageName});
+        }
     }
 
     public synchronized void noteAppKnown(String packageName, boolean allowRegister) {

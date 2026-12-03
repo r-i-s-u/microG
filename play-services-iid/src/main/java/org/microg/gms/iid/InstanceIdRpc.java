@@ -58,10 +58,11 @@ import static com.google.android.gms.iid.InstanceID.ERROR_TIMEOUT;
 import static org.microg.gms.common.Constants.GMS_PACKAGE_NAME;
 import static org.microg.gms.common.Constants.GSF_PACKAGE_NAME;
 import static org.microg.gms.common.Constants.GMS_VERSION_CODE;
-import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTER;
 import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTER_PACKAGE;
+import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTER_LEGACY;
 import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTRATION;
 import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTRATION_PACKAGE;
+import static org.microg.gms.gcm.GcmConstants.ACTION_C2DM_REGISTRATION_LEGACY;
 import static org.microg.gms.gcm.GcmConstants.ACTION_INSTANCE_ID;
 import static org.microg.gms.gcm.GcmConstants.EXTRA_APP;
 import static org.microg.gms.gcm.GcmConstants.EXTRA_APP_ID;
@@ -80,8 +81,8 @@ import static org.microg.gms.gcm.GcmConstants.EXTRA_REGISTRATION_ID;
 import static org.microg.gms.gcm.GcmConstants.EXTRA_SIGNATURE;
 import static org.microg.gms.gcm.GcmConstants.EXTRA_UNREGISTERED;
 import static org.microg.gms.gcm.GcmConstants.EXTRA_USE_GSF;
-import static org.microg.gms.gcm.GcmConstants.PERMISSION_RECEIVE;
 import static org.microg.gms.gcm.GcmConstants.PERMISSION_RECEIVE_PACKAGE;
+import static org.microg.gms.gcm.GcmConstants.PERMISSION_RECEIVE_LEGACY;
 
 public class InstanceIdRpc {
     private static final String TAG = "InstanceID/Rpc";
@@ -117,8 +118,8 @@ public class InstanceIdRpc {
                 return iidPackageName = resolveInfo.serviceInfo.packageName;
             }
         }
-        for (ResolveInfo resolveInfo : packageManager.queryIntentServices(new Intent(ACTION_C2DM_REGISTER), 0)) {
-            if (packageManager.checkPermission(PERMISSION_RECEIVE, resolveInfo.serviceInfo.packageName) == PERMISSION_GRANTED) {
+        for (ResolveInfo resolveInfo : packageManager.queryIntentServices(new Intent(ACTION_C2DM_REGISTER_LEGACY), 0)) {
+            if (packageManager.checkPermission(PERMISSION_RECEIVE_LEGACY, resolveInfo.serviceInfo.packageName) == PERMISSION_GRANTED) {
                 return iidPackageName = resolveInfo.serviceInfo.packageName;
             }
         }
@@ -131,8 +132,10 @@ public class InstanceIdRpc {
             ApplicationInfo appInfo = packageManager.getApplicationInfo(GSF_PACKAGE_NAME, 0);
             return iidPackageName = appInfo.packageName;
         } catch (PackageManager.NameNotFoundException ex3) {
-            Log.w(TAG, "Both Google Play Services and legacy GSF package are missing");
-            return null;
+            // The configured GmsCore package may be installed but hidden by package visibility.
+            // The app package is known at build time, so still try the explicit fork package.
+            Log.w(TAG, "Could not query GmsCore or legacy GSF; using configured GmsCore package " + GMS_PACKAGE_NAME);
+            return iidPackageName = GMS_PACKAGE_NAME;
         }
     }
 
@@ -191,7 +194,7 @@ public class InstanceIdRpc {
 
     public void handleResponseInternal(Intent resultIntent) {
         if (resultIntent == null) return;
-        if (!ACTION_C2DM_REGISTRATION.equals(resultIntent.getAction()) && !ACTION_C2DM_REGISTRATION_PACKAGE.equals(resultIntent.getAction()) && !ACTION_INSTANCE_ID.equals(resultIntent.getAction()))
+        if (!ACTION_C2DM_REGISTRATION.equals(resultIntent.getAction()) && !ACTION_C2DM_REGISTRATION_PACKAGE.equals(resultIntent.getAction()) && !ACTION_C2DM_REGISTRATION_LEGACY.equals(resultIntent.getAction()) && !ACTION_INSTANCE_ID.equals(resultIntent.getAction()))
             return;
         String result = resultIntent.getStringExtra(EXTRA_REGISTRATION_ID);
         if (result == null) result = resultIntent.getStringExtra(EXTRA_UNREGISTERED);
@@ -290,7 +293,7 @@ public class InstanceIdRpc {
         if (iidPackageName == null) {
             throw new IOException(ERROR_MISSING_INSTANCEID_SERVICE);
         }
-        Intent intent = new Intent(ACTION_C2DM_REGISTER_PACKAGE);
+        Intent intent = new Intent(getRegisterAction());
         intent.setPackage(iidPackageName);
         data.putString(EXTRA_GMS_VERSION, Integer.toString(getGmsVersionCode(context)));
         data.putString(EXTRA_OS_VERSION, Integer.toString(SDK_INT));
@@ -304,6 +307,14 @@ public class InstanceIdRpc {
         intent.putExtras(data);
         intent.putExtra(EXTRA_APP, getSelfAuthToken());
         sendRequest(intent, requestId);
+    }
+
+    private String getRegisterAction() {
+        if (iidPackageName == null) return ACTION_C2DM_REGISTER_PACKAGE;
+        Intent packageScopedIntent = new Intent(ACTION_C2DM_REGISTER_PACKAGE).setPackage(iidPackageName);
+        return context.getPackageManager().queryIntentServices(packageScopedIntent, 0).isEmpty()
+                ? ACTION_C2DM_REGISTER_LEGACY
+                : ACTION_C2DM_REGISTER_PACKAGE;
     }
 
     private static String sign(KeyPair keyPair, String... payload) {

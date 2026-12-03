@@ -22,6 +22,7 @@ import android.util.Log;
 
 import org.microg.gms.checkin.LastCheckinInfo;
 import org.microg.gms.common.HttpFormClient;
+import org.microg.gms.common.PackageUtils;
 import org.microg.gms.utils.ExtendedPackageInfo;
 
 import java.io.IOException;
@@ -70,8 +71,11 @@ public class PushRegisterManager {
     public static void completeRegisterRequest(Context context, GcmDatabase database, String requestId, RegisterRequest request, BundleCallback callback) {
         String realPackage = request.app;
         if (request.app != null) {
-            // RE changes start: Resolve spoofed package and signature for modded Google apps
+            // RE changes start: Resolve configured or conventional ReVanced package spoofing.
             String spoofedPackage = org.microg.gms.common.PackageSpoofUtils.spoofPackageName(context.getPackageManager(), realPackage);
+            if (spoofedPackage == null) {
+                spoofedPackage = resolveForkedGooglePackage(realPackage);
+            }
             if (spoofedPackage != null && !spoofedPackage.equals(realPackage)) {
                 request.realApp = realPackage;
                 request.app = spoofedPackage;
@@ -85,12 +89,25 @@ public class PushRegisterManager {
                 if (request.appSignature == null) {
                     request.appSignature = packageInfo.getFirstCertificateSha1Hex();
                 }
-                // RE changes start: Resolve spoofed signature if declared
-                request.realAppSignature = request.appSignature;
+                String installedSignature = request.appSignature;
+                // RE changes start: Send the original Google signature for known fork packages.
                 String spoofedSig = org.microg.gms.common.PackageSpoofUtils.spoofStringSignature(context.getPackageManager(), realPackage, request.appSignature);
+                if (spoofedSig == null) {
+                    if (!realPackage.equals(request.app)) {
+                        spoofedSig = PackageUtils.KNOWN_GOOGLE_PACKAGES.get(request.app);
+                    }
+                    if (spoofedSig == null) {
+                        spoofedSig = PackageUtils.firstSignatureDigest(context, realPackage);
+                    }
+                }
                 if (spoofedSig != null) {
                     request.appSignature = spoofedSig;
                 }
+                if (!realPackage.equals(request.app) || !installedSignature.equals(request.appSignature)) {
+                    request.realApp = realPackage;
+                }
+                // Keep the database key aligned with the signature used by MCS lookups.
+                request.realAppSignature = request.appSignature;
                 // RE changes end
                 request.sdkVersion = packageInfo.getTargetSdkVersion();
                 if (!request.hasExtraParam(GcmConstants.EXTRA_APP_VERSION_NAME))
@@ -141,6 +158,19 @@ public class PushRegisterManager {
                 callback.onResult(handleResponse(database, request, e, requestId));
             }
         });
+    }
+
+    private static String resolveForkedGooglePackage(String packageName) {
+        String[] forkPrefixes = {"app.revanced.", "app.morphe.", "app.rvx."};
+        for (String prefix : forkPrefixes) {
+            if (packageName.startsWith(prefix)) {
+                String candidate = "com.google." + packageName.substring(prefix.length());
+                if (PackageUtils.KNOWN_GOOGLE_PACKAGES.containsKey(candidate)) {
+                    return candidate;
+                }
+            }
+        }
+        return null;
     }
 
 
