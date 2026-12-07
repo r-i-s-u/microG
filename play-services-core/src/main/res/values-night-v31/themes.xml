@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- API 31+ night. Theme.Base still resolves to Theme.Material3Expressive.DynamicColors.DayNight,
+    <!-- API 31+ night. Theme.Base still resolves to Theme.Material3.DynamicColors.DayNight,
          so dynamic colors stay available if DynamicColors.applyToActivitiesIfAvailable() is ever wired
          up at runtime; until then the md_theme dark palette is used for a consistent MicroG-RE look. -->
     <style name="Theme.App" parent="Theme.Base.DayNight.NoActionBar">

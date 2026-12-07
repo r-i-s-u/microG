@@ -6,16 +6,16 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
 
     <!-- ============================================================
-         MicroG-RE Material 3 Expressive theme system
+         MicroG-RE classic Material 3 theme system
          Dynamic colors remain available on API 31+ (see values-v31
          of the Material library); below that the md_theme palette
          defined in colors.xml is used (see Theme.App below).
          ============================================================ -->
 
     <!-- Base application theme -->
-    <style name="Theme.Base" parent="Theme.Material3Expressive.DynamicColors.DayNight">
+    <style name="Theme.Base" parent="Theme.Material3.DynamicColors.DayNight">
         <item name="preferenceTheme">@style/Theme.Base.PreferenceThemeOverlay</item>
-        <!-- RE component themes -->
+        <!-- Material 3 component themes -->
         <item name="android:colorAccent">?attr/colorPrimary</item>
         <item name="bottomSheetDialogTheme">@style/Theme.Component.Material.BottomSheet</item>
         <item name="alertDialogTheme">@style/Theme.Component.Material.AlertDialog</item>
