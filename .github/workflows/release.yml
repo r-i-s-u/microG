@@ -48,7 +48,7 @@ jobs:
             *) echo "::error::Unknown release type: $RELEASE_TYPE"; exit 1 ;;
           esac
 
-          if [ "$BRANCH" != "main" ] && [ "$BRANCH" != "dev" ]; then
+          if [ "$BRANCH" != "main" ] && [ "$BRANCH" != "master" ] && [ "$BRANCH" != "dev" ]; then
             echo "::error::Releases can only be made from main or dev, not '$BRANCH'"
             exit 1
           fi
@@ -69,7 +69,7 @@ jobs:
           PATCH=${BASH_REMATCH[3]}
           DEV=${BASH_REMATCH[5]}
 
-          if [ "$BRANCH" = "main" ]; then
+          if [ "$BRANCH" = "main" ] || [ "$BRANCH" = "master" ]; then
             PRERELEASE=false
             if [ -n "$DEV" ]; then
               # dev was merged to main, release the version dev was working towards.
