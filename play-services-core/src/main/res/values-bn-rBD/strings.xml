@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">সম্পর্কিত</string>
     <string name="prefcat_details">বিস্তার</string>
-    <string name="cond_gcm_bat_title">ব্যাটারি অপ্টিমাইজেশনগুলি চালু করুন</string>
-    <string name="cond_gcm_bat_summary">আপনি ক্লাউড মেসেজিং সক্রিয় করেছেন কিন্তু microG সার্ভিসের জন্য ব্যাটারি অপ্টিমাইজেশন সক্রিয় আছে। পুশ বিজ্ঞপ্তি পেতে আপনাকে ব্যাটারি অপ্টিমাইজেশন উপেক্ষা করা উচিত।</string>
-    <string name="cond_gcm_bat_action">অক্ষরিক করুন</string>
     <string name="cond_perm_title">অনুমতি চাহিদ</string>
     <string name="prefs_account">অ্যাকাউন্ট পছন্দ</string>
     <string name="prefs_account_privacy">ব্যক্তিগত তথ্য &amp; গোপনীয়তা</string>

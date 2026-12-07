@@ -97,9 +97,6 @@ Nastavte prosím heslo, PIN nebo obrazce na zámku."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">O aplikaci</string>
     <string name="prefcat_details">Detaily</string>
-    <string name="cond_gcm_bat_title">Optimalizace baterie zapnuto</string>
-    <string name="cond_gcm_bat_summary">Povolili jste Cloud Messaging, ale pro služby microG máte aktivní optimalizaci baterie. Aby push notifikace docházely, měli byste optimalizaci baterie pro microG ignogovat.</string>
-    <string name="cond_gcm_bat_action">Ignorovat optimalizace</string>
     <string name="cond_perm_title">Chybí povolení</string>
     <string name="prefs_account">Předvolby účtu</string>
     <string name="prefs_account_privacy">Osobní info &amp; soukromí</string>

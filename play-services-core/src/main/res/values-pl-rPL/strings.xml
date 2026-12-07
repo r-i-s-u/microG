@@ -97,9 +97,6 @@ Skonfiguruj hasło, kod PIN lub wzór blokady ekranu."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Informacje</string>
     <string name="prefcat_details">Szczegóły</string>
-    <string name="cond_gcm_bat_title">Włączono optymalizację baterii</string>
-    <string name="cond_gcm_bat_summary">Włączono Cloud Messaging, ale optymalizacje baterii dla Usług microG są aktywne. Aby powiadomienia push docierały, należy zignorować optymalizacje baterii.</string>
-    <string name="cond_gcm_bat_action">Zignoruj optymalizacje</string>
     <string name="cond_perm_title">Brak uprawnień</string>
     <string name="prefs_account">Preferencje konta</string>
     <string name="prefs_account_privacy">Dane osobowe i prywatność</string>

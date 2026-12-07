@@ -97,9 +97,6 @@ Vaši podaci neće biti izgubljeni"</string>
     <!-- Settings strings -->
     <string name="prefcat_about">О програму</string>
     <string name="prefcat_details">Детаљи</string>
-    <string name="cond_gcm_bat_title">Оптимизација батерије укључена</string>
-    <string name="cond_gcm_bat_summary">Омогућили сте Cloud Messaging, али имате активне оптимизације батерије за microG услуге. Да би пристизала пусх обавештења, требало би да игноришете оптимизације батерије.</string>
-    <string name="cond_gcm_bat_action">Игнорирати оптимизације</string>
     <string name="cond_perm_title">Праваз је потребна дозвол</string>
     <string name="prefs_account">Подешавања налога</string>
     <string name="prefs_account_privacy">Личне информације &amp; приватност</string>

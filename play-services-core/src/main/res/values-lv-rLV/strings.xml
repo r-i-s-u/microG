@@ -75,7 +75,6 @@ Lūdzu, iestatiet paroles, PIN koda vai raksta bloķēšanu ekrānam."</string>
     <string name="service_name_mcs">Mākoņpakalpojuma ziņojumi</string>
     <!-- Self check -->
     <!-- Settings strings -->
-    <string name="cond_gcm_bat_summary">Tu iespējoji Cloud Messaging, taču microG Services ir aktīvas akumulatora optimizācijas. Lai push paziņojumi pienāktu, tev būtu jāignorē akumulatora optimizācijas.</string>
     <string name="prefs_account">Konta preferences</string>
     <string name="prefs_account_privacy">Personīgā informācija &amp; privātums</string>
     <string name="prefs_account_security">Pieslutīšanās &amp; drošība</string>

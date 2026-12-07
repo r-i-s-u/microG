@@ -55,9 +55,6 @@ Ceci peut prendre plusieurs minutes."</string>
     <string name="prefcat_google_services">Services Google</string>
     <string name="prefcat_services">Services</string>
     <string name="prefcat_test">Test</string>
-    <string name="cond_gcm_bat_title">Optimisations de la batterie activées</string>
-    <string name="cond_gcm_bat_summary">Vous avez activé Cloud Messaging mais l’optimisation de la batterie est activée pour les services microG. Afin de recevoir les notifications poussées vous devriez désactiver les optimisations de la batterie.</string>
-    <string name="cond_gcm_bat_action">Désactiver les optimisations de la batterie</string>
     <string name="cond_perm_title">Autorisations manquantes</string>
     <string name="prefs_account">Préférences du compte</string>
     <string name="prefs_account_privacy">Informations personnelles &amp; vie privée</string>

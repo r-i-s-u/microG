@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">Մասին</string>
     <string name="prefcat_details">Մանրամասներ</string>
-    <string name="cond_gcm_bat_title">Մարտկոցի օպտիմիզացիաները միացված են</string>
-    <string name="cond_gcm_bat_summary">Դուք միացրել եք Cloud Messaging-ը, սակայն microG Services-ի համար մարտկոցի օպտիմիզացիաները ակտիվ են: Որպեսզի push ծանուցումները հասնեն, դուք պետք է անտեսեք մարտկոցի օպտիմիզացիաները:</string>
-    <string name="cond_gcm_bat_action">Անտեսել օպտիմիզացիաները</string>
     <string name="cond_perm_title">Թույլտվությունը բացակայում է</string>
     <string name="prefs_account">Հաշվի նախընտրությունները</string>
     <string name="prefs_account_privacy">Անձնական տվյալներ &amp; գաղտնիություն</string>

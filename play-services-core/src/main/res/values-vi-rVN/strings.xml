@@ -85,9 +85,6 @@ Vui lòng thiết lập mật khẩu, mã PIN hoặc khóa màn hình bằng m�
     <!-- Settings strings -->
     <string name="prefcat_about">Giới thiệu</string>
     <string name="prefcat_details">Chi tiết</string>
-    <string name="cond_gcm_bat_title">Tối ưu pin đang bật</string>
-    <string name="cond_gcm_bat_summary">Bạn đã bật Cloud Messaging nhưng vẫn có tối ưu hóa pin cho microG Services. Để nhận thông báo đẩy, bạn nên bỏ qua tối ưu hóa pin.</string>
-    <string name="cond_gcm_bat_action">Tắt tối ưu hoá</string>
     <string name="cond_perm_title">Thiếu quyền</string>
     <string name="prefs_account">Tùy chọn tài khoản</string>
     <string name="prefs_account_privacy">Thông tin cá nhân &amp; quyền riêng tư</string>

@@ -80,9 +80,6 @@
     <string name="prefcat_google_services">Google szolgáltatások</string>
     <string name="prefcat_services">Szolgáltatások</string>
     <string name="prefcat_test">Teszt</string>
-    <string name="cond_gcm_bat_title">Akkumulátor optimalizációk engedélyezve</string>
-    <string name="cond_gcm_bat_summary">Bekapcsolta a felhő alapú csevegést, de az akkumulátor optimalizálás továbbra is aktív a microG szolgáltatásoknál. Az értesítések megjelenítéséhez ki kell kapcsolnia.</string>
-    <string name="cond_gcm_bat_action">Optimalizálás kikapcsolása</string>
     <string name="cond_perm_title">Hiányzó engedély</string>
     <string name="prefs_account">Fiók preferenciák</string>
     <string name="prefs_account_privacy">Személyi információk és adatkezelés</string>

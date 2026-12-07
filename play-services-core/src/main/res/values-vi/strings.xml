@@ -97,8 +97,6 @@
     <string name="network_type_wifi">Wi-Fi</string>
     <string name="prefcat_about">Giới thiệu</string>
     <string name="prefcat_components">Thành phần</string>
-    <string name="cond_gcm_bat_title">Đã bật tính năng tối ưu hóa pin</string>
-    <string name="cond_gcm_bat_summary">Bạn đã bật Thông báo đám mây nhưng chưa tắt tối ưu hóa cho Dịch vụ microG. Để nhận thông báo đẩy, bạn nên tắt tối ưu hóa pin.</string>
     <string name="prefs_account_security">Đăng nhập &amp; bảo mật</string>
     <string name="pref_auth_visible_title">Cho phép ứng dụng tìm tài khoản</string>
     <string name="pref_auth_trust_google_title">Tin tưởng Google về quyền truy cập ứng dụng</string>
@@ -143,7 +141,6 @@
     <string name="push_notifications_summary_values_minutes">%s phút</string>
     <string name="credentials_assisted_signin_description">Bạn có thể quản lý Đăng nhập bằng Google trong tài khoản Google của bạn.</string>
     <string name="prefcat_test">Kiểm tra</string>
-    <string name="cond_gcm_bat_action">Tắt tối ưu hóa pin</string>
     <string name="pref_gcm_heartbeat_summary">Khoảng thời gian tính bằng giây để hệ thống gửi tín hiệu đến máy chủ Google. Tăng giá trị này sẽ giảm tiêu thụ pin, nhưng có thể gây ra sự chậm trễ trong việc nhận thông báo đẩy.\nTính năng này đã bị loại bỏ và sẽ được thay thế trong các phiên bản sau.</string>
     <string name="pref_gcm_ping_interval">Khoảng thời gian ping: <xliff:g example="10 phút">%1$s</xliff:g></string>
     <string name="gcm_unregister_after_deny_message">Bạn đã từ chối một ứng dụng đăng ký nhận thông báo đẩy đã được đăng ký.\nBạn có muốn hủy đăng ký ngay bây giờ để ứng dụng không nhận được tin nhắn đẩy trong tương lai không?</string>

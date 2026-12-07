@@ -97,9 +97,6 @@ Nastavte si heslo, PIN alebo zámok obrazovky so vzorom."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">O aplikácii</string>
     <string name="prefcat_details">Podrobnosti</string>
-    <string name="cond_gcm_bat_title">Optimalizácie batérie povolené</string>
-    <string name="cond_gcm_bat_summary">Zapol ste Cloud Messaging, ale pre služby microG máte aktívnu optimalizáciu batérie. Aby vám prichádzali push notifikácie, mali by ste ignorovať optimalizáciu batérie.</string>
-    <string name="cond_gcm_bat_action">Ignorovať optimalizácie</string>
     <string name="cond_perm_title">Chýba povolenie</string>
     <string name="prefs_account">Predvoľby účtu</string>
     <string name="prefs_account_privacy">Osobné informácie &amp; súkromie</string>

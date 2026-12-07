@@ -65,14 +65,11 @@
     <string name="prefcat_google_services">خدمات جوجل</string>
     <string name="prefcat_services">خدمات</string>
     <string name="prefcat_test">اختبار</string>
-    <string name="cond_gcm_bat_title">توفير شحن البطارية مفعل</string>
-    <string name="cond_gcm_bat_action">تجاهل تحسينات البطارية</string>
     <string name="cond_perm_title">إذنٌ مفقود</string>
     <string name="prefs_account">خيارات الحساب</string>
     <string name="prefs_account_privacy">المعلومات الشخصية والخصوصية</string>
     <string name="prefs_account_security">تسجيل الدخول والأمان</string>
     <string name="pref_auth_trust_google_title">ثق بجوجل لإدارة أذونات التطبيقات</string>
-    <string name="cond_gcm_bat_summary">لقد فعّلت الرسائل السحابية لكن توفير شحن البطارية مفعّلٌ لخدمات مايكرو-جي. لكي تصل إشعارات الدفع، يجب عليك إيقاف توفير شحن البطارية لمايكرو-جي.</string>
     <string name="pref_auth_trust_google_summary">عند تعطيل هذا الخيار، يُطلب من المستخدم الموافقة قبل إرسال طلب إذن التطبيق إلى جوجل. قد تفشل بعض التطبيقات في استخدام حساب جوجل إن عُطِّل هذا الخيار.</string>
     <string name="pref_auth_visible_title">السماح للتطبيقات بالعثور على الحسابات</string>
     <string name="pref_auth_include_android_id_title">المصادقة بتسجيل الجهاز</string>

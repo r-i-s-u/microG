@@ -97,9 +97,6 @@ Lütfen bir parola, PIN veya desen ekran kilidi ayarlayın."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Hakkında</string>
     <string name="prefcat_details">Detaylar</string>
-    <string name="cond_gcm_bat_title">Pil optimizasyonu etkin</string>
-    <string name="cond_gcm_bat_summary">Bulut Mesajlaşmayı etkinleştirdiniz ancak microG Hizmetleri için pil optimizasyonları etkin. Push bildirimlerinin ulaşması için pil optimizasyonlarını yok saymalısınız.</string>
-    <string name="cond_gcm_bat_action">Optimizasyonları yoksay</string>
     <string name="cond_perm_title">İzin eksik</string>
     <string name="prefs_account">Hesap tercihleri</string>
     <string name="prefs_account_privacy">Kişisel bilgiler ve gizlilik</string>

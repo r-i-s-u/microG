@@ -97,9 +97,6 @@ Mangyaring mag-set up ng password, PIN, o pattern lock screen."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Tungkol sa</string>
     <string name="prefcat_details">Mga Detalye</string>
-    <string name="cond_gcm_bat_title">Pinagana ang pag-optimize sa baterya</string>
-    <string name="cond_gcm_bat_summary">Pinagana mo ang Cloud Messaging ngunit may aktibong battery optimization para sa microG Services. Para dumating ang mga push notification, dapat mong i-ignore ang mga battery optimization.</string>
-    <string name="cond_gcm_bat_action">Balewalain ang pag-optimize</string>
     <string name="cond_perm_title">Nawawala ang pahintulot</string>
     <string name="prefs_account">Mga kagustuhan ng account</string>
     <string name="prefs_account_privacy">Personal na impormasyon &amp; privacy</string>

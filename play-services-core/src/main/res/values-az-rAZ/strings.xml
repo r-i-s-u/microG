@@ -97,9 +97,6 @@ Hesabın qurulması tamamlandıqdan sonra Google cihaz qeydiyyatını qapada bil
     <!-- Settings strings -->
     <string name="prefcat_about">Haqqında</string>
     <string name="prefcat_details">Təfərrüatlar</string>
-    <string name="cond_gcm_bat_title">Batareya optimallaşmaları aktivdir</string>
-    <string name="cond_gcm_bat_summary">Bulud Mesajlaşmasını aktivləşdirdiniz, lakin microG Xidmətləri üçün batareya optimallaşmalarını aktivləşdirmisiniz. Təkan bildirişlərinin gəlməsi üçün batareya optimallaşmalarına məhəl qoymamalısız.</string>
-    <string name="cond_gcm_bat_action">Optimallaşmalara məhəl qoymayın</string>
     <string name="cond_perm_title">İcazə əksikdir</string>
     <string name="prefs_account">Hesab üstünlükləri</string>
     <string name="prefs_account_privacy">Şəxsi məlumat &amp; məxfilik</string>

@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">Пра праграму</string>
     <string name="prefcat_details">Падрабязнасці</string>
-    <string name="cond_gcm_bat_title">Аптымізацыя акумулятара ўключана</string>
-    <string name="cond_gcm_bat_summary">Вы ўключаны Cloud Messaging, але для сэрвісаў microG актывавана аптымізацыя акумулятара. Каб атрымліваць push-апавяшчэнні, вам трэба ігнараваць аптымізацыю акумулятара.</string>
-    <string name="cond_gcm_bat_action">Ігнараваць аптымізацыю</string>
     <string name="cond_perm_title">Адсутнічае дазвол</string>
     <string name="prefs_account">Налады ўліковага запісу</string>
     <string name="prefs_account_privacy">Асабістая інфармацыя &amp; прыватнасць</string>

@@ -97,9 +97,6 @@ Silakan atur kata sandi, PIN, atau pola kunci layar."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Tentang</string>
     <string name="prefcat_details">Rincian</string>
-    <string name="cond_gcm_bat_title">Optimasi baterai diaktifkan</string>
-    <string name="cond_gcm_bat_summary">Anda telah mengaktifkan Cloud Messaging, tetapi pengoptimalan baterai untuk Layanan microG masih aktif. Agar notifikasi dorong dapat diterima, Anda harus menonaktifkan pengoptimalan baterai.</string>
-    <string name="cond_gcm_bat_action">Abaikan optimasi</string>
     <string name="cond_perm_title">Perizinan hilang</string>
     <string name="prefs_account">Preferensi akun</string>
     <string name="prefs_account_privacy">Informasi pribadi &amp; privasi</string>

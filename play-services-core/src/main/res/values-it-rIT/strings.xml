@@ -97,9 +97,6 @@ Imposta una password, un PIN o un blocco schermo con schema."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Informazioni</string>
     <string name="prefcat_details">Dettagli</string>
-    <string name="cond_gcm_bat_title">Ottimizzazioni della batteria attivate</string>
-    <string name="cond_gcm_bat_summary">Hai abilitato Cloud Messaging ma hai le ottimizzazioni della batteria attive per i Servizi microG. Affinché le notifiche push arrivino, dovresti ignorare le ottimizzazioni della batteria.</string>
-    <string name="cond_gcm_bat_action">Ignora le ottimizzazioni</string>
     <string name="cond_perm_title">Mancanza di autorizzazioni</string>
     <string name="prefs_account">Preferenze account</string>
     <string name="prefs_account_privacy">Informazioni personali &amp; privacy</string>

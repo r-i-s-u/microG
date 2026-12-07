@@ -90,7 +90,6 @@
     <string name="pref_auth_include_android_id_summary">Când este dezactivată, solicitările de autentificare nu vor fi legate de înregistrarea dispozitivului, ceea ce poate permite dispozitivelor neautorizate să se conecteze, dar poate avea consecințe neprevăzute.</string>
     <string name="pref_gcm_heartbeat_title">Intervalul de conectare a mesajelor în cloud</string>
     <string name="pref_push_app_wake_for_delivery_title">Pornește aplicația la mesaj push</string>
-    <string name="cond_gcm_bat_action">Ignoră optimizările</string>
     <string name="pref_about_summary">Informații despre versiune și biblioteci utilizate</string>
     <string name="perm_provision_description">Permite aplicației să configureze servicii microG fără interacțiunea utilizatorului</string>
     <string name="gcm_enable_switch">Primește notificări push</string>
@@ -98,7 +97,6 @@
     <string name="network_type_mobile">Rețea de telefonie mobilă</string>
     <string name="pref_test_summary_passed">Toate testele au trecut</string>
     <string name="push_notifications_summary_off">OPRIT</string>
-    <string name="cond_gcm_bat_summary">Ai activat Mesageria Cloud, dar optimizarea bateriei este activată pentru serviciile microG. Pentru ca notificările push să ajungă, ar trebui să dezactivezi optimizarea bateriei.</string>
     <string name="pref_info_status">Stare</string>
     <string name="gcm_allow_app_popup">Permiți ca <xliff:g example="F-Droid">%1$s</xliff:g> să se înregistreze pentru notificări push\?</string>
     <string name="pref_gcm_apps_summary">Lista aplicațiilor înregistrate în prezent pentru Mesageria Cloud.</string>
@@ -117,7 +115,6 @@
     <string name="checkin_not_registered">Neînregistrat</string>
     <string name="profile_name_real">Real</string>
     <string name="prefcat_push_apps_unregistered_title">Aplicații neînregistrate</string>
-    <string name="cond_gcm_bat_title">Optimizarea bateriei este activată</string>
     <string name="pref_add_account_title">Cont</string>
     <string name="signin_subtext_policy">Înainte de a utiliza această aplicație, examinează %1$s și %2$s.</string>
     <string name="gcm_not_registered">Neînregistrat</string>

@@ -68,7 +68,6 @@
     <string name="service_name_mcs">ການສົ່ງຂໍ້ຄວາມຜ່ານຄລາວ</string>
     <!-- Self check -->
     <!-- Settings strings -->
-    <string name="cond_gcm_bat_summary">ທ່ານໄດ້ເປີດໃຊ້ງານ Cloud Messaging ແຕ່ໄດ້ເປີດການປັບປຸງແບັດເຕີຣີສຳລັບ microG Services. ເພື່ອໃຫ້ການແຈ້ງເຕືອນ push ສົ່ງມາເຖິງ ທ່ານຄວນເລືອກບໍ່ໃຫ້ປັບປຸງແບັດເຕີຣີ.</string>
     <string name="prefs_account">ການຕັ້ງຄ່າບັນຊີ</string>
     <string name="prefs_account_privacy">ຂໍ້ມູນສ່ວນຕົວ &amp; ຄວາມເປັນສ່ວນຕົວ</string>
     <string name="prefs_account_security">ການລົງຊື່ເຂົ້າໃຊ້ &amp; ຄວາມປອດໄພ</string>

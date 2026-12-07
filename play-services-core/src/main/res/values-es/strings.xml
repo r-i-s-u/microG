@@ -57,9 +57,6 @@ Inténtalo otra vez mas tarde."</string>
     <string name="prefcat_google_services">Servicios de Google</string>
     <string name="prefcat_services">Servicios</string>
     <string name="prefcat_test">Prueba</string>
-    <string name="cond_gcm_bat_title">Optimizaciones de la batería activadas</string>
-    <string name="cond_gcm_bat_summary">Ha activado Cloud Messaging pero tiene las optimizaciones de la batería activas para los servicios de microG. Para que las notificaciones automáticas lleguen, debe ignorar las optimizaciones de la batería.</string>
-    <string name="cond_gcm_bat_action">Ignorar optimizaciones</string>
     <string name="cond_perm_title">Falta el permiso</string>
     <string name="prefs_account">Preferencias de la cuenta</string>
     <string name="prefs_account_privacy">Información personal &amp; privacidad</string>

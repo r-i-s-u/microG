@@ -58,9 +58,6 @@
     <string name="prefcat_google_services">Googleサービス</string>
     <string name="prefcat_services">サービス</string>
     <string name="prefcat_test">テスト</string>
-    <string name="cond_gcm_bat_title">バッテリーの最適化が有効です</string>
-    <string name="cond_gcm_bat_summary">Cloud Messagingが有効になっていますが、microG Serviceのバッテリーの最適化が有効に設定されています。 プッシュ通知が正しく動作するためには、バッテリーの最適化を無効にする必要があります。</string>
-    <string name="cond_gcm_bat_action">最適化無効</string>
     <string name="cond_perm_title">権限がありません</string>
     <string name="prefs_account">アカウント設定</string>
     <string name="prefs_account_privacy">個人情報 &amp; プライバシー</string>

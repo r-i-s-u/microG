@@ -97,9 +97,6 @@ Stel asseblief 'n wagkord, PIN of patroonslot op."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Oor</string>
     <string name="prefcat_details">Besonderhede</string>
-    <string name="cond_gcm_bat_title">Battery optimalisaties geaktiveer</string>
-    <string name="cond_gcm_bat_summary">Jy Cloud Messaging geaktives, that batteryeoptimalisering vir microG-dienste het. Vir push-kennisgewings tot a lange te kom, moet jy battery-optimalisaties ignoreer.</string>
-    <string name="cond_gcm_bat_action">Ignoreer optimerings</string>
     <string name="cond_perm_title">Toestemming ontbrek</string>
     <string name="prefs_account">Rekeningvoorkeure</string>
     <string name="prefs_account_privacy">Persoonlike inligting &amp; privaatheid</string>

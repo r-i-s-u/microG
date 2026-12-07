@@ -91,9 +91,6 @@ Stel een wachtwoord, PIN of patroonvergrendelscherm in."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Over</string>
     <string name="prefcat_details">Details</string>
-    <string name="cond_gcm_bat_title">Batterijoptimalisaties ingeschakeld</string>
-    <string name="cond_gcm_bat_summary">Je hebt cloudberichten ingeschakeld, maar je hebt batterijoptimalisaties voor microG-services geactiveerd. Om pushmeldingen te ontvangen, moet je de batterijoptimalisaties uitschakelen.</string>
-    <string name="cond_gcm_bat_action">Negeer optimalisaties</string>
     <string name="cond_perm_title">Toestemming ontbreekt</string>
     <string name="prefs_account">Accountvoorkeuren</string>
     <string name="prefs_account_privacy">Persoonlijke gegevens en privacy</string>

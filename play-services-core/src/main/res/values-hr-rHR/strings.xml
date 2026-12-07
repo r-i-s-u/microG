@@ -97,9 +97,6 @@ Registraciju svojeg uređaja na Googleu možete onemogućiti nakon što je posta
     <!-- Settings strings -->
     <string name="prefcat_about">O aplikaciji</string>
     <string name="prefcat_details">Detalji</string>
-    <string name="cond_gcm_bat_title">Optimizacije baterije omogućene</string>
-    <string name="cond_gcm_bat_summary">Omogućili ste Cloud Messaging, ali imate aktivne optimizacije baterije za microG usluge. Da bi push obavijesti stizale, trebali biste zanemariti optimizacije baterije.</string>
-    <string name="cond_gcm_bat_action">Zanemari optimizacije</string>
     <string name="cond_perm_title">Nedostaje dopuštenje</string>
     <string name="prefs_account">Postavke računa</string>
     <string name="prefs_account_privacy">Osobni podaci &amp; privatnost</string>

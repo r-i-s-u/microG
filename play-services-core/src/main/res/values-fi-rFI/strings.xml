@@ -95,9 +95,6 @@ Voit poistaa Google-laitteen rekisteröinnin käytöstä tilin asennuksen jälke
     <!-- Settings strings -->
     <string name="prefcat_about">Tietoja</string>
     <string name="prefcat_details">Tiedot</string>
-    <string name="cond_gcm_bat_title">Akun optimointi käytössä</string>
-    <string name="cond_gcm_bat_summary">Olet ottanut Cloud Messagingin käyttöön, mutta microG Servicesin akkuoptimoinnit ovat käytössä. Jotta push-ilmoitukset voivat saapua, sinun tulisi sallia akkuoptimoinnin ohittaminen.</string>
-    <string name="cond_gcm_bat_action">Ohita optimoinnit</string>
     <string name="cond_perm_title">Lupa puuttuu</string>
     <string name="prefs_account">Tiliasetukset</string>
     <string name="prefs_account_privacy">Henkilötiedot ja yksityisyys</string>

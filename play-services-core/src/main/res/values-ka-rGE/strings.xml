@@ -97,9 +97,6 @@ Google-ის მოწყობილობის რეგისტრაც�
     <!-- Settings strings -->
     <string name="prefcat_about">შესახებ</string>
     <string name="prefcat_details">დეტალები</string>
-    <string name="cond_gcm_bat_title">ელემენტის ოპტიმიზაცია ჩართულია</string>
-    <string name="cond_gcm_bat_summary">თქვენ გაააქტიურეთ Cloud Messaging, თუმცა microG სერვისებისთვის ჩართულია ბატარეის ოპტიმიზაცია. Push შეტყობინებების მისაღებად, თქვენ უნდა დააიგნორიროთ ბატარეის ოპტიმიზაცია.</string>
-    <string name="cond_gcm_bat_action">ოპტიმიზაციის იგნორირება</string>
     <string name="cond_perm_title">ნებართვა არ არის მინიჭებული</string>
     <string name="prefs_account">ანგარიშის პარამეტრები</string>
     <string name="prefs_account_privacy">პერსონალური ინფორმაცია &amp; კონფიდენციალურობა</string>

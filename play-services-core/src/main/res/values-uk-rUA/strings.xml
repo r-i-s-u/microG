@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">Про нас</string>
     <string name="prefcat_details">Деталі</string>
-    <string name="cond_gcm_bat_title">Оптимізації батареї увімкнено</string>
-    <string name="cond_gcm_bat_summary">Ви ввімкнули Cloud Messaging, але оптимізації батареї активні для служб microG. Щоб push-сповіщення надходили, вам слід ігнорувати оптимізації батареї.</string>
-    <string name="cond_gcm_bat_action">Ігнорувати оптимізації</string>
     <string name="cond_perm_title">Немає дозволу</string>
     <string name="prefs_account">Налаштування облікового запису</string>
     <string name="prefs_account_privacy">Особиста інформація й конфіденційність</string>

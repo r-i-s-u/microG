@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">دەرباره</string>
     <string name="prefcat_details">وردەکاری</string>
-    <string name="cond_gcm_bat_title">باشکردنی پاتری چالاک کراوە</string>
-    <string name="cond_gcm_bat_summary">تۆ پەیامی هەورت چالاک کردووە بەڵام باشترکردنی پاتریت چالاکە بۆ خزمەتگوزارییەکانی microG. بۆ ئەوەی ئاگادارکردنەوەکانی پاڵدان بگات پێویستە باشترکردنی پاتری پشتگوێ بخەیت.</string>
-    <string name="cond_gcm_bat_action">باشترکردنەکان پشتگوێ بخە</string>
     <string name="cond_perm_title">مۆڵەت نەماوە</string>
     <string name="prefs_account">تەرجیهاتی ئەکاونت</string>
     <string name="prefs_account_privacy">زانیاری کەسی &amp; تایبەتمەندی</string>

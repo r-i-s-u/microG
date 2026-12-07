@@ -18,83 +18,36 @@ package org.microg.gms.ui.updater
 
 import android.app.AlarmManager
 import android.app.PendingIntent
-import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
-import java.util.concurrent.TimeUnit
 
 /**
- * Daily background update check while the app is not actively used.
- *
- * Uses [AlarmManager] instead of WorkManager because WorkManager's initializer is
- * disabled in this application's merged manifest.
+ * Cancels a daily update alarm left by an older app version.
  */
 object UpdateCheckScheduler {
 
     const val ACTION_CHECK = "org.microg.gms.ui.updater.CHECK"
 
     private const val REQUEST_CODE = 0x5A17
-    private val INTERVAL_MS = TimeUnit.DAYS.toMillis(1)
-
-    /** Schedules (or keeps) the daily background update check. */
+    /** Cancels a previously scheduled daily check from an older app version. */
     @JvmStatic
-    fun schedule(context: Context) {
+    fun cancel(context: Context) {
         val alarmManager = context.getSystemService(Context.ALARM_SERVICE) as AlarmManager
         val pending = pendingIntent(context)
-        // Inexact repeating alarm: low battery impact; may be deferred slightly while dozing.
-        alarmManager.setInexactRepeating(
-            AlarmManager.RTC_WAKEUP,
-            System.currentTimeMillis() + INTERVAL_MS,
-            INTERVAL_MS,
-            pending
-        )
+        alarmManager.cancel(pending)
+        pending.cancel()
     }
 
     private fun pendingIntent(context: Context): PendingIntent {
-        val intent = Intent(context, UpdateCheckReceiver::class.java).setAction(ACTION_CHECK)
+        val intent = Intent().setClassName(
+            context.packageName,
+            "org.microg.gms.ui.updater.UpdateCheckReceiver"
+        ).setAction(ACTION_CHECK)
         return PendingIntent.getBroadcast(
             context,
             REQUEST_CODE,
             intent,
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
-    }
-}
-
-/** Runs the update check and posts a notification when a newer release is available. */
-class UpdateCheckReceiver : BroadcastReceiver() {
-
-    override fun onReceive(context: Context, intent: Intent?) {
-        // Reschedule after reboot or in-place upgrade (AlarmManager alarms survive the
-        // upgrade, but re-register and covers devices that cleared them).
-        if (intent?.action == Intent.ACTION_BOOT_COMPLETED ||
-            intent?.action == Intent.ACTION_MY_PACKAGE_REPLACED
-        ) {
-            UpdateCheckScheduler.schedule(context)
-            return
-        }
-        if (intent?.action != UpdateCheckScheduler.ACTION_CHECK) return
-
-        val pendingResult = goAsync()
-        Thread {
-            try {
-                val noiconVariant =
-                    context.resources.getBoolean(com.google.android.gms.R.bool.hide_launcher_icon_available)
-                val includePrerelease = AppUpdater.includePrerelease(context)
-                val update = AppUpdater.fetchLatestUpdate(noiconVariant, includePrerelease)
-                if (update == null || !AppUpdater.isNewerThanInstalled(update)) return@Thread
-                val ignored = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
-                    .getString(PREFS_IGNORED_VERSION, null)
-                if (ignored != null && AppUpdater.compareVersions(update.version, ignored) <= 0) return@Thread
-                AppUpdater.postUpdateNotification(context, update)
-            } finally {
-                pendingResult.finish()
-            }
-        }.start()
-    }
-
-    companion object {
-        private const val PREFS_NAME = "org.microg.gms_updater"
-        private const val PREFS_IGNORED_VERSION = "ignored_version"
     }
 }

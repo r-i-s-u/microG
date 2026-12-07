@@ -68,7 +68,6 @@ Tafadhali sanidi nywila, PIN, au kufunga skrini kwa mchoro."</string>
     <string name="service_name_mcs">Ujumbe wa Wingu</string>
     <!-- Self check -->
     <!-- Settings strings -->
-    <string name="cond_gcm_bat_summary">Uliwezesha Cloud Messaging lakini una maboresho ya betri ambayo yanatumika kwa Huduma za microG. Ili arifa za push zifike, unapaswa kupuuza maboresho ya betri.</string>
     <string name="prefs_account">Mapendeleo ya akaunti</string>
     <string name="prefs_account_privacy">Taarifa binafsi &amp; faragha</string>
     <string name="prefs_account_security">Kuingia &amp; usalama</string>

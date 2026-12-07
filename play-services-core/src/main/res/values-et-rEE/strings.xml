@@ -97,9 +97,6 @@ Seadista parooliga, PIN-koodiga või mustriga ekraanilukk."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Teave</string>
     <string name="prefcat_details">Üksikasjad</string>
-    <string name="cond_gcm_bat_title">Aku optimeerimine on lubatud</string>
-    <string name="cond_gcm_bat_summary">Lülitasid sisse pilvsõnumside, kuid microG aku optimeerimine on aktiivne. Tõukemärguannete kohalejõudmiseks peaksid eirama aku optimeerimist.</string>
-    <string name="cond_gcm_bat_action">Eira optimeerimist</string>
     <string name="cond_perm_title">Luba puudub</string>
     <string name="prefs_account">Konto eelistused</string>
     <string name="prefs_account_privacy">Isiklikud andmed &amp; privaatsus</string>

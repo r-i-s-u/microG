@@ -97,9 +97,6 @@ Sila tetapkan kata laluan, PIN, atau kunci corak skrin."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Mengenai</string>
     <string name="prefcat_details">Butiran</string>
-    <string name="cond_gcm_bat_title">Pengoptimuman bateri didayakan</string>
-    <string name="cond_gcm_bat_summary">Anda telah mengaktifkan Pemesejan Awan tetapi mempunyai pengoptimuman bateri aktif untuk Perkhidmatan microG. Untuk notifikasi tolak sampai, anda harus mengabaikan pengoptimuman bateri.</string>
-    <string name="cond_gcm_bat_action">Abaikan pengoptimuman</string>
     <string name="prefs_account">Keutamaan akaun</string>
     <string name="prefs_account_privacy">Info peribadi &amp; privasi</string>
     <string name="prefs_account_security">Log masuk &amp; keselamatan</string>

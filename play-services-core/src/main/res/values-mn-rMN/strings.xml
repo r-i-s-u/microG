@@ -68,7 +68,6 @@
     <string name="service_name_mcs">Үүлэн мессеж</string>
     <!-- Self check -->
     <!-- Settings strings -->
-    <string name="cond_gcm_bat_summary">Та Cloud Messaging-ийг идэвхжүүлсэн боловч microG Services-ийн зай батлуурлах оновчлол идэвхтэй байна. Push мэдэгдлүүд хүрдэг байхын тулд зай батлуурлах оновчлолыг алгасах ёстой.</string>
     <string name="prefs_account">Бүртгэлийн тохиргоо</string>
     <string name="prefs_account_privacy">Хувийн мэдээлэл &amp; нууцлал</string>
     <string name="prefs_account_security">Нэвтрэх &amp; аюулгүй байдал</string>

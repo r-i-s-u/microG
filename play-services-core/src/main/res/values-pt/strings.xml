@@ -79,9 +79,6 @@
     <string name="prefcat_google_services">Serviços do Google</string>
     <string name="prefcat_services">Serviços</string>
     <string name="prefcat_test">Teste</string>
-    <string name="cond_gcm_bat_title">Otimizações de pilha ativadas</string>
-    <string name="cond_gcm_bat_summary">Ativou o Cloud Messaging, mas têm as otimizações de pilha ativas para os Serviços microG. Para que as notificações push sejam recebidas, deve desativar as otimizações da pilha.</string>
-    <string name="cond_gcm_bat_action">Desativar otimizações</string>
     <string name="cond_perm_title">Permissão faltando</string>
     <string name="prefs_account">Preferências da conta</string>
     <string name="prefs_account_privacy">Informação pessoal &amp; privacidade</string>

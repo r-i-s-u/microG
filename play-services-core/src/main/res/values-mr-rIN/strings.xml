@@ -81,7 +81,6 @@
     <!-- Self check -->
     <!-- Settings strings -->
     <string name="prefcat_about">बद्दल</string>
-    <string name="cond_gcm_bat_summary">तुम्ही Cloud Messaging सक्षम केले आहे परंतु microG Services साठी बॅटरी ऑप्टिमायझेशन सक्रिय आहे. पुश नोटिफिकेशन्स मिळवण्यासाठी तुम्ही बॅटरी ऑप्टिमायझेशन दुर्लक्षित केले पाहिजे.</string>
     <string name="cond_perm_title">परवानगी अनुपलब्ध</string>
     <string name="prefs_account">खाते पसंती</string>
     <string name="prefs_account_privacy">वैयक्तिक माहिती &amp; गोपनीयता</string>

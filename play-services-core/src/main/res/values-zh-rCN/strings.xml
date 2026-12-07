@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">关于</string>
     <string name="prefcat_details">详情</string>
-    <string name="cond_gcm_bat_title">电池优化已启用</string>
-    <string name="cond_gcm_bat_summary">您已启用云消息传递，但 microG 服务处于电池优化状态。为了接收推送通知，您应该忽略电池优化。</string>
-    <string name="cond_gcm_bat_action">忽略优化</string>
     <string name="cond_perm_title">权限缺失</string>
     <string name="prefs_account">帐户偏好设置</string>
     <string name="prefs_account_privacy">个人信息与隐私</string>

@@ -47,7 +47,6 @@
     <string name="service_name_mcs">கிளவுட் மெசேஜிங்</string>
     <!-- Self check -->
     <!-- Settings strings -->
-    <string name="cond_gcm_bat_summary">நீங்கள் Cloud Messaging-ஐ இயக்கியுள்ளீர்கள், ஆனால் microG Services-க்கு பேட்டரி உகப்பாக்கங்கள் செயல்பாட்டில் உள்ளன. புஷ் அறிவிப்புகள் வந்து சேர, நீங்கள் பேட்டரி உகப்பாக்கங்களைப் புறக்கணிக்க வேண்டும்.</string>
     <string name="prefs_account">கணக்கு விருப்பத்தேர்வுகள்</string>
     <string name="prefs_account_privacy">தனிப்பட்ட தகவல் &amp; தனியுரிமை</string>
     <string name="prefs_account_security">உள்நுழைவு &amp; பாதுகாப்பு</string>

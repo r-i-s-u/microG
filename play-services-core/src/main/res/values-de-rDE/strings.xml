@@ -97,9 +97,6 @@ Bitte richten Sie eine Bildschirmsperre mit Passwort, PIN oder Muster ein."</str
     <!-- Settings strings -->
     <string name="prefcat_about">Über</string>
     <string name="prefcat_details">Details</string>
-    <string name="cond_gcm_bat_title">Akkuoptimierungen aktiviert</string>
-    <string name="cond_gcm_bat_summary">Cloud-Nachrichten sind aktiviert, aber Akkuoptimierungen für MicroG-Dienste aktiv. Um Push-Benachrichtigungen zu erhalten, sollten Akkuoptimierungen ignoriert werden.</string>
-    <string name="cond_gcm_bat_action">Optimierungen ignorieren</string>
     <string name="cond_perm_title">Berechtigung fehlt</string>
     <string name="prefs_account">Kontoeinstellungen</string>
     <string name="prefs_account_privacy">Persönliche Daten &amp; Datenschutz</string>

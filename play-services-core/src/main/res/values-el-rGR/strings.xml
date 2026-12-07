@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">Πληροφορίες</string>
     <string name="prefcat_details">Λεπτομέρειες</string>
-    <string name="cond_gcm_bat_title">Η βελτιστοποίηση μπαταρίας είναι ενεργοποιημένη</string>
-    <string name="cond_gcm_bat_summary">Ενεργοποιήσατε το Cloud Messaging αλλά έχετε βελτιστοποιήσεις μπαταρίας ενεργές για τις υπηρεσίες microG. Για να φτάνουν οι ειδοποιήσεις push, θα πρέπει να αγνοήσετε τις βελτιστοποιήσεις μπαταρίας.</string>
-    <string name="cond_gcm_bat_action">Αγνόηση βελτιστοποιήσεων</string>
     <string name="cond_perm_title">Έλλειψη εξουσιοδότησης</string>
     <string name="prefs_account">Προτιμήσεις λογαριαμού</string>
     <string name="prefs_account_privacy">Προσωπικές πληροφορίες &amp; απόρρητο</string>

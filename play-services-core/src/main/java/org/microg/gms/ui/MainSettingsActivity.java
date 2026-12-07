@@ -2,7 +2,11 @@ package org.microg.gms.ui;
 
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
+import android.os.PowerManager;
+import android.provider.Settings;
 
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
@@ -19,14 +23,13 @@ import com.google.android.material.appbar.CollapsingToolbarLayout;
 
 import org.microg.gms.common.Constants;
 import org.microg.gms.ui.settings.SettingsProvider;
-import org.microg.gms.ui.updater.AppUpdater;
-import org.microg.gms.ui.updater.UpdateCheckScheduler;
 
 import static org.microg.gms.ui.UtilsKt.buildAlertDialog;
 import static org.microg.gms.ui.settings.SettingsProviderKt.getAllSettingsProviders;
 
 public class MainSettingsActivity extends AppCompatActivity {
     private AppBarConfiguration appBarConfiguration;
+    private boolean batteryOptimizationPromptShown;
 
     private static final String FIRST_RUN_MASTER = "org.microg.gms_firstRun";
     private static final String FIRST_RUN_PREF = "as_run";
@@ -81,20 +84,34 @@ public class MainSettingsActivity extends AppCompatActivity {
         });
 
         showDialogIfNeeded();
+    }
 
-        UpdateCheckScheduler.schedule(this);
-        AppUpdater.checkOnLaunch(this);
-        // The daily update notification needs POST_NOTIFICATIONS on Android 13+; a
-        // background receiver can never prompt, so ask while the settings screen is open.
-        AppUpdater.ensureUpdateNotificationPermission(this);
+    @Override
+    protected void onResume() {
+        super.onResume();
+        requestBatteryOptimizationExemption();
     }
 
     @Override
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
-        // Tapping the update notification can deliver the check extra to an already-running activity.
         setIntent(intent);
-        AppUpdater.checkOnLaunch(this);
+        batteryOptimizationPromptShown = false;
+        requestBatteryOptimizationExemption();
+    }
+
+    private void requestBatteryOptimizationExemption() {
+        if (batteryOptimizationPromptShown) return;
+        batteryOptimizationPromptShown = true;
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return;
+        PowerManager powerManager = (PowerManager) getSystemService(POWER_SERVICE);
+        if (powerManager == null || powerManager.isIgnoringBatteryOptimizations(getPackageName())) return;
+
+        Intent intent = new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS)
+                .setData(Uri.parse("package:" + getPackageName()));
+        if (intent.resolveActivity(getPackageManager()) != null) {
+            startActivity(intent);
+        }
     }
 
     @Override

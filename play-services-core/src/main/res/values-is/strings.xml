@@ -4,7 +4,6 @@
     <string name="gms_settings_name">microG-stillingar</string>
     <string name="allow">Leyfa</string>
     <string name="cond_perm_title">Heimild vantar</string>
-    <string name="cond_gcm_bat_action">Hunsa rafhlöðusparnað</string>
     <string name="pref_gcm_heartbeat_title">Uppfærslutíðni Cloud Messaging</string>
     <string name="pref_about_title">Um microG-þjónusturnar</string>
     <string name="gcm_messages_counter">Skilaboð: <xliff:g example="123">%1$d</xliff:g> (<xliff:g example="12345">%2$d</xliff:g> bæti)</string>
@@ -62,7 +61,6 @@
     <string name="prefcat_google_services">Google-þjónustur</string>
     <string name="prefcat_services">Þjónustur</string>
     <string name="prefcat_test">Prófun</string>
-    <string name="cond_gcm_bat_title">Rafhlöðusparnaður virkur</string>
     <string name="prefs_account">Eiginleikar aðgangs</string>
     <string name="prefs_account_privacy">Persónulegar upplýsingar og gagnaleynd</string>
     <string name="prefs_account_security">Innskráning og öryggi</string>
@@ -98,7 +96,6 @@
     <string name="auth_general_error_desc">Vandamál kom upp í samskiptunum við netþjóna Google.\n\nReyndu aftur síðar.</string>
     <string name="auth_finalize">Tækið þitt er að hafa samband við Google til að vista upplýsingar á reikninginn þinn.\n\nÞetta gæti tekið örfáar mínútur.</string>
     <string name="auth_action_step_perform_content_description">Smella til að framkvæma skref</string>
-    <string name="cond_gcm_bat_summary">Þú virkjaðir Cloud Messaging en ert með rafhlöðusparnað virkan fyrir microG-þjónustur Til að ýti-tilkynningar nái í gegn ættirðu að hunsa rafhlöðusparnað.</string>
     <string name="pref_auth_include_android_id_title">Auðkenna með skráningu tækis</string>
     <string name="pref_gcm_heartbeat_summary">Millibilið í sekúndum milli þess að athugað sé með Google-netþjóna. Aukning á þessari tölu mun minnka eyðslu af rafhlöðu, en gæti valdið töfum á ýti-tilkynningum push messages.\nÚrelt, verður skipt út í framtíðinni.</string>
     <string name="checkin_last_registration">Síðasta skráning: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>

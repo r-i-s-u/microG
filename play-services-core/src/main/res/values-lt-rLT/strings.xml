@@ -97,9 +97,6 @@ Nustatykite ekrano užraktą naudodami slaptažodį, PIN kodą arba šabloną."<
     <!-- Settings strings -->
     <string name="prefcat_about">Apie</string>
     <string name="prefcat_details">Informacija</string>
-    <string name="cond_gcm_bat_title">Akumuliatoriaus optimizavimas įjungtas</string>
-    <string name="cond_gcm_bat_summary">Įjungėte Cloud Messaging, bet microG paslaugoms taikomas baterijos optimizavimas. Kad gautumėte stumiamuosius pranešimus, turėtumėte nepaisyti baterijos optimizavimo.</string>
-    <string name="cond_gcm_bat_action">Ignoruoti optimizavimą</string>
     <string name="cond_perm_title">Trūksta leidimo</string>
     <string name="prefs_account">Paskyros nuostatos</string>
     <string name="prefs_account_privacy">Asmeninė informacija &amp; privatumas</string>

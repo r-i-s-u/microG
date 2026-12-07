@@ -97,9 +97,6 @@ Please set up a password, PIN, or pattern lock screen."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Om</string>
     <string name="prefcat_details">Information</string>
-    <string name="cond_gcm_bat_title">Batterioptimeringar är aktiverade</string>
-    <string name="cond_gcm_bat_summary">You enabled Cloud Messaging but have battery optimizations active for microG Services. For push notifications to arrive you should ignore battery optimizations.</string>
-    <string name="cond_gcm_bat_action">Ignorera optimeringarna</string>
     <string name="cond_perm_title">Behörigheten saknas</string>
     <string name="prefs_account">Account preferences</string>
     <string name="prefs_account_privacy">Personal info &amp; privacy</string>

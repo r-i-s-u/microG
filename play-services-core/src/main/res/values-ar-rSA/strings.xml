@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">لمحة</string>
     <string name="prefcat_details">التفاصيل</string>
-    <string name="cond_gcm_bat_title">تم تمكين تحسينات البطارية</string>
-    <string name="cond_gcm_bat_summary">لقد فعّلت Cloud Messaging، لكنّ تحسينات البطارية نشطة لخدمات microG. لكي تصل الإشعارات الفورية، يجب تجاهل تحسينات البطارية.</string>
-    <string name="cond_gcm_bat_action">تجاهل التحسينات</string>
     <string name="cond_perm_title">الإذن مفقود</string>
     <string name="prefs_account">تفضيلات الحساب</string>
     <string name="prefs_account_privacy">المعلومات الشخصية &amp; الخصوصية</string>

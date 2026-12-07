@@ -56,9 +56,6 @@ Dies kann etwas dauern."</string>
     <string name="prefcat_google_services">Google-Dienste</string>
     <string name="prefcat_services">Dienste</string>
     <string name="prefcat_test">Test</string>
-    <string name="cond_gcm_bat_title">Batterieoptimierung aktiv</string>
-    <string name="cond_gcm_bat_summary">Cloud Messaging ist aktiv, aber Batterieoptimierungen wurden für microG nicht deaktiviert. Damit Push-Nachrichten zugestellt werden können, muss Batterieoptimierung deaktiviert werden.</string>
-    <string name="cond_gcm_bat_action">Batterieoptimierung deaktivieren</string>
     <string name="cond_perm_title">Berechtigung fehlt</string>
     <string name="prefs_account">Kontoeinstellungen</string>
     <string name="prefs_account_privacy">Persönliche Daten &amp; Privatsphäre</string>

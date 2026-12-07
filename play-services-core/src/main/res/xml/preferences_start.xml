@@ -16,14 +16,6 @@
 
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
-    <Preference
-        android:key="pref_ignore_battery_optimization"
-        android:persistent="false"
-        android:layout="@layout/preference_material_battery_optimization"
-        android:summary="@string/pref_ignore_battery_optimization_summary"
-        android:title="@string/cond_gcm_bat_action"
-        app:iconSpaceReserved="false"
-        app:isPreferenceVisible="false" />
     <PreferenceCategory
         android:key="prefcat_header"
         android:layout="@layout/preference_material_category_none" />

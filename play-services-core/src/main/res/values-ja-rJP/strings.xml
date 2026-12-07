@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">このアプリについて</string>
     <string name="prefcat_details">詳細</string>
-    <string name="cond_gcm_bat_title">電池の最適化が有効です</string>
-    <string name="cond_gcm_bat_summary">クラウド メッセージングを有効にしていますが、microG サービスでバッテリーの最適化が有効になっています。プッシュ通知を受信するには、バッテリーの最適化を行わない設定に変更する必要があります。</string>
-    <string name="cond_gcm_bat_action">最適化を無効化</string>
     <string name="cond_perm_title">権限が不足しています</string>
     <string name="prefs_account">アカウント設定</string>
     <string name="prefs_account_privacy">個人情報とプライバシー</string>

@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">সম্পৰ্কে</string>
     <string name="prefcat_details">বিৱৰণ</string>
-    <string name="cond_gcm_bat_title">বেটাৰী অপ্টিমাইজেশ্বন সক্ৰিয় কৰা হৈছে</string>
-    <string name="cond_gcm_bat_summary">আপুনি ক্লাউড মেছেজিং সক্ৰিয় কৰিছে কিন্তু microG সেৱাসমূহৰ বাবে বেটাৰী অপ্টিমাইজেশ্যন সক্ৰিয় হৈ আছে। পুছ নোটিফিকেচনসমূহ লাভ কৰিবলৈ আপুনি বেটাৰী অপ্টিমাইজেশ্যন অৱহেলিত কৰিব লাগে।</string>
-    <string name="cond_gcm_bat_action">অপ্টিমাইজেশ্বন অৱহেলা কৰক</string>
     <string name="cond_perm_title">অনুমতিৰ অভাৱ</string>
     <string name="prefs_account">পেৰ্ছনাল একাউণ্টৰ পছন্দসমূহ</string>
     <string name="prefs_account_privacy">ব্যক্তিগত তথ্য ওamp; গোপনীয়তা</string>

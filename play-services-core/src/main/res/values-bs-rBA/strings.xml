@@ -97,9 +97,6 @@ Postavite lozinku, PIN ili obrazac za zaključavanje ekrana."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">O Morphe</string>
     <string name="prefcat_details">Detalji</string>
-    <string name="cond_gcm_bat_title">Optimizacije baterije su omogućene</string>
-    <string name="cond_gcm_bat_summary">Omogućili ste Cloud Messaging, ali su optimizacije baterije aktivne za microG usluge. Da bi push obavještenja stizala, trebali biste zanemariti optimizacije baterije.</string>
-    <string name="cond_gcm_bat_action">Ignoriši optimizacije</string>
     <string name="cond_perm_title">Nedostaje dozvola</string>
     <string name="prefs_account">Postavke računa</string>
     <string name="prefs_account_privacy">Lični podaci &amp; privatnost</string>

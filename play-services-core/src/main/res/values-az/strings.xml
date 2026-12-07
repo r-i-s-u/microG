@@ -51,9 +51,6 @@
     <string name="prefcat_about">Haqqında</string>
     <string name="prefcat_services">Xidmətlər</string>
     <string name="prefcat_test">Sınaq</string>
-    <string name="cond_gcm_bat_title">Batareya optimallaşması aktivdir</string>
-    <string name="cond_gcm_bat_summary">Simsiz Məlumatlandırmanı aktiv etmisiniz, lakin microG Xidmətləri üçün batareya optimallaşması aktivdir. Təkan bildirişləri almaq üçün batareya optimallaşmasın bağlamalısız.</string>
-    <string name="cond_gcm_bat_action">Optimallaşmalara məhəl qoyma</string>
     <string name="cond_perm_title">İcazə yoxdur</string>
     <string name="prefs_account">Hesab seçimləri</string>
     <string name="prefs_account_privacy">Şəxsi məlumat &amp; məxfilik</string>

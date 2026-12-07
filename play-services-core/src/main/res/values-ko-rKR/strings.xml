@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">정보</string>
     <string name="prefcat_details">세부 정보</string>
-    <string name="cond_gcm_bat_title">배터리 최적화가 활성화됨</string>
-    <string name="cond_gcm_bat_summary">클라우드 메시징을 활성화했지만 microG 서비스에 대한 배터리 최적화가 활성화되어 있습니다. 푸시 알림을 수신하려면 배터리 최적화를 비활성화해야 합니다.</string>
-    <string name="cond_gcm_bat_action">최적화 비활성화</string>
     <string name="cond_perm_title">권한이 누락됨</string>
     <string name="prefs_account">계정 환경설정</string>
     <string name="prefs_account_privacy">개인 정보 및 개인정보 보호</string>

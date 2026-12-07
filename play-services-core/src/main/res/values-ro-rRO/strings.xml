@@ -97,9 +97,6 @@ Vă rugăm să configurați o parolă, un PIN sau un model de blocare."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Despre</string>
     <string name="prefcat_details">Detalii</string>
-    <string name="cond_gcm_bat_title">Optimizări de baterie activate</string>
-    <string name="cond_gcm_bat_summary">Ați activat Cloud Messaging dar aveți optimizări de baterie active pentru Serviciile microG. Pentru ca notificările push să ajungă, ar trebui să ignorați optimizările de baterie.</string>
-    <string name="cond_gcm_bat_action">Ignorați optimizări</string>
     <string name="cond_perm_title">Permisiune lipsă</string>
     <string name="prefs_account">Preferințe cont</string>
     <string name="prefs_account_privacy">Informații personale &amp; confidențialitate</string>

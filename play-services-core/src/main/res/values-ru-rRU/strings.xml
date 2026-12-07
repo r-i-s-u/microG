@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">Об интеграции</string>
     <string name="prefcat_details">Детали</string>
-    <string name="cond_gcm_bat_title">Оптимизация батареи включена</string>
-    <string name="cond_gcm_bat_summary">Вы включили облачные сообщения, но для microG Services активна оптимизация батареи. Чтобы push-уведомления приходили, вам следует игнорировать оптимизацию батареи.</string>
-    <string name="cond_gcm_bat_action">Игнорировать оптимизацию</string>
     <string name="cond_perm_title">Отсутствует разрешение</string>
     <string name="prefs_account">Настройки учетной записи</string>
     <string name="prefs_account_privacy">Личная информация и конфиденциальность</string>

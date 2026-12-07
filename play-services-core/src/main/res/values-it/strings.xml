@@ -56,9 +56,6 @@ Questa operazione può richiedere alcuni secondi."</string>
     <string name="prefcat_google_services">Servizi Google</string>
     <string name="prefcat_services">Servizi</string>
     <string name="prefcat_test">Sperimentale</string>
-    <string name="cond_gcm_bat_title">Ottimizzazioni della batteria abilitate</string>
-    <string name="cond_gcm_bat_summary">Hai abilitato il servizio di messaggistica cloud, tuttavia le ottimizzazioni della batteria sono abilitate per microG. Al fine di garantire la ricezione delle notifiche push, dovresti selezionare l\'opzione per ignorare le ottimizzazioni della batteria.</string>
-    <string name="cond_gcm_bat_action">Ignora ottimizzazioni</string>
     <string name="cond_perm_title">Permesso mancante</string>
     <string name="prefs_account">Preferenze dell\'account</string>
     <string name="prefs_account_privacy">Informazioni personali e riservatezza</string>

@@ -117,7 +117,6 @@ Please set up a password, PIN, or pattern lock screen."</string>
 
 
 
-    <string name="pref_ignore_battery_optimization_summary">Touch here to disable battery optimizations. Not doing this may result in misbehaving applications.</string>
 
     <!-- Settings strings -->
 
@@ -129,9 +128,6 @@ Please set up a password, PIN, or pattern lock screen."</string>
     <string name="prefcat_services" translatable="false">Services</string>
     <string name="prefcat_test" translatable="false">Test</string>
 
-    <string name="cond_gcm_bat_title">Battery optimizations enabled</string>
-    <string name="cond_gcm_bat_summary">You enabled Cloud Messaging but have battery optimizations active for microG Services. For push notifications to arrive you should ignore battery optimizations.</string>
-    <string name="cond_gcm_bat_action">Ignore optimizations</string>
     <string name="cond_perm_title">Permission missing</string>
 
     <string name="prefs_account">Account preferences</string>

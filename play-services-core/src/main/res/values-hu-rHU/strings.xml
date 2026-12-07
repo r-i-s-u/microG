@@ -97,9 +97,6 @@ A Google-eszközregisztrációt a fiókbeállítás befejezése után letilthatj
     <!-- Settings strings -->
     <string name="prefcat_about">Névjegy</string>
     <string name="prefcat_details">Részletek</string>
-    <string name="cond_gcm_bat_title">Akkumulátoroptimalizálás engedélyezve</string>
-    <string name="cond_gcm_bat_summary">Engedélyezte a Cloud Messaging szolgáltatást, de a microG Services esetében aktív az akkumulátor-optimalizálás. A leküldéses értesítések érkezéséhez figyelmen kívül kell hagynia az akkumulátor-optimalizálást.</string>
-    <string name="cond_gcm_bat_action">Optimalizálások figyelmen kívül hagyása</string>
     <string name="cond_perm_title">Hiányzó engedély</string>
     <string name="prefs_account">Fiókbeállítások</string>
     <string name="prefs_account_privacy">Személyes adatok &amp; adatvédelem</string>

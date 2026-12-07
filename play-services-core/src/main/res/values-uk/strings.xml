@@ -59,9 +59,6 @@
     <string name="prefcat_google_services">Сервіси Google</string>
     <string name="prefcat_services">Сервіси</string>
     <string name="prefcat_test">Тест</string>
-    <string name="cond_gcm_bat_title">Увімкнута оптимізація енергоспоживання</string>
-    <string name="cond_gcm_bat_summary">Ви увімкнули Cloud Messaging але лиши оптимізацію енергоспоживання активним для microG. Аби отримувати push-сповіщення необхідно вимкнути оптимізацію енергоспоживання.</string>
-    <string name="cond_gcm_bat_action">Ігнорувати оптимізацію</string>
     <string name="cond_perm_title">Відсутній дозвіл</string>
     <string name="prefs_account">Налаштування облікового запису</string>
     <string name="prefs_account_privacy">Персональна інформація та приватність</string>

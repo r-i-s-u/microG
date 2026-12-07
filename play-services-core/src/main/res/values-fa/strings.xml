@@ -102,9 +102,6 @@
     <string name="prefcat_google_services">خدمات گوگل</string>
     <string name="prefcat_services">خدمات</string>
     <string name="prefcat_test">آزمایش</string>
-    <string name="cond_gcm_bat_title">بهینه‌سازی‌های باتری فعال است</string>
-    <string name="cond_gcm_bat_summary">شما پیام‌رسانی ابری را فعال کرده‌اید اما بهینه‌سازی‌های باتری برای خدمات میکروجی فعال است. برای دریافت آگاه‌سازهای فشاری، باید بهینه‌سازی‌های باتری را نادیده بگیرید.</string>
-    <string name="cond_gcm_bat_action">نادیده گرفتن بهینه‌سازی‌ها</string>
     <string name="cond_perm_title">فقدان دسترسی</string>
     <string name="prefs_account">ترجیحات حساب</string>
     <string name="prefs_account_privacy">داده‌های شخصی و حریم خصوصی</string>

@@ -97,9 +97,6 @@ Si us plau, configureu una contrasenya, un PIN o un patró de bloqueig de pantal
     <!-- Settings strings -->
     <string name="prefcat_about">Quant a</string>
     <string name="prefcat_details">Detalls</string>
-    <string name="cond_gcm_bat_title">Optimitzacions de bateria habilitades</string>
-    <string name="cond_gcm_bat_summary">Has activat el Cloud Messaging però tens actives les optimitzacions de bateria per als Serveis de microG. Perquè arribin les notificacions push, hauries d\'ignorar les optimitzacions de bateria.</string>
-    <string name="cond_gcm_bat_action">Ignorar optimitzacions</string>
     <string name="cond_perm_title">Falta el permís</string>
     <string name="prefs_account">Preferències del compte</string>
     <string name="prefs_account_privacy">Informació personal &amp; privacitat</string>

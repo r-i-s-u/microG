@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">เกี่ยวกับ</string>
     <string name="prefcat_details">รายละเอียด</string>
-    <string name="cond_gcm_bat_title">การปรับปรุงแบตเตอรี่ถูกเปิดใช้งาน</string>
-    <string name="cond_gcm_bat_summary">คุณเปิดใช้งาน Cloud Messaging แต่เปิดใช้งานการเพิ่มประสิทธิภาพแบตเตอรี่สำหรับบริการ microG ไว้ หากต้องการรับการแจ้งเตือนแบบพุช คุณควรเพิกเฉยต่อการเพิ่มประสิทธิภาพแบตเตอรี่</string>
-    <string name="cond_gcm_bat_action">ละเว้นการปรับปรุง</string>
     <string name="cond_perm_title">ขาดสิทธิ์</string>
     <string name="prefs_account">การตั้งค่าบัญชี</string>
     <string name="prefs_account_privacy">ข้อมูลส่วนบุคคล &amp; นโยบายความเป็นส่วนตัว</string>

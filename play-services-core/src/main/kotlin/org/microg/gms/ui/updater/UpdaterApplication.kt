@@ -21,13 +21,8 @@ import android.os.Build
 import com.google.android.material.color.DynamicColors
 
 /**
- * Applies the wallpaper colour scheme on Android 12+, and schedules the daily background
- * update check on app start so the alarm exists even if the user never opens the settings
- * screen or reboots.
- *
- * [UpdateCheckScheduler.schedule] is idempotent: it registers the same PendingIntent, so
- * re-calling it (from any process or any later launch) refreshes the existing alarm
- * instead of stacking duplicates.
+ * Applies the wallpaper colour scheme on Android 12+ and clears any daily update check
+ * alarm left behind by an older app version. Updates remain available as a manual action.
  */
 class UpdaterApplication : Application() {
 
@@ -38,7 +33,7 @@ class UpdaterApplication : Application() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
             DynamicColors.applyToActivitiesIfAvailable(this)
         }
-        UpdateCheckScheduler.schedule(this)
+        UpdateCheckScheduler.cancel(this)
         AppUpdater.persistDevChannelIfNeeded(this)
     }
 }

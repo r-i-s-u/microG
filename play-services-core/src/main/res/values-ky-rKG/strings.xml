@@ -69,7 +69,6 @@
     <!-- Self check -->
     <!-- Settings strings -->
     <string name="prefcat_about">Маалымат</string>
-    <string name="cond_gcm_bat_summary">Сиз Cloud Messaging кызматын иштеткенсиз, бирок microG Services үчүн батареяны оптималдаштыруу активдүү. Түрткү билдирүүлөрү келиши үчүн батареяны оптималдаштырууну четке кагуу керек.</string>
     <string name="prefs_account">Аккаунттун жөндөөлөрү</string>
     <string name="prefs_account_privacy">Жеке маалымат &amp; купуялуулук</string>
     <string name="prefs_account_security">Кирүү &amp; коопсуздук</string>

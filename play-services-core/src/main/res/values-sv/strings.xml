@@ -44,7 +44,6 @@
     <string name="signin_confirm_title">Tillåt att logga in på <xliff:g example="F-Droid">%1$s</xliff:g></string>
     <string name="sorry">Tyvärr…</string>
     <string name="pref_push_app_wake_for_delivery_title">Starta app på push-meddelande</string>
-    <string name="cond_gcm_bat_action">Inaktivera optimering</string>
     <string name="pref_about_summary">Versionsinformation och använda bibliotek</string>
     <string name="perm_provision_description">Tillåter appen att konfigurera mikro G-tjänster utan användarinteraktion</string>
     <string name="gcm_enable_switch">Ta emot push-meddelanden</string>
@@ -52,7 +51,6 @@
     <string name="network_type_mobile">Mobilt nätverk</string>
     <string name="pref_auth_trust_google_summary">När inaktivering frågas användaren innan en apps auktorisationsförfrågan skickas till Google. Vissa appar kommer inte att kunna använda Google-kontot om detta är inaktiverat.</string>
     <string name="ask_permission_tos">Genom att fortsätta tillåter du att appen och Google använder din information i enlighet med deras respektive användarvillkor och sekretesspolicyer.</string>
-    <string name="cond_gcm_bat_summary">Du aktiverade Cloud Messaging men har batterioptimering aktivt för mikroG-tjänster. För att push-meddelanden skall kunna tas emot bör du avaktivera batterioptimering.</string>
     <string name="pref_info_status">Status</string>
     <string name="gcm_allow_app_popup">Vill du tillåta <xliff:g example="F-Droid">%1$s</xliff:g> att registrera sig för push-meddelanden?</string>
     <string name="pref_gcm_apps_summary">Lista över appar som för närvarande är registrerade för Cloud Messaging.</string>
@@ -77,7 +75,6 @@
     <string name="ask_scope_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> vill:</string>
     <string name="prefcat_push_apps_unregistered_title">Oregistrerade appar</string>
     <string name="gms_settings_name">microG-inställningar</string>
-    <string name="cond_gcm_bat_title">Batterioptimering aktiverad</string>
     <string name="pref_add_account_title">Konto</string>
     <string name="signin_subtext_policy">Innan du använder den här appen, granska dess %1$s och %2$s.</string>
     <string name="gcm_not_registered">Inte registrerad</string>

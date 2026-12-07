@@ -68,7 +68,6 @@
     <string name="service_name_mcs">Бұлтты хабарламалар</string>
     <!-- Self check -->
     <!-- Settings strings -->
-    <string name="cond_gcm_bat_summary">Сіз Cloud Messaging функциясын қостыңыз, бірақ microG Services үшін батареяны оңтайландыру белсенді. Push-хабарламалардың келуі үшін батареяны оңтайландыруды игнорлау керек.</string>
     <string name="prefs_account">Аккаунт баптаулары</string>
     <string name="prefs_account_privacy">Жеке мәліметтер &amp; құпиялылық</string>
     <string name="prefs_account_security">Кіру &amp; қауіпсіздік</string>

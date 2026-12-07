@@ -53,9 +53,6 @@
     <string name="prefcat_google_services">Google сервисы</string>
     <string name="prefcat_services">Сервисы</string>
     <string name="prefcat_test">Тест</string>
-    <string name="cond_gcm_bat_title">Активна оптимизация энергопотребления</string>
-    <string name="cond_gcm_bat_summary">Вы включили облачный обмен сообщениями, но у вас активна оптимизация энергопотребления для microG. Чтобы получать push-уведомления вам необходимо разрешить приложению работать в фоновом режиме.</string>
-    <string name="cond_gcm_bat_action">Разрешить работу в фоне</string>
     <string name="cond_perm_title">Отсутствуют разрешения</string>
     <string name="prefs_account">Настройки аккаунта</string>
     <string name="prefs_account_privacy">Персональная информация и приватность</string>

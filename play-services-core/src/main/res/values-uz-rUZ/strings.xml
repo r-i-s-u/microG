@@ -62,7 +62,6 @@ Iltimos, parol, PIN-kod yoki grafik qulfni sozlang."</string>
     <string name="service_name_mcs">Bulutli xabarlar</string>
     <!-- Self check -->
     <!-- Settings strings -->
-    <string name="cond_gcm_bat_summary">Siz Cloud Messaging-ni yoqdingiz, lekin microG xizmatlari uchun batareya optimallashtirishlari faol. Push-bildirishnomalar kelishi uchun batareya optimallashtirishlarini e\'tiborsiz qoldirishingiz kerak.</string>
     <string name="prefs_account">Hisob sozlamalari</string>
     <string name="prefs_account_privacy">Shaxsiy ma\'lumotlar &amp; maxfiylik</string>
     <string name="prefs_account_security">Tizimga kirish &amp; xavfsizlik</string>

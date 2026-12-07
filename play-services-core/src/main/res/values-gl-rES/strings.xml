@@ -98,9 +98,6 @@ Configura un contrasinal, un PIN ou un patrón de bloqueo de pantalla."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Acerca de</string>
     <string name="prefcat_details">Detalles</string>
-    <string name="cond_gcm_bat_title">Optimización da batería activada</string>
-    <string name="cond_gcm_bat_summary">Activaches Cloud Messaging pero ten optimizacións de baterías activas para os servizos de microG. Para que as notificacións push chegen, tes que ignorar as optimizacións da batería.</string>
-    <string name="cond_gcm_bat_action">Ignorar optimizacións</string>
     <string name="cond_perm_title">Permiso faltante</string>
     <string name="prefs_account">Preferencias da conta</string>
     <string name="prefs_account_privacy">Información persoal e privacidade</string>

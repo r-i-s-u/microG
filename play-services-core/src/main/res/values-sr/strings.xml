@@ -52,9 +52,6 @@
     <string name="prefcat_about">О програму</string>
     <string name="prefcat_components">Компоненте</string>
     <string name="prefcat_services">Услуге</string>
-    <string name="cond_gcm_bat_title">Оптимизације батерије омогућене</string>
-    <string name="cond_gcm_bat_summary">Омогућили сте размену порука у облаку, али имате активне оптимизације батерије за microG услуге. Да би стигла push-обавештења, занемарите оптимизације батерије.</string>
-    <string name="cond_gcm_bat_action">Занемари оптимизације</string>
     <string name="cond_perm_title">Недостају дозволе</string>
     <string name="prefs_account">Подешавања налога</string>
     <string name="prefs_account_privacy">Лични подаци и приватност</string>

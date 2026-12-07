@@ -75,9 +75,6 @@
     <string name="prefcat_google_services">Google Servisleri</string>
     <string name="prefcat_services">Hizmetler</string>
     <string name="prefcat_test">Test</string>
-    <string name="cond_gcm_bat_title">Pil optimizasyonları açık</string>
-    <string name="cond_gcm_bat_action">Optimizasyonları kapat</string>
-    <string name="cond_gcm_bat_summary">Cloud Messaging\'i etkinleştirdiniz ancak microG Servisleri için pil optimizasyonları etkin. Anlık bildirimlerin gelmesi için pil optimizasyonlarını devre dışı bırakmalısınız.</string>
     <string name="cond_perm_title">İzin eksik</string>
     <string name="prefs_account">Hesap tercihleri</string>
     <string name="prefs_account_privacy">Kişisel bilgiler &amp; gizlilik</string>

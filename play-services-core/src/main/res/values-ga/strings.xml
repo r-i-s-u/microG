@@ -94,9 +94,6 @@
     <string name="prefcat_components">Comhpháirteanna</string>
     <string name="prefcat_configuration">Cumraíocht</string>
     <string name="prefcat_google_services">Seirbhísí Google</string>
-    <string name="cond_gcm_bat_title">Optamaithe ceallraí cumasaithe</string>
-    <string name="cond_gcm_bat_summary">Chumasaigh tú Cloud Messaging ach tá optimizations ceallraí gníomhach le haghaidh Seirbhísí microG. Le haghaidh fógraí brú chun teacht ba chóir duit neamhaird a dhéanamh optimizations ceallraí.</string>
-    <string name="cond_gcm_bat_action">Déan neamhaird de bharrfheabhsuithe</string>
     <string name="cond_perm_title">Cead ar iarraidh</string>
     <string name="prefs_account">Sainroghanna cuntais</string>
     <string name="pref_auth_trust_google_summary">Nuair atá sé díchumasaithe, iarrtar ar an úsáideoir sula seoltar iarratas údaraithe feidhmchláir chuig Google. Teipfidh ar roinnt feidhmchlár an cuntas Google a úsáid má tá sé seo díchumasaithe.</string>

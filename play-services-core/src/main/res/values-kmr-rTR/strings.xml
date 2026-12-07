@@ -68,7 +68,6 @@ Ji kerema xwe şîfreyek, PINek, an qulkirineke şablonê bicihkînin."</string>
     <string name="service_name_mcs">Peyamên Ewira</string>
     <!-- Self check -->
     <!-- Settings strings -->
-    <string name="cond_gcm_bat_summary">Te Cloud Messaging çalak kir lê optimîzasyonên bateriyê ji bo Servîsên microG çalak in. Ji bo ku agahdariyên push bigihîjin, divê tu optimîzasyonên bateriyê paşguh bikî.</string>
     <string name="prefs_account">Mînasên hesabê</string>
     <string name="prefs_account_privacy">Agahiyên kesane &amp; dîmenê taybet</string>
     <string name="prefs_account_security">Temamkirina nasnameyê &amp; ewlehî</string>

@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">關於</string>
     <string name="prefcat_details">詳細資訊</string>
-    <string name="cond_gcm_bat_title">已啟用電池最佳化</string>
-    <string name="cond_gcm_bat_summary">您已啟用雲端訊息，但 microG 服務的電池最佳化仍為啟用狀態。為了讓推播通知送達，您應該忽略電池最佳化。</string>
-    <string name="cond_gcm_bat_action">忽略最佳化</string>
     <string name="cond_perm_title">缺失權限</string>
     <string name="prefs_account">帳戶偏好設定</string>
     <string name="prefs_account_privacy">個人資訊與隱私權</string>

@@ -97,9 +97,6 @@ Sicela usethele ipasiwedi, i-PIN, noma ukuvalwa kwesikrini kwephethamu."</string
     <!-- Settings strings -->
     <string name="prefcat_about">Mayelana</string>
     <string name="prefcat_details">Imininingwane</string>
-    <string name="cond_gcm_bat_title">Ukuthuthukiswa kwebhethri kuvuliwe</string>
-    <string name="cond_gcm_bat_summary">Uvule i-Cloud Messaging kodwa unokuhambisana kombethe bwebhethri okusebenzayo kuma-microG Services. Ukuze izaziso zokuphusha zifike, kufanele unganaki ukuhambisana kombethe bwebhethri.</string>
-    <string name="cond_gcm_bat_action">Nakela ukuthuthukiswa</string>
     <string name="cond_perm_title">Imvume ayikho</string>
     <string name="prefs_account">Izinketho ze-akhawunti</string>
     <string name="prefs_account_privacy">Ulwazi lomuntu &amp; ubumfihlo</string>

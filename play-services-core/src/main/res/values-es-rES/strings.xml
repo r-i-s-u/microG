@@ -97,9 +97,6 @@ Configure una contraseña, un PIN o una pantalla de bloqueo de patrones."</strin
     <!-- Settings strings -->
     <string name="prefcat_about">Acerca de</string>
     <string name="prefcat_details">Detalles</string>
-    <string name="cond_gcm_bat_title">Optimizaciones de la batería habilitadas</string>
-    <string name="cond_gcm_bat_summary">Habilitó Mensajería en la Nube pero tiene optimizaciones de batería activas para los servicios microG. Para que lleguen notificaciones push debes ignorar las optimizaciones de la batería.</string>
-    <string name="cond_gcm_bat_action">Ignorar optimizaciones</string>
     <string name="cond_perm_title">Permisos faltantes</string>
     <string name="prefs_account">Preferencias de cuenta</string>
     <string name="prefs_account_privacy">Información personal &amp; privacidad</string>

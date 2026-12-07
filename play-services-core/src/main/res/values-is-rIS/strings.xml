@@ -97,9 +97,6 @@ Vinsamlegast stilltu lykilorð, PIN eða mynsturlás á skjánum."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Um</string>
     <string name="prefcat_details">Upplýsingar</string>
-    <string name="cond_gcm_bat_title">Rafhlöðu stillingar eru virkjaðar</string>
-    <string name="cond_gcm_bat_summary">Þú virkjaðir skýjaskilaboð en hefur virka rafhlöðubestun fyrir microG þjónustur. Til að tilkynningarnar berist ættir þú að hunsa rafhlöðubestun.</string>
-    <string name="cond_gcm_bat_action">Ignorera stillingar</string>
     <string name="cond_perm_title">Leyfi vantar</string>
     <string name="prefs_account">Stillingar reiknings</string>
     <string name="prefs_account_privacy">Persónuupplýsingar &amp; persónuvernd</string>

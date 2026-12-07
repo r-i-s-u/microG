@@ -98,9 +98,6 @@ Veuillez configurer un écran de verrouillage avec un mot de passe, un code PIN 
     <!-- Settings strings -->
     <string name="prefcat_about">À propos</string>
     <string name="prefcat_details">Détails</string>
-    <string name="cond_gcm_bat_title">Optimisations de la batterie activées</string>
-    <string name="cond_gcm_bat_summary">Vous avez activé Cloud Messaging, mais les optimisations de la batterie sont actives pour microG Services. Pour que les notifications push arrivent, vous devriez ignorer les optimisations de la batterie.</string>
-    <string name="cond_gcm_bat_action">Ignorer les optimisations</string>
     <string name="cond_perm_title">Autorisation manquante</string>
     <string name="prefs_account">Préférences du compte</string>
     <string name="prefs_account_privacy">Informations personnelles &amp; confidentialité</string>

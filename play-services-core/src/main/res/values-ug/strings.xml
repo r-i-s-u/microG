@@ -59,9 +59,6 @@
     <string name="prefcat_google_services">Google مۇلازىمىتى</string>
     <string name="prefcat_services">مۇلازىمەت</string>
     <string name="prefcat_test">سىناق</string>
-    <string name="cond_gcm_bat_title">توكدان ئەلالاشتۇرۇش قوزغىتىلدى</string>
-    <string name="cond_gcm_bat_summary">microG مۇلازىمىتىنىڭ توكدان ئەلالاشتۇرۇشىنى ئاكتىپلانغاندىن كېيىن بۇلۇت ئۇچۇرلىشىشنى قوزغاتتىڭىز. يەتكۈزۈش ئۇقتۇرۇشىنىڭ ئادەتتىكىدەك يېتىپ بېرىشى ئۈچۈن توكدان ئەلالاشتۇرۇشقا پەرۋا قىلماسلىقىڭىز كېرەك.</string>
-    <string name="cond_gcm_bat_action">ئەلالاشتۇرۇشقا پەرۋا قىلما</string>
     <string name="cond_perm_title">ئىجازەت كەم</string>
     <string name="prefs_account">ھېسابات مايىللىقى</string>
     <string name="pref_auth_trust_google_title">ئەپ ئىجازىتىنى Google تەمىنلەيدۇ</string>

@@ -55,9 +55,6 @@ Spróbuj ponownie później."</string>
     <string name="prefcat_google_services">Usługi Google</string>
     <string name="prefcat_services">Usługi w tle</string>
     <string name="prefcat_test">Test</string>
-    <string name="cond_gcm_bat_title">Optymalizacja baterii włączona</string>
-    <string name="cond_gcm_bat_summary">Aktywowano usługę Cloud Messaging, ale optymalizacja baterii dla usługi microG jest włączona. Aby powiadomienia ‘push’ działały, należy wyłączyć optymalizację baterii dla microG.</string>
-    <string name="cond_gcm_bat_action">Ignoruj optymalizacje</string>
     <string name="cond_perm_title">Brakuje uprawnień</string>
     <string name="prefs_account">Ustawienia konta</string>
     <string name="prefs_account_privacy">Ustawienia osobiste i prywatność</string>

@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">ስለ</string>
     <string name="prefcat_details">ዝርዝሮች</string>
-    <string name="cond_gcm_bat_title">የባትሪ ማመቻቻዎች ንቁ ናቸው</string>
-    <string name="cond_gcm_bat_summary">የክላውድ መልዕክት ልውውጥን አነቃቅተዋል ነገር ግን ለ microG አገልግሎቶች የባትሪ ማመቻቻዎች ንቁ ናቸው። የፑሽ ማሳወቂያዎች እንዲደርሱዎት የባትሪ ማመቻቻዎችን ችላ ማለት አለብዎት።</string>
-    <string name="cond_gcm_bat_action">ማመቻቻዎችን ችላ በሉ</string>
     <string name="cond_perm_title">ፈቃድ የለም</string>
     <string name="prefs_account">የአካውንት ምርጫዎች</string>
     <string name="prefs_account_privacy">የግል መረጃ &amp; ግላዊነት</string>

@@ -99,9 +99,6 @@ Socraigh pasfhocal, PIN, nó patrún glas scáileáin le do thoil."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Maidir</string>
     <string name="prefcat_details">Sonraí</string>
-    <string name="cond_gcm_bat_title">Uasmhéaduithe ceallraí cumasaithe</string>
-    <string name="cond_gcm_bat_summary">Chumasaigh tú Teachtaireachtaí Néil ach tá uasmhéaduithe ceallraí gníomhach do Sheirbhísí microG. Chun fógraí brú a fháil, ba chóir duit neamhaird a dhéanamh d\'uasmhéaduithe ceallraí.</string>
-    <string name="cond_gcm_bat_action">Déan neamhaird ar uasmhéaduithe</string>
     <string name="cond_perm_title">Cead ar iarraidh</string>
     <string name="prefs_account">Roghanna cuntais</string>
     <string name="prefs_account_privacy">Eolas pearsanta &amp; príobháideacht</string>

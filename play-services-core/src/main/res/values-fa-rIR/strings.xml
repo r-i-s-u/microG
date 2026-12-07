@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">درباره</string>
     <string name="prefcat_details">جزئیات</string>
-    <string name="cond_gcm_bat_title">بهینه‌سازی‌های باتری فعال‌اند</string>
-    <string name="cond_gcm_bat_summary">پیام‌رسانی ابری را فعال کرده‌اید، اما بهینه‌سازی‌های باتری برای سرویس‌های microG فعال است. برای رسیدن اعلان‌های فشاری، باید بهینه‌سازی‌های باتری را نادیده بگیرید.</string>
-    <string name="cond_gcm_bat_action">نادیده‌گرفتن بهینه‌سازی‌ها</string>
     <string name="cond_perm_title">مجوز وجود ندارد</string>
     <string name="prefs_account">ترجیحات حساب</string>
     <string name="prefs_account_privacy">اطلاعات شخصی و حریم خصوصی</string>

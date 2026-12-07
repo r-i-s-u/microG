@@ -97,9 +97,6 @@ Kontuaren konfigurazioa amaitu ondoren, Google-en gailu-erregistroa desaktibaezu
     <!-- Settings strings -->
     <string name="prefcat_about">Gutera</string>
     <string name="prefcat_details">Xehetasunak</string>
-    <string name="cond_gcm_bat_title">Bateria optimizazioak aktibatuta</string>
-    <string name="cond_gcm_bat_summary">Cloud Messaging aktibatu duzu baina microG Zerbitzuentzat bateriako optimizazioak aktibo dituzu. Push jakinarazpenak iristeko, bateriako optimizazioak ezieratu behar dituzu.</string>
-    <string name="cond_gcm_bat_action">Optimizazioak ezagutu</string>
     <string name="cond_perm_title">Baimenik gabe</string>
     <string name="prefs_account">Kontuaren preferentziak</string>
     <string name="prefs_account_privacy">Informazio pertsonala &amp; pribatutasuna</string>

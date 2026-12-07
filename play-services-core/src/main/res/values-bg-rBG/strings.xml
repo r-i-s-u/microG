@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">Относно</string>
     <string name="prefcat_details">Деталі</string>
-    <string name="cond_gcm_bat_title">Оптимізація батареї активна</string>
-    <string name="cond_gcm_bat_summary">Включили сте Cloud Messaging, но има активни и оптимизации на батерията за услугите на microG. За да получава push уведем, трябва да игнорирате оптимизации на батерията.</string>
-    <string name="cond_gcm_bat_action">Ігнорувати оптимізацію</string>
     <string name="cond_perm_title">Недостатньо дозволу</string>
     <string name="prefs_account">Предпочитания на акаунта</string>
     <string name="prefs_account_privacy">Лична информация &amp; повериделност</string>

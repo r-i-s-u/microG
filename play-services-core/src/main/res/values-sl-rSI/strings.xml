@@ -97,9 +97,6 @@ Nastavite geslo, PIN ali vzorec za zaklepanje zaslona."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">O programu</string>
     <string name="prefcat_details">Podrobnosti</string>
-    <string name="cond_gcm_bat_title">Optimizacija baterije je omogočena</string>
-    <string name="cond_gcm_bat_summary">Omogočili ste Cloud Messaging, vendar imate za storitve microG aktivno optimizacijo baterije. Da bi potisna obvestila prišla, morate ignorirati optimizacije baterije.</string>
-    <string name="cond_gcm_bat_action">Ignoriraj optimizacije</string>
     <string name="cond_perm_title">Ni dovoljenja</string>
     <string name="prefs_account">Nastavitve računa</string>
     <string name="prefs_account_privacy">Osebne informacije &amp; zasebnost</string>

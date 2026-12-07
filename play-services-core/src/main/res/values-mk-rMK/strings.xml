@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">За</string>
     <string name="prefcat_details">Детали</string>
-    <string name="cond_gcm_bat_title">Оптимизации за батерија се овозможени</string>
-    <string name="cond_gcm_bat_summary">Овозможивте размена на пораки во облак, но имате активни оптимизации на батеријата за microG услугите. За да пристигнуваат push известувања, треба да ги игнорирате оптимизациите на батеријата.</string>
-    <string name="cond_gcm_bat_action">Игнорирај оптимизации</string>
     <string name="cond_perm_title">Дозволата фали</string>
     <string name="prefs_account">Поставки за сметката</string>
     <string name="prefs_account_privacy">Лични информации &amp; приватност</string>

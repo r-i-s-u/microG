@@ -97,9 +97,6 @@ Por favor, configure uma senha, PIN ou padrão de bloqueio de tela."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Sobre</string>
     <string name="prefcat_details">Detalhes</string>
-    <string name="cond_gcm_bat_title">Otimizações de bateria ativadas</string>
-    <string name="cond_gcm_bat_summary">Você ativou o Cloud Messaging, mas tem otimizações de bateria ativas para os serviços microG. Para que as notificações push cheguem, você deve ignorar as otimizações de bateria.</string>
-    <string name="cond_gcm_bat_action">Ignorar as otimizações</string>
     <string name="cond_perm_title">Permissão ausente</string>
     <string name="prefs_account">Preferências da conta</string>
     <string name="prefs_account_privacy">Informações pessoais &amp; privacidade</string>

@@ -97,9 +97,6 @@ Vennligst sett opp et passord, en PIN-kode eller et mønsterlås."</string>
     <!-- Settings strings -->
     <string name="prefcat_about">Om</string>
     <string name="prefcat_details">Detaljer</string>
-    <string name="cond_gcm_bat_title">Batterioptimaliseringer aktivert</string>
-    <string name="cond_gcm_bat_summary">Du har aktivert Cloud Messaging, men har batterioptimaliseringer aktive for microG-tjenester. For at push-varsler skal komme frem, bør du ignorere batterioptimaliseringer.</string>
-    <string name="cond_gcm_bat_action">Ignorer optimaliseringer</string>
     <string name="cond_perm_title">Tillatelse mangler</string>
     <string name="prefs_account">Kontoinnstillinger</string>
     <string name="prefs_account_privacy">Personlig informasjon &amp; personvern</string>

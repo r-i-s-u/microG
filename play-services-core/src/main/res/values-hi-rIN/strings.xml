@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">अबाउट</string>
     <string name="prefcat_details">डिटेल्स</string>
-    <string name="cond_gcm_bat_title">बैटरी ऑप्टिमाइज़ेशन सक्षम है</string>
-    <string name="cond_gcm_bat_summary">आपने क्लाउड मैसेजिंग सक्षम किया है लेकिन microG सेवाओं के लिए बैटरी अनुकूलन सक्रिय है। पुश सूचनाएं प्राप्त करने के लिए आपको बैटरी अनुकूलन को अनदेखा करना चाहिए।</string>
-    <string name="cond_gcm_bat_action">ऑप्टिमाइज़ेशन को अनदर करें</string>
     <string name="cond_perm_title">अनुमति नहीं है</string>
     <string name="prefs_account">खाता प्राथमिकताएँ</string>
     <string name="prefs_account_privacy">व्यक्तिगत जानकारी और गोपनीयता</string>

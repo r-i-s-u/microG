@@ -49,8 +49,6 @@
     <string name="prefcat_about">O aplikaci</string>
     <string name="prefcat_services">Služby</string>
     <string name="prefcat_test">Test</string>
-    <string name="cond_gcm_bat_title">Optimalizace baterie povoleny</string>
-    <string name="cond_gcm_bat_summary">Povolili jste cloudové zprávy, ale nepovolili jste ignorování optimalizací baterie pro Služby microG. Aby vám mohla všechna oznámení správně dorazit, doporučujeme povolit ignorování optimalizací baterie.</string>
     <string name="pref_auth_trust_google_title">Věřit společnosti Google u oprávnění aplikací</string>
     <string name="pref_auth_trust_google_summary">Pokud je tato možnost zakázána, bude uživatel dotázán před odesláním ověřovacího požadavku společnosti Google. Při zakázání se nemusí některým aplikacím podařit použít účet Google.</string>
     <string name="pref_auth_visible_title">Umožnit aplikacím hledat účty</string>
@@ -129,7 +127,6 @@
     <string name="pref_auth_strip_device_name_title">Odstranit název zařízení při ověřování</string>
     <string name="pref_info_status">Stav</string>
     <string name="prefcat_push_apps_unregistered_title">Neregistrované aplikace</string>
-    <string name="cond_gcm_bat_action">Ignorovat optimalizace</string>
     <string name="pref_checkin_enable_summary">Zaregistruje vaše zařízení do služeb Google a vytvoří unikátní identifikátor zařízení. microG odstraní z registračních dat všechny identifikační prvky kromě názvu vašeho účtu Google.</string>
     <string name="pref_more_settings">Další</string>
     <string name="pref_accounts_summary">Přidat a spravovat účty Google</string>

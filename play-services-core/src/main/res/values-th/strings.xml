@@ -60,7 +60,6 @@
     <string name="prefcat_google_services">Google Services</string>
     <string name="prefcat_services">บริการ</string>
     <string name="prefcat_test">ทดสอบ</string>
-    <string name="cond_gcm_bat_title">เปิดใช้งานการเพิ่มประสิทธิภาพแบตเตอรี่แล้ว</string>
     <string name="auth_action_notification_channel_name">การแจ้งเตือนบัญชี Google</string>
     <string name="auth_action_notification_title">จำเป็นต้องดำเนินการกับบัญชี</string>
     <string name="auth_action_notification_channel_description">แจ้งเตือนเมื่อบัญชี Google ของคุณต้องมีการตั้งค่าเพิ่มเติมก่อนถึงจะสามารถใช้งานได้ หรือเมื่อบัญชีเข้ากันไม่ได้กับ microG</string>
@@ -106,8 +105,6 @@
     <string name="pref_auth_include_android_id_summary">เมื่อปิดการใช้งาน คำขอการตรวจสอบสิทธิ์จะไม่เชื่อมโยงกับการลงทะเบียนอุปกรณ์ ซึ่งอาจทำให้อุปกรณ์ที่ไม่ได้รับอนุญาตสามารถลงชื่อเข้าใช้ได้ แต่ก็อาจส่งผลลัพธ์ที่ไม่คาดคิดได้</string>
     <string name="pref_gcm_heartbeat_summary">ระยะเวลาเป็นวินาทีที่ระบบจะส่งสัญญาณไปยังเซิร์ฟเวอร์ของ Google การเพิ่มจำนวนนี้จะช่วยลดการใช้แบตเตอรี่ แต่ข้อความพุชอาจเกิดความล่าช้าได้\nไม่สนับสนุนอีกต่อไป แต่จะถูกแทนที่ในรุ่นถัดไป</string>
     <string name="pref_gcm_ping_interval">ช่วงเวลาปิง: <xliff:g example="10 minutes">%1$s</xliff:g></string>
-    <string name="cond_gcm_bat_summary">คุณได้เปิดใช้งาน Cloud Messaging แต่ว่ามีการสั่งงานการเพิ่มประสิทธิภาพแบตเตอรี่สำหรับบริการ microG ร่วมด้วย หากต้องการให้การแจ้งเตือนแบบพุชมาถึงคุณ ควรละเว้นการเพิ่มประสิทธิภาพแบตเตอรี่</string>
-    <string name="cond_gcm_bat_action">ละเว้นการเพิ่มประสิทธิภาพ</string>
     <string name="cond_perm_title">ขาดการอนุญาต</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging คือผู้ให้บริการการแจ้งเตือนแบบพุชที่แอปพลิเคชันของบุคคลที่สามจำนวนมากใช้ หากต้องการใช้งาน คุณต้องเปิดใช้งานการลงทะเบียนอุปกรณ์</string>
     <string name="pref_gcm_heartbeat_title">รอบในการส่งข้อความบนคลาวด์</string>

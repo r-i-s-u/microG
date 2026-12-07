@@ -97,9 +97,6 @@
     <!-- Settings strings -->
     <string name="prefcat_about">אודות</string>
     <string name="prefcat_details">פרטים</string>
-    <string name="cond_gcm_bat_title">הפעלת אופטימיזציות סוללה מופעלת</string>
-    <string name="cond_gcm_bat_summary">התעלמת אופטימזציית הסוללה פעיל עבור שירותי microG, אך הפעת לאט Cloud Messaging. כדי שהודעות push יגיעו, עליך להתעלם מאופטימיזציית הסוללה.</string>
-    <string name="cond_gcm_bat_action">התעלם מאופטימיזציות</string>
     <string name="cond_perm_title">חסרה הרשאה</string>
     <string name="prefs_account">הגדרות חשבון</string>
     <string name="prefs_account_privacy">מידע אישי &amp; ואישיות</string>

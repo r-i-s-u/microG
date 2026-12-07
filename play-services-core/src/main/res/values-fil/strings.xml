@@ -43,9 +43,6 @@
     <string name="prefcat_google_services">Mga Serbisyo ng Google</string>
     <string name="prefcat_services">Mga serbisyo</string>
     <string name="prefcat_test">Pagsubok</string>
-    <string name="cond_gcm_bat_title">Naka-enable ang pag-optimize ng baterya</string>
-    <string name="cond_gcm_bat_summary">Na-enable mo ang Cloud na Pagmemensahe pero aktibo ang pag-optimize ng baterya para sa Mga Serbisyo ng microG. Para makatanggap ng mga notification kailangan mong hindi pansinin ang pag-optimize ng baterya.</string>
-    <string name="cond_gcm_bat_action">Huwag pansinin ang mga optimization</string>
     <string name="cond_perm_title">Nawawalang pahintulot</string>
     <string name="prefs_account">Mga kagustuhan ng account</string>
     <string name="prefs_account_privacy">Personal na impormasyon at privacy</string>
