@@ -16,39 +16,6 @@
 
 microG Services is a FLOSS (Free/Libre Open Source Software) framework to allow applications designed for Google Play Services to run on systems where Play Services is not available. All source code is open source; the only exception is the native `libpot.so` libraries described [below](#native-binaries).
 
-## Download variants
-
-Six variants are offered:
-
-- `microg-version.apk` — Universal
-- `microg-version-noicon.apk` — Universal, icon hidden
-- `microg-version-icon-arm64-v8a.apk` — ARM64
-- `microg-version-icon-armeabi-v7a.apk` — ARMv7 (32-bit)
-- `microg-version-noicon-arm64-v8a.apk` — ARM64, icon hidden
-- `microg-version-noicon-armeabi-v7a.apk` — ARMv7 (32-bit), icon hidden
-
-`-noicon` is identical in features and behavior except the MicroG icon is hidden in the device launcher.
-The app can be opened from the app info found in the device system app list.
-
-`arm64-v8a` contains only ARM64 native libraries. The app is less than half the size of the universal release.
-Most modern phones can use this release.
-
-`armeabi-v7a` contains only 32-bit ARM native libraries and is for devices using a 32-bit Android userspace, including some devices with ARM64-capable CPUs.
-
-If you are unsure which variant to use, download the universal APK (`microg-version.apk`).
-
-<details>
-<summary>APK signature</summary>
-
-```
-app.morphe.android.gms
-0B:6C:95:15:AF:B1:95:FA:C5:96:01:69:6B:A0:A7:90:7A:0B:21:7C:CF:72:0B:43:14:84:27:CC:F6:43:43:E7
-```
-
-Package name and SHA-256 fingerprint of the signing certificate, for example for AppVerifier or Obtainium.
-
-</details>
-
 ## Translations
 
 If you'd like to help translate MicroG, please use the [Morphe translation page](https://morphe.software/translate).
