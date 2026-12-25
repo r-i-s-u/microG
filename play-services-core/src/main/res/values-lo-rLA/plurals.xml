@@ -24,4 +24,18 @@
     <plurals name="cond_perm_action">
         <item quantity="other">ຮ້ອງຂໍສິດການນຳໃຊ້ທີ່ຂາດຫາຍ</item>
     </plurals>
+    <plurals name="update_download_seconds_left">
+        <item quantity="other">ເຫຼືອ %d ວິນາທີ</item>
+    </plurals>
+    <plurals name="update_download_minutes_left">
+        <item quantity="other">ເຫຼືອ %d ນາທີ</item>
+    </plurals>
+    <!-- Under the title of the contributors sheet: how many are listed for the period picked. -->
+    <plurals name="people_contributor_count">
+        <item quantity="other">%s ຜູ້ໃຊ້</item>
+    </plurals>
+    <!-- Beside the name on the card a tapped contributor opens, how many commits they made in the period picked. %s is the number. -->
+    <plurals name="contributor_commits">
+        <item quantity="other">+%s ຄອມມິດ</item>
+    </plurals>
 </resources>

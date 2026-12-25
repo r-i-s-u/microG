@@ -5,20 +5,19 @@
 
 package org.microg.gms.ui
 
-import android.content.ComponentName
-import android.content.Context
-import android.content.Intent
-import android.content.pm.PackageManager
 import android.os.Bundle
 import android.util.Log
+import androidx.core.content.edit
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
+import androidx.preference.PreferenceManager
 import androidx.preference.SwitchPreferenceCompat
 import com.google.android.gms.R
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.google.android.material.transition.MaterialSharedAxis
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.launch
 import org.microg.gms.checkin.CheckinPreferences
 import org.microg.gms.gcm.GcmDatabase
 import org.microg.gms.gcm.GcmPrefs
@@ -26,17 +25,9 @@ import org.microg.gms.ui.settings.SettingsProvider
 import org.microg.gms.ui.settings.getAllSettingsProviders
 import org.microg.gms.ui.updater.AppUpdater
 import org.microg.tools.ui.ResourceSettingsFragment
-import androidx.core.content.edit
-import androidx.preference.PreferenceManager
 
 class SettingsFragment : ResourceSettingsFragment() {
     private val createdPreferences = mutableListOf<Preference>()
-
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        exitTransition = MaterialSharedAxis(MaterialSharedAxis.X, true)
-        reenterTransition = MaterialSharedAxis(MaterialSharedAxis.X, false)
-    }
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         super.onCreatePreferences(savedInstanceState, rootKey)
@@ -83,9 +74,20 @@ class SettingsFragment : ResourceSettingsFragment() {
             summary = getString(org.microg.tools.ui.R.string.about_version_str, AboutFragment.getSelfVersion(context))
         }
 
-        for (entry in getAllSettingsProviders(requireContext()).flatMap { it.getEntriesStatic(requireContext()) }) {
-            entry.createPreference()
+        // RE changes start
+        for (provider in getAllSettingsProviders(requireContext())) {
+            // The settings come from a content provider in the main process. If that process
+            // is not available (for example while it restarts) the query fails, which must not
+            // stop the settings screen from opening.
+            val entries = try {
+                provider.getEntriesStatic(requireContext())
+            } catch (e: Exception) {
+                Log.w(TAG, "Failed loading settings entries of ${provider.javaClass.name}", e)
+                continue
+            }
+            for (entry in entries) entry.createPreference()
         }
+        // RE changes end
     }
 
     private fun SettingsProvider.Companion.Entry.createPreference(): Preference? {
@@ -131,21 +133,41 @@ class SettingsFragment : ResourceSettingsFragment() {
                 AppUpdater.maybeWarnWrongAbiVariant(requireActivity())
             }
         }
-        val context = requireContext()
-        if (GcmPrefs.get(requireContext()).isEnabled) {
-            val database = GcmDatabase(context)
-            val regCount = database.registrationList.size
-            database.close()
-            findPreference<Preference>(PREF_GCM)!!.summary = context.getString(org.microg.gms.base.core.R.string.service_status_enabled_short) + " - " + context.resources.getQuantityString(R.plurals.gcm_registered_apps_counter, regCount, regCount)
-        } else {
-            findPreference<Preference>(PREF_GCM)!!.setSummary(org.microg.gms.base.core.R.string.service_status_disabled_short)
+        // RE changes start
+        try {
+            val context = requireContext()
+            if (GcmPrefs.get(requireContext()).isEnabled) {
+                val database = GcmDatabase(context)
+                val regCount = database.registrationList.size
+                database.close()
+                findPreference<Preference>(PREF_GCM)!!.summary = context.getString(org.microg.gms.base.core.R.string.service_status_enabled_short) + " - " + context.resources.getQuantityString(R.plurals.gcm_registered_apps_counter, regCount, regCount)
+            } else {
+                findPreference<Preference>(PREF_GCM)!!.setSummary(org.microg.gms.base.core.R.string.service_status_disabled_short)
+            }
+
+            findPreference<Preference>(PREF_CHECKIN)!!.setSummary(if (CheckinPreferences.isEnabled(requireContext())) org.microg.gms.base.core.R.string.service_status_enabled_short else org.microg.gms.base.core.R.string.service_status_disabled_short)
+        } catch (e: Exception) {
+            Log.w(TAG, "Failed updating service summaries", e)
         }
 
-        findPreference<Preference>(PREF_CHECKIN)!!.setSummary(if (CheckinPreferences.isEnabled(requireContext())) org.microg.gms.base.core.R.string.service_status_enabled_short else org.microg.gms.base.core.R.string.service_status_disabled_short)
-        lifecycleScope.launchWhenResumed {
-            val entries = getAllSettingsProviders(requireContext()).flatMap { it.getEntriesDynamic(requireContext()) }
-            for (preference in createdPreferences) {
-                if (!entries.any { it.key == preference.key }) preference.isVisible = false
+        lifecycleScope.launch {
+            var allLoaded = true
+            val entries = getAllSettingsProviders(requireContext()).flatMap { provider ->
+                try {
+                    provider.getEntriesDynamic(requireContext())
+                } catch (e: CancellationException) {
+                    throw e
+                } catch (e: Exception) {
+                    Log.w(TAG, "Failed loading settings entries of ${provider.javaClass.name}", e)
+                    allLoaded = false
+                    emptyList()
+                }
+            }
+            // Only hide entries when every provider answered, as a missing entry may come from a failed one.
+            if (allLoaded) {
+                for (preference in createdPreferences) {
+                    if (!entries.any { it.key == preference.key }) preference.isVisible = false
+                }
             }
             for (entry in entries) {
                 val preference = createdPreferences.find { it.key == entry.key }
@@ -153,21 +175,12 @@ class SettingsFragment : ResourceSettingsFragment() {
                 else entry.createPreference()
             }
         }
+        // RE changes end
     }
 
     private fun toggleLauncherIconVisibility(hide: Boolean) {
-        val newState = if (hide) {
-            PackageManager.COMPONENT_ENABLED_STATE_DISABLED
-        } else {
-            PackageManager.COMPONENT_ENABLED_STATE_ENABLED
-        }
-
         val ctx = context ?: return
-        val component = ComponentName(ctx, ACTIVITY_LAUNCHER_CONTROL)
-
-        ctx.packageManager.setComponentEnabledSetting(
-            component, newState, PackageManager.DONT_KILL_APP
-        )
+        LauncherEntries.setIconHidden(ctx, hide)
     }
 
     private fun updateLauncherIconSwitchState() {
@@ -179,27 +192,7 @@ class SettingsFragment : ResourceSettingsFragment() {
 
     private fun isLauncherIconHidden(): Boolean {
         val ctx = context ?: return false
-        val component = ComponentName(ctx, ACTIVITY_LAUNCHER_CONTROL)
-        val pm = ctx.packageManager
-
-        when (pm.getComponentEnabledSetting(component)) {
-            PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
-            PackageManager.COMPONENT_ENABLED_STATE_DISABLED_USER,
-            PackageManager.COMPONENT_ENABLED_STATE_DISABLED_UNTIL_USED -> return true
-            PackageManager.COMPONENT_ENABLED_STATE_ENABLED -> return false
-            else -> {}
-        }
-
-        val intent = Intent(Intent.ACTION_MAIN)
-            .addCategory(Intent.CATEGORY_LAUNCHER)
-            .setPackage(ctx.packageName)
-
-        val resolveList = pm.queryIntentActivities(intent, 0)
-        val isLauncherIconPresent = resolveList.any {
-            it.activityInfo?.name == ACTIVITY_LAUNCHER_CONTROL
-        }
-
-        return !isLauncherIconPresent
+        return LauncherEntries.isIconHidden(ctx)
     }
 
     private fun showHideLauncherIconConfirmationDialog() {

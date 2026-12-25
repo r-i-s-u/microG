@@ -119,6 +119,10 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- To copy the settings of MicroG 7 and older, which has another package name, and then
+         offer to uninstall it. -->
+    <uses-permission android:name="app.revanced.android.gms.permission.READ_SETTINGS" />
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
     <!-- Needed to read arbitrary apps' signatures (FIDO2 caller verification, privileged-app
          checks, spoofing lookups). Real GMS gets this as a system app; a sideloaded GMS
          replacement must declare it to stay visible to all packages on API 30+. -->
@@ -208,11 +212,12 @@
         android:forceQueryable="true"
         android:fullBackupContent="@xml/backup_rules"
         android:fullBackupOnly="true"
-        android:icon="@mipmap/ic_launcher"
-        android:roundIcon="@mipmap/ic_launcher_round"
+        android:icon="@drawable/ic_launcher"
+        android:roundIcon="@drawable/ic_launcher_round"
         android:label="${appLabel}"
         android:localeConfig="@xml/locales_config"
         android:multiArch="true"
+        android:supportsRtl="true"
         android:theme="@style/Theme.App">
 
         <library android:name="${basePackageName}.android.gms" />
@@ -221,7 +226,7 @@
              for Google's servers: our release/debug signatures differ from Google's key.
              PackageSpoofUtils reads this exact name (BASE_PACKAGE_NAME.android.gms...). -->
         <meta-data
-            android:name="app.revanced.android.gms.SPOOFED_PACKAGE_SIGNATURE"
+            android:name="${basePackageName}.android.gms.SPOOFED_PACKAGE_SIGNATURE"
             android:value="38918a453d07199354f8b19af05ec6562ced5788" />
 
         <!-- Provision -->
@@ -482,15 +487,18 @@
             android:excludeFromRecents="true"
             android:exported="false"
             android:process=":ui"
-            android:theme="@style/Theme.AppCompat.DayNight.Dialog" />
+            android:theme="@style/Theme.App.Dialog" />
 
         <activity
             android:name="org.microg.gms.auth.AskPackageOverrideActivity"
             android:excludeFromRecents="true"
-            android:exported="false"
+            android:exported="true"
             android:process=":ui"
             android:theme="@style/Theme.App.Translucent" />
 
+        <!-- An AppCompatActivity that stays open until the redirected activity returns: it
+             needs an AppCompat theme (Theme.NoDisplay crashes it), and a translucent one,
+             since a Theme.NoDisplay activity must finish before onResume. -->
         <activity android:name="org.microg.gms.ui.UnpackingRedirectActivity"
             android:excludeFromRecents="true"
             android:exported="true"
@@ -616,7 +624,7 @@
             android:exported="false"
             android:excludeFromRecents="true"
             android:configChanges="keyboardHidden|keyboard|orientation|screenSize"
-            android:theme="@style/Theme.AppCompat.DayNight.Dialog"/>
+            android:theme="@style/Theme.App.Dialog"/>
 
         <activity
             android:name="org.microg.gms.accountaction.AccountActionActivity"
@@ -652,14 +660,22 @@
             android:authorities="${basePackageName}.android.gms.fonts"
             android:exported="true" />
 
+        <!-- Full-screen About page -->
+        <activity
+            android:name="org.microg.gms.ui.AboutActivity"
+            android:exported="false"
+            android:label="@string/prefcat_about"
+            android:process=":ui"
+            android:theme="@style/Theme.App" />
+
         <!-- microG Settings activity -->
         <activity
             android:name="org.microg.gms.ui.MainSettingsActivity"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher"
+            android:icon="@drawable/ic_launcher"
             android:label="@string/gms_settings_name"
             android:process=":ui"
-            android:roundIcon="@mipmap/ic_launcher_round"
+            android:roundIcon="@drawable/ic_launcher_round"
             android:taskAffinity="org.microg.gms.settings">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
@@ -669,8 +685,6 @@
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.DEFAULT" />
-                <!-- Allow opening MicroG from system app list app info even if app icon is hidden. -->
-                <category android:name="android.intent.category.INFO" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.APPLICATION_PREFERENCES" />
@@ -696,9 +710,9 @@
             android:name="org.microg.gms.ui.SettingsActivityLauncher"
             android:enabled="${launcherIconEnabled}"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher"
+            android:icon="@drawable/ic_launcher"
             android:label="@string/gms_app_name"
-            android:roundIcon="@mipmap/ic_launcher_round"
+            android:roundIcon="@drawable/ic_launcher_round"
             android:targetActivity="org.microg.gms.ui.MainSettingsActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -714,6 +728,21 @@
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <action android:name="android.intent.action.APPLICATION_PREFERENCES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- Opens MicroG from the system App info page while there is no launcher icon. Only on
+             then: Android prefers this entry over the launcher one as the app's launch intent,
+             and the system installer's "Open" button only starts launcher intents. Kept in
+             line with the launcher entry by org.microg.gms.ui.LauncherEntries. -->
+        <activity-alias
+            android:name="org.microg.gms.ui.SettingsActivityInfo"
+            android:enabled="${infoEntryEnabled}"
+            android:exported="true"
+            android:targetActivity="org.microg.gms.ui.MainSettingsActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.INFO" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -721,17 +750,17 @@
 
         <activity
             android:name="org.microg.gms.ui.SettingsDashboardActivity"
-            android:icon="@mipmap/ic_launcher"
+            android:icon="@drawable/ic_launcher"
             android:label="Legacy microG Settings"
             android:process=":ui"
-            android:roundIcon="@mipmap/ic_launcher_round"
+            android:roundIcon="@drawable/ic_launcher_round"
             android:taskAffinity="org.microg.gms.settings" />
 
         <!-- microG Settings embedded in System Settings on SDK 23 and newer -->
         <activity-alias
             android:name="org.microg.gms.ui.SettingsActivityLink"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher"
+            android:icon="@drawable/ic_launcher"
             android:label="@string/gms_settings_name"
             android:targetActivity="org.microg.gms.ui.MainSettingsActivity">
             <intent-filter>
@@ -878,6 +907,22 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="${basePackageName}.android.gms.potokens.service.START" />
+            </intent-filter>
+        </service>
+
+        <!-- These actions do not depend on the package name of MicroG, so they stay the same if that changes. -->
+        <service
+            android:name="org.microg.gms.potokens.MorpheApiPoTokensService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="app.morphe.microg.api.potokens.service.START" />
+            </intent-filter>
+        </service>
+        <service
+            android:name="org.microg.gms.potokens.MorpheLocalPoTokensService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="app.morphe.microg.local.potokens.service.START" />
             </intent-filter>
         </service>
 

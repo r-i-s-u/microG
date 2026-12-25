@@ -15,15 +15,25 @@
   ~ limitations under the License.
   -->
 <resources>
-    <string name="lib_name">microG orodja UI</string>
+    <string name="lib_name">Orodja za uporabniški vmesnik microG</string>
     <string name="lib_license">Licenca Apache 2.0, ekipa microG</string>
     <string name="about_version_str">Različica %1$s</string>
     <string name="about_default_license">Vse pravice pridržane.</string>
-    <string name="prefcat_setup">Nastavitev</string>
+    <string name="prefcat_setup">Nastavitve</string>
     <string name="about_root_title">microG UI demo</string>
     <string name="about_root_summary">Povzetek</string>
     <string name="about_root_version">Različica v0.1.0</string>
     <string name="about_root_libraries">Vključene knjižnice</string>
     <!--Settings About-->
     <string name="about_morphe_description">Morphe je odprtokodni projekt, zasnovan za spreminjanje Android aplikacij prek popravkov</string>
+    <string name="about_morphe_links">Uradne povezave</string>
+    <string name="about_morphe_donate">Doniraj</string>
+    <string name="about_morphe_website">Spletna stran</string>
+    <string name="about_morphe_translations">Prevajanja</string>
+    <string name="about_morphe_supporters">Podporniki</string>
+    <string name="about_morphe_contributors">Prispevajoči</string>
+    <string name="about_morphe_version">Različica</string>
+    <string name="about_morphe_prerelease">Pred izdajo</string>
+    <string name="about_morphe_up_to_date">Posodobljeno</string>
+    <string name="about_morphe_close">Zapri</string>
 </resources>

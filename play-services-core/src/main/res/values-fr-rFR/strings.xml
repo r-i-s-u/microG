@@ -113,6 +113,8 @@ Veuillez configurer un écran de verrouillage avec un mot de passe, un code PIN 
     <string name="pref_auth_strip_device_name_summary">Lorsque activée, les demandes d\'authentification n\'incluront pas le nom de l\'appareil, ce qui peut permettre à des appareils non autorisés de se connecter, mais peut entraîner des conséquences imprévues.</string>
     <string name="pref_auth_two_step_verification_title">Recevoir les demandes de validation en deux étapes</string>
     <string name="pref_auth_two_step_verification_summary">Lorsque activée, l\'appareil peut recevoir les demandes de validation en deux étapes de Google (Cloud Messaging est nécessaire).</string>
+    <string name="pref_auth_trust_package_override_request_title">Accorder automatiquement les demandes d\'autorisation de toutes les applications</string>
+    <string name="pref_auth_trust_package_override_request_summary">Lorsque activée, cette option accepte automatiquement les boîtes de dialogue demandant des jetons d\'accès au compte Google provenant d\'applications qui ne sont pas enregistrées auprès de MicroG.</string>
     <string name="pref_checkin_enable_summary">Enregistre votre appareil auprès des services Google et crée un identifiant unique pour l\'appareil. microG supprime des données d\'enregistrement les éléments d\'identification autres que le nom de votre compte Google.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Non enregistré</string>
@@ -153,37 +155,73 @@ Veuillez configurer un écran de verrouillage avec un mot de passe, un code PIN 
     <string name="pref_about_title">À propos de microG</string>
     <string name="pref_hide_launcher_icon">Masquer l\'icône dans le lanceur</string>
     <string name="hide_launcher_icon_dialog_message">Si activée, MicroG sera masqué dans le lanceur d\'applications. MicroG peut être ouvert depuis les informations de l\'application situées dans la liste des applications de votre appareil.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">Passer au build sans icône ?</string>
+    <string name="hide_launcher_icon_switch_message">Ce build ne peut pas masquer son icône. Pour la masquer, MicroG téléchargera depuis GitHub le build sans icône et l\'installera par-dessus celui-ci. Vos comptes et vos paramètres seront conservés.\n\nEnsuite, ouvrez MicroG depuis sa page \'Informations sur l\'application\', dans les paramètres de votre appareil</string>
+    <string name="hide_launcher_icon_switch_action">Télécharger et installer</string>
     <string name="hide_launcher_icon_updating_title">Veuillez patienter pendant la mise à jour de l\'application</string>
     <string name="pref_language_title">Langue</string>
     <string name="pref_language_system_default">Par défaut du système</string>
     <string name="pref_github_summary">Dépôt du code source</string>
     <string name="pref_update_title">Vérifier les mises à jour</string>
     <string name="pref_update_summary">Vérifier sur GitHub si une version plus récente est disponible.</string>
-    <string name="update_include_prerelease">Inclure les versions de développement</string>
+    <string name="pref_app_settings_title">Paramètres de l\'application</string>
+    <string name="pref_app_settings_summary">Langue, apparence, icône du lanceur et mises à jour</string>
+    <string name="prefcat_app_settings_general">Général</string>
+    <string name="prefcat_app_settings_updates">Mises à jour</string>
+    <string name="pref_pure_black_title">Noir pur</string>
+    <string name="pref_pure_black_summary">Utilise des fonds véritablement noirs en mode sombre</string>
+    <string name="pref_blur_effect_title">Effet de flou</string>
+    <string name="pref_blur_effect_summary">Flouter le contenu derrière les menus, boîtes de dialogue et boutons flottants</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">Depuis toujours</string>
+    <string name="people_6_months">6 mois</string>
+    <string name="people_3_months">3 mois</string>
+    <string name="people_period">Période</string>
+    <string name="people_supporters_description">Contributeurs sur Open Collective</string>
+    <string name="people_become_supporter">Devenir un donateur</string>
+    <string name="people_more">Et %s autres</string>
+    <string name="people_unavailable">Impossible de charger la liste</string>
+    <string name="people_prior_development">Développements antérieurs</string>
+    <string name="contributor_profile">Profil GitHub</string>
+    <string name="contributor_commits_search">Rechercher leurs commits sur GitHub</string>
+    <string name="update_include_prerelease">Inclure les builds de développement</string>
     <string name="update_available_title">Mise à jour disponible</string>
     <string name="update_available_prerelease_title">Mise à jour disponible (préversion)</string>
     <string name="update_available_message">La nouvelle version v%1$s est disponible. Vous avez la version v%2$s installée. Télécharger et installer la mise à jour ?</string>
     <string name="update_now">Mettre à jour</string>
     <string name="update_whats_new">Nouveautés</string>
     <string name="update_ignore">Ignorer</string>
+    <string name="update_later">Plus tard</string>
+    <string name="update_prerelease_badge">Préversion</string>
+    <string name="update_installed_label">Installée</string>
+    <string name="update_new_label">Nouvelle</string>
+    <string name="update_download_size">Taille du téléchargement : %s</string>
+    <string name="update_download_connecting">Connexion…</string>
+    <string name="update_download_progress">%1$s sur %2$s</string>
+    <string name="update_download_speed">%s/s</string>
+    <string name="update_download_speed_eta">%1$s/s · %2$s</string>
     <string name="update_downloading_title">Téléchargement de la mise à jour…</string>
     <string name="update_download_failed">Échec du téléchargement. Vérifiez votre connexion et réessayez.</string>
     <string name="update_signature_mismatch">L\'application ne peut pas être mise à jour, les signatures sont différentes.</string>
     <string name="update_failed_title">Échec de la mise à jour</string>
+    <string name="update_download_from_website">Télécharger la mise à jour depuis le site web de Morphe</string>
     <string name="update_permission_required_title">Autorisation nécessaire</string>
     <string name="update_permission_required_message">Pour installer les mises à jour, veuillez autoriser MicroG à installer des applications inconnues dans les paramètres du système.</string>
     <string name="update_open_settings">Paramètres</string>
     <string name="update_check_failed">Impossible de vérifier les mises à jour. Vérifiez votre connexion et réessayez.</string>
     <string name="update_up_to_date_title">Vous êtes à jour</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s est la dernière version.</string>
+    <string name="update_up_to_date_message">MicroG v%s est la dernière version.</string>
+    <string name="about_update_available">Mise à jour disponible : %s</string>
     <string name="update_notification_title">Mise à jour disponible</string>
     <string name="update_notification_text">La nouvelle version v%s est disponible. Appuyez pour mettre à jour</string>
     <string name="update_notification_channel">Mises à jour</string>
     <string name="update_notification_permission_title">Notifications</string>
-    <string name="update_notification_permission_message">Pour vous informer lorsqu\'une nouvelle mise à jour est disponible, MicroG-RE a besoin de l\'autorisation d\'envoyer des notifications. Veuillez autoriser les notifications afin de recevoir les alertes de mise à jour.</string>
+    <string name="update_notification_permission_message">Pour vous informer lorsqu\'une nouvelle mise à jour est disponible, MicroG a besoin de l\'autorisation d\'envoyer des notifications. Veuillez autoriser les notifications afin de recevoir les alertes de mise à jour.</string>
     <string name="update_notification_permission_allow">Autoriser</string>
     <string name="update_notification_permission_not_now">Pas maintenant</string>
     <string name="update_notification_permission_open_settings">Ouvrir les paramètres</string>
+    <string name="update_notification_permission_dont_show_again">Ne plus afficher</string>
     <string name="gcm_unregister_app">Désenregistrer</string>
     <string name="gcm_no_message_yet">Aucun message reçu pour le moment</string>
     <string name="gcm_last_message_at">Dernier message : <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -313,13 +351,21 @@ Vérifiez le statut d'enregistrement de l'appareil. Certaines applications pourr
     <string name="pref_passkey_manager_transport_hybrid">Hybride</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID: %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">Se connecter avec Google via microG</string>
+    <string name="legacy_microg_title">L\'ancienne version de MicroG est toujours installée</string>
+    <string name="legacy_microg_uninstall_message">Vos comptes ont été copiés depuis l\'ancien MicroG v%1$s, et aucune application installée ne semble encore l\'utiliser.\n\nVoulez-vous désinstaller l\'ancien MicroG ?</string>
+    <string name="legacy_microg_in_use_message">Vos comptes ont été copiés depuis l\'ancien MicroG v%1$s, mais ces applications l\'utilisent toujours :\n\n%2$s\n\nPatchez-les à nouveau avec les derniers patchs pour utiliser le nouveau MicroG. L\'ancien MicroG pourra alors être désinstallé.</string>
+    <string name="legacy_microg_uninstall">Désinstaller</string>
+    <string name="legacy_microg_notification_text">Aucune application ne semble encore l\'utiliser. Appuyez pour le désinstaller.</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">Mauvaise variante d\'architecture installée</string>
-    <string name="abi_mismatch_message">"Ce build de MicroG-RE ne contient que des bibliothèques 64 bits (arm64), alors que cet appareil utilise un environnement utilisateur 32 bits.
+    <string name="abi_mismatch_message">"Ce build de MicroG ne contient que des bibliothèques 64 bits (arm64), mais cet appareil exécute un espace utilisateur 32 bits.
 
-Les fonctionnalités qui nécessitent Conscrypt (connexion au compte, streaming, BotGuard, Falsifier les flux vidéo, SponsorBlock, Return YouTube Dislike, etc.) ne fonctionneront pas correctement et peuvent entraîner des problèmes de lecture ou afficher le message \"Impossible de trouver un fournisseur SSL par défaut\".
+Les fonctionnalités qui nécessitent Conscrypt (connexion aux comptes, streaming, BotGuard, Falsifier les flux vidéo, SponsorBlock, Return YouTube Dislike, etc.) ne fonctionneront pas correctement et peuvent entraîner des problèmes de lecture ou l'erreur \"Unable to find a default SSL provider\".
 
 Installez plutôt l'APK ARMv7 ou Universal."</string>
     <string name="abi_mismatch_download_armv7">Télécharger l\'APK ARMv7</string>
     <string name="abi_mismatch_downloading_title">Téléchargement de la variante correcte…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">Journal de plantage de microG enregistré dans les documents de l\'utilisateur : %s</string>
+    <string name="crash_log_saved">Journal de plantage de microG enregistré : %s</string>
 </resources>

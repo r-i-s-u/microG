@@ -77,6 +77,8 @@
     <string name="pref_auth_strip_device_name_summary">ເມື່ອເປີດໃຊ້ງານ, ຄຳຮ້ອງຂໍການຢືນຢັນຕົວຕົນຈະບໍ່ລວມເອົາຊື່ຂອງອຸປະກອນ, ເຊິ່ງອາດເຮັດໃຫ້ອຸປະກອນທີ່ບໍ່ໄດ້ຮັບອະນຸຍາດສາມາດລົງຊື່ເຂົ້າໃຊ້ໄດ້, ແຕ່ອາດມີຜົນກະທົບທີ່ບໍ່ຄາດຄິດ.</string>
     <string name="pref_auth_two_step_verification_title">ຮັບການແຈ້ງເຕືອນການຢືນຢັນຕົວຕົນສອງຂັ້ນຕອນ</string>
     <string name="pref_auth_two_step_verification_summary">ເມື່ອເປີດໃຊ້ງານ, ອຸປະກອນສາມາດຮັບການແຈ້ງເຕືອນການຢືນຢັນຕົວຕົນສອງຂັ້ນຕອນຈາກ Google (ຈຳເປັນຕ້ອງມີ Cloud Messaging).</string>
+    <string name="pref_auth_trust_package_override_request_title">ອະນຸຍາດຄຳຮ້ອງຂໍການຢືນຢັນຕົວຕົນຈາກທຸກແອັບໂດຍອັດຕະໂນມັດ</string>
+    <string name="pref_auth_trust_package_override_request_summary">ເມື່ອເປີດໃຊ້ງານ, ມັນຈະຍອມຮັບບ່ອນໂต้ຕອບທີ່ຮ້ອງຂໍ access tokens ຂອງບັນຊີ Google ຈາກແອັບທີ່ບໍ່ໄດ້ລົງທະບຽນກັບ MicroG ໂດຍອັດຕະໂນມັດ.</string>
     <string name="pref_checkin_enable_summary">ລົງທະບຽນອຸປະກອນຂອງທ່ານກັບບໍລິການຂອງ Google ແລະ ສ້າງລະຫັດລະບຸຕົວຕົນຂອງອຸປະກອນທີ່ບໍ່ຊ້ຳກັນ. microG ຈະຕັດບິດທີ່ລະບຸຕົວຕົນອື່ນໆ ອອກຈາກຂໍ້ມູນການລົງທະບຽນ ຍົກເວັ້ນຊື່ບັນຊີ Google ຂອງທ່ານ.</string>
     <string name="checkin_last_registration">ການລົງທະບຽນຄັ້ງຫຼ້າສຸດ: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="pref_accounts_title">ບັນຊີ</string>
@@ -97,13 +99,38 @@
     <string name="auth_add_account">ເພີ່ມບັນຊີ</string>
     <string name="pref_add_account_summary">ເພີ່ມບັນຊີ Google</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging ແມ່ນຜູ້ໃຫ້ບໍລິການການແຈ້ງເຕືອນແບບ push ທີ່ຖືກນຳໃຊ້ໂດຍແອັບພລິເຄຊັນພາຍນອກຫຼາຍຢ່າງ. ເພື່ອໃຊ້ງານມັນ ທ່ານຕ້ອງເປີດໃຊ້ການລົງທະບຽນອຸປະກອນ.</string>
+    <string name="pref_about_title">ກ່ຽວກັບ MicroG</string>
     <string name="pref_hide_launcher_icon">ເຊື່ອງໄອຄອນໃນ launcher</string>
     <string name="hide_launcher_icon_dialog_message">ຖ້າເປີດໃຊ້ງານ, MicroG ຈະຖືກເຊື່ອງໄວ້ໃນຕົວເລືອກແອັບ. MicroG ສາມາດເປີດໄດ້ຈາກຂໍ້ມູນແອັບທີ່ຢູ່ໃນລາຍການແອັບລະບົບຂອງອຸປະກອນຂອງທ່ານ.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">ປ່ຽນໄປໃຊ້ເວີຊັນທີ່ບໍ່ມີໄອຄອນບໍ?</string>
+    <string name="hide_launcher_icon_switch_message">ເວີຊັນນີ້ບໍ່ສາມາດເຊື່ອງໄອຄອນຂອງມັນໄດ້. ເພື່ອເຊື່ອງມັນ, MicroG ຈະດາວໂຫຼດເວີຊັນທີ່ບໍ່ມີໄອຄອນຈາກ GitHub ແລະ ຕິດຕັ້ງທັບເວີຊັນນີ້. ບັນຊີ ແລະ ການຕັ້ງຄ່າຂອງທ່ານຈະຖືກເກັບຮັກສາໄວ້.\n\nຫຼັງຈາກນັ້ນ, ໃຫ້ເປີດ MicroG ຈາກໜ້າຂໍ້ມູນແອັບໃນການຕັ້ງຄ່າອຸປະກອນຂອງທ່ານ.</string>
+    <string name="hide_launcher_icon_switch_action">ດາວໂຫຼດ ແລະ ຕິດຕັ້ງ</string>
     <string name="hide_launcher_icon_updating_title">ກະລຸນາລໍຖ້າໃນຂະນະທີ່ແອັບກຳລັງອັບເດດ</string>
     <string name="pref_language_title">ພາສາ</string>
     <string name="pref_language_system_default">ຄ່າເລີ່ມຕົ້ນຂອງລະບົບ</string>
     <string name="pref_update_title">ກວດສອບການອັບເດດ</string>
     <string name="pref_update_summary">ກວດສອບ GitHub ສຳລັບເວີຊັນໃໝ່ກວ່າ.</string>
+    <string name="pref_app_settings_title">ການຕັ້ງຄ່າແອັບ</string>
+    <string name="pref_app_settings_summary">ພາສາ, ຮູບລັກສະນະ, ໄອຄອນໜ້າຈໍຫຼັກ ແລະ ການອັບເດດ</string>
+    <string name="prefcat_app_settings_general">ທົ່ວໄປ</string>
+    <string name="prefcat_app_settings_updates">ການອັບເດດ</string>
+    <string name="pref_pure_black_title">ສີດຳທຽບ</string>
+    <string name="pref_pure_black_summary">ໃຊ້ພື້ນຫຼັງສີດຳແທ້ໃນໂໝດມືດ</string>
+    <string name="pref_blur_effect_title">ເອັບເຟັກເບລີ</string>
+    <string name="pref_blur_effect_summary">ເຮັດໃຫ້ເນື້ອໃນທີ່ຢູ່ຫຼັງເມນູ, ບ່ອນໂต้ຕອບ ແລະ ປຸ່ມລອຍ ເບລີ</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">ທັງໝົດ</string>
+    <string name="people_6_months">6 ເດືອນ</string>
+    <string name="people_3_months">3 ເດືອນ</string>
+    <string name="people_period">ໄລຍະເວລາ</string>
+    <string name="people_supporters_description">ຜູ້ສະໜັບສະໜູນໃນ Open Collective</string>
+    <string name="people_become_supporter">ກາຍເປັນຜູ້ສະໜັບສະໜູນ</string>
+    <string name="people_more">ແລະ ອີກ %s ຄົນ</string>
+    <string name="people_unavailable">ບໍ່ສາມາດໂຫຼດລາຍການໄດ້</string>
+    <string name="people_prior_development">ການພັດທະນາກ່ອນໜ້ານີ້</string>
+    <string name="contributor_profile">ໂປຣຟາຍ GitHub</string>
+    <string name="contributor_commits_search">ຄົ້ນຫາການຄອມມິດຂອງພວກເຂົາໃນ GitHub</string>
     <string name="update_include_prerelease">ລວມເວີຊັນສຳລັບນັກພັດທະນາ</string>
     <string name="update_available_title">ມີການອັບເດດ</string>
     <string name="update_available_prerelease_title">ມີການອັບເດດ (ເວີຊັນກ່ອນປ່ອຍຕົວຈິງ)</string>
@@ -111,24 +138,36 @@
     <string name="update_now">ອັບເດດ</string>
     <string name="update_whats_new">ມີຫຍັງໃໝ່</string>
     <string name="update_ignore">ບໍ່ສົນໃຈ</string>
+    <string name="update_later">ໄວ້ທີຫຼັງ</string>
+    <string name="update_prerelease_badge">ເວີຊັນທົດລອງ</string>
+    <string name="update_installed_label">ຕິດຕັ້ງແລ້ວ</string>
+    <string name="update_new_label">ໃໝ່</string>
+    <string name="update_download_size">ຂະໜາດການດາວໂຫຼດ: %s</string>
+    <string name="update_download_connecting">ກຳລັງເຊື່ອມຕໍ່…</string>
+    <string name="update_download_progress">%1$s ຈາກ %2$s</string>
+    <string name="update_download_speed">%s/ວິນາທີ</string>
+    <string name="update_download_speed_eta">%1$s/ວິນາທີ · %2$s</string>
     <string name="update_downloading_title">ກຳລັງດາວໂຫຼດການອັບເດດ…</string>
     <string name="update_download_failed">ການດາວໂຫຼດລົ້ມເຫຼວ. ກະລຸນາກວດສອບການເຊື່ອມຕໍ່ຂອງທ່ານ ແລະ ລອງໃໝ່ອີກຄັ້ງ.</string>
     <string name="update_signature_mismatch">ບໍ່ສາມາດອັບເດດແອັບໄດ້, ເນື່ອງຈາກລາຍເຊັນບໍ່ຄືກັນ.</string>
     <string name="update_failed_title">ການອັບເດດລົ້ມເຫຼວ</string>
+    <string name="update_download_from_website">ດາວໂຫຼດການອັບເດດຈາກເວັບໄຊ Morphe</string>
     <string name="update_permission_required_title">ຕ້ອງມີການອະນຸຍາດ</string>
     <string name="update_permission_required_message">ເພື່ອຕິດຕັ້ງການອັບເດດ, ກະລຸນາອະນຸຍາດໃຫ້ MicroG ຕິດຕັ້ງແອັບທີ່ບໍ່ຮູ້ຈັກໃນການຕັ້ງຄ່າລະບົບ.</string>
     <string name="update_open_settings">ການຕັ້ງຄ່າ</string>
     <string name="update_check_failed">ບໍ່ສາມາດກວດສອບການອັບເດດໄດ້. ກະລຸນາກວດສອບການເຊື່ອມຕໍ່ຂອງທ່ານ ແລະ ລອງໃໝ່ອີກຄັ້ງ.</string>
     <string name="update_up_to_date_title">ທ່ານໄດ້ຮັບເວີຊັນຫຼ້າສຸດແລ້ວ</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s ແມ່ນເວີຊັນຫຼ້າສຸດ.</string>
+    <string name="update_up_to_date_message">MicroG v%s ແມ່ນເວີຊັນຫຼ້າສຸດ.</string>
+    <string name="about_update_available">ມີການອັບເດດ: %s</string>
     <string name="update_notification_title">ມີການອັບເດດໃໝ່</string>
     <string name="update_notification_text">ມີ v%s ໃໝ່ ແຕະເພື່ອອັບເດດ</string>
     <string name="update_notification_channel">ການອັບເດດ</string>
     <string name="update_notification_permission_title">ການແຈ້ງເຕືອນ</string>
-    <string name="update_notification_permission_message">ເພື່ອແຈ້ງໃຫ້ທ່ານຊາບເມື່ອມີການອັບເດດໃໝ່, MicroG-RE ຕ້ອງການການອະນຸຍາດໃນການສົ່ງການແຈ້ງເຕືອນ. ກະລຸນາອະນຸຍາດການແຈ້ງເຕືອນເພື່ອໃຫ້ການແຈ້ງເຕືອນການອັບເດດສົ່ງເຖິງທ່ານ.</string>
+    <string name="update_notification_permission_message">ເພື່ອໃຫ້ທ່ານຊາບເມື່ອມີການອັບເດດໃໝ່, MicroG ຕ້ອງການການອະນຸຍາດໃນການສົ່ງການແຈ້ງເຕືອນ. ກະລຸນາອະນຸຍາດການແຈ້ງເຕືອນ ເພື່ອໃຫ້ການແຈ້ງເຕືອນການອັບເດດສົ່ງເຖິງທ່ານ.</string>
     <string name="update_notification_permission_allow">ອະນຸຍາດ</string>
     <string name="update_notification_permission_not_now">ຍັງບໍ່ທັນແມ່ນຕອນນີ້</string>
     <string name="update_notification_permission_open_settings">ເປີດການຕັ້ງຄ່າ</string>
+    <string name="update_notification_permission_dont_show_again">ຢ່າສະແດງອີກ</string>
     <string name="gcm_last_message_at">ຂໍ້ຄວາມຫຼ້າສຸດ: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="gcm_registered_since">ລົງທະບຽນຕັ້ງແຕ່: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
     <string name="gcm_unregister_confirm_title">ຍົກເລີກການລົງທະບຽນ <xliff:g example="F-Droid">%1$s</xliff:g>?</string>
@@ -219,13 +258,21 @@
     <string name="pref_passkey_manager_transport_hybrid">ແບບປະສົມ (Hybrid)</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ໄອດີ (ID): %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">ລົງຊື່ເຂົ້າໃຊ້ດ້ວຍ Google ຜ່ານ microG</string>
+    <string name="legacy_microg_title">MicroG ເວີຊັນເກົ່າ ຍັງຖືກຕິດຕັ້ງຢູ່</string>
+    <string name="legacy_microg_uninstall_message">ບັນຊີຂອງທ່ານຖືກຄັດລອກມາຈາກ MicroG ເວີຊັນເກົ່າ v%1$s, ແລະ ບໍ່ມີແອັບທີ່ຕິດຕັ້ງໄວ້ທີ່ໃຊ້ງານມັນອີກຕໍ່ໄປ.\n\nທ່ານຕ້ອງການຖອນການຕິດຕັ້ງ MicroG ເວີຊັນເກົ່າບໍ?</string>
+    <string name="legacy_microg_in_use_message">ບັນຊີຂອງທ່ານຖືກຄັດລອກມາຈາກ MicroG ເວີຊັນເກົ່າ v%1$s, ແຕ່ແອັບເຫຼົ່ານີ້ຍັງໃຊ້ງານມັນຢູ່:\n\n%2$s\n\nໃຫ້ Patch ພວກມັນອີກຄັ້ງດ້ວຍ Patch ຫຼ້າສຸດເພື່ອໃຊ້ງານ MicroG ໂຕໃໝ່. ຫຼັງຈາກນັ້ນ MicroG ເວີຊັນເກົ່າຈຶ່ງຈະສາມາດຖອນການຕິດຕັ້ງໄດ້.</string>
+    <string name="legacy_microg_uninstall">ຖອນການຕິດຕັ້ງ</string>
+    <string name="legacy_microg_notification_text">ບໍ່ມີແອັບທີ່ໃຊ້ງານມັນອີກຕໍ່ໄປ. ແຕະເພື່ອຖອນການຕິດຕັ້ງ.</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">ຕິດຕັ້ງເວີຊັນສະຖາປັດຕະຍະກຳທີ່ບໍ່ຖືກຕ້ອງ</string>
-    <string name="abi_mismatch_message">"ການສ້າງ MicroG-RE ນີ້ມີພຽງແຕ່ໄລບຣາຣີ 64-bit (arm64), ແຕ່ອຸປະກອນນີ້ກຳລັງໃຊ້ userspace 32-bit.
+    <string name="abi_mismatch_message">"MicroG build ນີ້ມີພຽງແຕ່ library 64-bit (arm64), ແຕ່ອຸປະກອນນີ້ກຳລັງໃຊ້ userspace 32-bit.
 
-ຟີເຈີທີ່ຕ້ອງໃຊ້ Conscrypt (ການເຂົ້າສູ່ລະບົບບັນຊີ, ການສະຕຣີມ, BotGuard, ການ spoof ວິດີໂອສະຕຣີມ, SponsorBlock, Return YouTube Dislike, ແລະ ອື່ນໆ) ຈະບໍ່ເຮັດວຽກຢ່າງຖືກຕ້ອງ ແລະ ອາດເຮັດໃຫ້ເກີດບັນຫາໃນການຫຼິ້ນ ຫຼື \"ບໍ່ສາມາດຊອກຫາ SSL provider ມາດຕະຖານໄດ້\".
+ຄຸນສົມບັດທີ່ຕ້ອງໃຊ້ Conscrypt (ການເຂົ້າສູ່ລະບົບບັນຊີ, ການສະຕຣີມ, BotGuard, Spoof video streams, SponsorBlock, Return YouTube Dislike, ແລະ ອື່ນໆ) ຈະບໍ່ສາມາດເຮັດວຽກໄດ້ຢ່າງຖືກຕ້ອງ ແລະ ອາດເຮັດໃຫ້ເກີດບັນຫາໃນການຫຼິ້ນ ຫຼື \"Unable to find a default SSL provider\".
 
 ກະລຸນາຕິດຕັ້ງ ARMv7 ຫຼື Universal APK ແທນ."</string>
     <string name="abi_mismatch_download_armv7">ດາວໂຫຼດ ARMv7 APK</string>
     <string name="abi_mismatch_downloading_title">ກຳລັງດາວໂຫຼດເວີຊັນທີ່ຖືກຕ້ອງ…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">ບັນທຶກລາຍງານການຂັດຂ້ອງຂອງ MicroG ໄວ້ໃນເອກະສານຂອງຜູ້ໃຊ້: %s</string>
+    <string name="crash_log_saved">ບັນທຶກລາຍງານການຂັດຂ້ອງຂອງ MicroG ແລ້ວ: %s</string>
 </resources>

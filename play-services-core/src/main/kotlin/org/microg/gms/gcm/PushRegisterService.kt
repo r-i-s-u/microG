@@ -163,7 +163,9 @@ class PushRegisterService : LifecycleService() {
     private suspend fun register(intent: Intent) {
         val packageName = intent.appPackageName ?: throw RuntimeException("No package provided")
         ensureAppRegistrationAllowed(this, database, packageName)
-        Log.d(TAG, "register[req]: " + intent.toString() + " extras=" + intent!!.extras)
+        // RE changes start
+        Log.d(TAG, "register[req]: " + intent.toString() + " extras=" + intent.extras?.keySet())
+        // RE changes end
         val bundle = completeRegisterRequest(this, database,
                 RegisterRequest()
                         .build(this)
@@ -174,14 +176,19 @@ class PushRegisterService : LifecycleService() {
 
         val outIntent = Intent(intent.replyAction)
         outIntent.putExtras(bundle)
-        Log.d(TAG, "register[res]: " + outIntent.toString() + " extras=" + outIntent.extras)
+        // RE changes start
+        Log.d(TAG, "register[res]: " + outIntent.toString() + " extras=" + outIntent.extras?.keySet())
+        // RE changes end
         sendReply(intent, packageName, outIntent)
     }
 
     private suspend fun unregister(intent: Intent) {
         val packageName = intent.appPackageName ?: throw RuntimeException("No package provided")
-        Log.d(TAG, "unregister[req]: " + intent.toString() + " extras=" + intent.extras)
+        // RE changes start
+        Log.d(TAG, "unregister[req]: " + intent.toString() + " extras=" + intent.extras?.keySet())
+        // RE changes end
         val bundle = completeRegisterRequest(this, database, RegisterRequest()
+                .delete(true)
                 .build(this)
                 .sender(intent.getStringExtra(EXTRA_SENDER))
                 .checkin(LastCheckinInfo.read(this))
@@ -190,7 +197,9 @@ class PushRegisterService : LifecycleService() {
         )
         val outIntent = Intent(intent.replyAction)
         outIntent.putExtras(bundle)
-        Log.d(TAG, "unregister[res]: " + outIntent.toString() + " extras=" + outIntent.extras)
+        // RE changes start
+        Log.d(TAG, "unregister[res]: " + outIntent.toString() + " extras=" + outIntent.extras?.keySet())
+        // RE changes end
         sendReply(intent, packageName, outIntent)
     }
 

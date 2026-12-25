@@ -111,6 +111,8 @@
     <string name="pref_auth_strip_device_name_summary">وقتی فعال باشد، درخواست‌های احراز هویت نام دستگاه را شامل نمی‌شوند؛ این کار ممکن است اجازه دهد دستگاه‌های غیرمجاز وارد شوند، اما ممکن است پیامدهای پیش‌بینی‌نشده‌ای داشته باشد.</string>
     <string name="pref_auth_two_step_verification_title">دریافت درخواست‌های تأیید دومرحله‌ای</string>
     <string name="pref_auth_two_step_verification_summary">وقتی فعال باشد، دستگاه می‌تواند درخواست‌های تأیید دومرحله‌ای را از Google دریافت کند (پیام‌رسانی ابری لازم است).</string>
+    <string name="pref_auth_trust_package_override_request_title">اعطای خودکار درخواست‌های مجوز برای همه برنامه‌ها</string>
+    <string name="pref_auth_trust_package_override_request_summary">در صورت فعال‌سازی، به‌طور خودکار دیالوگ‌های درخواست توکن دسترسی حساب گوگل از برنامه‌هایی که در MicroG ثبت نشده‌اند را می‌پذیرد.</string>
     <string name="pref_checkin_enable_summary">دستگاه شما را در سرویس‌های Google ثبت و یک شناسهٔ یکتای دستگاه ایجاد می‌کند. microG بیت‌های شناسایی‌کننده، به‌جز نام حساب Google شما، را از داده‌های ثبت حذف می‌کند.</string>
     <string name="pref_device_registration_android_id">شناسهٔ Android</string>
     <string name="checkin_not_registered">ثبت نشده</string>
@@ -151,12 +153,36 @@
     <string name="pref_about_title">دربارهٔ microG</string>
     <string name="pref_hide_launcher_icon">پنهان‌کردن آیکون در لانچر</string>
     <string name="hide_launcher_icon_dialog_message">اگر فعال باشد، MicroG در لانچر برنامه‌های شما پنهان می‌شود. می‌توانید MicroG را از اطلاعات برنامه در فهرست برنامه‌های سیستمی دستگاه باز کنید.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">تغییر به نسخه بدون آیکون؟</string>
+    <string name="hide_launcher_icon_switch_message">این نسخه نمی‌تواند آیکون خود را مخفی کند. برای مخفی کردن آن، MicroG نسخه بدون آیکون را از GitHub دانلود کرده و روی این نسخه نصب می‌کند. حساب‌ها و تنظیمات شما حفظ می‌شوند.\n\nپس از آن، MicroG را از صفحه اطلاعات برنامه در تنظیمات دستگاه خود باز کنید.</string>
+    <string name="hide_launcher_icon_switch_action">دانلود و نصب</string>
     <string name="hide_launcher_icon_updating_title">لطفاً تا به‌روزرسانی برنامه صبر کنید</string>
     <string name="pref_language_title">زبان</string>
     <string name="pref_language_system_default">پیش‌فرض سیستم</string>
     <string name="pref_github_summary">مخزن کد منبع</string>
     <string name="pref_update_title">بررسی به‌روزرسانی‌ها</string>
     <string name="pref_update_summary">بررسی نسخهٔ جدیدتر در GitHub.</string>
+    <string name="pref_app_settings_title">تنظیمات برنامه</string>
+    <string name="pref_app_settings_summary">زبان، ظاهر، آیکون لانچر و به‌روزرسانی‌ها</string>
+    <string name="prefcat_app_settings_general">عمومی</string>
+    <string name="prefcat_app_settings_updates">به‌روزرسانی‌ها</string>
+    <string name="pref_pure_black_title">سیاه خالص</string>
+    <string name="pref_pure_black_summary">از پس‌زمینه‌های کاملاً سیاه در حالت تاریک استفاده می‌کند</string>
+    <string name="pref_blur_effect_title">افکت مات‌کننده</string>
+    <string name="pref_blur_effect_summary">مات کردن محتوای پشت منوها، دیالوگ‌ها و دکمه‌های شناور</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">کل زمان</string>
+    <string name="people_6_months">۶ ماه</string>
+    <string name="people_3_months">۳ ماه</string>
+    <string name="people_period">بازه زمانی</string>
+    <string name="people_supporters_description">حامیان در Open Collective</string>
+    <string name="people_become_supporter">تبدیل به حامی شوید</string>
+    <string name="people_more">و %s نفر دیگر</string>
+    <string name="people_unavailable">بارگذاری لیست ممکن نشد</string>
+    <string name="people_prior_development">توسعهٔ پیشین</string>
+    <string name="contributor_profile">پروفایل گیت‌هاب</string>
+    <string name="contributor_commits_search">جستجوی کامیت‌های آن‌ها در گیت‌هاب</string>
     <string name="update_include_prerelease">شامل بیلدهای توسعه‌دهنده</string>
     <string name="update_available_title">به‌روزرسانی در دسترس است</string>
     <string name="update_available_prerelease_title">به‌روزرسانی در دسترس است (پیش‌انتشار)</string>
@@ -164,16 +190,27 @@
     <string name="update_now">به‌روزرسانی</string>
     <string name="update_whats_new">چه خبر؟</string>
     <string name="update_ignore">نادیده‌گرفتن</string>
+    <string name="update_later">بعداً</string>
+    <string name="update_prerelease_badge">پیش‌انتشار</string>
+    <string name="update_installed_label">نصب‌شده</string>
+    <string name="update_new_label">جدید</string>
+    <string name="update_download_size">حجم دانلود: %s</string>
+    <string name="update_download_connecting">در حال اتصال…</string>
+    <string name="update_download_progress">%1$s از %2$s</string>
+    <string name="update_download_speed">%s/ثانیه</string>
+    <string name="update_download_speed_eta">%1$s/ثانیه · %2$s</string>
     <string name="update_downloading_title">در حال دانلود به‌روزرسانی…</string>
     <string name="update_download_failed">دانلود ناموفق بود. اتصال خود را بررسی و دوباره تلاش کنید.</string>
     <string name="update_signature_mismatch">برنامه قابل به‌روزرسانی نیست؛ امضاها متفاوت‌اند.</string>
     <string name="update_failed_title">به‌روزرسانی ناموفق بود</string>
+    <string name="update_download_from_website">دانلود به‌روزرسانی از وب‌سایت Morphe</string>
     <string name="update_permission_required_title">مجوز لازم است</string>
     <string name="update_permission_required_message">برای نصب به‌روزرسانی‌ها، در تنظیمات سیستم به MicroG اجازه دهید برنامه‌های ناشناس را نصب کند.</string>
     <string name="update_open_settings">تنظیمات</string>
     <string name="update_check_failed">بررسی به‌روزرسانی‌ها ممکن نشد. اتصال خود را بررسی و دوباره تلاش کنید.</string>
     <string name="update_up_to_date_title">برنامه به‌روز است</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s جدیدترین نسخه است.</string>
+    <string name="update_up_to_date_message">MicroG v%s جدیدترین نسخه است.</string>
+    <string name="about_update_available">به‌روزرسانی موجود است: %s</string>
     <string name="update_notification_title">به‌روزرسانی در دسترس است</string>
     <string name="update_notification_text">نسخهٔ v%s جدید در دسترس است؛ برای به‌روزرسانی ضربه بزنید</string>
     <string name="update_notification_channel">به‌روزرسانی‌ها</string>
@@ -182,6 +219,7 @@
     <string name="update_notification_permission_allow">اجازه‌دادن</string>
     <string name="update_notification_permission_not_now">اکنون نه</string>
     <string name="update_notification_permission_open_settings">بازکردن تنظیمات</string>
+    <string name="update_notification_permission_dont_show_again">دوباره نمایش نده</string>
     <string name="gcm_unregister_app">لغو ثبت</string>
     <string name="gcm_no_message_yet">تاکنون هیچ پیامی دریافت نشده است</string>
     <string name="gcm_last_message_at">آخرین پیام: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -307,13 +345,21 @@
     <string name="pref_passkey_manager_transport_hybrid">ترکیبی</string>
     <string name="pref_passkey_manager_credential_id_format_internal">شناسه: %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">ورود با Google از طریق microG</string>
+    <string name="legacy_microg_title">نسخه قدیمی MicroG هنوز نصب است</string>
+    <string name="legacy_microg_uninstall_message">حساب‌های شما از MicroG قدیمی نسخه %1$s کپی شدند و به نظر می‌رسد هیچ برنامه نصبی دیگر از آن استفاده نمی‌کند.\n\nآیا می‌خواهید MicroG قدیمی را حذف نصب کنید؟</string>
+    <string name="legacy_microg_in_use_message">حساب‌های شما از MicroG قدیمی نسخه %1$s کپی شدند، اما این برنامه‌ها هنوز از آن استفاده می‌کنند:\n\n%2$s\n\nبرای استفاده از MicroG جدید، آن‌ها را دوباره با آخرین پچ‌ها پچ کنید. سپس MicroG قدیمی را می‌توان حذف نصب کرد.</string>
+    <string name="legacy_microg_uninstall">حذف</string>
+    <string name="legacy_microg_notification_text">به نظر می‌رسد دیگر هیچ برنامه‌ای از آن استفاده نمی‌کند. برای حذف نصب روی آن ضربه بزنید.</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">نوع معماری نصب‌شده اشتباه است</string>
-    <string name="abi_mismatch_message">"این نسخه از MicroG-RE فقط شامل کتابخانه‌های 64 بیتی (arm64) است، اما این دستگاه در حال اجرای یک فضای کاربری 32 بیتی است.
+    <string name="abi_mismatch_message">"این نسخه MicroG فقط شامل کتابخانه‌های ۶۴ بیتی (arm64) است، اما این دستگاه از فضای کاربری ۳۲ بیتی استفاده می‌کند.
 
-ویژگی‌هایی که به Conscrypt نیاز دارند (ورود به حساب، پخش آنلاین، BotGuard، جعل جریان‌های ویدیویی، SponsorBlock، Return YouTube Dislike و غیره) به‌درستی کار نخواهند کرد و می‌توانند باعث بروز مشکلات پخش یا خطای «یافتن ارائه‌دهندهٔ SSL پیش‌فرض ممکن نیست» شوند.
+ویژگی‌هایی که به Conscrypt نیاز دارند (ورود به حساب، استریم، BotGuard، spoof جریان‌های ویدئویی، SponsorBlock، Return YouTube Dislike و غیره) به درستی کار نخواهند کرد و می‌توانند باعث بروز مشکلات در پخش یا خطای \"Unable to find a default SSL provider\" شوند.
 
-به‌جای آن، APK نسخهٔ ARMv7 یا Universal را نصب کنید."</string>
+به جای آن، APK نسخه ARMv7 یا Universal را نصب کنید."</string>
     <string name="abi_mismatch_download_armv7">دانلود ARMv7 APK</string>
     <string name="abi_mismatch_downloading_title">درحال دانلود نسخه صحیح…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">گزارش کرش MicroG در اسناد کاربر ذخیره شد: %s</string>
+    <string name="crash_log_saved">گزارش کرش MicroG ذخیره شد: %s</string>
 </resources>

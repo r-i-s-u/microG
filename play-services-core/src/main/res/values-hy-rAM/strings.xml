@@ -111,6 +111,8 @@
     <string name="pref_auth_strip_device_name_summary">Երբ միացված է, հավաստիացման հարցումները չեն ներառի սարքի անվանումը, ինչը կարող է թույլ տալ չարտոնված սարքերին մուտք գործել, սակայն կարող է ունենալ անկանխատեսելի հետևանքներ:</string>
     <string name="pref_auth_two_step_verification_title">Ստանալ երկփուլային հավաստիացման հարցումներ</string>
     <string name="pref_auth_two_step_verification_summary">Երբ միացված է, սարքը կարող է ստանալ երկփուլային հավաստիացման հարցումներ Google-ից (պահանջվում է Cloud Messaging):</string>
+    <string name="pref_auth_trust_package_override_request_title">Ավտոմատ կերպով շնորհել թույլտվության հարցումները բոլոր հավելվածներից</string>
+    <string name="pref_auth_trust_package_override_request_summary">Երբ միացված է, այն ավտոմատ կերպով ընդունում է Google-ի հաշվի հասանելիության տոկեններ հայցող dialogue-ները այն հավելվածներից, որոնք գրանցված չեն MicroG-ում:</string>
     <string name="pref_checkin_enable_summary">Գրանցում է ձեր սարքը Google-ի ծառայություններում և ստեղծում սարքի եզակի նույնացուցիչ: microG-ն գրանցման տվյալներից հեռացնում է նույնացնող բիթերը, բացի ձեր Google հաշվի անվանումից:</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Չգրանցված է</string>
@@ -150,12 +152,36 @@
     <string name="pref_about_title">microG-ի մասին</string>
     <string name="pref_hide_launcher_icon">Թաքցնել սիկոնը գործարկիչում</string>
     <string name="hide_launcher_icon_dialog_message">Եթե ակտիվացվի, MicroG-ն կթաքցվի ձեր հավելվածների ցանկում: MicroG-ն կարելի է բացել սարքի համակարգային հավելվածների ցանկում գտնվող հավելվածի տեղեկությունների բաժնից:</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">Անցնե՞լ առանց սիկոնի տարբերակին։</string>
+    <string name="hide_launcher_icon_switch_message">Այս build-ը չի կարող թաքցնել իր պատկերակը: Այն թաքցնելու համար MicroG-ը կներբեռնի առանց պատկերակի build-ը GitHub-ից և կտեղադրի այն ստուգված տարբերակի վրա: Ձեր հաշիվները և կարգավորումները կպահպանվեն:\n\nԴրանից հետո բացեք MicroG-ը ձեր սարքի կարգավորումների App info էջից:</string>
+    <string name="hide_launcher_icon_switch_action">Ներբեռնել և տեղադրել</string>
     <string name="hide_launcher_icon_updating_title">Խնդրում ենք սպասել, մինչ հավելվածը թարմացվի</string>
     <string name="pref_language_title">Լեզու</string>
     <string name="pref_language_system_default">Համակարգի լռելյայն</string>
     <string name="pref_github_summary">Աղբյուրային կոդի պահոց</string>
     <string name="pref_update_title">Ստուգել թարմացումները</string>
     <string name="pref_update_summary">Ստուգեք GitHub-ը ավելի նոր տարբերակի համար:</string>
+    <string name="pref_app_settings_title">Հավելվածի կարգավորումներ</string>
+    <string name="pref_app_settings_summary">Լեզու, արտաքին տեսք, լիարկիչի սիկոն և թարմացումներ</string>
+    <string name="prefcat_app_settings_general">Ընդհանուր</string>
+    <string name="prefcat_app_settings_updates">Թարմացումներ</string>
+    <string name="pref_pure_black_title">Բացարձակ սև</string>
+    <string name="pref_pure_black_summary">Օգտագործում է իրական սև ֆոներ մութ ռեժիմում</string>
+    <string name="pref_blur_effect_title">Շատման էֆեկտ</string>
+    <string name="pref_blur_effect_summary">Շատել մենյուների, dialogue-ների և լողացող կոճակների հետևում գտնվող բովանդակությունը</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">Ամբողջ ժամանակահատվածում</string>
+    <string name="people_6_months">6 ամիս</string>
+    <string name="people_3_months">3 ամիս</string>
+    <string name="people_period">Ժամանակահատված</string>
+    <string name="people_supporters_description">Հովանավորներ Open Collective-ում</string>
+    <string name="people_become_supporter">Դարձեք աջակից</string>
+    <string name="people_more">Եվ ևս %s հոգի</string>
+    <string name="people_unavailable">Չհաջողվեց բեռնել ցուցակը</string>
+    <string name="people_prior_development">Նախնական մշակում</string>
+    <string name="contributor_profile">GitHub-ի պրոֆիլ</string>
+    <string name="contributor_commits_search">Փնտրել նրանց կոմիտները GitHub-ում</string>
     <string name="update_include_prerelease">Ներառել մշակembangan տարբերակները</string>
     <string name="update_available_title">Թարմացում հասանելի է</string>
     <string name="update_available_prerelease_title">Թարմացում հասանելի է (նախնական տարբերակ)</string>
@@ -163,24 +189,36 @@
     <string name="update_now">Թարմացնել</string>
     <string name="update_whats_new">Ի՞նչն է նոր</string>
     <string name="update_ignore">Անտեսել</string>
+    <string name="update_later">Ավելի ուշ</string>
+    <string name="update_prerelease_badge">Նախաթողարկում</string>
+    <string name="update_installed_label">Տեղադրված է</string>
+    <string name="update_new_label">Նոր</string>
+    <string name="update_download_size">Ներբեռնման չափը՝ %s</string>
+    <string name="update_download_connecting">Միացում է…</string>
+    <string name="update_download_progress">%1$s %2$s-ից</string>
+    <string name="update_download_speed">%s/վ</string>
+    <string name="update_download_speed_eta">%1$s/վ · %2$s</string>
     <string name="update_downloading_title">Թարմացումը ներբեռնվում է…</string>
     <string name="update_download_failed">Ներբեռնումը ձախողվեց: Ստուգեք կապը և փորձեք նորից:</string>
     <string name="update_signature_mismatch">Հավելվածը հնարավոր չէ թարմացնել, ստորագրությունները տարբեր են:</string>
     <string name="update_failed_title">Թարմացումը ձախողվեց</string>
+    <string name="update_download_from_website">Ներբեռնեք թարմացումը Morphe կայքից</string>
     <string name="update_permission_required_title">Պահանջվում է թույլտվություն</string>
     <string name="update_permission_required_message">Թարմացումները տեղադրելու համար, խնդրում ենք համակարգային կարգավորումներում MicroG-ին թույլ տալ տեղադրել անհայտ հավելվածներ:</string>
     <string name="update_open_settings">Կարգավորումներ</string>
     <string name="update_check_failed">Չհաջողվեց ստուգել թարմացումները: Ստուգեք կապը և փորձեք նորից:</string>
     <string name="update_up_to_date_title">Ձեր տարբերակը թարմացված է</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s-ը վերջին տարբերակն է:</string>
+    <string name="update_up_to_date_message">MicroG v%s-ը վերջին տարբերակն է:</string>
+    <string name="about_update_available">Հասանելի է թարմացում՝ %s</string>
     <string name="update_notification_title">Թարմացում հասանելի է</string>
     <string name="update_notification_text">Հասանելի է նոր v%s տարբերակը, հպեք թարմացնելու համար</string>
     <string name="update_notification_channel">Թարմացումներ</string>
     <string name="update_notification_permission_title">Ծանուցումներ</string>
-    <string name="update_notification_permission_message">Որպեսզի տեղյակ լինեք նոր թարմացման հասանելիության մասին, MicroG-RE-ին անհրաժեշտ է ծանուցումներ ուղարկելու թույլտվություն: Խնդրում ենք թույլ տալ ծանուցումները, որպեսզի թարմացումների մասին ծանուցումները հասնեն ձեզ:</string>
+    <string name="update_notification_permission_message">Որպեսզի տեղեկացնենք ձեզ նոր թարմացման հասանելիության մասին, MicroG-ին անհրաժեշտ է թույլտվություն՝ ծանուցումներ ուղարկելու համար: Խնդրում ենք թույլատրել ծանուցումները, որպեսզի թարմացումների մասին տեղեկատվությունը հասնի ձեզ:</string>
     <string name="update_notification_permission_allow">Թույլ տալ</string>
     <string name="update_notification_permission_not_now">Հիմա ոչ</string>
     <string name="update_notification_permission_open_settings">Բացել կարգավորումները</string>
+    <string name="update_notification_permission_dont_show_again">Այլևս չցուցադրել</string>
     <string name="gcm_unregister_app">Չգրանցել</string>
     <string name="gcm_no_message_yet">Առայժմ հաղորդագրություններ չկան</string>
     <string name="gcm_last_message_at">Վերջին հաղորդագրությունը՝ <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -306,13 +344,21 @@
     <string name="pref_passkey_manager_transport_hybrid">Հիբրիդ</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID՝ %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">Մուտք գործեք Google հաշվով microG-ի միջոցով</string>
+    <string name="legacy_microg_title">Հին MicroG-ն դեռ տեղադրված է</string>
+    <string name="legacy_microg_uninstall_message">Ձեր հաշիվները պատճենվել են հին MicroG v%1$s-ից, և թվում է, թե տեղադրված ոչ մի հավելված այլևս չի օգտագործում այն.\n\nՑանկանո՞ւմ եք հեռացնել հին MicroG-ն:</string>
+    <string name="legacy_microg_in_use_message">Ձեր հաշիվները պատճենվել են հին MicroG v%1$s-ից, բայց այս հավելվածները դեռ օգտագործում են այն.\n\n%2$s\n\nՎերապատչ edin դրանք նորագույն պատչերով՝ նոր MicroG-ն օգտագործելու համար: Դրանից հետո հին MicroG-ն կարելի է հեռացնել:</string>
+    <string name="legacy_microg_uninstall">Հեռացնել</string>
+    <string name="legacy_microg_notification_text">Թվում է, թե տեղադրված ոչ մի հավելված այլևս չի օգտագործում այն: Հպրեք՝ հեռացնելու համար:</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">Տեղադրված է սխալ ճարտարապետական տարբերակ</string>
-    <string name="abi_mismatch_message">"Այս MicroG-RE կառուցումը պարունակում է միայն 64-բիթանոց (arm64) գրադարաններ, սակայն այս սարքը աշխատում է 32-բիթանոց userspace-ի վրա:
+    <string name="abi_mismatch_message">"MicroG-ի այս տարբերակը պարունակում է միայն 64-բիթանոց arm64 գրադարաններ, սակայն այս սարքը աշխատում է 32-բիթանոց පරිශխնակով (userspace)։
 
-Ֆունկցիաները, որոնք պահանջում են Conscrypt (հաշվի մուտք, սթրիմինգ, BotGuard, տեսանյութերի հոսքերի spoof-ում, SponsorBlock, Return YouTube Dislike և այլն), չեն աշխատի պատշաճ կերպով և կարող են առաջացնել կատարման խնդիրներ կամ \"Unable to find a default SSL provider\" սխալը:
+Այն ֆունկցիոնալները, որոնք պահանջում են Conscrypt (հաշվի մուտք, սթրիմինգ, BotGuard, տեսանյութերի հոսքերի կեղծում, SponsorBlock, Return YouTube Dislike և այլն), չեն աշխատի ճիշտ և կարող են առաջացնել կատարման խնդիրներ կամ \"Unable to find a default SSL provider\" սխալը։
 
-Տեղադրեք ARMv7 կամ Universal APK-ն:"</string>
+Փոխարենը տեղադրեք ARMv7 կամ Universal APK-ն։"</string>
     <string name="abi_mismatch_download_armv7">Ներբեռնել ARMv7 APK-ն</string>
     <string name="abi_mismatch_downloading_title">Ճիշտ տարբերակի ներբեռնում…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">MicroG-ի խափանման մատյանը պահպանվել է օգտատիրոջ փաստաթղթերում՝ %s</string>
+    <string name="crash_log_saved">MicroG-ի խափանման մատյանը պահպանված է՝ %s</string>
 </resources>

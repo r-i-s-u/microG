@@ -48,11 +48,11 @@
     <string name="auth_action_reauth_notification_title">يلزم اتخاذ إجراء بشأن الحساب</string>
     <string name="auth_action_activity_header">أكمل إعداد حساب Google الخاص بك</string>
     <string name="auth_action_activity_explanation">أكمل الخطوات التالية لتتمكن من استخدام حساب Google %s على هذا الجهاز.</string>
-    <string name="auth_action_step_enable_checkin">تمكين تسجيل الجهاز</string>
+    <string name="auth_action_step_enable_checkin">تفعيل تسجيل الجهاز</string>
     <string name="auth_action_step_enable_checkin_description">"يحتاج جهازك إلى التسجيل في Google لمرة واحدة على الأقل.
 
 بإمكانك تعطيل تسجيل جهازك في Google بعد الانتهاء من إعداد الحساب."</string>
-    <string name="auth_action_step_enable_gcm">تمكين Cloud Messaging</string>
+    <string name="auth_action_step_enable_gcm">تفعيل Cloud Messaging</string>
     <string name="auth_action_step_enable_gcm_description">يمكنك تعطيل Cloud Messaging بعد اكتمال إعداد الحساب.</string>
     <string name="auth_action_step_allow_microg_gcm">السماح لـ microG باستخدام Cloud Messaging</string>
     <string name="auth_action_step_allow_microg_gcm_description">وفقًا لتفضيلاتك، يحتاج microG إلى إذن منك قبل أن يتمكن من تسجيل نفسه في Cloud Messaging.</string>
@@ -104,13 +104,15 @@
     <string name="pref_auth_trust_google_title">سماح ل Google بمنح الأذونات للتطبيق</string>
     <string name="pref_auth_trust_google_summary">عند تعطيله، يُطلب من المستخدم الموافقة قبل إرسال طلب تفويض التطبيق إلى Google. بعض التطبيقات ستفشل في استخدام حساب Google إذا تم تعطيل هذا الخيار.</string>
     <string name="pref_auth_visible_title">السماح للتطبيقات بالعثور على الحسابات</string>
-    <string name="pref_auth_visible_summary">عند التمكين، ستتمكن جميع التطبيقات على هذا الجهاز من رؤية عنوان البريد الإلكتروني لحسابات Google الخاصة بك دون إذن مسبق.</string>
+    <string name="pref_auth_visible_summary">عند التفعيل، ستتمكن جميع التطبيقات على هذا الجهاز من رؤية عنوان البريد الإلكتروني لحسابات Google الخاصة بك دون إذن مسبق.</string>
     <string name="pref_auth_include_android_id_title">المصادقة باستخدام تسجيل الجهاز</string>
     <string name="pref_auth_include_android_id_summary">عند تعطيل هذا الخيار، لن تكون طلبات المصادقة مرتبطة بتسجيل الجهاز، مما قد يسمح للأجهزة غير المصرح بها بتسجيل الدخول، لكنه قد تترتب عليه عواقب غير متوقعة.</string>
     <string name="pref_auth_strip_device_name_title">إزالة اسم الجهاز من أجل المصادقة</string>
-    <string name="pref_auth_strip_device_name_summary">عند التمكين، لن تتضمن طلبات المصادقة اسم الجهاز، مما قد يسمح للأجهزة غير المصرح بها بتسجيل الدخول، ولكن قد يكون له عواقب غير متوقعة.</string>
+    <string name="pref_auth_strip_device_name_summary">عند التفعيل، لن تتضمن طلبات المصادقة اسم الجهاز، مما قد يسمح للأجهزة غير المصرح بها بتسجيل الدخول، ولكن قد يكون له عواقب غير متوقعة.</string>
     <string name="pref_auth_two_step_verification_title">تلقي مطالبات التحقق بخطوتين</string>
-    <string name="pref_auth_two_step_verification_summary">عند التمكين، يمكن للجهاز تلقي مطالبات التحقق بخطوتين من Google (يتطلب ذلك Cloud Messaging).</string>
+    <string name="pref_auth_two_step_verification_summary">عند التفعيل، يمكن للجهاز تلقي مطالبات التحقق بخطوتين من Google (يتطلب ذلك Cloud Messaging).</string>
+    <string name="pref_auth_trust_package_override_request_title">منح طلبات التفويض تلقائيًا من جميع التطبيقات</string>
+    <string name="pref_auth_trust_package_override_request_summary">عند التفعيل، سيتم قبول النوافذ التي تطلب رموز وصول إلى حساب Google تلقائيًا من التطبيقات غير المسجلة في MicroG.</string>
     <string name="pref_checkin_enable_summary">يقوم بتسجيل جهازك في خدمات Google وإنشاء مُعرّف فريد للجهاز. يقوم microG بإزالة البيانات التعريفية الأخرى غير اسم حساب Google الخاص بك من بيانات التسجيل.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">غير مسجل</string>
@@ -147,16 +149,40 @@
     <string name="prefcat_applications">التطبيقات</string>
     <string name="prefcat_authentication">المصادقة</string>
     <string name="pref_add_account_summary">إضافة حساب Google</string>
-    <string name="pref_gcm_enable_mcs_summary">Cloud Messaging هو مزود إشعارات فورية تستخدمه العديد من تطبيقات الطرف الثالث. لاستخدامه، يجب عليك تمكين تسجيل الجهاز.</string>
+    <string name="pref_gcm_enable_mcs_summary">Cloud Messaging هو مزود إشعارات فورية تستخدمه العديد من تطبيقات الطرف الثالث. لاستخدامه، يجب عليك تفعيل تسجيل الجهاز.</string>
     <string name="pref_about_title">حول microG</string>
     <string name="pref_hide_launcher_icon">إخفاء الأيقونة من الشاشة الرئيسية</string>
-    <string name="hide_launcher_icon_dialog_message">عند التمكين، سيتم إخفاء MicroG من مشغل التطبيقات. يمكنك فتح MicroG من صفحة معلومات التطبيق الموجودة في قائمة تطبيقات النظام بجهازك.</string>
+    <string name="hide_launcher_icon_dialog_message">عند التفعيل، سيتم إخفاء MicroG من مشغل التطبيقات. يمكنك فتح MicroG من صفحة معلومات التطبيق الموجودة في قائمة تطبيقات النظام بجهازك.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">التبديل إلى الإصدار بدون أيقونة؟</string>
+    <string name="hide_launcher_icon_switch_message">هذا الإصدار لا يمكنه إخفاء أيقونته. لإخفائها، سيقوم MicroG بتنزيل الإصدار بدون أيقونة من GitHub وتثبيته فوق هذا الإصدار. سيتم الاحتفاظ بحساباتك وإعداداتك.\n\nبعد ذلك، افتح MicroG من صفحة معلومات التطبيق في إعدادات جهازك.</string>
+    <string name="hide_launcher_icon_switch_action">تنزيل وتثبيت</string>
     <string name="hide_launcher_icon_updating_title">يرجى الانتظار حتى يتم تحديث التطبيق</string>
     <string name="pref_language_title">اللغة</string>
     <string name="pref_language_system_default">الإعداد الافتراضي للنظام</string>
     <string name="pref_github_summary">مستودع الشفرة المصدرية</string>
     <string name="pref_update_title">التحقق من توفر تحديثات</string>
     <string name="pref_update_summary">التحقق من GitHub للبحث عن إصدار أحدث.</string>
+    <string name="pref_app_settings_title">إعدادات التطبيق</string>
+    <string name="pref_app_settings_summary">اللغة، المظهر، أيقونة المشغل والتحديثات</string>
+    <string name="prefcat_app_settings_general">عام</string>
+    <string name="prefcat_app_settings_updates">التحديثات</string>
+    <string name="pref_pure_black_title">اسود نقي</string>
+    <string name="pref_pure_black_summary">استخدام خلفيات سوداء حقيقية في الوضع الداكن</string>
+    <string name="pref_blur_effect_title">تأثير التمويه</string>
+    <string name="pref_blur_effect_summary">تمويه المحتوى خلف القوائم، النوافذ والأزرار العائمة</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">كل الوقت</string>
+    <string name="people_6_months">6 أشهر</string>
+    <string name="people_3_months">3 أشهر</string>
+    <string name="people_period">الفترة</string>
+    <string name="people_supporters_description">الداعمون على Open Collective</string>
+    <string name="people_become_supporter">كن داعمًا</string>
+    <string name="people_more"> و %s أخرى</string>
+    <string name="people_unavailable">تعذر تحميل القائمة</string>
+    <string name="people_prior_development">التطوير السابق</string>
+    <string name="contributor_profile">الملف الشخصي على GitHub</string>
+    <string name="contributor_commits_search">البحث عن اعتماداتهم على GitHub</string>
     <string name="update_include_prerelease">تضمين إصدارات التطوير</string>
     <string name="update_available_title">تحديث متاح</string>
     <string name="update_available_prerelease_title">تحديث متاح (إصدار ما قبل الإطلاق)</string>
@@ -164,24 +190,36 @@
     <string name="update_now">تحديث</string>
     <string name="update_whats_new">ما الجديد</string>
     <string name="update_ignore">تجاهل</string>
+    <string name="update_later">لاحقًا</string>
+    <string name="update_prerelease_badge">إصدار ما قبل الإطلاق</string>
+    <string name="update_installed_label">مُثبَّت</string>
+    <string name="update_new_label">الجديد</string>
+    <string name="update_download_size">حجم التنزيل: %s</string>
+    <string name="update_download_connecting">جارٍ الاتصال...</string>
+    <string name="update_download_progress">%1$s من %2$s</string>
+    <string name="update_download_speed">%s/ث</string>
+    <string name="update_download_speed_eta">%1$s/ث · %2$s</string>
     <string name="update_downloading_title">جارٍ تنزيل التحديث...</string>
     <string name="update_download_failed">فشل التنزيل. تحقق من الاتصال بالإنترنت ثم أعد المحاولة.</string>
     <string name="update_signature_mismatch">تعذر تحديث التطبيق، التوقيعات الرقمية غير متطابقة.</string>
     <string name="update_failed_title">فشل التحديث</string>
+    <string name="update_download_from_website">تنزيل التحديث من موقع Morphe الإلكتروني</string>
     <string name="update_permission_required_title">الإذن مطلوب</string>
     <string name="update_permission_required_message">لتثبيت التحديثات، يرجى منح MicroG إذن تثبيت التطبيقات غير المعروفة من إعدادات النظام.</string>
     <string name="update_open_settings">الإعدادات</string>
     <string name="update_check_failed">تعذر التحقق من توفر تحديثات. تحقق من الاتصال بالإنترنت ثم أعد المحاولة.</string>
     <string name="update_up_to_date_title">التطبيق محدث إلى آخر إصدار</string>
-    <string name="update_up_to_date_message">الإصدار MicroG-RE v%s هو أحدث إصدار.</string>
+    <string name="update_up_to_date_message">الإصدار MicroG v%s هو أحدث إصدار.</string>
+    <string name="about_update_available">تحديث متاح: %s</string>
     <string name="update_notification_title">تحديث متاح</string>
     <string name="update_notification_text">إصدار جديد متاح v%s، انقر للتحديث</string>
     <string name="update_notification_channel">التحديثات</string>
     <string name="update_notification_permission_title">الإشعارات</string>
-    <string name="update_notification_permission_message">لإبلاغك عند توفر تحديث جديد، يحتاج MicroG-RE إلى إذن لإرسال الإشعارات. يرجى السماح بالإشعارات حتى تتمكن من استلام تنبيهات التحديث.</string>
+    <string name="update_notification_permission_message">لإبلاغك عند توفر تحديث جديد، يحتاج MicroG إلى إذن لإرسال الإشعارات. يرجى السماح بالإشعارات حتى تتمكن من استلام تنبيهات التحديث.</string>
     <string name="update_notification_permission_allow">السماح</string>
     <string name="update_notification_permission_not_now">ليس الآن</string>
     <string name="update_notification_permission_open_settings">فتح الإعدادات</string>
+    <string name="update_notification_permission_dont_show_again">لا تعرض مرة أخرى</string>
     <string name="gcm_unregister_app">إلغاء التسجيل</string>
     <string name="gcm_no_message_yet">لم تتلقى رسائل حتى الآن</string>
     <string name="gcm_last_message_at">آخر رسالة: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -308,13 +346,21 @@
     <string name="pref_passkey_manager_transport_hybrid">هجين</string>
     <string name="pref_passkey_manager_credential_id_format_internal">المعرّف: %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">تسجيل الدخول باستخدام Google عبر microG</string>
+    <string name="legacy_microg_title">لا يزال إصدار MicroG القديم مثبتًا</string>
+    <string name="legacy_microg_uninstall_message">تم نسخ حساباتك من MicroG القديم الإصدار %1$s، ويبدو أنه لا يوجد تطبيق مثبت يستخدمه بعد الآن.\n\nهل تريد إلغاء تثبيت MicroG القديم؟</string>
+    <string name="legacy_microg_in_use_message">تم نسخ حساباتك من MicroG القديم الإصدار %1$s، ولكن هذه التطبيقات لا تزال تستخدمه:\n\n%2$s\n\nقم بتحديثها مرة أخرى باستخدام أحدث التعديلات لاستخدام MicroG الجديد. عندها يمكن إلغاء تثبيت MicroG القديم.</string>
+    <string name="legacy_microg_uninstall">إلغاء التثبيت</string>
+    <string name="legacy_microg_notification_text">يبدو أنه لا يوجد تطبيق يستخدمه بعد الآن. انقر لإلغاء تثبيته.</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">تم تثبيت نسخة معمارية غير صحيح</string>
-    <string name="abi_mismatch_message">"يحتوي هذا الإصدار من MicroG-RE على مكتبات 64-بت فقط (arm64)، لكن هذا الجهاز يعمل بنظام مستخدم 32-بت.
+    <string name="abi_mismatch_message">"يحتوي إصدار MicroG هذا على مكتبات 64 بت (arm64) فقط، ولكن هذا الجهاز يعمل بمساحة مستخدم 32 بت.
 
-الميزات التي تحتاج إلى Conscrypt (تسجيل الدخول إلى الحساب، البث، BotGuard، Spoof Video Streams، SponsorBlock، إستعادة عدد مرات لم يعجبني على YouTube، إلخ) لن تعمل بشكل صحيح وقد تسبب مشاكل في التشغيل أو رسالة \"تعذر العثور على موفر SSL افتراضي\".
+الميزات التي تتطلب Conscrypt (تسجيل الدخول إلى الحساب، البث، BotGuard، SpoofVideoStreams، SponsorBlock، إعادة إظهار عدم الإعجاب في YouTube، وما إلى ذلك) لن تعمل بشكل صحيح وقد تسبب مشكلات في التشغيل أو رسالة \"Unable to find a default SSL provider\".
 
-قم بتثبيت ملف APK الخاص بـ ARMv7 أو نسخة Universal APK بدلًا من ذلك."</string>
+قم بتثبيت ملف APK الخاص بـ ARMv7 أو Universal بدلًا من ذلك."</string>
     <string name="abi_mismatch_download_armv7">تنزيل ملف APK الخاص بـ ARMv7</string>
     <string name="abi_mismatch_downloading_title">جارٍ تنزيل النسخة الصحيحة…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">تم حفظ سجل تعطّل MicroG في مستندات المستخدم: %s</string>
+    <string name="crash_log_saved">تم حفظ سجل تعطّل MicroG: %s</string>
 </resources>

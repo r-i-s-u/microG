@@ -6,9 +6,12 @@
 package org.microg.gms.ui
 
 import android.annotation.SuppressLint
+import android.content.Context
 import android.content.Intent
+import android.content.pm.ApplicationInfo
 import android.os.Bundle
 import android.os.Handler
+import android.os.Looper
 import android.os.SystemClock
 import android.text.format.DateUtils
 import android.view.Menu
@@ -16,6 +19,8 @@ import android.view.MenuInflater
 import android.view.MenuItem
 import android.view.View
 import androidx.core.os.bundleOf
+import androidx.core.view.MenuProvider
+import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
 import androidx.preference.Preference
@@ -23,8 +28,8 @@ import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceFragmentCompat
 import com.google.android.gms.R
 import com.google.android.material.color.MaterialColors
-import com.google.android.material.transition.MaterialSharedAxis
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.microg.gms.common.Constants
 import org.microg.gms.gcm.GcmDatabase
@@ -38,25 +43,33 @@ class PushNotificationFragment : PreferenceFragmentCompat() {
     private lateinit var pushAppsAll: Preference
     private lateinit var pushAppsNone: Preference
     private lateinit var database: GcmDatabase
-    private val handler = Handler()
+    private val handler = Handler(Looper.getMainLooper())
+    private var shownPushApps: Pair<List<String>, Boolean>? = null
     private val updateRunnable = Runnable { updateStatus() }
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        // Before super, which creates the preferences: the app list is read along with them
+        database = GcmDatabase(requireContext())
         super.onCreate(savedInstanceState)
-        enterTransition = MaterialSharedAxis(MaterialSharedAxis.X, true)
-        returnTransition = MaterialSharedAxis(MaterialSharedAxis.X, false)
-        exitTransition = MaterialSharedAxis(MaterialSharedAxis.X, true)
-        reenterTransition = MaterialSharedAxis(MaterialSharedAxis.X, false)
-        database = GcmDatabase(context)
     }
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        view.setBackgroundColor(MaterialColors.getColor(view, android.R.attr.colorBackground))
+        view.setBackgroundColor(MaterialColors.getColor(view, org.microg.gms.base.core.R.attr.colorSettingsPage))
+        // In the app bar while the page is the one shown
+        requireActivity().addMenuProvider(menuProvider, viewLifecycleOwner, Lifecycle.State.RESUMED)
     }
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         addPreferencesFromResource(R.xml.preferences_push_notifications)
+        // The apps are loaded along with the preferences instead of once the page was drawn,
+        // which replaced "None" while the list played the change, sliding everything below up
+        // and back down.
+        pushApps = findPreference("prefcat_push_apps")!!
+        pushAppsAll = findPreference("pref_push_apps_all")!!
+        pushAppsNone = findPreference("pref_push_apps_none")!!
+        val (apps, showAll) = loadPushApps(requireContext())
+        showPushApps(apps, showAll)
     }
 
     @SuppressLint("RestrictedApi")
@@ -88,7 +101,7 @@ class PushNotificationFragment : PreferenceFragmentCompat() {
     private fun updateStatus() {
         handler.postDelayed(updateRunnable, UPDATE_INTERVAL)
         val appContext = requireContext().applicationContext
-        lifecycleScope.launchWhenStarted {
+        lifecycleScope.launch {
             val statusInfo = getGcmServiceInfo(appContext)
             pushStatusCategory.isVisible = statusInfo != null && statusInfo.configuration.enabled
             if (statusInfo.configuration.enabled && !statusInfo.connected) {
@@ -107,61 +120,69 @@ class PushNotificationFragment : PreferenceFragmentCompat() {
     }
 
     private fun updateContent() {
-        lifecycleScope.launchWhenResumed {
-            val context = requireContext()
-            val (apps, showAll) = withContext(Dispatchers.IO) {
-                val apps = database.appList
-                    .filterNot {
-                        it.packageName == Constants.GMS_PACKAGE_NAME ||
-                            it.packageName == Constants.GOOGLE_GMS_PACKAGE_NAME
-                    }
-                    .sortedByDescending { it.lastMessageTimestamp }
-                val res = apps.map { app ->
-                    app to context.packageManager.getApplicationInfoIfExists(app.packageName)
-                }.mapNotNull { (app, info) ->
-                    if (info == null) null else app to info
-                }.take(3).mapIndexed { idx, (app, applicationInfo) ->
-                    val pref = AppIconPreference(context)
-                    pref.order = idx
-                    pref.applicationInfo = applicationInfo
-                    pref.onPreferenceClickListener = Preference.OnPreferenceClickListener {
-                        findNavController().navigate(requireContext(), R.id.openGcmAppDetails, bundleOf(
-                                "package" to app.packageName
-                        ))
-                        true
-                    }
-                    pref.key = "pref_push_app_" + app.packageName
-                    pref
-                }.let { it to (it.size < apps.size) }
-                database.close()
-                res
-            }
-
-            pushApps.removeAll()
-
-            val totalDisplayed = when {
-                apps.isEmpty() -> 1
-                showAll -> apps.size + 1
-                else -> apps.size
-            }
-
-            apps.forEachIndexed { index, pref ->
-                pref.layoutResource = chooseLayoutForPosition(index, totalDisplayed)
-                pref.isIconSpaceReserved = true
-                pushApps.addPreference(pref)
-            }
-
-            if (apps.isEmpty()) {
-                pushAppsNone.layoutResource = chooseLayoutForPosition(0, totalDisplayed)
-                pushAppsNone.isIconSpaceReserved = false
-                pushApps.addPreference(pushAppsNone)
-            } else if (showAll) {
-                pushAppsAll.layoutResource = chooseLayoutForPosition(apps.size, totalDisplayed)
-                pushAppsAll.isIconSpaceReserved = false
-                pushApps.addPreference(pushAppsAll)
-            }
-            pushAppsAll.isVisible = showAll
+        val context = requireContext()
+        lifecycleScope.launch {
+            val (apps, showAll) = withContext(Dispatchers.IO) { loadPushApps(context) }
+            showPushApps(apps, showAll)
         }
+    }
+
+    /** The registered apps that got a message last, up to three, and whether there are more. */
+    private fun loadPushApps(context: Context): Pair<List<Pair<String, ApplicationInfo>>, Boolean> {
+        val apps = database.appList
+            .filterNot {
+                it.packageName == Constants.GMS_PACKAGE_NAME ||
+                    it.packageName == Constants.GOOGLE_GMS_PACKAGE_NAME
+            }
+            .sortedByDescending { it.lastMessageTimestamp }
+        database.close()
+        val shown = apps.asSequence().mapNotNull { app ->
+            context.packageManager.getApplicationInfoIfExists(app.packageName)?.let { app.packageName to it }
+        }.take(3).toList()
+        return shown to (shown.size < apps.size)
+    }
+
+    private fun showPushApps(apps: List<Pair<String, ApplicationInfo>>, showAll: Boolean) {
+        // Rebuilt only when it changed: rebuilt the same, the list still faded its rows out and in
+        val shown = apps.map { it.first } to showAll
+        if (shown == shownPushApps) return
+        shownPushApps = shown
+        val context = requireContext()
+
+        pushApps.removeAll()
+
+        val totalDisplayed = when {
+            apps.isEmpty() -> 1
+            showAll -> apps.size + 1
+            else -> apps.size
+        }
+
+        apps.forEachIndexed { index, (packageName, applicationInfo) ->
+            val pref = AppIconPreference(context)
+            pref.order = index
+            pref.applicationInfo = applicationInfo
+            pref.onPreferenceClickListener = Preference.OnPreferenceClickListener {
+                findNavController().navigate(requireContext(), R.id.openGcmAppDetails, bundleOf(
+                        "package" to packageName
+                ))
+                true
+            }
+            pref.key = "pref_push_app_$packageName"
+            pref.layoutResource = chooseLayoutForPosition(index, totalDisplayed)
+            pref.isIconSpaceReserved = true
+            pushApps.addPreference(pref)
+        }
+
+        if (apps.isEmpty()) {
+            pushAppsNone.layoutResource = chooseLayoutForPosition(0, totalDisplayed)
+            pushAppsNone.isIconSpaceReserved = false
+            pushApps.addPreference(pushAppsNone)
+        } else if (showAll) {
+            pushAppsAll.layoutResource = chooseLayoutForPosition(apps.size, totalDisplayed)
+            pushAppsAll.isIconSpaceReserved = false
+            pushApps.addPreference(pushAppsAll)
+        }
+        pushAppsAll.isVisible = showAll
     }
 
     private fun chooseLayoutForPosition(index: Int, total: Int): Int {
@@ -176,22 +197,19 @@ class PushNotificationFragment : PreferenceFragmentCompat() {
         }
     }
 
-    init {
-        setHasOptionsMenu(true)
-    }
+    private val menuProvider = object : MenuProvider {
+        override fun onCreateMenu(menu: Menu, menuInflater: MenuInflater) {
+            menuInflater.inflate(R.menu.gcm_menu_item, menu)
+        }
 
-    override fun onCreateOptionsMenu(menu: Menu, inflater: MenuInflater) {
-        inflater.inflate(R.menu.gcm_menu_item, menu)
-        super.onCreateOptionsMenu(menu, inflater)
-    }
-
-    override fun onOptionsItemSelected(item: MenuItem): Boolean {
-        return when (item.itemId) {
-            R.id.menu_settings -> {
-                findNavController().navigate(requireContext(), R.id.openGcmAdvancedSettings)
-                true
+        override fun onMenuItemSelected(menuItem: MenuItem): Boolean {
+            return when (menuItem.itemId) {
+                R.id.menu_settings -> {
+                    findNavController().navigate(requireContext(), R.id.openGcmAdvancedSettings)
+                    true
+                }
+                else -> false
             }
-            else -> super.onOptionsItemSelected(item)
         }
     }
 

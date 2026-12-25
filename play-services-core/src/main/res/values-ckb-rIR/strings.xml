@@ -111,6 +111,8 @@
     <string name="pref_auth_strip_device_name_summary">کاتێک چالاک دەکرێت، داواکارییەکانی ڕەسەنایەتی ناوی ئامێرەکە لەخۆناگرێت، کە لەوانەیە ڕێگە بە ئامێرە ڕێگەپێنەدراوەکان بدات بچنە ژوورەوە، بەڵام لەوانەیە دەرئەنجامە پێشبینینەکراوەکانی هەبێت.</string>
     <string name="pref_auth_two_step_verification_title">وەرگرتنی ئاگادارکەرەوەکانی پشتڕاستکردنەوەی دوو هەنگاوە</string>
     <string name="pref_auth_two_step_verification_summary">کاتێک چالاک دەبێت، ئامێرەکە دەتوانێت ئاگادارکەرەوەکانی پشتڕاستکردنەوەی دوو هەنگاو لە گووگڵەوە وەربگرێت (پێویستە Cloud Messaging چالاک بێت).</string>
+    <string name="pref_auth_trust_package_override_request_title">بە شێوەیەکی ئۆتۆماتیکی ڕێگە بدە بە داواکارییەکانی ڕێپێدان لە هەموو ئەپڵیکەیشنەکانەوە</string>
+    <string name="pref_auth_trust_package_override_request_summary">کاتێک چالاک دەکرێت، بە شێوەیەکی ئۆتۆماتیکی ئەو دیالۆگانە قبوڵ دەکات کە داوای تۆکنی دەسترسی هەژماری گوگڵ دەکەن لەو ئەپڵیکەیشنانەی کە لە MicroG تۆمار نەکراون.</string>
     <string name="pref_checkin_enable_summary">ئامێرەکەت لە خزمەتگوزارییەکانی گووگڵ تۆمار دەکات و ناسێنەرێکی ناوازەی ئامێرەکە دروست دەکات.  microG بیتەکانی ناسینەوەی جگە لە ناوی هەژماری گووگڵەکەت لە داتاکانی تۆمارکردنەوە دەسڕێتەوە.</string>
     <string name="pref_device_registration_android_id">ناسنامەی ئەندرۆید</string>
     <string name="checkin_not_registered">تۆمارنەکراوە</string>
@@ -150,12 +152,36 @@
     <string name="pref_about_title">دەربارەی microG</string>
     <string name="pref_hide_launcher_icon">شاردنەوەی ئایکۆن لە ڕووکار</string>
     <string name="hide_launcher_icon_dialog_message">ئەگەر چالاک بکرێت، MicroG لە لیستەی ئەپەکانیتدا ون دەبێت. دەتوانیت MicroG لە زانیارییەکانی ئەپ لە لیستی ئەپەکانی سیستەمی ئامێرەکەتدا بکەیتەوە.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">گۆڕان بۆ وەشان بێ ئایکۆن؟</string>
+    <string name="hide_launcher_icon_switch_message">ئەم وەشانە ناتوانێت ئایکۆنەکەی بشارێتەوە. بۆ شاردنەوەی، MicroG وەشانێکی بێ ئایکۆن لە GitHub دابەزێنێت و لەسەر ئەم وەشانە دایناخات. هەژمار و ڕێکخستنەکانت دەمێننەوە.\n\nپاشان، MicroG لە لاپەڕەی زانیاریی ئەپ لە ڕێکخستنەکانی ئامێرەکەدا بکەرەوە.</string>
+    <string name="hide_launcher_icon_switch_action">دابەزاندن و دامەزراندن</string>
     <string name="hide_launcher_icon_updating_title">تکایە چاوەڕوان بە تا ئەپەکە نوێ دەکریتەوە</string>
     <string name="pref_language_title">زمان</string>
     <string name="pref_language_system_default">کەلتووری سیستەم</string>
     <string name="pref_github_summary">کۆگای سەرچاوە کۆد</string>
     <string name="pref_update_title">بپشکنە بۆ نوێکردنەوەکان</string>
     <string name="pref_update_summary">سەیری GitHub بکە بۆ وەشانێکی نوێتر.</string>
+    <string name="pref_app_settings_title">ڕێکخستنەکانی ئەپ</string>
+    <string name="pref_app_settings_summary">زمان، ڕوخسار، ئایکۆنی لانچەر و نوێکارییەکان</string>
+    <string name="prefcat_app_settings_general">گشتی</string>
+    <string name="prefcat_app_settings_updates">نوێکردنەوەکان</string>
+    <string name="pref_pure_black_title">ڕەشی بێگەرد</string>
+    <string name="pref_pure_black_summary">پاشخانی ڕەشی ڕاستەقینە لە شێوازی تاریکدا بەکاربێنێت</string>
+    <string name="pref_blur_effect_title">کاریگەری لێڵبوون</string>
+    <string name="pref_blur_effect_summary">لێڵکردنی ناوەڕۆکی پشت مینیوکان، دیالۆگکان و دوگمە گ up-floating-ەکان</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">هەموو کاتەکان</string>
+    <string name="people_6_months">٦ مانگ</string>
+    <string name="people_3_months">٣ مانگ</string>
+    <string name="people_period">ماوە</string>
+    <string name="people_supporters_description">پشتگیران لە Open Collective</string>
+    <string name="people_become_supporter">ببە بە پشتگیر</string>
+    <string name="people_more">و %s کەسی تریش</string>
+    <string name="people_unavailable">نەتوانرا لیستەکە باربکرێت</string>
+    <string name="people_prior_development">پەرەپێدانی پێشوو</string>
+    <string name="contributor_profile">پڕۆفایلی GitHub</string>
+    <string name="contributor_commits_search">گەڕان بۆ کۆمیتەکانیان لە GitHub</string>
     <string name="update_include_prerelease">پێوەگذاشتنی وەشانە گەشەپێدەرەکان</string>
     <string name="update_available_title">نوێکردنەوە بەردەستە</string>
     <string name="update_available_prerelease_title">نوێکردنەوە بەردەستە (وەشانی پێشوەختە)</string>
@@ -163,24 +189,36 @@
     <string name="update_now">نوێکردنەوە</string>
     <string name="update_whats_new">چی نوێیە</string>
     <string name="update_ignore">پشتگوێ بخە</string>
+    <string name="update_later">دواتر</string>
+    <string name="update_prerelease_badge">پێش بڵاوکردنەوە</string>
+    <string name="update_installed_label">دامەزراو</string>
+    <string name="update_new_label">نوێ</string>
+    <string name="update_download_size">قەبارەی داگرتن: %s</string>
+    <string name="update_download_connecting">پەیوەست دەبێت…</string>
+    <string name="update_download_progress">%1$s لە %2$s</string>
+    <string name="update_download_speed">%s/چرکە</string>
+    <string name="update_download_speed_eta">%1$s/چرکە · %2$s</string>
     <string name="update_downloading_title">داگرتنی نوێکردنەوە...</string>
     <string name="update_download_failed">داگرتنەکە شکستی هەتا. پەیوەندییەکەت بپشکنە و دووبارە هەوڵ بدەوە.</string>
     <string name="update_signature_mismatch">ئەپەکە ناتوانرێت نوێ بکرێتەوە، واژۆکان جیاوازن.</string>
     <string name="update_failed_title">نوێکردنەوە شکستس هێنا</string>
+    <string name="update_download_from_website">داگرۆیدانی نوێکاری لە وێب سایتی Morphe</string>
     <string name="update_permission_required_title">مۆڵەت پێویستە</string>
     <string name="update_permission_required_message">بۆ دامەزراندنی نوێکارییەکان، تکایە ڕێگە بدە بە MicroG بۆ دامەزراندنی ئەپڵیکەیشنە نەناسراوەکان لە ڕێکخستنەکانی سیستەمدا.</string>
     <string name="update_open_settings">ڕێکخستنەکان</string>
     <string name="update_check_failed">نەتوانرا پشکنین بۆ نوێکردنەوەکان بکرێت. پەیوەندییەکەت بپشکنە و دووبارە هەوڵ بدەوە.</string>
     <string name="update_up_to_date_title">تۆ نوێترین وەشانت لایە</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s نوێترین وەشانە.</string>
+    <string name="update_up_to_date_message">MicroG v%s نوێترین وەشانە.</string>
+    <string name="about_update_available">نوێکردنەوە بەردەستە: %s</string>
     <string name="update_notification_title">نوێکردنەوە بەردەستە</string>
     <string name="update_notification_text">وەشانی نوێ v%s بەردەستە، کلیک بکە بۆ نوێکردنەوە</string>
     <string name="update_notification_channel">نوێکردنەوەکان</string>
     <string name="update_notification_permission_title">ڕاگەیاندنەکان</string>
-    <string name="update_notification_permission_message">بۆ ئەوەی ئاگادارت بکەینەوە کاتێک نوێکارییەکی نوێ بەردەستە، MicroG-RE پێویستی بە ڕێپێدان هەیە بۆ ناردنی ڕاگەیاندنەکان. تکایە ڕێگە بدە بە ڕاگەیاندنەکان تاوەکو ئاگادارکردنەوەکانی نوێکاری بگەن پێت.</string>
+    <string name="update_notification_permission_message">بۆ ئەوەی ئاگادارت بکەینەوە کاتێک نوێکارییەکی نوێ بەردەست دەبێت، MicroG پێویستی بە مۆڵەتە بۆ ناردنی ئاگادارکردنەوەکان. تکایە ڕێگە بە ئاگادارکردنەوەکان بدە تاوەکو ئاگادارییەکانی نوێکاری بگات پێت.</string>
     <string name="update_notification_permission_allow">ڕێگەپێدان</string>
     <string name="update_notification_permission_not_now">ئێستا نا</string>
     <string name="update_notification_permission_open_settings">کردنەوەی ڕێکخستنەکان</string>
+    <string name="update_notification_permission_dont_show_again">دووبارە نیشانی مەدە</string>
     <string name="gcm_unregister_app">تۆمارنەکراو</string>
     <string name="gcm_no_message_yet">تا ئێستا هیچ نامەیەک وەرنەگیراوە</string>
     <string name="gcm_last_message_at">کۆتا پەیام: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -306,13 +344,21 @@
     <string name="pref_passkey_manager_transport_hybrid">هایبرید</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ناسنامە: %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">چوونەژوورەوە بە گووگڵ لە ڕێگەی microG</string>
+    <string name="legacy_microg_title">وەرژانی کۆنی MicroG هێشتا دامەزراندراوە</string>
+    <string name="legacy_microg_uninstall_message">ئەکاونتەکانت لە وەرژانی کۆنی MicroG v%1$s کۆپی کراوە، و وا دیارە هیچ ئەپڵیکەیشنێکی دامەزراندراو چیتر بەکارهێنەر نییە.\n\nئایا دەتەوێت MicroG کۆنەکە بسڕیتەوە؟</string>
+    <string name="legacy_microg_in_use_message">ئەکاونتەکانت لە وەرژانی کۆنی MicroG v%1$s کۆپی کراوە، بەڵام ئەم ئەپڵیکەیشنانە هێشتا بەکاری دەهێنن:\n\n%2$s\n\nدوبارە پاتچیان بکەرەوە بە نوێترین پاتچەکان بۆ ئەوەی MicroG نوێ بەکاربهێنیت. دواتر دەتوانیت MicroG کۆنەکە بسڕیتەوە.</string>
+    <string name="legacy_microg_uninstall">سڕینەوە</string>
+    <string name="legacy_microg_notification_text">وا دیارە هیچ ئەپێک ئیتر بەکاری ناهێنێت. بۆ سڕینەوە کلیکی لێ بکە.</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">جۆری تەلارسازییەکی هەڵ دامەزراوە</string>
-    <string name="abi_mismatch_message">"ئەم buildی MicroG-RE تەنها کتێبخانەکانی 64-bit (arm64) لەخۆگرتووە، بەڵام ئەم ئامێرە userspaceی 32-bit بەکاردەهێنێت.
+    <string name="abi_mismatch_message">"ئەم وەشانەی MicroG تەنها کتێبخانەکانی 64-bit (arm64)ی تێدایە، بەڵام ئەم ئامێرە بەکارهێنەرێکی 32-bit بەکاردەهێنێت.
 
-ئەو تایبەتمەندییانەی کە پێویستیان بە Conscrypt هەیە (چوونەژوورەوەی هەژمار، ستریمینگ، BotGuard، spoofکردنی ستریمەکانی ڤیدیۆ، SponsorBlock، Return YouTube Dislike و هتد) بە دروستی کار ناکەن و دەبنە هۆی کێشە لە کاتی لێدان یان دەرکەوتنی \"Unable to find a default SSL provider\".
+ئەو تایبەتمەندیانەی کە پێویستیان بە Conscrypt هەیە (وەک چوونەژوورەوەی هەژمار، ستریمینگ، BotGuard، ساختەکردنی ستریمەکانی ڤیدیۆ، SponsorBlock، Return YouTube Dislike و هتد) بە دروستی کار ناکەن و دەبێتە هۆی کێشە لە کاتی لایڤکردن یان پەیامی \"Unable to find a default SSL provider\".
 
-لە جیاتی ئەمە، APKی ARMv7 یان Universal دابەزێنە."</string>
+لە جیاتی ئەمە، ARMv7 یان Universal APK دابەزێنە."</string>
     <string name="abi_mismatch_download_armv7">دابەزاندنی ARMv7 APK</string>
     <string name="abi_mismatch_downloading_title">دابەزاندنی وەشانە گونجاوەکە…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">لۆگی کراشی MicroG پاشەکەوت کرا بۆ بەڵگەنامەکانی بەکارهێنەر: %s</string>
+    <string name="crash_log_saved">لۆگی کراشی MicroG پاشەکەوت کرا: %s</string>
 </resources>

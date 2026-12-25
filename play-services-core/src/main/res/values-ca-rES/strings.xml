@@ -111,6 +111,8 @@ Si us plau, configureu una contrasenya, un PIN o un patró de bloqueig de pantal
     <string name="pref_auth_strip_device_name_summary">Quan està activat, les sol·licituds d\'autenticació no inclouran el nom del dispositiu, cosa que pot permetre que dispositius no autoritzats inicin sessió, però pot tenir conseqüències imprevistes.</string>
     <string name="pref_auth_two_step_verification_title">Rebre avisos de verificació en dos passos</string>
     <string name="pref_auth_two_step_verification_summary">Quan està activat, el dispositiu pot rebre sol·licituds de verificació en dos passos de Google (cal disposar de Cloud Messaging).</string>
+    <string name="pref_auth_trust_package_override_request_title">Concede automàticament les sol·licituds d\'autorització de totes les aplicacions</string>
+    <string name="pref_auth_trust_package_override_request_summary">Quan està activat, accepta automàticament els diàlegs que sol·liciten tokens d\'accés al compte de Google d\'aplicacions que no estan registrades a MicroG.</string>
     <string name="pref_checkin_enable_summary">Registra el teu dispositiu als serveis de Google i crea un identificador de dispositiu únic. microG elimina els bits d\'identificació dels dades de registre, exceptuant el nom del teu compte de Google.</string>
     <string name="pref_device_registration_android_id">ID d\'Android</string>
     <string name="checkin_not_registered">No registrat</string>
@@ -150,12 +152,36 @@ Si us plau, configureu una contrasenya, un PIN o un patró de bloqueig de pantal
     <string name="pref_about_title">Sobre microG</string>
     <string name="pref_hide_launcher_icon">Ocultar la icona al llançador</string>
     <string name="hide_launcher_icon_dialog_message">Si s\'activa, MicroG estarà ocult al llançador d\'aplicacions. MicroG es pot obrir des de la informació de l\'aplicació que es troba a la llista d\'aplicacions del sistema del dispositiu.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">Passar a la versió sense icona?</string>
+    <string name="hide_launcher_icon_switch_message">Aquesta versió no pot amagar la seva icona. Per amagar-la, MicroG descarregarà la versió sense icona des de GitHub i l\'instal·larà sobre aquesta. Els vostres comptes i configuracions es conservaran.\n\nDesprés, obriu MicroG des de la seva pàgina d\'informació de l\'aplicació a la configuració del dispositiu.</string>
+    <string name="hide_launcher_icon_switch_action">Descarregar i instal·lar</string>
     <string name="hide_launcher_icon_updating_title">Si us plau, espereu mentre s\'actualitza l\'aplicació</string>
     <string name="pref_language_title">Idioma</string>
     <string name="pref_language_system_default">Per defecte del sistema</string>
     <string name="pref_github_summary">Repositori del codi font</string>
     <string name="pref_update_title">Cerca actualitzacions</string>
     <string name="pref_update_summary">Cerca una versió més recent a GitHub.</string>
+    <string name="pref_app_settings_title">Configuració de l\'aplicació</string>
+    <string name="pref_app_settings_summary">Idioma, aparença, icona del llançador i actualitzacions</string>
+    <string name="prefcat_app_settings_general">General</string>
+    <string name="prefcat_app_settings_updates">Actualitzacions</string>
+    <string name="pref_pure_black_title">Negre pur</string>
+    <string name="pref_pure_black_summary">Utilitza fons negres reals en el mode fosc</string>
+    <string name="pref_blur_effect_title">Efecte de desenfocament</string>
+    <string name="pref_blur_effect_summary">Desenfoca el contingut darrere dels menus, els diàlegs i els botons flotants</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">Tot el temps</string>
+    <string name="people_6_months">6 mesos</string>
+    <string name="people_3_months">3 mesos</string>
+    <string name="people_period">Període</string>
+    <string name="people_supporters_description">Patrocinadors a Open Collective</string>
+    <string name="people_become_supporter">Convertiu-vos en patrocinador</string>
+    <string name="people_more">I %s més</string>
+    <string name="people_unavailable">No s\'ha pogut carregar la llista</string>
+    <string name="people_prior_development">Desenvolupament previ</string>
+    <string name="contributor_profile">Perfil de GitHub</string>
+    <string name="contributor_commits_search">Cerca els seus commits a GitHub</string>
     <string name="update_include_prerelease">Inclou versions de desenvolupament</string>
     <string name="update_available_title">Actualització disponible</string>
     <string name="update_available_prerelease_title">Actualització disponible (versió preliminar)</string>
@@ -163,24 +189,36 @@ Si us plau, configureu una contrasenya, un PIN o un patró de bloqueig de pantal
     <string name="update_now">Actualitzar</string>
     <string name="update_whats_new">Què hi ha de nou</string>
     <string name="update_ignore">Ignorar</string>
+    <string name="update_later">Més tard</string>
+    <string name="update_prerelease_badge">Pre-llançament</string>
+    <string name="update_installed_label">Instal·lat</string>
+    <string name="update_new_label">Nou</string>
+    <string name="update_download_size">Mida de la descàrrega: %s</string>
+    <string name="update_download_connecting">Connectant…</string>
+    <string name="update_download_progress">%1$s de %2$s</string>
+    <string name="update_download_speed">%s/s</string>
+    <string name="update_download_speed_eta">%1$s/s · %2$s</string>
     <string name="update_downloading_title">Descarregant l\'actualització…</string>
     <string name="update_download_failed">La descàrrega ha fallat. Comprova la connexió i torna-ho a provar.</string>
     <string name="update_signature_mismatch">L\'aplicació no es pot actualitzar, les signatures són diferents.</string>
     <string name="update_failed_title">Actualització fallida</string>
+    <string name="update_download_from_website">Descarrega l\'actualització des del lloc web de Morphe</string>
     <string name="update_permission_required_title">Permís requerit</string>
     <string name="update_permission_required_message">Per instal·lar les actualitzacions, si us plau, permeteu que MicroG instal·li aplicacions desconegudes en els ajustos del sistema.</string>
     <string name="update_open_settings">Configuració</string>
     <string name="update_check_failed">No s\'han pogut buscar actualitzacions. Comprova la connexió i torna-ho a provar.</string>
     <string name="update_up_to_date_title">Estàs actualitzat</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s és la versió més recent.</string>
+    <string name="update_up_to_date_message">MicroG v%s és la versió més recent.</string>
+    <string name="about_update_available">Actualització disponible: %s</string>
     <string name="update_notification_title">Actualització disponible</string>
     <string name="update_notification_text">La nova v%s està disponible, toca per actualitzar</string>
     <string name="update_notification_channel">Actualitzacions</string>
     <string name="update_notification_permission_title">Notificacions</string>
-    <string name="update_notification_permission_message">Per avisar-vos quan hi hagi una nova actualització disponible, MicroG-RE necessita permís per enviar notificacions. Si us plau, permeteu les notificacions perquè us arribin els avisos d\'actualització.</string>
+    <string name="update_notification_permission_message">Per avisar-vos quan hi hagi una nova actualització disponible, MicroG necessita permís per enviar notificacions. Si us plau, permeteu les notificacions perquè us arribin els avisos d\'actualització.</string>
     <string name="update_notification_permission_allow">Permetre</string>
     <string name="update_notification_permission_not_now">Ara no</string>
     <string name="update_notification_permission_open_settings">Obrir la configuració</string>
+    <string name="update_notification_permission_dont_show_again">No tornis a mostrar</string>
     <string name="gcm_unregister_app">Anular el registre</string>
     <string name="gcm_no_message_yet">No s\'han rebut missatges fins ara</string>
     <string name="gcm_last_message_at">Últim missatge: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -303,13 +341,21 @@ Potser algunes aplicacions no puguin tornar a registrar-se després d'aquesta ac
     <string name="pref_passkey_manager_transport_hybrid">Híbrid</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID: %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">Inicia sessió amb Google via microG</string>
+    <string name="legacy_microg_title">El MicroG antic encara està instal·lat</string>
+    <string name="legacy_microg_uninstall_message">Els vostres comptes s\'han copiat del MicroG antic v%1$s, i no sembla que cap aplicació instal·lada l\'utilitzi més.\n\nVoleu desinstal·lar el MicroG antic?</string>
+    <string name="legacy_microg_in_use_message">Els vostres comptes s\'han copiat del MicroG antic v%1$s, però aquestes aplicacions encara l\'utilitzen:\n\n%2$s\n\nTorneu a aplicar-les amb els últims paquets per utilitzar el nou MicroG. Aleshores es podrà desinstal·lar el MicroG antic.</string>
+    <string name="legacy_microg_uninstall">Desinstal·lar</string>
+    <string name="legacy_microg_notification_text">Sembla que cap aplicació l\'utilitzi més. Toqueu per desinstal·lar-la.</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">Variant d\'arquitectura incorrecta instal·lada</string>
-    <string name="abi_mismatch_message">"Aquesta versió de MicroG-RE només conté llibreries de 64 bits (arm64), però aquest dispositiu està executant un espai d'usuari de 32 bits.
+    <string name="abi_mismatch_message">"Aquesta versió de MicroG només conté llibreries de 64 bits (arm64), però aquest dispositiu executa un espai d'usuari de 32 bits.
 
-Les funcions que requereixen Conscrypt (inici de sessió del compte, streaming, BotGuard, spoof de fluxos de vídeo, SponsorBlock, Return YouTube Dislike, etc.) no funcionaran correctament i poden causar problemes de reproducció o l'error \"Unable to find a default SSL provider\".
+Les funcions que requereixen Conscrypt (inici de sessió del compte, streaming, BotGuard, simular fluxos de vídeo, SponsorBlock, Return YouTube Dislike, etc.) no funcionaran correctament i poden causar problemes de reproducció o l'error \"Unable to find a default SSL provider\".
 
 Instal·la l'APK ARMv7 o l'Universal en el seu lloc."</string>
     <string name="abi_mismatch_download_armv7">Descarrega l\'APK ARMv7</string>
     <string name="abi_mismatch_downloading_title">Descarregant la variant correcta…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">Registre de crash de MicroG desat als documents de l\'usuari: %s</string>
+    <string name="crash_log_saved">Registre de crash de MicroG desat: %s</string>
 </resources>

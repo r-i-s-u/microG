@@ -111,6 +111,8 @@ Nastavite geslo, PIN ali vzorec za zaklepanje zaslona."</string>
     <string name="pref_auth_strip_device_name_summary">Ko je omogočeno, zahteve za avtentikacijo ne bodo vključevale imena naprave, kar lahko omogoči prijavo nepooblaščenih naprav, vendar lahko ima nepredvidene posledice.</string>
     <string name="pref_auth_two_step_verification_title">Prejemanje potrditev za dvo-stopno preverjanje</string>
     <string name="pref_auth_two_step_verification_summary">Ko je omogočeno, naprava lahko prejema potrditve za dvo-stopno preverjanje od Google (zahteva se Cloud Messaging).</string>
+    <string name="pref_auth_trust_package_override_request_title">Samodejno odobri zahtevke za avtorizacijo iz vseh aplikacij</string>
+    <string name="pref_auth_trust_package_override_request_summary">Ko je omogočeno, samodejno sprejme dialoge, ki zahtevajo dostopne žetone za Google račun iz aplikacij, ki niso registrirane v MicroG.</string>
     <string name="pref_checkin_enable_summary">Registrira vašo napravo v storitve Google in ustvari edinstven identifikator naprave. microG iz registracijskih podatkov odstrani vse identifikacijske dele razen imena vašega Googlovega računa.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Ni registrirano</string>
@@ -151,12 +153,36 @@ Nastavite geslo, PIN ali vzorec za zaklepanje zaslona."</string>
     <string name="pref_about_title">O programu microG</string>
     <string name="pref_hide_launcher_icon">Skrij ikono v lanserju</string>
     <string name="hide_launcher_icon_dialog_message">Če je omogočeno, bo MicroG skrit v zaganjalniku aplikacij. MicroG lahko odprete iz podatkov o aplikaciji, ki jih najdete na seznamu sistemskih aplikacij v vaši napravi.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">Preklopite na različico brez ikone?</string>
+    <string name="hide_launcher_icon_switch_message">Ta različica ne more skriti svoje ikone. Da jo skrije, bo MicroG s strani GitHub prenزل različico brez ikone in jo namestil čez trenutno. Vaši računi in nastavitve bodo ohranjeni.\n\nNato MicroG odprite na strani z informacijami o aplikaciji v nastavitvah naprave.</string>
+    <string name="hide_launcher_icon_switch_action">Prenesi in namesti</string>
     <string name="hide_launcher_icon_updating_title">Počakajte, da se aplikacija posodobi</string>
     <string name="pref_language_title">Jezik</string>
     <string name="pref_language_system_default">Privzeto sistema</string>
     <string name="pref_github_summary">Repozitorij izvorne kode</string>
     <string name="pref_update_title">Preverite posodobitve</string>
     <string name="pref_update_summary">Preverite GitHub za novejšo različico.</string>
+    <string name="pref_app_settings_title">Nastavitve aplikacije</string>
+    <string name="pref_app_settings_summary">Jezik, videz, ikona v zalnogniku in posodobitve</string>
+    <string name="prefcat_app_settings_general">Splošno</string>
+    <string name="prefcat_app_settings_updates">Posodobitve</string>
+    <string name="pref_pure_black_title">Čisto črno</string>
+    <string name="pref_pure_black_summary">V temi modi uporablja prava črna ozadja</string>
+    <string name="pref_blur_effect_title">Efekt zamegljivanja</string>
+    <string name="pref_blur_effect_summary">Zamegli vsebino za meniji, dialogi in plutajoči gumbi</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">Vse čas</string>
+    <string name="people_6_months">6 mesecev</string>
+    <string name="people_3_months">3 mesece</string>
+    <string name="people_period">Obdobje</string>
+    <string name="people_supporters_description">Podporniki na Open Collective</string>
+    <string name="people_become_supporter">Postani podpornik</string>
+    <string name="people_more">In še %s</string>
+    <string name="people_unavailable">Seznama ni bilo mogoče naložiti</string>
+    <string name="people_prior_development">Dosedanji razvoj</string>
+    <string name="contributor_profile">GitHub profil</string>
+    <string name="contributor_commits_search">Iščite njihove commit-e na GitHubu</string>
     <string name="update_include_prerelease">Vključi razvojne različice</string>
     <string name="update_available_title">Na voljo je posodobitev</string>
     <string name="update_available_prerelease_title">Posodobitev je na voljo (predizdaja)</string>
@@ -164,24 +190,36 @@ Nastavite geslo, PIN ali vzorec za zaklepanje zaslona."</string>
     <string name="update_now">Posodobite</string>
     <string name="update_whats_new">Kaj je novega</string>
     <string name="update_ignore">Prezrite</string>
+    <string name="update_later">Pozneje</string>
+    <string name="update_prerelease_badge">Pred izdajo</string>
+    <string name="update_installed_label">Nameščeno</string>
+    <string name="update_new_label">Novo</string>
+    <string name="update_download_size">Velikost prenose: %s</string>
+    <string name="update_download_connecting">Povezovanje…</string>
+    <string name="update_download_progress">%1$s od %2$s</string>
+    <string name="update_download_speed">%s/s</string>
+    <string name="update_download_speed_eta">%1$s/s · %2$s</string>
     <string name="update_downloading_title">Prenašanje posodobitve…</string>
     <string name="update_download_failed">Prenos ni uspel. Preverite povezavo in poskusite znova.</string>
     <string name="update_signature_mismatch">Aplikacije ni mogoče posodobiti, ker se podpisi razlikujejo.</string>
     <string name="update_failed_title">Posodobitev ni uspela</string>
+    <string name="update_download_from_website">Prenesite posodobitev s spletne strani Morphe</string>
     <string name="update_permission_required_title">Dovoljenje je potrebno</string>
     <string name="update_permission_required_message">Če želite namestiti posodobitve, v sistemskih nastavitvah dovolite programu MicroG nameščanje neznanih aplikacij.</string>
     <string name="update_open_settings">Nastavitve</string>
     <string name="update_check_failed">Posodobitev ni bilo mogoče preveriti. Preverite povezavo in poskusite znova.</string>
     <string name="update_up_to_date_title">Na tekočem ste</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s je najnovejša različica.</string>
+    <string name="update_up_to_date_message">MicroG v%s je najnovejša različica.</string>
+    <string name="about_update_available">Na voljo je posodobitev: %s</string>
     <string name="update_notification_title">Na voljo je posodobitev</string>
     <string name="update_notification_text">Na voljo je nova različica v%s, tapnite za posodobitev</string>
     <string name="update_notification_channel">Posodobitve</string>
     <string name="update_notification_permission_title">Obvestila</string>
-    <string name="update_notification_permission_message">Da bi vas obvestili, ko je na voljo nova posodobitev, MicroG-RE potrebuje dovoljenje za pošiljanje obvestil. Prosimo, dovolite obvestila, da bodo opozorila o posodobitvah lahko dosegla vas.</string>
+    <string name="update_notification_permission_message">Da bi vas obvestili, ko je na voljo nova posodobitev, potrebuje MicroG dovoljenje za pošiljanje obvestil. Prosimo, dovolite obvestila, da vas bodo opomniki o posodobitvah dosegli.</string>
     <string name="update_notification_permission_allow">Dovoli</string>
     <string name="update_notification_permission_not_now">Ne zdaj</string>
     <string name="update_notification_permission_open_settings">Odpri nastavitve</string>
+    <string name="update_notification_permission_dont_show_again">Ne prikazuj več</string>
     <string name="gcm_unregister_app">Odregistriraj</string>
     <string name="gcm_no_message_yet">Do zdaj ni bilo prejetih sporočil</string>
     <string name="gcm_last_message_at">Zadnje sporočilo: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -307,13 +345,21 @@ Nekatere aplikacije se morda ne bodo mogle ponovno registrirati po tej akciji. P
     <string name="pref_passkey_manager_transport_hybrid">Hibrid</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID: %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">Prijava z Googlom prek microG</string>
+    <string name="legacy_microg_title">Stari MicroG je še vedno nameščen</string>
+    <string name="legacy_microg_uninstall_message">Vaši računi so bili kopirani iz starega MicroG v%1$s in se zdi, da ga nobena nameščena aplikacija več ne uporablja.\n\nŽelite odmeščiti stari MicroG?</string>
+    <string name="legacy_microg_in_use_message">Vaši računi so bili kopirani iz starega MicroG v%1$s, vendar ga te aplikacije še vedno uporabljajo:\n\n%2$s\n\nPonovite njihovo zakrpo z najnovejšimi zakrpami, da boste lahko uporabili novi MicroG. Potem bo mogoče odmeščiti stari MicroG.</string>
+    <string name="legacy_microg_uninstall">Odmešči</string>
+    <string name="legacy_microg_notification_text">Zdi se, da aplikacija več ne uporablja. Tapnite za odnamev.</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">Nameščena je napačna arhitekturna različica</string>
-    <string name="abi_mismatch_message">"Ta gradnja MicroG-RE vsebuje samo 64-bitne (arm64) knjižnice, vendar ta naprava uporablja 32-bitni uporabniški prostor.
+    <string name="abi_mismatch_message">"Ta različica MicroG vsebuje samo 64-bitne (arm64) knjižnice, vendar ta naprava uporablja 32-bitni uporabniški prostor.
 
-Funkcije, ki potrebujejo Conscrypt (prijava v račun, pretakanje, BotGuard, ponarejanje video tokov, SponsorBlock, Return YouTube Dislike itd.) ne bodo delovale pravilno in lahko povzročijo težave s predvajanjem ali napako \"Ni mogoče najti privzetega ponudnika SSL\".
+Funkcije, ki potrebujejo Conscrypt (prijava v račun, pretakanje, BotGuard, simulacija videopostavkov, SponsorBlock, Return YouTube Dislike itd.), ne bodo delovale pravilno in lahko povzročijo težave pri predvajanju ali napako \"Unable to find a default SSL provider\".
 
-Namesto tega namestite ARMv7 ali univerzalno APK."</string>
+Namesto tega namestite ARMv7 ali Universal APK."</string>
     <string name="abi_mismatch_download_armv7">Prenesi ARMv7 APK</string>
     <string name="abi_mismatch_downloading_title">Prenašanje pravilne različice…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">Zapisnik o sesuvu MicroG je shranjen v uporabniške dokumente: %s</string>
+    <string name="crash_log_saved">Pršeževni zapisnik MicroG je shranjen: %s</string>
 </resources>

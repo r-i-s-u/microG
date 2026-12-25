@@ -111,6 +111,8 @@ Kontuaren konfigurazioa amaitu ondoren, Google-en gailu-erregistroa desaktibaezu
     <string name="pref_auth_strip_device_name_summary">Gaitzituta dagoenean, autentifikazio eskaerei ez zaie gailuaren izena gehitu, eta horrek gailu baimenik gabekoei sartzea ahalbide diezaioke, baina ondorio aurreikusizirik gabekoak izan ditzake.</string>
     <string name="pref_auth_two_step_verification_title">Jaso bi-urratsko berifizazioagoak</string>
     <string name="pref_auth_two_step_verification_summary">Gaitzituta dagoenean, gailuak Google-en bi-urratsko berifizazioagoak jaso ditzake (Cloud Messaging beharrezkoa da).</string>
+    <string name="pref_auth_trust_package_override_request_title">Aprobatu automatikoki aplikazio guztien baimen eskaerak</string>
+    <string name="pref_auth_trust_package_override_request_summary">Aktibatuta dagoenean, MicroG-n erregistratu gabeko aplikazioek eskatzen dituzten Google kontuko sarbide-tokenen dialogoak automatikoki onartzen ditu.</string>
     <string name="pref_checkin_enable_summary">Zure gailua Google zerbitzuan erregistratzen du eta gailu identifikatzaile unikoki bat sortzen du. microG-k zure Google kontuaren izena ez den informazio identifikatzailea kentzen du erregistratze datuetan.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Ez dago erregistratuta</string>
@@ -150,12 +152,36 @@ Kontuaren konfigurazioa amaitu ondoren, Google-en gailu-erregistroa desaktibaezu
     <string name="pref_about_title">microG לגanez</string>
     <string name="pref_hide_launcher_icon">Ezkutatu ikona abiarazlean</string>
     <string name="hide_launcher_icon_dialog_message">Aktibatuta badago, MicroG ezkutuko da zure aplikazioen abiatzailean. MicroG zure gailuko sistema-aplikazioen zerrendan dagoen aplikazio-informazioatik ireki daiteke.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">Aldatu ikonoik gabeko buildera?</string>
+    <string name="hide_launcher_icon_switch_message">Build honek ezin du bere ikonoa ezkutzi. Ezkutzeko, MicroG-k GitHub-tik deskargatuko du ikono gabeko builda eta honekin ordezkoituko du. Zure kontuak eta konfigurazioak gordetuko dira.\n\nOndoren, ireki MicroG zure gailuaren konfiguraziorako App informazio orritik.</string>
+    <string name="hide_launcher_icon_switch_action">Deskargatu eta instalatu</string>
     <string name="hide_launcher_icon_updating_title">Itxaron beharrezkoa aplikazioa eguneratzen ari den bitartean</string>
     <string name="pref_language_title">Hizkuntza</string>
     <string name="pref_language_system_default">Sistemaren lehenetsua</string>
     <string name="pref_github_summary">Iturburu-kodeen biltegia</string>
     <string name="pref_update_title">Egiaztatu eguneratzeak</string>
     <string name="pref_update_summary">Eguneratze berriago bat begiratu GitHub-en.</string>
+    <string name="pref_app_settings_title">Aplikazioaren konfigurazioak</string>
+    <string name="pref_app_settings_summary">Hizkuntza, itxura, launcher-ren ikonoa eta eguneratzeak</string>
+    <string name="prefcat_app_settings_general">Orokorra</string>
+    <string name="prefcat_app_settings_updates">Eguneratzeak</string>
+    <string name="pref_pure_black_title">Beltz hutsa</string>
+    <string name="pref_pure_black_summary">Atzeko plano beltz benetakoak erabiltzen ditu modu ilunean</string>
+    <string name="pref_blur_effect_title">Laurtze efektua</string>
+    <string name="pref_blur_effect_summary">Laurtu menuen, dialoguen eta botoi flotanteen atzealdeko edukia</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">Denbora guztia</string>
+    <string name="people_6_months">6 hilabete</string>
+    <string name="people_3_months">3 hilabete</string>
+    <string name="people_period">Epea</string>
+    <string name="people_supporters_description">Sostengaileak Open Collective-n</string>
+    <string name="people_become_supporter">Bifasi sostengaile</string>
+    <string name="people_more">Eta %s gehiago</string>
+    <string name="people_unavailable">Ezin izan da zerrenda kargatu</string>
+    <string name="people_prior_development">Aurreko garapena</string>
+    <string name="contributor_profile">GitHub profila</string>
+    <string name="contributor_commits_search">Bilatu haien commit-ak GitHuben</string>
     <string name="update_include_prerelease">Sartu garapen bertsioak</string>
     <string name="update_available_title">Eguneratze bat eskuragarri dago</string>
     <string name="update_available_prerelease_title">Eguneratze bat eskuragarri dago (aurre-kaleratzea)</string>
@@ -163,24 +189,36 @@ Kontuaren konfigurazioa amaitu ondoren, Google-en gailu-erregistroa desaktibaezu
     <string name="update_now">Eguneratu</string>
     <string name="update_whats_new">Zer dago berria</string>
     <string name="update_ignore">Ezaitz</string>
+    <string name="update_later">Geroago</string>
+    <string name="update_prerelease_badge">Aurrebertsioa</string>
+    <string name="update_installed_label">Instalatuta</string>
+    <string name="update_new_label">Berria</string>
+    <string name="update_download_size">Deskargatze tamaina: %s</string>
+    <string name="update_download_connecting">Konektatzen…</string>
+    <string name="update_download_progress">%2$s-tik %1$s</string>
+    <string name="update_download_speed">%s/s</string>
+    <string name="update_download_speed_eta">%1$s/s · %2$s</string>
     <string name="update_downloading_title">Eguneratzea deskargatzen...</string>
     <string name="update_download_failed">Deskarga huts egin du. Egite konexioa eta saiatu berriro.</string>
     <string name="update_signature_mismatch">Aplikazioa ezin da eguneratu, sinatureak desberdinak dira.</string>
     <string name="update_failed_title">Eguneratzea huts egin du</string>
+    <string name="update_download_from_website">Deskargatu eguneratzea Morphe webguneatik</string>
     <string name="update_permission_required_title">Baimena beharrezkoa da</string>
     <string name="update_permission_required_message">Eguneratzeak instalatzeko, MicroG-ri aplikazio ezezagunak instalatzeko baimena eman diezion sistema-konfigurazioan.</string>
     <string name="update_open_settings">Konfigurazioa</string>
     <string name="update_check_failed">Eguneratzeak ezin dira egitazi. Egite konexioa eta saiatu berriro.</string>
     <string name="update_up_to_date_title">Eguneratuta zaude</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s bertsio berriena da.</string>
+    <string name="update_up_to_date_message">MicroG v%s da azken bertsioa.</string>
+    <string name="about_update_available">Eguneratzea eskuragarri: %s</string>
     <string name="update_notification_title">Eguneratze bat eskuragarri dago</string>
     <string name="update_notification_text">v%s bertsio berria eskuragarri dago, ukitu eguneratzeko</string>
     <string name="update_notification_channel">Eguneratzeak</string>
     <string name="update_notification_permission_title">Jakinarazpenak</string>
-    <string name="update_notification_permission_message">Eguneratze berri bat eskuragarri dagoenean jakinarazteko, MicroG-RE-k jakinarazpenak bidaltzeko baimena behar du. Mesedez, baimendu jakinarazpenak eguneratze-abisuak iritsen daitezen.</string>
+    <string name="update_notification_permission_message">Eguneratze berri bat eskuragarri denean jakinarazteko, MicroG-k jakinarazpenak bidaltzeko baimena behar du. Mesedez, onartu jakinarazpenak eguneratzeko alertak iritsan zaizkizun.</string>
     <string name="update_notification_permission_allow">Baimendu</string>
     <string name="update_notification_permission_not_now">Oraren ez</string>
     <string name="update_notification_permission_open_settings">Ireki konfigurazioa</string>
+    <string name="update_notification_permission_dont_show_again">Ez erakutsi berriz</string>
     <string name="gcm_unregister_app">Ez erregistratu</string>
     <string name="gcm_no_message_yet">Oraindik ez da mezuik jakingo</string>
     <string name="gcm_last_message_at">Azken mezua: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -303,14 +341,22 @@ Batzuetan, ekintza honen ondoren aplikazio batzuk ezin dute berriro izen kaydedu
     <string name="pref_passkey_manager_transport_bluetooth">Bluetooth</string>
     <string name="pref_passkey_manager_transport_hybrid">Hibridoa</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID: %1$s</string>
+    <string name="legacy_microg_title">MicroG zaharra instalatuta dago oraindik</string>
+    <string name="legacy_microg_uninstall_message">Zure kontuak MicroG v%1$s zaharretik kopiatu dira, eta badirudi instalatutako aplikaziorik ez dela erabiltzen.\n\nZaharko MicroG desinstalatu nahi duzu?</string>
+    <string name="legacy_microg_in_use_message">Zure kontuak MicroG v%1$s zaharretik kopiatu dira, baina aplikazio hauek oraindik erabiltzen dute:\n\n%2$s\n\nPatchatu berriz azken bertsioekin MicroG berria erabiltzeko. Ondoren, MicroG zaharra desinstalatu daiteke.</string>
+    <string name="legacy_microg_uninstall">Desinstala</string>
+    <string name="legacy_microg_notification_text">Badirudi aplikaziorik ez dela erabiltzen. Sakatu desinstalatzeko.</string>
     <string name="morphe_sign_in_with_google_microg_label">Sartu Google-en MicroG bidez</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">Arkitektura bertsio okerra instalatuta</string>
-    <string name="abi_mismatch_message">"MicroG-RE build honek 64-bit (arm64) libregunak soilik ditu, baina gailu honek 32-bit erabiltzaile-espazio bat executoru ditu.
+    <string name="abi_mismatch_message">"MicroG build honek 64-bit (arm64) libregiak soilik ditu, baina gailu honek 32-bit erabiltzaile-espazio bat executoratzen ari da.
 
-Conscrypt behar duten ezaugarriak (kontuan sartzea, streaminga, BotGuard, bideo streamen spoofinga, SponsorBlock, Return YouTube Dislike, etab.) ez dira zuzen funtzionatuko eta erreprodukzio arazoak edo \"Unable to find a default SSL provider\" mezua sor ditzakete.
+Conscrypt behar duten ezaugarriek (kontuan sartzea, streaminga, BotGuard, bideo-streamak spoof egitea, SponsorBlock, Return YouTube Dislike, etab.) ez dute beharazko moduan funtzionatuko dute eta erreprodukzio-arazoak edo \"Unable to find a default SSL provider\" errorea sor ditzakete.
 
 Instalatu ARMv7 edo Universal APK ordez."</string>
     <string name="abi_mismatch_download_armv7">Deskargatu ARMv7 APK</string>
     <string name="abi_mismatch_downloading_title">Bertsio egokia deskargatzen…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">MicroG errore-erregistroa erabiltzailearen dokumentuetan gorde da: %s</string>
+    <string name="crash_log_saved">MicroG errore-erregistroa gorde da: %s</string>
 </resources>

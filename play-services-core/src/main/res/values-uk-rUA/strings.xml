@@ -15,24 +15,24 @@
     <string name="snackbar_remove_account">Обліковий запис %s видалено</string>
     <string name="snackbar_undo_button">Скасувати</string>
     <string name="gms_settings_name">Налаштування MicroG</string>
-    <string name="gms_settings_summary">Налаштування служб MicroG.</string>
-    <string name="just_a_sec">Зачекайте...</string>
+    <string name="gms_settings_summary">Налаштування сервісів MicroG.</string>
+    <string name="just_a_sec">Зачекайте…</string>
     <string name="ask_permission_tos">Продовжуючи, ви дозволяєте цьому застосунку та Google використовувати вашу інформацію відповідно до їхніх умов надання послуг та політик конфіденційності.</string>
     <string name="ask_scope_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> хоче:</string>
     <string name="ask_service_permission_title"><xliff:g example="F-Droid">%1$s</xliff:g> хоче використовувати:</string>
     <string name="account_manager_title">Диспетчер облікових записів Google</string>
-    <string name="sorry">Вибачте...</string>
+    <string name="sorry">Вибачте…</string>
 
-    <string name="auth_connecting">"Ваш пристрій встановлює з’єднання із серверами Google для входу.
+    <string name="auth_connecting">"Ваш пристрій встановлює з'єднання із серверами Google для входу.
 
 Це може тривати кілька секунд."</string>
     <string name="no_network_error_desc">"У вас немає підключення до мережі.
 
-Це може бути тимчасова проблема або ваш пристрій Android не налаштований для передачі даних. Спробуйте ще раз, коли будете підключені до мобільної мережі, або під’єднайтеся до мережі Wi-Fi."</string>
+Це може бути тимчасова проблема або ваш пристрій Android не налаштований для передачі даних. Спробуйте ще раз, коли будете підключені до мобільної мережі, або під'єднайтеся до мережі Wi-Fi."</string>
     <string name="auth_general_error_desc">"Виникла проблема зі зв'язком із серверами Google.
 
 Спробуйте ще раз пізніше."</string>
-    <string name="auth_finalize">"Ваш пристрій зв’язується з Google, щоб зберегти інформацію у вашому обліковому записі.
+    <string name="auth_finalize">"Ваш пристрій зв'язується з Google, щоб зберегти інформацію у вашому обліковому записі.
 
 Це може тривати кілька хвилин."</string>
     <string name="allow">Дозволити</string>
@@ -68,7 +68,7 @@
     <string name="signin_picker_add_account_label">Додати інший обліковий запис</string>
     <string name="signin_confirm_title">Дозволити вхід у <xliff:g example="F-Droid">%1$s</xliff:g></string>
     <string name="signin_confirm_button_text">Дозволити та поділитися</string>
-    <string name="signin_subtext_sharing">Щоб продовжити, microG передасть ім’я, адресу електронної пошти та фото профілю вашого облікового запису Google до <xliff:g example="F-Droid">%1$s</xliff:g>.</string>
+    <string name="signin_subtext_sharing">Щоб продовжити, microG передасть ім\'я, адресу електронної пошти та фото профілю вашого облікового запису Google для <xliff:g example="F-Droid">%1$s</xliff:g>.</string>
     <string name="perm_status_broadcast_label">прослуховувати внутрішні трансляції статусу</string>
     <string name="perm_gsf_read_gservices_label">читати конфігурацію сервісу Google</string>
     <string name="perm_c2dm_receive_label">прослуховувати повідомлення C2DM</string>
@@ -76,7 +76,7 @@
     <string name="perm_gtalk_svc_label">обмінюватися повідомленнями та отримувати сповіщення синхронізації від серверів Google</string>
     <string name="perm_extended_access_label">Розширений доступ до сервісів Google</string>
     <string name="perm_provision_label">надавати сервіси microG</string>
-    <string name="perm_provision_description">Дозволяє застосунку налаштовувати служби microG без втручання користувача</string>
+    <string name="perm_provision_description">Дозволяє застосунку налаштовувати сервіси microG без втручання користувача</string>
     <string name="perm_car_speed_label">Швидкість автомобіля</string>
     <string name="perm_car_speed_description">"Доступ до швидкості вашого автомобіля"</string>
     <string name="perm_car_info_label">Інформація про автомобіль</string>
@@ -94,7 +94,6 @@
     <string name="network_type_roaming">Роумінг</string>
     <string name="network_type_other">Інші мережі</string>
     <!-- Self check -->
-    <!-- Settings strings -->
     <string name="prefcat_about">Про нас</string>
     <string name="prefcat_details">Деталі</string>
     <string name="cond_perm_title">Немає дозволу</string>
@@ -106,11 +105,13 @@
     <string name="pref_auth_visible_title">Дозволити застосункам знаходити облікові записи</string>
     <string name="pref_auth_visible_summary">Якщо ввімкнено, усі застосунки на цьому пристрої зможуть бачити поштову адресу ваших облікових записів Google без попереднього дозволу.</string>
     <string name="pref_auth_include_android_id_title">Автентифікація з реєстрацією пристрою</string>
-    <string name="pref_auth_include_android_id_summary">Якщо вимкнено, запити на автентифікацію не будуть пов’язані з реєстрацією пристрою, що може дозволити неавторизованим пристроям входити в систему, але може мати непередбачені наслідки.</string>
+    <string name="pref_auth_include_android_id_summary">Якщо вимкнено, запити на автентифікацію не будуть пов\'язані з реєстрацією пристрою, що може дозволити неавторизованим пристроям входити в систему, але може мати непередбачені наслідки.</string>
     <string name="pref_auth_strip_device_name_title">Видалити назву пристрою для автентифікації</string>
-    <string name="pref_auth_strip_device_name_summary">Якщо цю функцію ввімкнено, запити на автентифікацію не міститимуть назву пристрою, що може дозволити неавторизованим пристроям входити в систему, але може мати непередбачені наслідки.</string>
+    <string name="pref_auth_strip_device_name_summary">Якщо цю функцію ввімкнено, запити на автентифікацію не міститимуть назви пристрою, що може дозволити неавторизованим пристроям входити в систему, але може мати непередбачені наслідки.</string>
     <string name="pref_auth_two_step_verification_title">Отримувати запити двоетапної перевірки</string>
     <string name="pref_auth_two_step_verification_summary">Якщо ввімкнено, пристрій може отримувати запити двоетапної перевірки від Google (потрібен Cloud Messaging).</string>
+    <string name="pref_auth_trust_package_override_request_title">Автоматично надавати дозволи на запити від усіх застосунків</string>
+    <string name="pref_auth_trust_package_override_request_summary">Якщо цю функцію увімкнено, вона автоматично приймає діалоги із запитами на отримання токенів доступу до облікового запису Google від застосунків, які не зареєстровані в MicroG.</string>
     <string name="pref_checkin_enable_summary">Реєструє ваш пристрій у сервісах Google та створює унікальний ідентифікатор пристрою. microG видаляє з реєстраційних даних ідентифікаційні фрагменти, окрім імені вашого облікового запису Google.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Не зареєстровано</string>
@@ -122,7 +123,7 @@
     <string name="pref_accounts_summary">Додавання та керування обліковими записами Google</string>
     <string name="prefcat_accounts_settings_title">Налаштування</string>
     <string name="prefcat_accounts_login_accounts_title">Увійшли в систему</string>
-    <string name="prefcat_accounts_options_title">Опції</string>
+    <string name="prefcat_accounts_options_title">Параметри</string>
     <string name="pref_accounts_manage_accounts_title">Керувати обліковими записами</string>
     <string name="pref_accounts_manage_accounts_summary">Відкрити диспетчер облікових записів пристрою</string>
     <string name="prefcat_accounts_backup_title">Резервна копія облікових записів</string>
@@ -134,7 +135,7 @@
     <string name="pref_accounts_backup_warning_message">Це записує ваші облікові записи та токени входу (SID/LSID) у файл. Будь-хто, хто отримає цей файл, може отримати доступ до ваших облікових записів, тому зберігайте його в безпеці та ніколи не діліться ним.</string>
     <string name="button_backup_accounts">Створити резервну копію</string>
     <string name="snackbar_accounts_backed_up">Облікові записи збережено в резервній копії</string>
-    <string name="snackbar_accounts_restored">Відновлено %1$d акаунт(ів)</string>
+    <string name="snackbar_accounts_restored">Відновлено облікових записів: %1$d</string>
     <string name="snackbar_accounts_export_failed">Не вдалося створити резервну копію</string>
     <string name="snackbar_accounts_import_failed">Не вдалося відновити</string>
     <string name="prefcat_youtube_activity">Активність на YouTube</string>
@@ -145,18 +146,42 @@
     <string name="pref_privacy_summary">Налаштування конфіденційності для автентифікації та застосунків</string>
     <string name="auth_add_account">Додати обліковий запис</string>
     <string name="prefcat_applications">Застосунки</string>
-    <string name="prefcat_authentication">Авторизація</string>
+    <string name="prefcat_authentication">Автентифікація</string>
     <string name="pref_add_account_summary">Додати обліковий запис Google</string>
-    <string name="pref_gcm_enable_mcs_summary">Cloud Messaging — це постачальник push-сповіщень, який використовують багато сторонніх застосунків. Щоб його використовувати, потрібно ввімкнути реєстрацію пристрою.</string>
+    <string name="pref_gcm_enable_mcs_summary">Cloud Messaging - це постачальник push-сповіщень, який використовують багато сторонніх застосунків. Щоб його використовувати, потрібно ввімкнути реєстрацію пристрою.</string>
     <string name="pref_about_title">Про microG</string>
-    <string name="pref_hide_launcher_icon">Приховати іконку в лаунчері</string>
+    <string name="pref_hide_launcher_icon">Приховати значок у лаунчері</string>
     <string name="hide_launcher_icon_dialog_message">Якщо увімкнено, MicroG буде приховано в лаунчері. MicroG можна відкрити через інформацію про застосунок у системному списку застосунків пристрою.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">Перейти на збірку без значка?</string>
+    <string name="hide_launcher_icon_switch_message">Ця збірка не може приховати свій значок. Щоб приховати його, MicroG завантажить збірку без значка з GitHub і встановить її поверх цієї. Ваші облікові записи та налаштування буде збережено.\n\nПісля цього відкрийте MicroG зі сторінки \"Про застосунок\" у налаштуваннях пристрою.</string>
+    <string name="hide_launcher_icon_switch_action">Завантажити та встановити</string>
     <string name="hide_launcher_icon_updating_title">Зачекайте, поки застосунок оновлюється</string>
     <string name="pref_language_title">Мова</string>
-    <string name="pref_language_system_default">Системна</string>
+    <string name="pref_language_system_default">Типова системна</string>
     <string name="pref_github_summary">Репозиторій вихідного коду</string>
     <string name="pref_update_title">Перевірка наявності оновлень</string>
     <string name="pref_update_summary">Перевірте GitHub на наявність новішої версії.</string>
+    <string name="pref_app_settings_title">Налаштування застосунку</string>
+    <string name="pref_app_settings_summary">Мова, вигляд, значок у лаунчері та оновлення</string>
+    <string name="prefcat_app_settings_general">Загальні</string>
+    <string name="prefcat_app_settings_updates">Оновлення</string>
+    <string name="pref_pure_black_title">Чисто чорний</string>
+    <string name="pref_pure_black_summary">Використовує справді чорний фон у темному режимі</string>
+    <string name="pref_blur_effect_title">Ефект розмиття</string>
+    <string name="pref_blur_effect_summary">Розмити вміст за меню, діалогами та плаваючими кнопками</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">За весь час</string>
+    <string name="people_6_months">6 місяців</string>
+    <string name="people_3_months">3 місяці</string>
+    <string name="people_period">Період</string>
+    <string name="people_supporters_description">Спонсори в Open Collective</string>
+    <string name="people_become_supporter">Стати підтримувачем</string>
+    <string name="people_more">І ще %s</string>
+    <string name="people_unavailable">Не вдалося завантажити список</string>
+    <string name="people_prior_development">Попередня розробка</string>
+    <string name="contributor_profile">Профіль GitHub</string>
+    <string name="contributor_commits_search">Пошук їхніх комітів на GitHub</string>
     <string name="update_include_prerelease">Включати dev-збірки</string>
     <string name="update_available_title">Доступне оновлення</string>
     <string name="update_available_prerelease_title">Доступне оновлення (передреліз)</string>
@@ -164,24 +189,36 @@
     <string name="update_now">Оновити</string>
     <string name="update_whats_new">Що нового</string>
     <string name="update_ignore">Ігнорувати</string>
+    <string name="update_later">Пізніше</string>
+    <string name="update_prerelease_badge">Передреліз</string>
+    <string name="update_installed_label">Встановлено</string>
+    <string name="update_new_label">Нове</string>
+    <string name="update_download_size">Розмір завантаження: %s</string>
+    <string name="update_download_connecting">Підключення…</string>
+    <string name="update_download_progress">%1$s із %2$s</string>
+    <string name="update_download_speed">%s/с</string>
+    <string name="update_download_speed_eta">%1$s/с · %2$s</string>
     <string name="update_downloading_title">Завантаження оновлення…</string>
     <string name="update_download_failed">Помилка завантаження. Перевірте з\'єднання та спробуйте ще раз.</string>
     <string name="update_signature_mismatch">Неможливо оновити застосунок, оскільки підписи відрізняються.</string>
     <string name="update_failed_title">Помилка оновлення</string>
+    <string name="update_download_from_website">Завантажити оновлення з вебсайту Morphe</string>
     <string name="update_permission_required_title">Потрібен дозвіл</string>
     <string name="update_permission_required_message">Щоб встановлювати оновлення, дозвольте MicroG встановлювати невідомі застосунки в налаштуваннях системи.</string>
     <string name="update_open_settings">Налаштування</string>
     <string name="update_check_failed">Не вдалося перевірити наявність оновлень. Перевірте з\'єднання та спробуйте ще раз.</string>
     <string name="update_up_to_date_title">У вас актуальна версія</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s є останньою версією.</string>
+    <string name="update_up_to_date_message">MicroG v%s - остання версія.</string>
+    <string name="about_update_available">Доступне оновлення: %s</string>
     <string name="update_notification_title">Доступне оновлення</string>
     <string name="update_notification_text">Доступна нова версія v%s, натисніть, щоб оновити</string>
     <string name="update_notification_channel">Оновлення</string>
     <string name="update_notification_permission_title">Сповіщення</string>
-    <string name="update_notification_permission_message">Щоб повідомляти вас про наявність нового оновлення, MicroG-RE потребує дозволу на надсилання сповіщень. Будь ласка, дозвольте сповіщення, щоб отримувати повідомлення про оновлення.</string>
+    <string name="update_notification_permission_message">Щоб повідомляти вас про нові оновлення, MicroG потребує дозволу на надсилання сповіщень. Дозвольте сповіщення, щоб оповіщення про оновлення доходили до вас.</string>
     <string name="update_notification_permission_allow">Дозволити</string>
     <string name="update_notification_permission_not_now">Не зараз</string>
     <string name="update_notification_permission_open_settings">Відкрити налаштування</string>
+    <string name="update_notification_permission_dont_show_again">Більше не показувати</string>
     <string name="gcm_unregister_app">Скасувати реєстрацію</string>
     <string name="gcm_no_message_yet">Поки що повідомлень не отримано</string>
     <string name="gcm_last_message_at">Останнє повідомлення: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -197,7 +234,7 @@
     <string name="gcm_allow_app_popup">Дозволити <xliff:g example="F-Droid">%1$s</xliff:g> зареєструватися для отримання push-сповіщень?</string>
     <string name="pref_push_app_allow_register_title">Дозволити реєстрацію</string>
     <string name="pref_push_app_allow_register_summary">Дозволити застосунку реєструватися для отримання push-сповіщень.</string>
-    <string name="pref_push_app_wake_for_delivery_title">Запускати застосунок при отриманні повідомлення</string>
+    <string name="pref_push_app_wake_for_delivery_title">Запускати застосунок під час отримання push-повідомлення</string>
     <string name="pref_push_app_wake_for_delivery_summary">Запускати застосунок у фоновому режимі для отримання вхідних push-повідомлень.</string>
     <string name="prefcat_push_apps_title">Застосунки, які використовують push-сповіщення</string>
     <string name="prefcat_push_apps_registered_title">Зареєстровані застосунки</string>
@@ -212,7 +249,7 @@
 
 Деякі застосунки можуть не мати змоги повторно зареєструватися після цієї дії. Можливо, вам доведеться очистити їхні дані, перш ніж вони зможуть знову надіслати запит на реєстрацію"</string>
     <string name="gcm_remove_registers_toast_message">Усі застосунки видалено з отримання push-сповіщень</string>
-    <string name="prefcat_push_networks_title">Мережі для використання для push-сповіщень</string>
+    <string name="prefcat_push_networks_title">Мережі для використання з push-сповіщеннями</string>
     <string name="pref_test_summary_passed">Усі тести пройдено</string>
     <string name="pref_test_summary_failed">Помилка: %s</string>
     <string name="pref_test_summary_warn">Попередження: %s</string>
@@ -228,15 +265,15 @@
     <string name="pref_device_registration_import_custom_profile_summary">Імпортувати профіль пристрою з файлу</string>
     <string name="pref_device_registration_select_profile_title">Виберіть профіль</string>
     <string name="pref_device_registration_device_profile_category">Профіль пристрою</string>
-    <string name="push_notifications_summary_off">ВИКЛ</string>
-    <string name="push_notifications_summary_automatic">ВКЛ / Автоматично: %s</string>
-    <string name="push_notifications_summary_manual">ВКЛ / Ручне: %s</string>
+    <string name="push_notifications_summary_off">ВИМК</string>
+    <string name="push_notifications_summary_automatic">УВІМК / Автоматично: %s</string>
+    <string name="push_notifications_summary_manual">УВІМК / Ручне: %s</string>
     <string name="push_notifications_summary_values_seconds">%s секунд</string>
     <string name="push_notifications_summary_values_minutes">%s хвилин</string>
-    <string name="feedback_disabled">Наразі зворотний зв’язок неможливий</string>
+    <string name="feedback_disabled">Наразі зворотний зв\'язок неможливий</string>
     <string name="backup_disabled">Наразі резервне копіювання неможливе</string>
     <string name="pref_auto_create_player">Дозволити реєстрацію облікового запису Play Games</string>
-    <string name="pref_auto_create_player_intro">Під час гри вам потрібен обліковий запис Play Games для входу та збереження ігрових функцій, як-от досягнень, рейтингів, збережень тощо. Після вимкнення облікові записи Google, не пов’язані з обліковим записом Play Games, не реєструватимуться автоматично, і гра не зможе увійти та запуститися.</string>
+    <string name="pref_auto_create_player_intro">Під час гри вам потрібен обліковий запис Play Games для входу та збереження ігрових функцій, як-от досягнень, рейтингів, збережень тощо. Після вимкнення облікові записи Google, не пов\'язані з обліковим записом Play Games, не реєструватимуться автоматично, і гра не зможе увійти та запуститися.</string>
     <string name="pref_allow_upload_game_played">Дозволити надсилання інформації про зіграні ігри</string>
     <string name="pref_allow_upload_game_played_summary">Якщо вимкнено, гра не повідомлятиме статус зіграної гри після входу, і деякі ігри можуть не мати змоги увійти.</string>
     <string name="pref_change_default_game_player">Змінити обліковий запис для ігор</string>
@@ -249,7 +286,7 @@
     <string name="credentials_assisted_continue_as_user_button_label">Продовжити як %1$s</string>
     <string name="credentials_assisted_sign_back_title">Увійти знову в %1$s за допомогою Google</string>
     <string name="credentials_assisted_signin_consent_header">Вхід як %1$s</string>
-    <string name="credentials_assisted_signin_consent">Продовжуючи, ви дозволяєте Google передати ваше ім’я, адресу електронної пошти та фото профілю до %1$s. Перегляньте політику конфіденційності та умови надання послуг %1$s.</string>
+    <string name="credentials_assisted_signin_consent">Продовжуючи, Google передасть ваше ім\'я, адресу електронної пошти та фото профілю для %1$s. Перегляньте політику конфіденційності та умови надання послуг %1$s.</string>
     <string name="credentials_assisted_signin_description">Ви можете керувати входом через Google у своїх облікових записах Google.</string>
     <string name="credentials_assisted_choose_account_label">Виберіть обліковий запис</string>
     <string name="credentials_assisted_choose_account_subtitle">щоб продовжити в %1$s</string>
@@ -258,9 +295,9 @@
     <string name="credentials_assisted_signin_add_account">Додати обліковий запис</string>
     <string name="credentials_service_sign_in_with_google_label">Увійти через Google</string>
     <string name="credentials_service_remote_custom_subtitle">Ключ безпеки, смартфон або планшет</string>
-    <string name="limited_services_dialog_information">Ви використовуєте microG Limited Services. На відміну від звичайних служб microG, ця версія працює лише із застосунками, що використовують бібліотеки microG, а не ті, що на Google Play. Це означає, що більшість застосунків ігноруватимуть ці служби.</string>
+    <string name="limited_services_dialog_information">Ви використовуєте microG Limited Services. На відміну від звичайних сервісів microG, ця версія працює лише із застосунками, що використовують бібліотеки microG, а не ті, що на Google Play. Це означає, що більшість застосунків ігноруватимуть ці сервіси.</string>
     <string name="limited_services_dialog_information_ack">Зрозуміло</string>
-    <string name="family_management_title">Сім’я</string>
+    <string name="family_management_title">Сім\'я</string>
     <string name="family_management_retry">Повторити</string>
     <string name="family_management_load_error">Не вдалося завантажити вміст</string>
     <string name="family_management_toolbar_back">Назад</string>
@@ -269,8 +306,8 @@
     <string name="family_management_delete_family_group">Видалити сімейну групу</string>
     <string name="family_management_leave_family_password_title">Підтвердьте пароль, щоб покинути сімейну групу</string>
     <string name="family_management_delete_family_password_title">Підтвердьте пароль, щоб видалити сімейну групу</string>
-    <string name="family_management_remove_member_password_title">Підтвердьте пароль, щоб видалити «%s»</string>
-    <string name="family_management_invite_family_member">Запросити членів родини</string>
+    <string name="family_management_remove_member_password_title">Підтвердьте пароль, щоб видалити \"%s\"</string>
+    <string name="family_management_invite_family_member">Запросити членів сім\'ї</string>
     <string name="family_management_invite_slots_left">Залишилося запрошень: %1$d</string>
     <string name="family_management_cancel_invite">Скасувати запрошення</string>
     <string name="family_management_cancel_invite_success">Запрошення успішно скасовано</string>
@@ -295,9 +332,9 @@
     <!-- Passkey management -->
     <string name="pref_passkey_manager_title">Керування ключами доступу</string>
     <string name="pref_passkey_manager_empty_title">Немає збережених ключів доступу</string>
-    <string name="pref_passkey_manager_description">Коли сторонні застосунки реєструють ключі доступу, microG зберігає локальний запис. Якщо застосунок видаляє ключ доступу, не сповіщаючи microG, запис може залишитися «осиротілим». Ви можете видалити такі залишкові записи тут.</string>
+    <string name="pref_passkey_manager_description">Коли сторонні застосунки реєструють ключі доступу, microG зберігає локальний запис. Якщо застосунок видаляє ключ доступу, не сповіщаючи microG, запис може залишитися \"осиротілим\". Ви можете видалити такі залишкові записи тут.</string>
     <string name="pref_passkey_manager_delete_dialog_title">Видалити ключ доступу</string>
-    <string name="pref_passkey_manager_delete_dialog_message">Видалити ключ доступу для «%2$s» на «%1$s». Цю дію неможливо скасувати; для повторного входу вам знадобиться зареєструвати новий ключ доступу.</string>
+    <string name="pref_passkey_manager_delete_dialog_message">Видалити ключ доступу для \"%2$s\" на \"%1$s\". Цю дію неможливо скасувати; для повторного входу вам знадобиться зареєструвати новий ключ доступу.</string>
     <string name="pref_passkey_manager_delete_dialog_confirm">Видалити</string>
     <string name="pref_passkey_manager_unknown_user">Невідомий користувач</string>
     <string name="pref_passkey_manager_transport_screen_lock">Блокування екрана</string>
@@ -307,13 +344,21 @@
     <string name="pref_passkey_manager_transport_hybrid">Гібридний</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID: %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">Увійти через Google за допомогою microG</string>
+    <string name="legacy_microg_title">Стара версія MicroG все ще встановлена</string>
+    <string name="legacy_microg_uninstall_message">Ваші облікові записи були скопійовані зі старого MicroG v%1$s, і, схоже, жоден зі встановлених застосунків більше його не використовує.\n\nБажаєте видалити старий MicroG?</string>
+    <string name="legacy_microg_in_use_message">Ваші облікові записи були скопійовані зі старого MicroG v%1$s, але ці застосунки все ще використовують його:\n\n%2$s\n\nПропатчіть їх знову за допомогою останніх патчів, щоб використовувати новий MicroG. Після цього старий MicroG можна буде видалити.</string>
+    <string name="legacy_microg_uninstall">Видалити</string>
+    <string name="legacy_microg_notification_text">Схоже, жоден застосунок більше його не використовує. Натисніть, щоб видалити його.</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">Встановлено неправильний варіант архітектури</string>
-    <string name="abi_mismatch_message">"Ця збірка MicroG-RE містить лише 64-бітні (arm64) бібліотеки, але на цьому пристрої запущено 32-бітний користувацький простір.
+    <string name="abi_mismatch_message">"Ця збірка MicroG містить лише 64-бітні (arm64) бібліотеки, але цей пристрій використовує 32-бітний користувацький простір.
 
-Функції, що потребують Conscrypt (вхід в облікові записи, стримінг, BotGuard, підміна відеопотоків, SponsorBlock, Return YouTube Dislike тощо), працюватимуть неправильно й можуть спричиняти проблеми з відтворенням або помилку \"Unable to find a default SSL provider\".
+Функції, яким потрібен Conscrypt (вхід в обліковий запис, стрімінг, BotGuard, підміна відеопотоків, SponsorBlock, Return YouTube Dislike тощо), працюватимуть некоректно і можуть спричинити проблеми з відтворенням або помилку \"Unable to find a default SSL provider\".
 
-Натомість встановіть APK ARMv7 або універсальний APK."</string>
+Замість цього встановіть файл APK для ARMv7 або універсальний."</string>
     <string name="abi_mismatch_download_armv7">Завантажити APK ARMv7</string>
     <string name="abi_mismatch_downloading_title">Завантаження правильного варіанту…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">Журнал збою MicroG збережено в документах користувача: %s</string>
+    <string name="crash_log_saved">Журнал збою MicroG збережено: %s</string>
 </resources>

@@ -111,6 +111,8 @@ Silakan atur kata sandi, PIN, atau pola kunci layar."</string>
     <string name="pref_auth_strip_device_name_summary">Ketika diaktifkan, permintaan otentikasi tidak akan menyertakan nama perangkat, yang mungkin memungkinkan perangkat yang tidak sah untuk masuk, tetapi dapat menimbulkan dampak yang tidak terduga.</string>
     <string name="pref_auth_two_step_verification_title">Menerima permintaan verifikasi dua langkah</string>
     <string name="pref_auth_two_step_verification_summary">Saat diaktifkan, perangkat dapat menerima permintaan verifikasi dua langkah dari Google (Cloud Messaging diperlukan).</string>
+    <string name="pref_auth_trust_package_override_request_title">Berikan permintaan otorisasi secara otomatis dari semua aplikasi</string>
+    <string name="pref_auth_trust_package_override_request_summary">Saat diaktifkan, ini akan secara otomatis menerima dialog yang meminta token akses akun Google dari aplikasi yang tidak terdaftar di MicroG.</string>
     <string name="pref_checkin_enable_summary">Daftarkan perangkat Anda ke layanan Google dan membuat identitas perangkat unik. microG menghapus bagian-bagian yang mengidentifikasi selain nama akun Google Anda dari data pendaftaran.</string>
     <string name="pref_device_registration_android_id">ID Android</string>
     <string name="checkin_not_registered">Tidak terdaftar</string>
@@ -151,12 +153,36 @@ Silakan atur kata sandi, PIN, atau pola kunci layar."</string>
     <string name="pref_about_title">Tentang microG</string>
     <string name="pref_hide_launcher_icon">Sembunyikan ikon di peluncur</string>
     <string name="hide_launcher_icon_dialog_message">Jika diaktifkan, MicroG akan disembunyikan di peluncur aplikasi Anda. MicroG dapat dibuka dari info aplikasi yang ada di daftar aplikasi sistem perangkat Anda.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">Beralih ke build tanpa ikon?</string>
+    <string name="hide_launcher_icon_switch_message">Build ini tidak dapat menyembunyikan ikonnya. Untuk menyembunyikannya, MicroG akan mengunduh build tanpa ikon dari GitHub dan menginstalnya di atas build ini. Akun dan pengaturan Anda akan tetap tersimpan.\n\nSetelah itu, buka MicroG dari halaman Info Aplikasi di pengaturan perangkat Anda.</string>
+    <string name="hide_launcher_icon_switch_action">Unduh dan pasang</string>
     <string name="hide_launcher_icon_updating_title">Mohon tunggu sementara aplikasi diperbarui</string>
     <string name="pref_language_title">Bahasa</string>
     <string name="pref_language_system_default">Bawaan sistem</string>
     <string name="pref_github_summary">Repositori sumber kode</string>
     <string name="pref_update_title">Periksa pembaruan</string>
     <string name="pref_update_summary">Periksa GitHub untuk versi yang lebih baru.</string>
+    <string name="pref_app_settings_title">Setelan aplikasi</string>
+    <string name="pref_app_settings_summary">Bahasa, tampilan, ikon peluncur, dan pembaruan</string>
+    <string name="prefcat_app_settings_general">Umum</string>
+    <string name="prefcat_app_settings_updates">Pembaruan</string>
+    <string name="pref_pure_black_title">Hitam Pekat</string>
+    <string name="pref_pure_black_summary">Menggunakan latar belakang yang benar-benar hitam dalam mode gelap</string>
+    <string name="pref_blur_effect_title">Efek blur</string>
+    <string name="pref_blur_effect_summary">Memberikan efek blur pada konten di belakang menu, dialog, dan tombol mengambang</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">Sepanjang waktu</string>
+    <string name="people_6_months">6 bulan</string>
+    <string name="people_3_months">3 bulan</string>
+    <string name="people_period">Periode</string>
+    <string name="people_supporters_description">Pendukung di Open Collective</string>
+    <string name="people_become_supporter">Jadilah pendukung</string>
+    <string name="people_more">Dan %s lainnya</string>
+    <string name="people_unavailable">Tidak dapat memuat daftar</string>
+    <string name="people_prior_development">Pengembangan sebelumnya</string>
+    <string name="contributor_profile">Profil GitHub</string>
+    <string name="contributor_commits_search">Cari commit mereka di GitHub</string>
     <string name="update_include_prerelease">Sertakan build dev</string>
     <string name="update_available_title">Pembaruan tersedia</string>
     <string name="update_available_prerelease_title">Pembaruan tersedia (pra-rilis)</string>
@@ -164,24 +190,36 @@ Silakan atur kata sandi, PIN, atau pola kunci layar."</string>
     <string name="update_now">Perbarui</string>
     <string name="update_whats_new">Apa yang baru</string>
     <string name="update_ignore">Abaikan</string>
+    <string name="update_later">Nanti</string>
+    <string name="update_prerelease_badge">Pra-rilis</string>
+    <string name="update_installed_label">Terpasang</string>
+    <string name="update_new_label">Baru</string>
+    <string name="update_download_size">Ukuran unduhan: %s</string>
+    <string name="update_download_connecting">Menghubungkan…</string>
+    <string name="update_download_progress">%1$s dari %2$s</string>
+    <string name="update_download_speed">%s/d</string>
+    <string name="update_download_speed_eta">%1$s/d · %2$s</string>
     <string name="update_downloading_title">Mengunduh pembaruan…</string>
     <string name="update_download_failed">Unduhan gagal. Periksa koneksi Anda dan coba lagi.</string>
     <string name="update_signature_mismatch">Aplikasi tidak dapat diperbarui karena tanda tangannya berbeda.</string>
     <string name="update_failed_title">Pembaruan gagal</string>
+    <string name="update_download_from_website">Unduh pembaruan dari situs web Morphe</string>
     <string name="update_permission_required_title">Izin diperlukan</string>
     <string name="update_permission_required_message">Untuk memasang pembaruan, harap izinkan MicroG memasang aplikasi tidak dikenal di setelan sistem.</string>
     <string name="update_open_settings">Setelan</string>
     <string name="update_check_failed">Tidak dapat memeriksa pembaruan. Periksa koneksi Anda dan coba lagi.</string>
     <string name="update_up_to_date_title">Anda sudah menggunakan versi terbaru</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s adalah versi terbaru.</string>
+    <string name="update_up_to_date_message">MicroG v%s adalah versi terbaru.</string>
+    <string name="about_update_available">Tersedia pembaruan: %s</string>
     <string name="update_notification_title">Pembaruan tersedia</string>
     <string name="update_notification_text">Versi baru v%s tersedia, ketuk untuk memperbarui</string>
     <string name="update_notification_channel">Pembaruan</string>
     <string name="update_notification_permission_title">Notifikasi</string>
-    <string name="update_notification_permission_message">Untuk memberi tahu Anda saat pembaruan baru tersedia, MicroG-RE memerlukan izin untuk mengirim notifikasi. Mohon izinkan notifikasi agar peringatan pembaruan dapat sampai kepada Anda.</string>
+    <string name="update_notification_permission_message">Untuk memberi tahu Anda saat pembaruan baru tersedia, MicroG memerlukan izin untuk mengirim notifikasi. Harap izinkan notifikasi agar peringatan pembaruan dapat menjangkau Anda.</string>
     <string name="update_notification_permission_allow">Izinkan</string>
     <string name="update_notification_permission_not_now">Nanti saja</string>
     <string name="update_notification_permission_open_settings">Buka setelan</string>
+    <string name="update_notification_permission_dont_show_again">Jangan tampilkan lagi</string>
     <string name="gcm_unregister_app">Batalkan pendaftaran</string>
     <string name="gcm_no_message_yet">Belum ada pesan yang diterima hingga saat ini</string>
     <string name="gcm_last_message_at">Pesan terakhir: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -307,13 +345,21 @@ Beberapa aplikasi mungkin tidak dapat mendaftar lagi setelah melakukan ini. Anda
     <string name="pref_passkey_manager_transport_hybrid">Hybrid</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID: %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">Masuk dengan Google melalui microG</string>
+    <string name="legacy_microg_title">MicroG lama masih terpasang</string>
+    <string name="legacy_microg_uninstall_message">Akun Anda telah disalin dari MicroG lama v%1$s, dan tidak ada aplikasi terpasang yang tampak menggunakannya lagi.\n\nApakah Anda ingin menghapus instalan MicroG lama?</string>
+    <string name="legacy_microg_in_use_message">Akun Anda telah disalin dari MicroG lama v%1$s, tetapi aplikasi ini masih menggunakannya:\n\n%2$s\n\nPatch kembali aplikasi tersebut dengan patch terbaru untuk menggunakan MicroG baru. Setelah itu, MicroG lama dapat dihapus instalannya.</string>
+    <string name="legacy_microg_uninstall">Copot</string>
+    <string name="legacy_microg_notification_text">Tidak ada aplikasi yang tampak menggunakannya lagi. Ketuk untuk menghapus instalannya.</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">Varian arsitektur yang salah diinstal</string>
-    <string name="abi_mismatch_message">"Build MicroG-RE ini hanya berisi pustaka 64-bit (arm64), tetapi perangkat ini menggunakan ruang pengguna 32-bit.
+    <string name="abi_mismatch_message">"Build MicroG ini hanya berisi pustaka 64-bit (arm64), tetapi perangkat ini menjalankan userspace 32-bit.
 
-Fitur yang memerlukan Conscrypt (login akun, streaming, BotGuard, memalsukan aliran video, SponsorBlock, Return YouTube Dislike, dll.) tidak akan berfungsi dengan benar dan dapat menyebabkan masalah pemutaran atau \"Tidak dapat menemukan penyedia SSL default\".
+Fitur yang membutuhkan Conscrypt (login akun, streaming, BotGuard, Spoof aliran video, SponsorBlock, Return YouTube Dislike, dll.) tidak akan berfungsi dengan benar dan dapat menyebabkan masalah pemutaran atau \"Unable to find a default SSL provider\".
 
-Sebagai gantinya, instal APK ARMv7 atau Universal."</string>
+Instal APK ARMv7 atau Universal sebagai gantinya."</string>
     <string name="abi_mismatch_download_armv7">Unduh APK ARMv7</string>
     <string name="abi_mismatch_downloading_title">Mengunduh varian yang benar…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">Log crash MicroG disimpan ke dokumen pengguna: %s</string>
+    <string name="crash_log_saved">Log crash MicroG disimpan: %s</string>
 </resources>

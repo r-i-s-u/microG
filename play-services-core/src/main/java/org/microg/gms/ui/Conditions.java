@@ -88,12 +88,9 @@ public class Conditions {
                     return count;
                 }
             })
-            .firstActionPlurals(R.plurals.cond_perm_action, new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                    if (v.getContext() instanceof Activity) {
-                        ActivityCompat.requestPermissions((Activity) v.getContext(), REQUIRED_PERMISSIONS, 0);
-                    }
+            .firstActionPlurals(R.plurals.cond_perm_action, v -> {
+                if (v.getContext() instanceof Activity) {
+                    ActivityCompat.requestPermissions((Activity) v.getContext(), REQUIRED_PERMISSIONS, 0);
                 }
             }).build();
 }

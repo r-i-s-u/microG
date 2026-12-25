@@ -18,12 +18,13 @@ import androidx.annotation.AttrRes
 import androidx.annotation.ColorInt
 import androidx.annotation.IdRes
 import androidx.appcompat.app.AlertDialog
+import androidx.appcompat.content.res.AppCompatResources
 import androidx.core.content.ContextCompat
 import androidx.databinding.BindingAdapter
 import androidx.navigation.NavController
 import androidx.navigation.navOptions
-import androidx.navigation.ui.R
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import org.microg.gms.base.core.R
 
 fun PackageManager.getApplicationInfoIfExists(packageName: String?, flags: Int = 0): ApplicationInfo? = packageName?.let {
     try {
@@ -37,10 +38,10 @@ fun PackageManager.getApplicationInfoIfExists(packageName: String?, flags: Int =
 fun NavController.navigate(context: Context, @IdRes resId: Int, args: Bundle? = null) {
     navigate(resId, args, if (context.systemAnimationsEnabled) navOptions {
         anim {
-            enter = R.anim.nav_default_enter_anim
-            exit = R.anim.nav_default_exit_anim
-            popEnter = R.anim.nav_default_pop_enter_anim
-            popExit = R.anim.nav_default_pop_exit_anim
+            enter = R.anim.settings_nav_enter
+            exit = R.anim.settings_nav_exit
+            popEnter = R.anim.settings_nav_pop_enter
+            popExit = R.anim.settings_nav_pop_exit
         }
     } else null)
 }
@@ -61,7 +62,12 @@ val Context.systemAnimationsEnabled: Boolean
 
 fun Context.buildAlertDialog() = try {
     // Try material design first
-    MaterialAlertDialogBuilder(this)
+    MaterialAlertDialogBuilder(this).also { builder ->
+        val panel = TypedValue()
+        if (theme.resolveAttribute(R.attr.dialogPanelBackground, panel, true)) {
+            builder.setBackground(AppCompatResources.getDrawable(builder.context, panel.resourceId))
+        }
+    }
 } catch (e: Exception) {
     AlertDialog.Builder(this)
 }

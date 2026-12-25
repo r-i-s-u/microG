@@ -26,7 +26,6 @@ import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.TwoStatePreference
 import com.google.android.gms.R
 import com.google.android.material.color.MaterialColors
-import com.google.android.material.transition.MaterialSharedAxis
 import org.microg.gms.auth.AuthConstants
 import org.microg.gms.common.Constants
 import org.microg.gms.gcm.ACTION_GCM_REGISTER_ALL_ACCOUNTS
@@ -39,19 +38,16 @@ val TWO_STATE_SETTINGS = listOf(
     Auth.INCLUDE_ANDROID_ID,
     Auth.STRIP_DEVICE_NAME,
     Auth.TWO_STEP_VERIFICATION,
+    // RE changes start
+    Auth.TRUST_PACKAGE_OVERRIDE_REQUEST,
+    // RE changes end
 )
 
 class PrivacyFragment : PreferenceFragmentCompat() {
 
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        enterTransition = MaterialSharedAxis(MaterialSharedAxis.X, true)
-        returnTransition = MaterialSharedAxis(MaterialSharedAxis.X, false)
-    }
-
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        view.setBackgroundColor(MaterialColors.getColor(view, android.R.attr.colorBackground))
+        view.setBackgroundColor(MaterialColors.getColor(view, org.microg.gms.base.core.R.attr.colorSettingsPage))
     }
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {

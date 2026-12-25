@@ -111,6 +111,8 @@ Seadista parooliga, PIN-koodiga või mustriga ekraanilukk."</string>
     <string name="pref_auth_strip_device_name_summary">Kui see on lubatud, ei sisalda autentimistaotlused seadme nime, mis võib lubada sisse logida volitamata seadmetel, kuid millel võivad olla ettenägematud tagajärjed.</string>
     <string name="pref_auth_two_step_verification_title">Võta vastu kaheastmelise kinnitamise viipasid</string>
     <string name="pref_auth_two_step_verification_summary">Kui see on lubatud, saab seade vastu võtta Google\'i kaheastmelise kinnitamise viipasid (nõuab pilvsõnumsidet).</string>
+    <string name="pref_auth_trust_package_override_request_title">Luba automaatselt autoriseerimistaotlused kõigilt rakendustelt</string>
+    <string name="pref_auth_trust_package_override_request_summary">Kui see on lubatud, aktsepteerib see automaatselt dialoogiaknaid, milles rakendused, mis ei ole MicroG-s registreeritud, küsivad juurdepääsulube Google\'i kontole.</string>
     <string name="pref_checkin_enable_summary">Registreerib sinu seadme Google\'i teenustes ja loob unikaalse seadmetunnuse. microG eemaldab registreerimisandmetest muud tuvastavad tunnused peale sinu Google\'i konto nime.</string>
     <string name="pref_device_registration_android_id">Androidi ID</string>
     <string name="checkin_not_registered">Pole registreeritud</string>
@@ -151,12 +153,36 @@ Seadista parooliga, PIN-koodiga või mustriga ekraanilukk."</string>
     <string name="pref_about_title">microG kohta</string>
     <string name="pref_hide_launcher_icon">Peida ikoon käivitajast</string>
     <string name="hide_launcher_icon_dialog_message">Kui see on lubatud, peidetakse microG sinu rakenduste käivitajas. microG-d saab avada sinu seadme süsteemirakenduste loendis olevast rakenduse teabest.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">Lülitada versioonile ilma ikoonita?</string>
+    <string name="hide_launcher_icon_switch_message">See versioon ei saa oma ikooni peita. Selle peitmiseks laadib MicroG GitHubist alla ikoonita versiooni ja installib selle olemasoleva peale. Sinu kontod ja seaded säilivad.\n\nSeejärel ava MicroG seadme seadetes asuva rakenduse teabe lehe kaudu.</string>
+    <string name="hide_launcher_icon_switch_action">Laada alla ja installi</string>
     <string name="hide_launcher_icon_updating_title">Palun oodata, kuni rakendust uuendatakse</string>
     <string name="pref_language_title">Keel</string>
     <string name="pref_language_system_default">Süsteemi vaikeseade</string>
     <string name="pref_github_summary">Lähtekoodi hoidla</string>
     <string name="pref_update_title">Kontrolli uuendusi</string>
     <string name="pref_update_summary">Kontrolli GitHubist uuema versiooni olemasolu.</string>
+    <string name="pref_app_settings_title">Rakenduse seaded</string>
+    <string name="pref_app_settings_summary">Keel, välimus, käivitusikoon ja uuendused</string>
+    <string name="prefcat_app_settings_general">Üldine</string>
+    <string name="prefcat_app_settings_updates">Uuendused</string>
+    <string name="pref_pure_black_title">Puhas must</string>
+    <string name="pref_pure_black_summary">Kasutab tumedas režiimis tõeliselt musti taustasid</string>
+    <string name="pref_blur_effect_title">Hägustusefekt</string>
+    <string name="pref_blur_effect_summary">Hägusta menüüde, dialoogiakende ja ujuvate nuppude taga olev sisu</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">Kogu aeg</string>
+    <string name="people_6_months">6 kuud</string>
+    <string name="people_3_months">3 kuud</string>
+    <string name="people_period">Periood</string>
+    <string name="people_supporters_description">Toetajad Open Collective\'es</string>
+    <string name="people_become_supporter">Saage toetajaks</string>
+    <string name="people_more">Ja veel %s</string>
+    <string name="people_unavailable">Loendit ei õnnestunud laadida</string>
+    <string name="people_prior_development">Varasem arendus</string>
+    <string name="contributor_profile">GitHubi profiil</string>
+    <string name="contributor_commits_search">Otsi nende muudatused GitHubist</string>
     <string name="update_include_prerelease">Kaasa arendusversioonid</string>
     <string name="update_available_title">Uuendus on saadaval</string>
     <string name="update_available_prerelease_title">Uuendus on saadaval (eelversioon)</string>
@@ -164,24 +190,36 @@ Seadista parooliga, PIN-koodiga või mustriga ekraanilukk."</string>
     <string name="update_now">Uuenda</string>
     <string name="update_whats_new">Mis on uut</string>
     <string name="update_ignore">Eira</string>
+    <string name="update_later">Hiljem</string>
+    <string name="update_prerelease_badge">Eelversioon</string>
+    <string name="update_installed_label">Installitud</string>
+    <string name="update_new_label">Uus</string>
+    <string name="update_download_size">Allalaadimise suurus: %s</string>
+    <string name="update_download_connecting">Ühendamine…</string>
+    <string name="update_download_progress">%1$s / %2$s</string>
+    <string name="update_download_speed">%s/s</string>
+    <string name="update_download_speed_eta">%1$s/s · %2$s</string>
     <string name="update_downloading_title">Uuenduse allalaadimine…</string>
     <string name="update_download_failed">Allalaadimine nurjus. Kontrolli ühendust ja proovi uuesti.</string>
     <string name="update_signature_mismatch">Rakendust ei saa värskendada, allkirjad on erinevad.</string>
     <string name="update_failed_title">Uuendamine nurjus</string>
+    <string name="update_download_from_website">Laadi uuendus alla Morphe veebilehelt</string>
     <string name="update_permission_required_title">Vajalik luba</string>
     <string name="update_permission_required_message">Uuenduste paigaldamiseks luba süsteemiseadetes microG-l tundmatuid rakendusi paigaldada.</string>
     <string name="update_open_settings">Seaded</string>
     <string name="update_check_failed">Uuenduste kontrollimine ebaõnnestus. Kontrolli ühendust ja proovi uuesti.</string>
     <string name="update_up_to_date_title">Sinu versioon on värske</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s on uusim versioon.</string>
+    <string name="update_up_to_date_message">MicroG v%s on uusim versioon.</string>
+    <string name="about_update_available">Uuendus on saadaval: %s</string>
     <string name="update_notification_title">Uuendus on saadaval</string>
     <string name="update_notification_text">Saadaval on uus versioon v%s, puuduta uuendamiseks</string>
     <string name="update_notification_channel">Uuendused</string>
     <string name="update_notification_permission_title">Teavitused</string>
-    <string name="update_notification_permission_message">Et anda teada, kui saadaval on uuendus, vajab MicroG-RE luba märguannete saatmiseks. Palun luba märguanded, et uuendusteated jõuaksid sinuni.</string>
+    <string name="update_notification_permission_message">Et teavitada teid uue värskenduse olemasolust, vajab MicroG luba teavituste saatmiseks. Palun lubage teavitused, et värskendusteated teieni jõuaksid.</string>
     <string name="update_notification_permission_allow">Luba</string>
     <string name="update_notification_permission_not_now">Mitte praegu</string>
     <string name="update_notification_permission_open_settings">Ava seaded</string>
+    <string name="update_notification_permission_dont_show_again">Ära rohkem näita</string>
     <string name="gcm_unregister_app">Tühista registreerimine</string>
     <string name="gcm_no_message_yet">Teateid pole seni vastu võetud</string>
     <string name="gcm_last_message_at">Viimane teade: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -307,13 +345,21 @@ Mõned rakendused ei saa pärast seda tegevust uuesti registreeruda. Enne uut re
     <string name="pref_passkey_manager_transport_hybrid">Hübriid</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ID: %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">Logi sisse Googleiga läbi microG</string>
+    <string name="legacy_microg_title">Vana MicroG on endiselt installitud</string>
+    <string name="legacy_microg_uninstall_message">Teie kontod kopeeriti vanast MicroG versioonist v%1$s ja ükski installitud rakendus ei tundu seda enam kasutavat.\n\nKas soovite vana MicroG eemaldada?</string>
+    <string name="legacy_microg_in_use_message">Teie kontod kopeeriti vanast MicroG v%1$s-st, kuid järgmised rakendused kasutavad seda endiselt:\n\n%2$s\n\nRakendage neile uusimad parandused, et need hakkaksid kasutama uut MicroG-d. Seejärel võib vana MicroG eemaldada.</string>
+    <string name="legacy_microg_uninstall">Eemalda</string>
+    <string name="legacy_microg_notification_text">Ükski rakendus ei tundu seda enam kasutavat. Puuduta, et see eemaldada.</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">Installitud on vale arhitektuuri variant</string>
-    <string name="abi_mismatch_message">"Selle MicroG-RE versiooniga on kaasas ainult 64-bitised (arm64) raamatukoonad, kuid selle seadme kasutajasüsteem on 32-bitine.
+    <string name="abi_mismatch_message">"Selles MicroG RE versioonis on ainult 64-bitised (arm64) raamatukoonad, kuid see seade kasutab 32-bitist kasutajaruumi.
 
-Funktsioonid, mis vajavad Conscrypti (konto sisselogimine, voimastamine, BotGuard, videovoimaste spoofimine, SponsorBlock, Return YouTube Dislike jne), ei tööta korralikult ja võivad põhjustada taastamise probleeme või tekitada vea \"Unable to find a default SSL provider\".
+Funktsioonid, mis vajavad Conscrypti (konto sisselogimine, striiming, BotGuard, videovoogude imiteerimine, SponsorBlock, Return YouTube Dislike jne), ei tööta korralikult ja need võivad põhjustada taasestamise probleemid või vea \"Unable to find a default SSL provider\".
 
 Installige selle asemel ARMv7 või universaalne APK."</string>
     <string name="abi_mismatch_download_armv7">Laadi alla ARMv7 APK</string>
     <string name="abi_mismatch_downloading_title">Laaditakse õiget variantt…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">MicroG crashi logi on salvestatud kasutaja dokumentidele: %s</string>
+    <string name="crash_log_saved">MicroG crashi logi on salvestatud: %s</string>
 </resources>

@@ -7,13 +7,14 @@ on:
         description: >-
           Bump the version, commit it and publish a GitHub release.
           On dev this makes a x.y.z-dev.N pre-release.
-          On main a -dev version only drops the -dev suffix.
+          On main a -dev version only drops the -dev suffix, unless a major update is selected.
         type: choice
         default: "Build only (no release)"
         options:
           - "Build only (no release)"
           - "Release patch update (x.x.N)"
           - "Release minor update (x.N.x)"
+          - "Release major update (N.x.x)"
 
 concurrency:
   group: release-${{ github.ref }}
@@ -45,6 +46,7 @@ jobs:
           case "$RELEASE_TYPE" in
             "Release patch update"*) BUMP=patch ;;
             "Release minor update"*) BUMP=minor ;;
+            "Release major update"*) BUMP=major ;;
             *) echo "::error::Unknown release type: $RELEASE_TYPE"; exit 1 ;;
           esac
 
@@ -71,7 +73,9 @@ jobs:
 
           if [ "$BRANCH" = "main" ]; then
             PRERELEASE=false
-            if [ -n "$DEV" ]; then
+            if [ "$BUMP" = "major" ] && [ -z "$DEV" -o "$MINOR.$PATCH" != "0.0" ]; then
+              NEW_NAME="$((MAJOR + 1)).0.0"
+            elif [ -n "$DEV" ]; then
               # dev was merged to main, release the version dev was working towards.
               echo "::notice::Dropping -dev suffix from $OLD_NAME, the $BUMP selection is not used"
               NEW_NAME="$MAJOR.$MINOR.$PATCH"
@@ -82,7 +86,9 @@ jobs:
             fi
           else
             PRERELEASE=true
-            if [ -z "$DEV" ]; then
+            if [ "$BUMP" = "major" ] && [ -z "$DEV" -o "$MINOR.$PATCH" != "0.0" ]; then
+              NEW_NAME="$((MAJOR + 1)).0.0-dev.1"
+            elif [ -z "$DEV" ]; then
               # Last version was a stable release, start a new dev series.
               if [ "$BUMP" = "minor" ]; then
                 NEW_NAME="$MAJOR.$((MINOR + 1)).0-dev.1"
@@ -210,6 +216,9 @@ jobs:
             --notes-file "$NOTES" \
             "${FLAGS[@]}"
 
+          # Before the back merge below, so dev gets the file of a stable release too.
+          .github/scripts/publish-release-json.sh "$TAG" "$NOTES" dist/*.apk
+
       # GITHUB_TOKEN cannot dispatch events to other repositories, so use a GitHub App token.
       - name: "Generate website deploy token"
         id: app-token
@@ -242,7 +251,7 @@ jobs:
       - name: "Upload APK (universal icon)"
         uses: actions/upload-artifact@v7
         with:
-          name: MicroG-RE
+          name: Morphe-MicroG
           if-no-files-found: error
           archive: false
           path: dist/microg-${{ steps.version.outputs.tag }}.apk

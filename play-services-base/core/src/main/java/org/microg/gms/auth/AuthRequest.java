@@ -203,8 +203,20 @@ public class AuthRequest extends HttpFormClient.Request {
     }
 
     public AuthRequest app(String app, String appSignature) {
-        this.app = app;
-        this.appSignature = appSignature;
+        // RE changes start
+        // fix: API calls for refreshing phenotypes (experimental flags) always fail
+        // this.app = app;
+        // this.appSignature = appSignature;
+        // Only microG's own requests identify as Play services. Other apps signed with
+        // Google's key (Google app, Gmail, ...) keep their own package name.
+        if (Constants.GMS_PACKAGE_NAME.equals(app) && Constants.GMS_PACKAGE_SIGNATURE_SHA1.equals(appSignature)) {
+            this.app = Constants.GOOGLE_GMS_PACKAGE_NAME;
+            this.appSignature = Constants.GMS_PACKAGE_SIGNATURE_SHA1;
+        } else {
+            this.app = app;
+            this.appSignature = appSignature;
+		}
+        // RE changes end
         return this;
     }
 

@@ -111,6 +111,8 @@ Vaši podaci neće biti izgubljeni"</string>
     <string name="pref_auth_strip_device_name_summary">Када је омогућено, захтеви за аутентификацију неће укључивати име уређаја, што може омогућити неовлашћеним уређајима да се пријаве, али може имати непредвиђене последице.</string>
     <string name="pref_auth_two_step_verification_title">Примајте упите за двофакторску верификацију</string>
     <string name="pref_auth_two_step_verification_summary">Када је омогућено, уређај може примати упите за двофакторску верификацију од Google-а (потребан је Cloud Messaging).</string>
+    <string name="pref_auth_trust_package_override_request_title">Аутоматски одобри заhteве за authorizesaciju из свих апликација</string>
+    <string name="pref_auth_trust_package_override_request_summary">Када је омогућено, аутоматски прихвата дијалоге који захтевају Google токене приступа за налоге од апликација које нису регистроване у MicroG.</string>
     <string name="pref_checkin_enable_summary">Када је омогућено, све апликације на овом уређају моћи ће да виде имејл адресу ваших Google налога без претходне ауторизације.</string>
     <string name="pref_device_registration_android_id">Android ID</string>
     <string name="checkin_not_registered">Не регистровано</string>
@@ -148,15 +150,39 @@ Vaši podaci neće biti izgubljeni"</string>
     <string name="prefcat_authentication">Аутентификација</string>
     <string name="pref_add_account_summary">Додај Google налог</string>
     <string name="pref_gcm_enable_mcs_summary">Cloud Messaging је провајдер пусх обавештења који користе многе апликације трећих страна. Да бисте га користили, морате омогућити регистрацију уређаја.</string>
-    <string name="pref_about_title">О микроG RE</string>
+    <string name="pref_about_title">О MicroG-у</string>
     <string name="pref_hide_launcher_icon">Сакриј икону у покретачу</string>
     <string name="hide_launcher_icon_dialog_message">Ako omogućite, MicroG će biti skriven u vašem pokretaču aplikacija. MicroG se može otvoriti iz informacija o aplikaciji u sistemskoj listi aplikacija vašeg uređaja.</string>
+    <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
+    <string name="hide_launcher_icon_switch_title">Пребацити на верзију без иконице?</string>
+    <string name="hide_launcher_icon_switch_message">Ова верзија не може да сакрије своју иконицу. Да би је сакрила, MicroG ће преуззети верзију без иконице са GitHub-а и инсталирати је преко ове. Ваши налози и подешавања ће бити задржани.\n\nНакон тога, отворите MicroG преко странице са информацијама о апликацији у подешавањима вашег уређаја.</string>
+    <string name="hide_launcher_icon_switch_action">Преузми и инсталирај</string>
     <string name="hide_launcher_icon_updating_title">Sačekajte dok se aplikacija ažurira</string>
     <string name="pref_language_title">Језик</string>
     <string name="pref_language_system_default">Системско подразумевано</string>
     <string name="pref_github_summary">Репозиториј изворног кода</string>
     <string name="pref_update_title">Proveri ažuriranja</string>
     <string name="pref_update_summary">Proveri na GitHub-u za noviju verziju.</string>
+    <string name="pref_app_settings_title">Подешавања апликације</string>
+    <string name="pref_app_settings_summary">Језик, изглед, иконица покретача и ажурирања</string>
+    <string name="prefcat_app_settings_general">Опште</string>
+    <string name="prefcat_app_settings_updates">Ажурирања</string>
+    <string name="pref_pure_black_title">Чисто црна</string>
+    <string name="pref_pure_black_summary">Користи истински црне позадине у тамном режиму</string>
+    <string name="pref_blur_effect_title">Ефекат замућивања</string>
+    <string name="pref_blur_effect_summary">Замути садржај иза менија, дијалога и плутајућих дугмади</string>
+    <!-- Contributors and supporters sheets (opened from About), as in Morphe Manager -->
+    <string name="people_all_time">Све време</string>
+    <string name="people_6_months">6 месеци</string>
+    <string name="people_3_months">3 месеца</string>
+    <string name="people_period">Период</string>
+    <string name="people_supporters_description">Подржавачи на Open Collective</string>
+    <string name="people_become_supporter">Постаните подржавач</string>
+    <string name="people_more">И још %s</string>
+    <string name="people_unavailable">Листа није могућа за учитавање</string>
+    <string name="people_prior_development">Претходни развој</string>
+    <string name="contributor_profile">GitHub профил</string>
+    <string name="contributor_commits_search">Претражите њихове коммите на GitHub-у</string>
     <string name="update_include_prerelease">Укључи развојне верзије</string>
     <string name="update_available_title">Ažuriranje je dostupno</string>
     <string name="update_available_prerelease_title">Ažuriranje dostupno (preliminarno)</string>
@@ -164,24 +190,36 @@ Vaši podaci neće biti izgubljeni"</string>
     <string name="update_now">Ažuriraj</string>
     <string name="update_whats_new">Šta je novo</string>
     <string name="update_ignore">Ignoriši</string>
+    <string name="update_later">Касније</string>
+    <string name="update_prerelease_badge">Пре-релизација</string>
+    <string name="update_installed_label">Инсталирано</string>
+    <string name="update_new_label">Ново</string>
+    <string name="update_download_size">Величина преузимања: %s</string>
+    <string name="update_download_connecting">Повезивање…</string>
+    <string name="update_download_progress">%1$s од %2$s</string>
+    <string name="update_download_speed">%s/s</string>
+    <string name="update_download_speed_eta">%1$s/s · %2$s</string>
     <string name="update_downloading_title">Preuzimanje ažuriranja…</string>
     <string name="update_download_failed">Preuzimanje nije uspelo. Proverite vezu i pokušajte ponovo.</string>
     <string name="update_signature_mismatch">Ažuriranje aplikacije nije moguće, potpisi se razlikuju.</string>
     <string name="update_failed_title">Ažuriranje nije uspelo</string>
+    <string name="update_download_from_website">Преузмите ажурирање са Morphe вебсајтом</string>
     <string name="update_permission_required_title">Potrebna dozvola</string>
     <string name="update_permission_required_message">Da biste instalirali ažuriranja, omogućite MicroG-u instalaciju nepoznatih aplikacija u sistemskim podešavanjima.</string>
     <string name="update_open_settings">Подешавања</string>
     <string name="update_check_failed">Nije moguće proveriti ažuriranja. Proverite vezu i pokušajte ponovo.</string>
     <string name="update_up_to_date_title">Imate najnoviju verziju</string>
-    <string name="update_up_to_date_message">MicroG-RE v%s je najnovija verzija.</string>
+    <string name="update_up_to_date_message">MicroG v%s је најновија верзија.</string>
+    <string name="about_update_available">Доступно ажурирање: %s</string>
     <string name="update_notification_title">Ažuriranje dostupno</string>
     <string name="update_notification_text">Nova verzija v%s je dostupna, dodirnite za ažuriranje</string>
     <string name="update_notification_channel">Ažuriranja</string>
     <string name="update_notification_permission_title">Обавештења</string>
-    <string name="update_notification_permission_message">Да би вас апликација MicroG-RE обавестила када је доступно ново ажурирање, потребна јој је дозвола за слање обавештења. Молимо вас да дозволите обавештења како би упозорења о ажурирањима могла да стигну до вас.</string>
+    <string name="update_notification_permission_message">Да бисмо вас обавестили када буде доступно ново ажурирање, MicroG-у је потребна дозвола за слање обавештења. Молимо вас да дозволите обавештења како би вас обавештења о ажурирању могли стићи.</string>
     <string name="update_notification_permission_allow">Дозволите</string>
     <string name="update_notification_permission_not_now">Не сада</string>
     <string name="update_notification_permission_open_settings">Отворите подешавања</string>
+    <string name="update_notification_permission_dont_show_again">Не приказуј поново</string>
     <string name="gcm_unregister_app">Уклонити регистрацију</string>
     <string name="gcm_no_message_yet">До сада није примљено ниједна порука</string>
     <string name="gcm_last_message_at">Последња порука: <xliff:g example="Yesterday, 02:20 PM">%1$s</xliff:g></string>
@@ -307,13 +345,21 @@ Vaši podaci neće biti izgubljeni"</string>
     <string name="pref_passkey_manager_transport_hybrid">Обриши</string>
     <string name="pref_passkey_manager_credential_id_format_internal">ИД: %1$s</string>
     <string name="morphe_sign_in_with_google_microg_label">Пријавите се са Google-ом преко microG</string>
+    <string name="legacy_microg_title">Стари MicroG је и даље инсталиран</string>
+    <string name="legacy_microg_uninstall_message">Ваши налози су копирани из старог MicroG-а v%1$s, и чини се да га ниједна инсталирана апликација више не користи.\n\nДа ли желите да деинсталирате стари MicroG?</string>
+    <string name="legacy_microg_in_use_message">Ваши налози су копирани из старог MicroG-а v%1$s, али ове апликације га и даље користе:\n\n%2$s\n\nПоново их патчирујте најновијим патчевима да бисте користили нови MicroG. Тада се стари MicroG може деинсталирати.</string>
+    <string name="legacy_microg_uninstall">Деинсталирај</string>
+    <string name="legacy_microg_notification_text">Чини се да га ниједна апликација више не користи. Запните да га деинсталирате.</string>
     <!-- ABI mismatch: arm64 APK on 32-bit userspace -->
     <string name="abi_mismatch_title">Инсталирана је погрешна варијанта архитектуре</string>
-    <string name="abi_mismatch_message">"Ова MicroG-RE верзија садржи само 64-битне (arm64) библиотеке, али овај уређај користи 32-битни кориснички простор.
+    <string name="abi_mismatch_message">"Ова MicroG верзија садржи само 64-битне (arm64) библиотеке, али овај уређај користи 32-битни userspace.
 
-Функције које захтевају Conscrypt (пријава на налог, стримовање, BotGuard, лажирање видео стримова, SponsorBlock, Return YouTube Dislike, итд.) неће радити исправно и могу изазвати проблеме са репродукцијом или грешку \"Unable to find a default SSL provider\".
+Функције којима је потребан Conscrypt (пријављивање на налог, стримовање, BotGuard, имитација видео стримова, SponsorBlock, Return YouTube Dislike, итд.) неће радити исправно и могу изазвати проблеме при репродукцији или поруку \"Unable to find a default SSL provider\".
 
-Уместо тога инсталирајте ARMv7 или универзални APK."</string>
+Уместо тога инсталирајте ARMv7 или Universal APK."</string>
     <string name="abi_mismatch_download_armv7">Преузмите ARMv7 APK</string>
     <string name="abi_mismatch_downloading_title">Преузимање исправне варијанте…</string>
+    <!-- Toast shown after a crash log file is written -->
+    <string name="crash_log_saved_documents">MicroG дневник о срушењу сачуван у корисничке документе: %s</string>
+    <string name="crash_log_saved">MicroG дневник о срушењу сачуван: %s</string>
 </resources>

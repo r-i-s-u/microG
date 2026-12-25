@@ -30,4 +30,26 @@
         <item quantity="one">Pieprasīt trūkstošo atļauju</item>
         <item quantity="other">Pieprasīt trūkstošās atļaujas</item>
     </plurals>
+    <plurals name="update_download_seconds_left">
+        <item quantity="zero">atlikušo %d sekundes</item>
+        <item quantity="one">atlikuše %d sekunde</item>
+        <item quantity="other">atlikušo %d sekundes</item>
+    </plurals>
+    <plurals name="update_download_minutes_left">
+        <item quantity="zero">atlikušo %d minūtes</item>
+        <item quantity="one">atlikuše %d minūte</item>
+        <item quantity="other">atlikušo %d minūtes</item>
+    </plurals>
+    <!-- Under the title of the contributors sheet: how many are listed for the period picked. -->
+    <plurals name="people_contributor_count">
+        <item quantity="zero">%s lietotāji</item>
+        <item quantity="one">%s lietotājs</item>
+        <item quantity="other">%s lietotāji</item>
+    </plurals>
+    <!-- Beside the name on the card a tapped contributor opens, how many commits they made in the period picked. %s is the number. -->
+    <plurals name="contributor_commits">
+        <item quantity="zero">+%s commitiem</item>
+        <item quantity="one">+%s commits</item>
+        <item quantity="other">+%s commitiem</item>
+    </plurals>
 </resources>

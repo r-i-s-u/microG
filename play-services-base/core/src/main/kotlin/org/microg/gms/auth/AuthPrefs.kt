@@ -41,4 +41,12 @@ object AuthPrefs {
         }
     }
 
+    // RE changes start
+    @JvmStatic
+    fun isTrustPackageOverrideRequestPermitted(context: Context): Boolean {
+        return SettingsContract.getSettings(context, Auth.getContentUri(context), arrayOf(Auth.TRUST_PACKAGE_OVERRIDE_REQUEST)) { c ->
+            c.getInt(0) != 0
+        }
+    }
+    // RE changes end
 }
