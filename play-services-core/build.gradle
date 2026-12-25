@@ -14,16 +14,11 @@ configurations {
 dependencies {
     implementation "com.squareup.wire:wire-runtime:$wireVersion"
     implementation "de.hdodenhof:circleimageview:1.3.0"
-    implementation project(':firebase-auth-core')
-    implementation project(':play-services-appset-core')
-    implementation project(':play-services-auth-api-phone-core')
-    implementation project(':play-services-auth-blockstore-core')
     implementation project(':play-services-base-core')
     implementation project(':play-services-cast-core')
     implementation project(':play-services-cast-framework-core')
     implementation project(':play-services-conscrypt-provider-core')
     implementation project(':play-services-gmscompliance-core')
-    implementation project(':play-services-threadnetwork-core')
 
     implementation project(':play-services-core-proto')
 
@@ -32,8 +27,6 @@ dependencies {
     implementation project(':play-services-api')
     implementation project(':play-services-auth-base')
     implementation project(':play-services-auth')
-    implementation project(':play-services-clearcut')
-    implementation project(':play-services-measurement-base')
     implementation project(':play-services-tasks-ktx')
 
 

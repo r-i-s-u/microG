@@ -52,6 +52,5 @@ dependencies {
     implementation "androidx.appcompat:appcompat:$appcompatVersion"
     implementation "androidx.preference:preference:$preferenceVersion"
     implementation "com.google.android.material:material:$materialVersion"
-    implementation "com.squareup.okhttp3:okhttp:$okHttpVersion"
 }
 

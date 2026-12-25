@@ -122,7 +122,7 @@ public abstract class AbstractGmsServiceBroker extends IGmsServiceBroker.Stub {
     @Override
     public void getPlayLogService(IGmsCallbacks callback, int versionCode, String packageName,
                                   Bundle params) throws RemoteException {
-        callGetService(GmsService.PLAY_LOG, callback, versionCode, packageName, params);
+        callback.onPostInitComplete(ConnectionResult.API_DISABLED, null, null);
     }
 
     @Deprecated

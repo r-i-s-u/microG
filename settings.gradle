@@ -18,29 +18,21 @@ def hasModule = (String name, boolean enabledByDefault) -> {
 
 include ':safe-parcel-processor'
 
-include ':play-services-appset'
 include ':play-services-auth'
-include ':play-services-auth-api-phone'
 include ':play-services-auth-base'
-include ':play-services-auth-blockstore'
 include ':play-services-base'
 include ':play-services-basement'
 include ':play-services-cast'
 include ':play-services-cast-framework'
-include ':play-services-clearcut'
 include ':play-services-gcm'
 include ':play-services-gmscompliance'
-include ':play-services-identity-credentials'
 include ':play-services-iid'
-include ':play-services-measurement-base'
 include ':play-services-phenotype'
-include ':play-services-threadnetwork'
 include ':play-services-tasks'
 
 include ':play-services-api'
 include ':play-services'
 
-include ':firebase-auth'
 
 // core only
 
@@ -49,9 +41,6 @@ include ':play-services-core-proto'
 sublude ':play-services-basement:ktx'
 sublude ':play-services-tasks:ktx'
 
-sublude ':play-services-appset:core'
-sublude ':play-services-auth-api-phone:core'
-sublude ':play-services-auth-blockstore:core'
 sublude ':play-services-base:core'
 sublude ':play-services-base:core:package'
 sublude ':play-services-cast:core'
@@ -59,9 +48,7 @@ sublude ':play-services-cast-framework:core'
 include ':play-services-chimera-core'
 include ':play-services-conscrypt-provider-core'
 sublude ':play-services-gmscompliance:core'
-sublude ':play-services-threadnetwork:core'
 
-sublude ':firebase-auth:core'
 
 include ':play-services-core:microg-ui-tools' // Legacy
 include ':play-services-core'
