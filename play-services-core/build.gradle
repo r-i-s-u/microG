@@ -194,6 +194,19 @@ android {
             resValue "string", "var_pref_auth_action_preferences_settings", "org.microg.gms.accountsettings.ACCOUNT_PREFERENCES_SETTINGS"
             resValue "string", "var_pref_start_gms_package", "org.microg.gms"
         }
+        if (project.hasProperty("embeddedRuntime")) {
+            "embedded" {
+                dimension 'target'
+                versionNameSuffix "-embedded"
+                matchingFallbacks = ['default']
+            }
+        }
+    }
+
+    if (project.hasProperty("embeddedRuntime")) {
+        androidResources {
+            additionalParameters += ['--package-id', '0x80']
+        }
     }
 
     compileOptions {

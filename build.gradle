@@ -5,7 +5,7 @@
 
 buildscript {
     ext.applicationNamespace = "com.google.android.gms"
-    ext.basePackageName = "app.morphe"
+    ext.basePackageName = "app.music"
 
     ext.wearableVersion = '0.1.1'
 
