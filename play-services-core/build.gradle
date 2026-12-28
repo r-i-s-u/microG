@@ -208,6 +208,7 @@ android {
     packagingOptions {
         exclude 'META-INF/ASL2.0'
         jniLibs {
+            excludes += ['**/libconscrypt_gmscore_jni.so']
             useLegacyPackaging true
         }
     }
