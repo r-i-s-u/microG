@@ -168,7 +168,7 @@ public abstract class AbstractAboutFragment extends Fragment {
         // Official links.
         bindLink(aboutRoot, R.id.morphe_donate, URL_WEBSITE + "/donate");
         bindLink(aboutRoot, R.id.morphe_website, URL_WEBSITE);
-        bindLink(aboutRoot, R.id.morphe_github, "https://github.com/MorpheApp");
+        bindLink(aboutRoot, R.id.morphe_github, "https://github.com/r-i-s-u/microG");
         bindLink(aboutRoot, R.id.morphe_reddit, "https://reddit.com/r/MorpheApp");
         bindLink(aboutRoot, R.id.morphe_translations, URL_WEBSITE + "/translate");
         aboutRoot.findViewById(R.id.morphe_contributors).setOnClickListener(v -> openContributors());

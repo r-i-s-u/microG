@@ -17,12 +17,15 @@
 package org.microg.gms.ui;
 
 import android.content.Context;
+import android.os.Bundle;
 import android.view.View;
+import android.widget.ImageView;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
 
+import com.google.android.gms.R;
 
 import org.microg.tools.ui.AbstractAboutFragment;
 import org.microg.tools.ui.AbstractSettingsActivity;
@@ -30,6 +33,12 @@ import org.microg.tools.ui.AbstractSettingsActivity;
 import java.util.List;
 
 public class AboutFragment extends AbstractAboutFragment {
+
+    @Override
+    public void onViewCreated(@NonNull View view, Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+        ((ImageView) view.findViewById(R.id.app_icon)).setImageResource(R.drawable.ic_launcher);
+    }
 
     public static String getSelfVersion(Context context) {
         return getAppVersion(context);

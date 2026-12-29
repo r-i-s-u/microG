@@ -121,9 +121,19 @@ object PeopleSheet {
     private const val HEADER_ICON_TILE_ALPHA = 0.2f
 
     /** A project credited by a link to the people who wrote it, going by its initial. */
-    private class Project(val name: String, val organization: String, val url: String)
+    private class Project(
+        val name: String,
+        val organization: String,
+        val url: String,
+        @param:DrawableRes val icon: Int = 0,
+    )
 
-    private val currentProject = Project("Morphe MicroG", "MorpheApp", "https://github.com/MorpheApp/MicroG-RE/graphs/contributors")
+    private val currentProject = Project(
+        "microG",
+        "r-i-s-u",
+        "https://github.com/r-i-s-u/microG/graphs/contributors",
+        R.drawable.ic_launcher,
+    )
     private val priorProjects = listOf(
         Project("microG", "microg", "https://github.com/microg/GmsCore/graphs/contributors"),
         Project("ReVanced", "ReVanced", "https://github.com/ReVanced/GmsCore/graphs/contributors"),
@@ -482,7 +492,8 @@ object PeopleSheet {
 
     private fun Project.toRow(position: Int, count: Int) = Item.Row(
         key = "project:$name", title = name, subtitle = "github.com/$organization",
-        initial = name.take(1).uppercase(), url = url, position = position, count = count
+        initial = if (icon == 0) name.take(1).uppercase() else null,
+        icon = icon, url = url, position = position, count = count
     )
 
     private fun openUrl(context: Context, url: String) {
